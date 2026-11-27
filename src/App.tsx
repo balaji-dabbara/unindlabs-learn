@@ -1,5 +1,5 @@
-import { useMemo, useState } from 'react';
-import { Link, Navigate, Route, Routes, useParams } from 'react-router-dom';
+import { useEffect, useMemo, useState } from 'react';
+import { Link, Navigate, Route, Routes, useLocation, useParams } from 'react-router-dom';
 import { Header } from './components/Header';
 import { PathCard } from './components/PathCard';
 import { lessonsOf, modulesOf, paths, type Path } from './data/curriculum';
@@ -113,6 +113,13 @@ const lowerFirst = (text: string) =>
 
 function PathPage({ path }: { path: Path }) {
   const [progress, setProgress] = useState(() => readProgress(path.id));
+  const { hash } = useLocation();
+
+  // Launchpad deep-links to milestones (`/paths/<id>#<milestone-id>`). The page renders after the
+  // browser's own anchor scroll, so scroll to the milestone once it exists.
+  useEffect(() => {
+    if (hash) document.getElementById(decodeURIComponent(hash.slice(1)))?.scrollIntoView();
+  }, [hash, path.id]);
 
   const toggleLesson = (lessonId: string) => {
     setProgress((current) => {

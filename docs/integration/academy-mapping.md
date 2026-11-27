@@ -30,15 +30,21 @@ descriptive ids and keeps the Launchpad id on each path as `launchpadId`.
 | 3 | Production Engineering, System Design & Agentic AI | `/paths/production-agentic` | `/academy/production` | `path-3-production-sd-agentic` |
 | 4 | Internship in Product Lab | `/paths/internship` | `/academy/internship` | `path-4-internship` |
 
-## Redirects
+## Links between the sites
 
-The LMS accepts Launchpad-style links and redirects them in the app:
+The LMS is live at <https://learn.unindlabs.com/>. Launchpad links to it in three places:
+
+- Academy menu, "Resources": `https://learn.unindlabs.com/` (`learnSiteUrl` in `src/content/site.ts`).
+- Each path page, "See the full syllabus on Unind Learn": `https://learn.unindlabs.com/paths/<id>`
+  (`syllabusUrl(course)` in `src/content/academy.ts`, which maps Launchpad ids to LMS ids).
+- Each milestone, "Topics and milestone project on Unind Learn": `.../paths/<id>#<milestone-id>`.
+  Milestone ids are shared between the repos, so keep them stable; the LMS path page scrolls to
+  the milestone after it renders.
+
+The LMS also accepts Launchpad-style links and redirects them in the app:
 
 - `/academy` -> `/`
 - `/academy/<launchpadId>` -> `/paths/<id>` (for example `/academy/basic` -> `/paths/foundations`)
-
-Launchpad can therefore link "See the full syllabus" to
-`https://learn.unindlabs.com/academy/<course.id>` without knowing LMS ids.
 
 ## Website to LMS mapping
 
