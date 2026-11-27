@@ -2,6 +2,8 @@
   href: index.md
 - name: Learning Paths
   href: paths/index.md
+- name: Interactive Demo
+  href: generated/interactive/sample-lesson.md
 - name: Content Model
   href: architecture/content-model.md
 - name: Authoring Guide

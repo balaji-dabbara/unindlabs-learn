@@ -1,0 +1,22 @@
+{
+  "name": "unind-lms-foundation",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "mdx:build": "node tools/build-mdx.mjs",
+    "docs:build": "dotnet tool run docfx docfx.json",
+    "build": "npm run mdx:build && npm run docs:build",
+    "dev": "npm run mdx:build && dotnet tool run docfx docfx.json --serve",
+    "preview": "npm run build && dotnet tool run docfx serve _site",
+    "lint": "node tools/lint-placeholders.mjs",
+    "test": "node tools/test-placeholders.mjs"
+  },
+  "dependencies": {
+    "@mdx-js/mdx": "^3.1.1",
+    "gray-matter": "^4.0.3",
+    "glob": "^11.0.3",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  }
+}
