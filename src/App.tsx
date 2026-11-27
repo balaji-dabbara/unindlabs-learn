@@ -2,7 +2,7 @@ import { useMemo, useState } from 'react';
 import { Link, Navigate, Route, Routes, useParams } from 'react-router-dom';
 import { Header } from './components/Header';
 import { PathCard } from './components/PathCard';
-import { paths, type Lesson, type Path } from './data/curriculum';
+import { paths, type Path } from './data/curriculum';
 
 function readProgress(pathId: string) {
   try {
@@ -65,20 +65,6 @@ function Home() {
             </div>
           )}
         </section>
-
-        <section className="resources section-pad">
-          <div className="resources__head">
-            <div>
-              <p className="eyebrow">Curated learning</p>
-              <h2>External learning sources</h2>
-            </div>
-          </div>
-          <div className="resource-grid">
-            <ResourceLink title="Microsoft Learn" provider="Microsoft" url="https://learn.microsoft.com/en-us/training/browse/" description="Official role-based training, modules and practical learning paths." />
-            <ResourceLink title="OpenAI API docs" provider="OpenAI" url="https://developers.openai.com/api/docs" description="Official API patterns and implementation guidance." />
-            <ResourceLink title="Claude Academy" provider="Anthropic" url="https://academy.claude.com/" description="Practical prompt, workflow and AI-assisted learning content." />
-          </div>
-        </section>
       </main>
     </>
   );
@@ -92,6 +78,30 @@ function ResourceLink({ title, provider, url, description }: { title: string; pr
       <p>{description}</p>
       <span className="resource-card__link">Visit resource <span aria-hidden="true">↗</span></span>
     </a>
+  );
+}
+
+function ResourcesPage() {
+  return (
+    <>
+      <Header search="" onSearch={() => undefined} />
+      <main>
+        <section className="resources-hero">
+          <div>
+            <p className="eyebrow">Curated learning</p>
+            <h1>External learning sources</h1>
+            <p>Official learning resources selected to support the four UNIND learning paths.</p>
+          </div>
+        </section>
+        <section className="resources section-pad">
+          <div className="resource-grid">
+            <ResourceLink title="Microsoft Learn" provider="Microsoft" url="https://learn.microsoft.com/en-us/training/browse/" description="Official role-based training, modules and practical learning paths." />
+            <ResourceLink title="OpenAI API docs" provider="OpenAI" url="https://developers.openai.com/api/docs" description="Official API patterns and implementation guidance." />
+            <ResourceLink title="Claude Academy" provider="Anthropic" url="https://academy.claude.com/" description="Practical prompt, workflow and AI-assisted learning content." />
+          </div>
+        </section>
+      </main>
+    </>
   );
 }
 
@@ -287,6 +297,7 @@ export default function App() {
   return (
     <Routes>
       <Route path="/" element={<Home />} />
+      <Route path="/resources" element={<ResourcesPage />} />
       {paths.map((path) => (
         <Route key={path.id}>
           <Route path={`/paths/${path.id}`} element={<PathPage path={path} />} />

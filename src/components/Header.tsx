@@ -11,7 +11,7 @@ export function Header({ search, onSearch }: { search: string; onSearch: (value:
 
         <nav className="topnav" aria-label="Primary navigation">
           <NavLink to="/" end>Browse paths</NavLink>
-          <NavLink to="/?view=resources">Resources</NavLink>
+          <NavLink to="/resources">Resources</NavLink>
         </nav>
 
         <label className="search">
