@@ -12,5 +12,7 @@
   href: integration/academy-mapping.md
 - name: External Learning Sources
   href: resources/external-learning-sources.md
+- name: Content Policy
+  href: resources/content-policy-guidelines.md
 - name: Extensibility Roadmap
   href: roadmap/todo-extension-points.md
