@@ -14,7 +14,7 @@ This LMS is intentionally separate from the marketing site and focuses on:
 1. Foundations of Software Engineering
 2. Practical Software Engineering & AI
 3. Production Engineering, System Design & Agentic AI
-4. Internship
+4. Internship in Product Lab
 
 ## Information architecture
 

@@ -2,6 +2,12 @@
 
 The following extension points are intentionally deferred beyond Phase 1.
 
+## Content migration from Launchpad
+
+- [ ] Migrate the project brief catalogue (Launchpad `src/content/projects.ts`) into `docs/paths/<path>/projects/`.
+- [ ] Replace the starter module, lesson, exercise and project pages in `docs/paths/` with pages that match the canonical syllabus milestones.
+- [ ] Write real lesson content for each syllabus topic (lesson pages currently use a shared template).
+
 ## Identity and access
 
 - [ ] Add learner and mentor authentication.

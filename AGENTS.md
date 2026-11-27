@@ -10,7 +10,7 @@ marketing site and should not be merged into the Launchpad repository.
 - React 19 + TypeScript single-page app built with Vite
 - React Router controls learning catalogue, resources, path, and lesson routes
 - Launchpad-inspired visual system using navy and orange brand colours
-- Curriculum data is in `src/data/curriculum.ts`
+- The canonical detailed syllabus is `src/data/syllabus.json`; `src/data/curriculum.ts` types it for the app
 - Reusable UI is in `src/components/`
 - Shared visual styles are in `src/styles.css`
 - Authored curriculum and policy content remain in `docs/paths/`, `docs/resources/`, and `schemas/`
@@ -33,7 +33,14 @@ marketing site and should not be merged into the Launchpad repository.
 - `src/main.tsx` creates the React application and BrowserRouter.
 - `src/App.tsx` owns the route table and top-level page compositions.
 - `src/components/` contains reusable navigation and catalogue components.
-- `src/data/curriculum.ts` contains typed path, module, and lesson catalogue data.
+- `src/data/syllabus.json` is the single source for paths, milestones, modules, topics (lessons),
+  milestone projects, capstones, outcomes and the skills matrix. Launchpad keeps only a high-level
+  summary; see `docs/integration/academy-mapping.md`.
+- `src/data/curriculum.ts` builds typed paths from it: each syllabus topic becomes a lesson with a
+  slug id. Renaming a topic changes its lesson id and resets that lesson's stored progress.
+- `docs/paths/<path>/syllabus.md` is generated: edit the JSON, then run `npm run generate:syllabus`.
+  `npm run test` fails if the generated pages are out of date.
+- `/academy/<launchpadId>` redirects to the matching `/paths/<id>` for links from Launchpad.
 - `src/styles.css` contains the complete design system and responsive rules.
 - `public/` contains Launchpad-shared favicon and app icon assets.
 - `docs/` contains structured curriculum source pages and mapping/policy documents.
@@ -47,7 +54,7 @@ marketing site and should not be merged into the Launchpad repository.
   1. Foundations of Software Engineering
   2. Practical Software Engineering & AI
   3. Production Engineering, System Design & Agentic AI
-  4. Internship
+  4. Internship in Product Lab (short title: Internship)
 - Use British/Indian English in learner-facing copy.
 - Prefer milestone-based pacing. Do not promise fixed weeks or months as completion guarantees.
 - Do not add fees, prices, currency amounts, stipends, or fee tables.

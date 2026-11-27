@@ -7,7 +7,7 @@ This repository contains a separate learning platform for the four UNIND academy
 1. Foundations of Software Engineering
 2. Practical Software Engineering & AI
 3. Production Engineering, System Design & Agentic AI
-4. Internship
+4. Internship in Product Lab
 
 ## Quick start
 
@@ -43,7 +43,7 @@ npm run test
 
 - App shell: Vite and React (`src/main.tsx`, `src/App.tsx`)
 - Components: reusable navigation and path cards (`src/components`)
-- Curriculum catalogue: typed path and lesson data (`src/data/curriculum.ts`)
+- Syllabus: canonical detailed syllabus (`src/data/syllabus.json`), typed for the app in `src/data/curriculum.ts`; per-path `syllabus.md` pages are generated with `npm run generate:syllabus`
 - Styles: Launchpad-inspired design system (`src/styles.css`)
 - Brand assets: shared Launchpad icons (`public`, `assets/icons`)
 - Source content: Doc-style curriculum and policy pages (`docs/paths`, `docs/resources`, `schemas`)

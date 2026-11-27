@@ -107,7 +107,9 @@ function ResourcesPage() {
 
 const plural = (count: number, word: string) => `${count} ${word}${count === 1 ? '' : 's'}`;
 
-const lowerFirst = (text: string) => text.charAt(0).toLowerCase() + text.slice(1);
+/** Lower-cases a leading capital for mid-sentence use, but leaves acronyms like "SQL" or "HTTP" alone. */
+const lowerFirst = (text: string) =>
+  /^[A-Z][a-z]/.test(text) ? text.charAt(0).toLowerCase() + text.slice(1) : text;
 
 function PathPage({ path }: { path: Path }) {
   const [progress, setProgress] = useState(() => readProgress(path.id));
