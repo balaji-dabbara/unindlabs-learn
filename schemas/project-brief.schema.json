@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "project-brief.schema.json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "contentType",
+    "projectId",
+    "pathId",
+    "title",
+    "problemStatement",
+    "deliverables",
+    "evaluationCriteria"
+  ],
+  "properties": {
+    "contentType": { "const": "project-brief" },
+    "projectId": { "type": "string", "pattern": "^project-[a-z0-9-]+$" },
+    "pathId": { "type": "string", "pattern": "^path-[1-4]$" },
+    "title": { "type": "string", "minLength": 3 },
+    "problemStatement": { "type": "string", "minLength": 30 },
+    "deliverables": {
+      "type": "array",
+      "minItems": 2,
+      "items": { "type": "string", "minLength": 8 }
+    },
+    "evaluationCriteria": {
+      "type": "array",
+      "minItems": 3,
+      "items": { "type": "string", "minLength": 8 }
+    },
+    "estimatedEffort": { "type": "string", "minLength": 3 }
+  }
+}

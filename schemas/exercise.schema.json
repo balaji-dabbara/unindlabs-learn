@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "exercise.schema.json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "contentType",
+    "exerciseId",
+    "pathId",
+    "moduleId",
+    "title",
+    "task",
+    "acceptanceCriteria"
+  ],
+  "properties": {
+    "contentType": { "const": "exercise" },
+    "exerciseId": { "type": "string", "pattern": "^exercise-[a-z0-9-]+$" },
+    "pathId": { "type": "string", "pattern": "^path-[1-4]$" },
+    "moduleId": { "type": "string", "pattern": "^module-[a-z0-9-]+$" },
+    "title": { "type": "string", "minLength": 3 },
+    "task": { "type": "string", "minLength": 20 },
+    "acceptanceCriteria": {
+      "type": "array",
+      "minItems": 2,
+      "items": { "type": "string", "minLength": 8 }
+    },
+    "submissionType": {
+      "type": "string",
+      "enum": ["notes", "code", "presentation", "report", "demo"]
+    }
+  }
+}

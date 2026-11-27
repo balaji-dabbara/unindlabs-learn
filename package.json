@@ -9,11 +9,14 @@
     "build": "npm run mdx:build && npm run docs:build",
     "dev": "npm run mdx:build && dotnet tool run docfx docfx.json --serve",
     "preview": "npm run build && dotnet tool run docfx serve _site",
-    "lint": "node tools/lint-placeholders.mjs",
-    "test": "node tools/test-placeholders.mjs"
+    "validate:content": "node tools/validate-content.mjs",
+    "lint": "npm run validate:content && node tools/lint-placeholders.mjs",
+    "test": "npm run validate:content && node tools/test-placeholders.mjs"
   },
   "dependencies": {
     "@mdx-js/mdx": "^3.1.1",
+    "ajv": "^8.17.1",
+    "ajv-formats": "^3.0.1",
     "gray-matter": "^4.0.3",
     "glob": "^11.0.3",
     "react": "^19.2.0",

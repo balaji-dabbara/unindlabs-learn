@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "milestone.schema.json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "contentType",
+    "milestoneId",
+    "pathId",
+    "title",
+    "goal",
+    "completionSignals",
+    "moduleRefs"
+  ],
+  "properties": {
+    "contentType": { "const": "milestone" },
+    "milestoneId": { "type": "string", "pattern": "^milestone-[a-z0-9-]+$" },
+    "pathId": { "type": "string", "pattern": "^path-[1-4]$" },
+    "title": { "type": "string", "minLength": 3 },
+    "goal": { "type": "string", "minLength": 20 },
+    "completionSignals": {
+      "type": "array",
+      "minItems": 2,
+      "items": { "type": "string", "minLength": 10 }
+    },
+    "moduleRefs": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "type": "string", "pattern": "^module-[a-z0-9-]+$" }
+    }
+  }
+}

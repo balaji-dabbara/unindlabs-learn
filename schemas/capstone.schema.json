@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "capstone.schema.json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "contentType",
+    "capstoneId",
+    "pathId",
+    "title",
+    "scenario",
+    "milestones",
+    "rubric"
+  ],
+  "properties": {
+    "contentType": { "const": "capstone" },
+    "capstoneId": { "type": "string", "pattern": "^capstone-[a-z0-9-]+$" },
+    "pathId": { "type": "string", "pattern": "^path-[1-4]$" },
+    "title": { "type": "string", "minLength": 3 },
+    "scenario": { "type": "string", "minLength": 30 },
+    "milestones": {
+      "type": "array",
+      "minItems": 3,
+      "items": { "type": "string", "minLength": 8 }
+    },
+    "rubric": {
+      "type": "array",
+      "minItems": 3,
+      "items": { "type": "string", "minLength": 8 }
+    }
+  }
+}
