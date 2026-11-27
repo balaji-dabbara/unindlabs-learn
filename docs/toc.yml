@@ -1,0 +1,14 @@
+- name: Home
+  href: index.md
+- name: Learning Paths
+  href: paths/index.md
+- name: Content Model
+  href: architecture/content-model.md
+- name: Authoring Guide
+  href: architecture/authoring-guide.md
+- name: Integration Mapping
+  href: integration/academy-mapping.md
+- name: External Learning Sources
+  href: resources/external-learning-sources.md
+- name: Extensibility Roadmap
+  href: roadmap/todo-extension-points.md

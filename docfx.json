@@ -1,0 +1,32 @@
+{
+  "metadata": [],
+  "build": {
+    "content": [
+      {
+        "files": [
+          "docs/**/*.md",
+          "docs/**/*.yml"
+        ]
+      }
+    ],
+    "resource": [
+      {
+        "files": [
+          "assets/**"
+        ]
+      }
+    ],
+    "dest": "_site",
+    "globalMetadata": {
+      "_appTitle": "UNIND Learning Platform",
+      "_appName": "UNIND LMS",
+      "_appFooter": "UNIND Learning Platform",
+      "_disableContribution": true,
+      "_disableBreadcrumb": false,
+      "_enableSearch": true
+    },
+    "template": [
+      "default"
+    ]
+  }
+}
