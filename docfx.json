@@ -3,9 +3,10 @@
   "build": {
     "content": [
       {
+        "src": "docs",
         "files": [
-          "docs/**/*.md",
-          "docs/**/*.yml"
+          "**/*.md",
+          "**/*.yml"
         ]
       }
     ],
