@@ -57,6 +57,16 @@ npm run test
 - AJV: validate structured content metadata against JSON schemas.
 - gray-matter: parse and validate frontmatter in curriculum markdown.
 
+## Cloudflare Pages deployment
+
+See [CLOUDFLARE.md](CLOUDFLARE.md) for GitHub integration and custom-domain setup.
+
+- Preview through Cloudflare: `npm run preview:cloudflare`
+- Direct deployment: `npm run deploy:cloudflare`
+- Build command: `npm run build`
+- Output directory: `dist`
+- Production branch: `main`
+
 ## Development guidance
 
 - Repository-wide coding instructions: [AGENTS.md](AGENTS.md)
