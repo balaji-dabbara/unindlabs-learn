@@ -4,21 +4,32 @@
 
 Cloudflare Pages is the simplest deployment target for this Vite single-page application.
 
-1. Sign in to the Cloudflare Dashboard.
-2. Open **Workers & Pages**.
-3. Choose **Create application** > **Pages** > **Connect to Git**.
-4. Select `balaji-dabbara/unindlabs-learn`.
-5. Configure the build:
+1. In the Cloudflare Dashboard, open **Workers & Pages**.
+2. Choose **Create application** > **Pages** > **Connect to Git**.
+3. Select `balaji-dabbara/unindlabs-learn`.
+4. Configure the build:
    - Framework preset: **Vite**
    - Production branch: `main`
    - Build command: `npm run build`
    - Build output directory: `dist`
    - Node.js version: `20` or newer
-6. Deploy.
+5. Deploy.
+
+Do not configure this repository under **Workers Builds** and then use Pages build settings. If Cloudflare displays the warning about `wrangler deploy`, verify that the project was created as **Pages** rather than a Worker.
 
 Client-side routes are handled by `public/_redirects`, which publishes a Vite build fallback for routes such as `/resources` and `/paths/foundations`.
 
-## Direct CLI deployment
+## Worker assets alternative
+
+The repository can also be deployed as a Cloudflare Worker with static assets:
+
+```bash
+npm run deploy:worker
+```
+
+This uses `wrangler.toml` and serves `dist/` with SPA fallback handling. Use this only when the Cloudflare project is intentionally configured as a Worker.
+
+## Direct Pages deployment
 
 Authenticate Wrangler once:
 
@@ -32,7 +43,7 @@ Preview the built app locally through Cloudflare:
 npm run preview:cloudflare
 ```
 
-Deploy:
+Deploy through Pages:
 
 ```bash
 npm run deploy:cloudflare

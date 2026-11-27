@@ -9,6 +9,7 @@
     "preview": "vite preview",
     "preview:cloudflare": "npm run build && wrangler pages dev dist",
     "deploy:cloudflare": "npm run build && wrangler pages deploy dist --project-name=unindlabs-learn",
+    "deploy:worker": "npm run build && wrangler deploy",
     "validate:content": "node tools/validate-content.mjs",
     "lint": "npm run validate:content && tsc -b --pretty false",
     "test": "npm run validate:content"
