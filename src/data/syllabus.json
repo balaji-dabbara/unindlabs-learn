@@ -1,0 +1,822 @@
+{
+  "source": "Migrated from launchpad src/content/academy.ts (commit 5213a40). This file is now the canonical detailed syllabus.",
+  "paths": [
+    {
+      "id": "foundations",
+      "launchpadId": "basic",
+      "number": 1,
+      "title": "Foundations of Software Engineering",
+      "shortTitle": "Foundations",
+      "tagline": "Start from zero and build your first real software projects.",
+      "audience": "School students, first-year learners and complete beginners",
+      "summary": "Build strong software foundations before moving into advanced engineering and AI. You learn programming logic, clean coding habits, Git basics, data fundamentals, APIs and front-end essentials through guided projects and mentor reviews.",
+      "level": "Beginner",
+      "pace": "Milestone-based. You move forward when your work is ready, not by calendar weeks.",
+      "format": "Mentor-led beginner batches with hands-on labs and weekly reviews",
+      "entry": "Open to beginners. No prior coding required.",
+      "prerequisites": [
+        "Basic computer skills and a laptop you can install software on",
+        "No prior coding experience needed",
+        "Commitment to practise and build every week"
+      ],
+      "accent": "#2563eb",
+      "highlights": [
+        "Programming basics",
+        "Git fundamentals",
+        "API basics",
+        "SQL fundamentals"
+      ],
+      "aiHighlights": [
+        "AI-assisted debugging",
+        "AI for learning and code explanations"
+      ],
+      "milestones": [
+        {
+          "id": "basic-thinking-and-code",
+          "title": "Think like a developer",
+          "goal": "Break down problems and write clear programs that solve them.",
+          "modules": [
+            {
+              "title": "Programming foundations",
+              "topics": [
+                "How software works",
+                "Variables and control flow",
+                "Functions and reusable logic",
+                "Debugging basics"
+              ]
+            },
+            {
+              "title": "Developer setup",
+              "topics": [
+                "Terminal basics",
+                "VS Code workflows",
+                "Running and testing code locally"
+              ]
+            }
+          ],
+          "projects": [
+            "A console app that solves a real student workflow problem"
+          ]
+        },
+        {
+          "id": "basic-data-and-apis",
+          "title": "Work with data",
+          "goal": "Store and retrieve data through a simple API.",
+          "modules": [
+            {
+              "title": "Data fundamentals",
+              "topics": [
+                "Tables and records",
+                "SQL basics",
+                "CRUD operations"
+              ]
+            },
+            {
+              "title": "API basics",
+              "topics": [
+                "HTTP methods",
+                "JSON",
+                "Building your first API endpoint"
+              ]
+            }
+          ],
+          "projects": [
+            "A basic task-tracker API with data saved in a relational database"
+          ]
+        },
+        {
+          "id": "basic-web-projects",
+          "title": "Build complete web features",
+          "goal": "Connect UI and API into a working web application.",
+          "modules": [
+            {
+              "title": "Front-end essentials",
+              "topics": [
+                "HTML and CSS",
+                "JavaScript basics",
+                "Accessibility basics"
+              ]
+            },
+            {
+              "title": "Version control and teamwork",
+              "topics": [
+                "Git basics",
+                "Branches and pull requests",
+                "Code review etiquette"
+              ]
+            }
+          ],
+          "projects": [
+            "A web app that creates, updates and tracks real tasks end to end"
+          ]
+        },
+        {
+          "id": "basic-capstone",
+          "title": "Ship your first capstone",
+          "goal": "Plan and ship a complete beginner-friendly software product.",
+          "modules": [
+            {
+              "title": "Capstone execution",
+              "topics": [
+                "Planning",
+                "Build and testing",
+                "Demo and feedback"
+              ]
+            }
+          ],
+          "projects": [],
+          "capstone": true
+        }
+      ],
+      "capstone": "A complete beginner-to-builder capstone where your team ships a working software product with a front end, API, data model and version-controlled workflow.",
+      "outcomes": [
+        "Write clear, readable programs and debug them confidently",
+        "Use Git, branches and pull requests in a team workflow",
+        "Build basic APIs and connect them to a database",
+        "Build front-end interfaces that work with real backend data",
+        "Plan and ship a complete beginner-level project as a team"
+      ]
+    },
+    {
+      "id": "practical-ai",
+      "launchpadId": "foundations",
+      "number": 2,
+      "title": "Practical Software Engineering & AI",
+      "shortTitle": "Practical AI",
+      "tagline": "From core software skills to production-ready AI-powered applications.",
+      "audience": "Learners who completed Foundations or have equivalent core coding skills",
+      "summary": "Learn to build software the way professional teams do, with AI in your toolkit from day one. You strengthen practical engineering depth across C# and .NET, Git, APIs, databases, tests, Azure, AI coding assistants and coding agents, and LLM-powered features, and finish as a confident contributor to a real codebase.",
+      "level": "Intermediate",
+      "pace": "Milestone-based. You move forward when your work is ready, not when the calendar says so.",
+      "format": "Mentor-led batches with weekly code reviews and team sprints",
+      "entry": "For learners who have completed Path 1, or can demonstrate equivalent coding fundamentals.",
+      "prerequisites": [
+        "Completed Path 1, or passed our fundamentals check",
+        "Comfortable writing and debugging basic programs",
+        "Commitment to build and push code every week"
+      ],
+      "accent": "#7c3aed",
+      "highlights": [
+        "C# & .NET",
+        "Git & code review",
+        "APIs & databases",
+        "Testing",
+        "Azure deployment",
+        "Android & iOS intro",
+        "Extensions"
+      ],
+      "aiHighlights": [
+        "Coding agents",
+        "AI coding assistants",
+        "Azure OpenAI",
+        "RAG"
+      ],
+      "milestones": [
+        {
+          "id": "code-foundations",
+          "title": "Code like a professional",
+          "goal": "Write, debug and structure C# programs, and work in Git like a team engineer.",
+          "modules": [
+            {
+              "title": "Programming fundamentals with C#",
+              "topics": [
+                "C# and .NET basics",
+                "Problem solving",
+                "Data structures",
+                "Debugging",
+                "Clean, readable code"
+              ]
+            },
+            {
+              "title": "Developer tooling",
+              "topics": [
+                "Terminal & PowerShell",
+                "Visual Studio & VS Code",
+                "NuGet & npm",
+                "Environment setup"
+              ]
+            },
+            {
+              "title": "Git & collaboration",
+              "topics": [
+                "Branching",
+                "Pull requests on GitHub",
+                "Code review",
+                "Resolving conflicts"
+              ]
+            }
+          ],
+          "projects": [
+            "A command-line tool, version-controlled and reviewed from the first commit"
+          ]
+        },
+        {
+          "id": "apis-and-data",
+          "title": "Build APIs and data",
+          "goal": "Design a database and expose it through a well-tested ASP.NET Core API.",
+          "modules": [
+            {
+              "title": "Web & APIs with ASP.NET Core",
+              "topics": [
+                "How the web works",
+                "HTTP & REST",
+                "ASP.NET Core Web APIs",
+                "Real-time with SignalR",
+                "Authentication basics"
+              ]
+            },
+            {
+              "title": "Databases",
+              "topics": [
+                "SQL & Azure SQL",
+                "Data modelling",
+                "Entity Framework Core",
+                "Migrations"
+              ]
+            },
+            {
+              "title": "Testing & quality",
+              "topics": [
+                "Unit & integration tests with xUnit",
+                "Linting & formatting",
+                "Test-driven habits"
+              ]
+            }
+          ],
+          "projects": [
+            "A REST API backed by a relational database, with automated tests"
+          ]
+        },
+        {
+          "id": "full-stack-cloud",
+          "title": "Ship a full-stack app to Azure",
+          "goal": "Build a front end for your API and deploy the whole app to the cloud.",
+          "modules": [
+            {
+              "title": "Web front end",
+              "topics": [
+                "HTML & CSS",
+                "Blazor",
+                "React with TypeScript",
+                "Accessibility basics"
+              ]
+            },
+            {
+              "title": "Cloud basics on Azure",
+              "topics": [
+                "Deploying to Azure App Service",
+                "Environments & configuration",
+                "Logs & Application Insights"
+              ]
+            }
+          ],
+          "projects": [
+            "A full-stack web application deployed to Azure"
+          ]
+        },
+        {
+          "id": "ai-engineering",
+          "title": "Engineer with AI",
+          "goal": "Work productively with coding agents and add LLM and RAG features to an app.",
+          "modules": [
+            {
+              "title": "AI-assisted development & coding agents",
+              "topics": [
+                "AI coding assistants",
+                "Coding agents: GitHub Copilot, Claude Code, OpenAI Codex & Cursor",
+                "Prompting and planning tasks for agents",
+                "Reviewing AI-generated code",
+                "Responsible AI use"
+              ]
+            },
+            {
+              "title": "Building with LLMs",
+              "topics": [
+                "How LLMs work",
+                "Azure OpenAI APIs & tool calling",
+                "Embeddings & Azure AI Search",
+                "Intro to RAG"
+              ]
+            }
+          ],
+          "projects": [
+            "A RAG assistant that answers questions over your own documents using Azure OpenAI"
+          ]
+        },
+        {
+          "id": "platforms-intro",
+          "title": "Explore platforms",
+          "goal": "Understand how mobile apps, extensions and AI plugins are built, and ship a first one.",
+          "modules": [
+            {
+              "title": "Introduction to platforms",
+              "topics": [
+                "Android with Kotlin & Jetpack Compose",
+                "iOS with Swift & SwiftUI",
+                "Browser & VS Code extensions",
+                "A first look at ChatGPT, Claude & Teams apps"
+              ]
+            }
+          ],
+          "projects": [
+            "A first platform build: a browser or VS Code extension, or a simple Android or iOS app"
+          ]
+        },
+        {
+          "id": "team-capstone",
+          "title": "Deliver as a team: capstone",
+          "goal": "Plan, build and demo a real product with your team, the way client teams work.",
+          "modules": [
+            {
+              "title": "Project execution",
+              "topics": [
+                "Agile sprints",
+                "Issue tracking",
+                "Estimation",
+                "Demos & retrospectives"
+              ]
+            }
+          ],
+          "projects": [
+            "A team sprint project delivered through issues, pull requests and code review"
+          ],
+          "capstone": true
+        }
+      ],
+      "capstone": "A deployed, tested full-stack application with an AI-powered feature, built by your team from a real brief: planned in sprints, reviewed through pull requests and demonstrated to mentors.",
+      "outcomes": [
+        "Write, debug and structure programs with confidence",
+        "Use Git, pull requests and code review as part of a team",
+        "Design a database and expose it through a well-tested API",
+        "Deploy a working application to the cloud",
+        "Use AI coding assistants and coding agents such as GitHub Copilot, Claude Code, OpenAI Codex and Cursor productively, and review their output critically",
+        "Add LLM and RAG features to an application",
+        "Explain how mobile apps, extensions and AI plugins are built, and ship a first one",
+        "Pick up a ticket in an unfamiliar codebase and deliver it"
+      ]
+    },
+    {
+      "id": "production-agentic",
+      "launchpadId": "production",
+      "number": 3,
+      "title": "Production Engineering, System Design & Agentic AI",
+      "shortTitle": "Production & Agentic AI",
+      "tagline": "Design, ship and operate systems and AI agents that real users depend on.",
+      "audience": "Path 2 graduates and developers with project experience",
+      "summary": "Learn what happens after the code is written. You design systems, build AI agents, automate delivery, run services in the cloud and keep them healthy under real-world conditions, from the first alert to the postmortem. It all comes together in a capstone project: a production-grade system your team takes from design to live operation.",
+      "level": "Advanced",
+      "pace": "Milestone-based, built around large projects and production simulations.",
+      "format": "Mentor-led batches, architecture reviews and simulated on-call rotations",
+      "entry": "Completed Path 2, or shown equivalent skills through our assessment and a review of your work.",
+      "prerequisites": [
+        "Completed Path 2, or passed our skills assessment",
+        "Comfortable building and testing a web API with a database",
+        "Working knowledge of Git, pull requests and code review"
+      ],
+      "accent": "#0f766e",
+      "highlights": [
+        "System design",
+        "Azure",
+        "CI/CD",
+        "Observability",
+        "Incident response"
+      ],
+      "aiHighlights": [
+        "Agentic AI",
+        "MCP",
+        "Teams & chat agents",
+        "Production RAG",
+        "LLM evaluations"
+      ],
+      "milestones": [
+        {
+          "id": "system-design",
+          "title": "Design systems",
+          "goal": "Turn requirements into an architecture and defend the trade-offs in a review.",
+          "modules": [
+            {
+              "title": "System design & architecture",
+              "topics": [
+                "Requirements & trade-offs",
+                "Service boundaries",
+                "Data & caching",
+                "Events & messaging",
+                "Design docs"
+              ]
+            },
+            {
+              "title": "Security in production",
+              "topics": [
+                "Microsoft Entra ID & access control",
+                "Secrets with Azure Key Vault",
+                "Dependency hygiene",
+                "Secure defaults"
+              ]
+            }
+          ],
+          "projects": [
+            "A design document and architecture review for a multi-service system"
+          ]
+        },
+        {
+          "id": "automate-delivery",
+          "title": "Automate delivery on Azure",
+          "goal": "Provision infrastructure as code and ship every change through a safe pipeline.",
+          "modules": [
+            {
+              "title": "Cloud infrastructure on Azure",
+              "topics": [
+                "Networking",
+                "Compute & storage",
+                "Infrastructure as code with Bicep",
+                "Cost awareness"
+              ]
+            },
+            {
+              "title": "Containers & orchestration",
+              "topics": [
+                "Docker",
+                "Azure Container Apps",
+                "AKS basics",
+                "Environments"
+              ]
+            },
+            {
+              "title": "CI/CD pipelines",
+              "topics": [
+                "GitHub Actions & Azure DevOps Pipelines",
+                "Release strategies",
+                "Rollbacks",
+                "Feature flags"
+              ]
+            }
+          ],
+          "projects": [
+            "A containerised service with a CI/CD pipeline that tests and deploys automatically"
+          ]
+        },
+        {
+          "id": "operate",
+          "title": "Operate in production",
+          "goal": "Keep a live service healthy, and respond calmly when something breaks.",
+          "modules": [
+            {
+              "title": "Observability",
+              "topics": [
+                "Azure Monitor & Application Insights",
+                "Structured logging & KQL",
+                "Tracing with OpenTelemetry",
+                "Alerting"
+              ]
+            },
+            {
+              "title": "Reliability engineering",
+              "topics": [
+                "SLIs & SLOs",
+                "Error budgets",
+                "Capacity planning",
+                "Scalability"
+              ]
+            },
+            {
+              "title": "Incident management",
+              "topics": [
+                "On-call practice",
+                "Runbooks",
+                "Troubleshooting",
+                "Blameless postmortems"
+              ]
+            }
+          ],
+          "projects": [
+            "Dashboards, alerts and runbooks for a service running in the cloud",
+            "Production simulations: live incident drills, troubleshooting and on-call handovers"
+          ]
+        },
+        {
+          "id": "agentic-ai",
+          "title": "Build agentic AI",
+          "goal": "Build, evaluate and operate AI agents and RAG systems that are safe to run.",
+          "modules": [
+            {
+              "title": "Agentic AI systems",
+              "topics": [
+                "Agent architectures",
+                "Microsoft Agent Framework",
+                "Tool use & planning",
+                "Multi-agent workflows",
+                "Human-in-the-loop"
+              ]
+            },
+            {
+              "title": "MCP & AI integrations",
+              "topics": [
+                "Model Context Protocol (MCP)",
+                "Building MCP servers",
+                "Connecting agents to tools & data",
+                "Permissions & guardrails"
+              ]
+            },
+            {
+              "title": "Production RAG & LLMOps",
+              "topics": [
+                "Retrieval with Azure AI Search",
+                "Evaluations",
+                "LLM observability",
+                "Cost, latency & safety"
+              ]
+            }
+          ],
+          "projects": [
+            "An AI agent that uses tools through MCP servers, with guardrails and evaluations",
+            "A production RAG service with retrieval-quality, cost and latency monitoring"
+          ]
+        },
+        {
+          "id": "platform-agents",
+          "title": "Ship agents on platforms",
+          "goal": "Publish agents and plugins where people already work.",
+          "modules": [
+            {
+              "title": "Agents & apps on platforms",
+              "topics": [
+                "Microsoft Teams agents",
+                "ChatGPT apps & Claude connectors",
+                "GitHub Apps & Actions",
+                "Publishing, store review & distribution"
+              ]
+            }
+          ],
+          "projects": [
+            "An agent or plugin published to a platform such as Microsoft Teams, ChatGPT, Claude or GitHub"
+          ]
+        },
+        {
+          "id": "production-capstone",
+          "title": "Run it live: capstone",
+          "goal": "Take a production-grade system from design to live operation as a team.",
+          "modules": [
+            {
+              "title": "Capstone delivery",
+              "topics": [
+                "Design review",
+                "Build & release",
+                "Go-live checklist",
+                "Incident drill",
+                "Postmortem & demo"
+              ]
+            }
+          ],
+          "projects": [],
+          "capstone": true
+        }
+      ],
+      "capstone": "A production-grade system with an agentic AI component, taken from design to live operation, with automated delivery, observability, evaluations, an on-call runbook and a postmortem from a simulated incident.",
+      "outcomes": [
+        "Design systems and defend the architecture trade-offs",
+        "Build pipelines that test, release and roll back safely",
+        "Run services in the cloud with monitoring, logging and alerting",
+        "Respond to incidents calmly and lead a blameless postmortem",
+        "Build, evaluate and operate AI agents and RAG systems safely",
+        "Connect agents to real tools and data with MCP",
+        "Ship agents and plugins on platforms like Microsoft Teams, ChatGPT, Claude and GitHub",
+        "Join a client project and support a live system from day one"
+      ]
+    },
+    {
+      "id": "internship",
+      "launchpadId": "internship",
+      "number": 4,
+      "title": "Internship in Product Lab",
+      "shortTitle": "Internship",
+      "tagline": "Work on real projects with mentors, delivery teams and real users.",
+      "audience": "High-performing Path 3 graduates ready for client-grade delivery",
+      "summary": "Move from simulations to live delivery. In this internship path, you join Product Lab squads, contribute to real software projects, attend sprint ceremonies, ship production work and support live systems. Limited paid internship placements are available for selected learners, based on project demand, legal eligibility and performance.",
+      "level": "Industry delivery",
+      "pace": "Outcome-based, tied to project milestones and delivery quality.",
+      "format": "Embedded squad experience with mentor oversight and client-style reviews",
+      "entry": "By selection after Path 3, based on capstone quality, technical interviews and teamwork readiness.",
+      "prerequisites": [
+        "Completed Path 3 with strong technical and review feedback",
+        "Consistent quality in production simulations and incident handling",
+        "Readiness for delivery accountability in a real team"
+      ],
+      "accent": "#d97706",
+      "highlights": [
+        "Real project delivery",
+        "Production support",
+        "Client-style workflow",
+        "Portfolio impact"
+      ],
+      "aiHighlights": [
+        "Live AI evaluation",
+        "Guardrails in production",
+        "RAG quality tuning"
+      ],
+      "milestones": [
+        {
+          "id": "internship-onboarding",
+          "title": "Join a delivery squad",
+          "goal": "Understand the product, codebase and engineering workflow of a live team.",
+          "modules": [
+            {
+              "title": "Project onboarding and context",
+              "topics": [
+                "Domain understanding",
+                "Architecture walkthroughs",
+                "Issue triage and sprint planning",
+                "Definition of done"
+              ]
+            },
+            {
+              "title": "Engineering baseline in the squad",
+              "topics": [
+                "Branch strategy",
+                "Review expectations",
+                "Release workflow",
+                "Runbook usage"
+              ]
+            }
+          ],
+          "projects": [
+            "A first production ticket delivered through full code review and release flow"
+          ]
+        },
+        {
+          "id": "internship-feature-delivery",
+          "title": "Deliver customer-facing features",
+          "goal": "Ship features end-to-end with production-quality testing and observability.",
+          "modules": [
+            {
+              "title": "Feature engineering",
+              "topics": [
+                "Backend and API delivery",
+                "Front-end integration",
+                "Test automation in CI",
+                "Instrumentation and logging"
+              ]
+            },
+            {
+              "title": "Quality and release readiness",
+              "topics": [
+                "Regression strategy",
+                "Rollout checklists",
+                "Release notes",
+                "Post-release verification"
+              ]
+            }
+          ],
+          "projects": [
+            "A customer-facing feature delivered, monitored and validated in production"
+          ]
+        },
+        {
+          "id": "internship-operations",
+          "title": "Operate and improve live systems",
+          "goal": "Handle incidents, reduce risk and improve reliability under real constraints.",
+          "modules": [
+            {
+              "title": "Production operations",
+              "topics": [
+                "On-call shadowing",
+                "Incident response playbooks",
+                "SLO-focused improvements",
+                "Root-cause analysis"
+              ]
+            },
+            {
+              "title": "AI production quality",
+              "topics": [
+                "Prompt and retrieval quality checks",
+                "Guardrail validation",
+                "Evaluation reports",
+                "Cost and latency improvements"
+              ]
+            }
+          ],
+          "projects": [
+            "A reliability or AI-quality improvement rolled out to a live system"
+          ]
+        },
+        {
+          "id": "internship-showcase",
+          "title": "Portfolio showcase capstone",
+          "goal": "Present real delivery impact with engineering evidence and reflections.",
+          "modules": [
+            {
+              "title": "Professional portfolio and handover",
+              "topics": [
+                "Delivery case study",
+                "Architecture and trade-off notes",
+                "Operational outcomes",
+                "Career readiness review"
+              ]
+            }
+          ],
+          "projects": [],
+          "capstone": true
+        }
+      ],
+      "capstone": "A real-project showcase with merged pull requests, delivery outcomes, production reliability improvements and a mentor-reviewed engineering case study from live Product Lab work.",
+      "outcomes": [
+        "Deliver production tickets in a live project with full team workflow",
+        "Collaborate with engineers, leads and product stakeholders in sprint cycles",
+        "Ship and monitor real features with clear quality evidence",
+        "Handle incidents and reliability improvements with ownership",
+        "Build a portfolio based on real delivery impact and reviewed contributions"
+      ]
+    }
+  ],
+  "skillsMatrix": [
+    {
+      "skill": "Programming fundamentals (Python/C#/TypeScript)",
+      "stages": {
+        "foundations": "Introduced",
+        "practical-ai": "Practised",
+        "production-agentic": "Production-ready",
+        "internship": "Production-ready"
+      }
+    },
+    {
+      "skill": "Git, pull requests and code review",
+      "stages": {
+        "foundations": "Introduced",
+        "practical-ai": "Practised",
+        "production-agentic": "Production-ready",
+        "internship": "Production-ready"
+      }
+    },
+    {
+      "skill": "API design and backend development",
+      "stages": {
+        "foundations": "Introduced",
+        "practical-ai": "Practised",
+        "production-agentic": "Production-ready",
+        "internship": "Production-ready"
+      }
+    },
+    {
+      "skill": "Databases and data modelling",
+      "stages": {
+        "foundations": "Introduced",
+        "practical-ai": "Practised",
+        "production-agentic": "Production-ready",
+        "internship": "Production-ready"
+      }
+    },
+    {
+      "skill": "Cloud deployment and operations",
+      "stages": {
+        "foundations": "—",
+        "practical-ai": "Practised",
+        "production-agentic": "Production-ready",
+        "internship": "Production-ready"
+      }
+    },
+    {
+      "skill": "Testing and quality engineering",
+      "stages": {
+        "foundations": "Introduced",
+        "practical-ai": "Practised",
+        "production-agentic": "Production-ready",
+        "internship": "Production-ready"
+      }
+    },
+    {
+      "skill": "LLM applications and RAG",
+      "stages": {
+        "foundations": "—",
+        "practical-ai": "Practised",
+        "production-agentic": "Production-ready",
+        "internship": "Production-ready"
+      }
+    },
+    {
+      "skill": "Agent workflows and MCP integrations",
+      "stages": {
+        "foundations": "—",
+        "practical-ai": "Practised",
+        "production-agentic": "Production-ready",
+        "internship": "Production-ready"
+      }
+    },
+    {
+      "skill": "System design and architecture decisions",
+      "stages": {
+        "foundations": "Introduced",
+        "practical-ai": "Practised",
+        "production-agentic": "Production-ready",
+        "internship": "Production-ready"
+      }
+    },
+    {
+      "skill": "Observability, incident response and reliability",
+      "stages": {
+        "foundations": "—",
+        "practical-ai": "Introduced",
+        "production-agentic": "Production-ready",
+        "internship": "Production-ready"
+      }
+    }
+  ]
+}

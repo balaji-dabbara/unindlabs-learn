@@ -77,6 +77,39 @@ for (const absPath of markdownFiles) {
   }
 }
 
+// The canonical syllabus: structure rules carried over from the Launchpad academy tests.
+const syllabus = JSON.parse(await readFile(path.join(rootDir, "src", "data", "syllabus.json"), "utf8"));
+const slugify = (text) => text.toLowerCase().replace(/&/g, " and ").replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
+const fail = (message) => {
+  console.error(`Syllabus: ${message}`);
+  errors += 1;
+};
+
+if (syllabus.paths.map((p) => p.number).join(",") !== "1,2,3,4") fail("expected paths numbered 1 to 4 in order");
+for (const p of syllabus.paths) {
+  if (!p.outcomes?.length || !p.prerequisites?.length || !p.capstone) fail(`${p.id} needs outcomes, prerequisites and a capstone`);
+  const milestoneIds = p.milestones.map((m) => m.id);
+  if (new Set(milestoneIds).size !== milestoneIds.length) fail(`${p.id} has duplicate milestone ids`);
+  if (p.milestones.length < 4) fail(`${p.id} needs at least 4 milestones`);
+  if (p.milestones.filter((m) => m.capstone).length !== 1 || !p.milestones.at(-1).capstone) {
+    fail(`${p.id} needs exactly one capstone milestone, and it must be last`);
+  }
+  const lessonIds = [];
+  for (const m of p.milestones) {
+    if (!m.goal || !m.modules.length) fail(`${p.id}/${m.id} needs a goal and modules`);
+    if (!m.projects.length && !m.capstone) fail(`${p.id}/${m.id} needs a milestone project or the capstone`);
+    for (const mod of m.modules) {
+      if (!mod.topics.length) fail(`${p.id}/${m.id}/${mod.title} has no topics`);
+      lessonIds.push(...mod.topics.map(slugify));
+    }
+  }
+  const dupes = lessonIds.filter((id, i) => lessonIds.indexOf(id) !== i);
+  if (dupes.length) fail(`${p.id} has duplicate lesson ids: ${[...new Set(dupes)].join(", ")}`);
+}
+const milestoneText = JSON.stringify(syllabus.paths.map((p) => p.milestones));
+if (/\b\d+\s*(hours?|hrs?|days?|weeks?|months?)\b/i.test(milestoneText)) fail("milestones and modules must not state durations");
+if (/₹|\bINR\b|\bUSD\b|\$\s?\d|\d{2},\d{3}|\bfees?\b|\bstipends?\b/i.test(JSON.stringify(syllabus))) fail("syllabus must not mention prices, fees or stipends");
+
 if (errors > 0) {
   console.error(`Content validation failed with ${errors} error(s).`);
   process.exit(1);

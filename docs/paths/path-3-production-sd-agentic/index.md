@@ -1,13 +1,18 @@
 ---
 contentType: path
 pathId: path-3
-title: "Path 3: Production Engineering, System Design & Agentic AI"
+title: 'Path 3: Production Engineering, System Design & Agentic AI'
 sequence: 3
-targetLearnerProfile: Engineers who have shipped backend or AI features and now need production-grade architecture, resilience, and operational excellence.
+targetLearnerProfile: Path 2 graduates and developers with project experience.
 outcomes:
-  - Design systems with explicit trade-offs and scaling assumptions.
-  - Operate services with observability, rollout controls, and incident readiness.
-  - Build safe agentic workflows with governance and auditing.
+  - Design systems and defend the architecture trade-offs
+  - 'Build pipelines that test, release and roll back safely'
+  - 'Run services in the cloud with monitoring, logging and alerting'
+  - Respond to incidents calmly and lead a blameless postmortem
+  - 'Build, evaluate and operate AI agents and RAG systems safely'
+  - Connect agents to real tools and data with MCP
+  - 'Ship agents and plugins on platforms like Microsoft Teams, ChatGPT, Claude and GitHub'
+  - Join a client project and support a live system from day one
 milestoneRefs:
   - milestone-prod-readiness
 moduleRefs:
@@ -22,17 +27,26 @@ tags:
 
 ## Path overview
 
-Develop the judgement and tooling required for production systems where reliability and operational clarity are essential.
+Design, ship and operate systems and AI agents that real users depend on.
+
+Learn what happens after the code is written. You design systems, build AI agents, automate delivery, run services in the cloud and keep them healthy under real-world conditions, from the first alert to the postmortem. It all comes together in a capstone project: a production-grade system your team takes from design to live operation.
 
 ## Target learner profile
 
-You are comfortable with implementation and now want to lead design and operation of complex systems.
+Path 2 graduates and developers with project experience.
+
+Completed Path 2, or shown equivalent skills through our assessment and a review of your work.
 
 ## Outcomes
 
-- Create architecture proposals grounded in real constraints.
-- Run production systems with confidence.
-- Introduce agentic capabilities with robust controls.
+- Design systems and defend the architecture trade-offs
+- Build pipelines that test, release and roll back safely
+- Run services in the cloud with monitoring, logging and alerting
+- Respond to incidents calmly and lead a blameless postmortem
+- Build, evaluate and operate AI agents and RAG systems safely
+- Connect agents to real tools and data with MCP
+- Ship agents and plugins on platforms like Microsoft Teams, ChatGPT, Claude and GitHub
+- Join a client project and support a live system from day one
 
 ## Milestone map
 
@@ -40,7 +54,7 @@ You are comfortable with implementation and now want to lead design and operatio
 
 ## Target syllabus
 
-1. [Path 3 Target Syllabus](syllabus.md)
+1. [Path 3 Syllabus](syllabus.md): 6 milestones, from "Design systems" to "Run it live: capstone".
 
 ## Module list
 

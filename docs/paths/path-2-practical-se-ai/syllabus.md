@@ -1,122 +1,188 @@
-# Path 2 Target Syllabus (2 Months)
+<!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->
 
-This is a target planning cadence. Actual progression remains milestone-based and can flex by learner speed.
+# Path 2 Syllabus: Practical Software Engineering & AI
 
-## Delivery assumptions
+From core software skills to production-ready AI-powered applications.
 
-- Weekly effort target: 16 to 20 hours
-- Mentor-led sessions: 6 to 8 hours per week
-- Labs and project implementation: 8 to 12 hours per week
+Learn to build software the way professional teams do, with AI in your toolkit from day one. You strengthen practical engineering depth across C# and .NET, Git, APIs, databases, tests, Azure, AI coding assistants and coding agents, and LLM-powered features, and finish as a confident contributor to a real codebase.
 
-## Week-by-week flow
+## At a glance
 
-### Week 1: Engineering Depth in Frontend and TypeScript
+- **Who it's for:** Learners who completed Foundations or have equivalent core coding skills
+- **Entry:** For learners who have completed Path 1, or can demonstrate equivalent coding fundamentals.
+- **Pace:** Milestone-based. You move forward when your work is ready, not when the calendar says so.
+- **Format:** Mentor-led batches with weekly code reviews and team sprints
 
-Topics:
+## Before you start
 
-- advanced TypeScript patterns
-- component architecture and state patterns
-- form architecture, API integration patterns, error boundaries
+- Completed Path 1, or passed our fundamentals check
+- Comfortable writing and debugging basic programs
+- Commitment to build and push code every week
 
-Output:
+## Milestones
 
-- production-style frontend feature module
+Work through the milestones in order. Each one groups related modules around a single goal and ends with a project that a mentor reviews before you move on.
 
-### Week 2: Backend Engineering with .NET and Python
+### Milestone 1: Code like a professional
 
-Topics:
+**Goal:** Write, debug and structure C# programs, and work in Git like a team engineer.
 
-- ASP.NET Core Web API fundamentals
-- routing, DI basics, middleware introduction
-- Python service patterns and validation
-- API contracts and auth basics
+#### Programming fundamentals with C#
 
-Output:
+- C# and .NET basics
+- Problem solving
+- Data structures
+- Debugging
+- Clean, readable code
 
-- service pair (.NET API plus Python microservice) with documented contracts
+#### Developer tooling
 
-### Week 3: Data, Reliability, and Quality
+- Terminal & PowerShell
+- Visual Studio & VS Code
+- NuGet & npm
+- Environment setup
 
-Topics:
+#### Git & collaboration
 
-- relational modelling and migration basics
-- repository/service patterns and caching basics
-- unit and integration test strategy
-- observability basics
+- Branching
+- Pull requests on GitHub
+- Code review
+- Resolving conflicts
 
-Output:
+**Milestone project:**
 
-- tested API with schema and telemetry hooks
+- A command-line tool, version-controlled and reviewed from the first commit
 
-### Week 4: AI Feature Engineering
+### Milestone 2: Build APIs and data
 
-Topics:
+**Goal:** Design a database and expose it through a well-tested ASP.NET Core API.
 
-- LLM API integration patterns
-- prompt structure, guardrails, structured outputs
-- retries, timeouts, cost/performance basics
-- evaluation basics
+#### Web & APIs with ASP.NET Core
 
-Output:
+- How the web works
+- HTTP & REST
+- ASP.NET Core Web APIs
+- Real-time with SignalR
+- Authentication basics
 
-- AI-powered feature integrated into product workflow
+#### Databases
 
-### Week 5: Project Sprint 1 (Planning and Setup)
+- SQL & Azure SQL
+- Data modelling
+- Entity Framework Core
+- Migrations
 
-Topics:
+#### Testing & quality
 
-- scope selection and architecture
-- backlog slicing and team roles
-- definition of done
+- Unit & integration tests with xUnit
+- Linting & formatting
+- Test-driven habits
 
-Output:
+**Milestone project:**
 
-- project charter
-- sprint backlog
-- architecture draft
+- A REST API backed by a relational database, with automated tests
 
-### Week 6: Project Sprint 2 (Core Build)
+### Milestone 3: Ship a full-stack app to Azure
 
-Topics:
+**Goal:** Build a front end for your API and deploy the whole app to the cloud.
 
-- feature delivery
-- service integration
-- data and auth layer implementation
-- CI checks
+#### Web front end
 
-Output:
+- HTML & CSS
+- Blazor
+- React with TypeScript
+- Accessibility basics
 
-- alpha build with core user journeys
+#### Cloud basics on Azure
 
-### Week 7: Project Sprint 3 (Hardening)
+- Deploying to Azure App Service
+- Environments & configuration
+- Logs & Application Insights
 
-Topics:
+**Milestone project:**
 
-- test coverage and reliability fixes
-- performance tuning and failure handling
-- usability polish
+- A full-stack web application deployed to Azure
 
-Output:
+### Milestone 4: Engineer with AI
 
-- beta build and QA report
+**Goal:** Work productively with coding agents and add LLM and RAG features to an app.
 
-### Week 8: Project Sprint 4 (Release and Demo)
+#### AI-assisted development & coding agents
 
-Topics:
+- AI coding assistants
+- Coding agents: GitHub Copilot, Claude Code, OpenAI Codex & Cursor
+- Prompting and planning tasks for agents
+- Reviewing AI-generated code
+- Responsible AI use
 
-- release readiness and runbook basics
-- incident simulation
-- stakeholder demo
+#### Building with LLMs
 
-Output:
+- How LLMs work
+- Azure OpenAI APIs & tool calling
+- Embeddings & Azure AI Search
+- Intro to RAG
 
-- release candidate
-- final demo
-- handover documentation
+**Milestone project:**
 
-## Competency outcomes
+- A RAG assistant that answers questions over your own documents using Azure OpenAI
 
-- Build production-style systems using .NET and Python services.
-- Deliver AI-integrated product features safely.
-- Apply testing, validation, and reliability practices.
-- Ship team-based projects with engineering process discipline.
+### Milestone 5: Explore platforms
+
+**Goal:** Understand how mobile apps, extensions and AI plugins are built, and ship a first one.
+
+#### Introduction to platforms
+
+- Android with Kotlin & Jetpack Compose
+- iOS with Swift & SwiftUI
+- Browser & VS Code extensions
+- A first look at ChatGPT, Claude & Teams apps
+
+**Milestone project:**
+
+- A first platform build: a browser or VS Code extension, or a simple Android or iOS app
+
+### Milestone 6: Deliver as a team: capstone (capstone)
+
+**Goal:** Plan, build and demo a real product with your team, the way client teams work.
+
+#### Project execution
+
+- Agile sprints
+- Issue tracking
+- Estimation
+- Demos & retrospectives
+
+**Milestone project:**
+
+- A team sprint project delivered through issues, pull requests and code review
+
+**Capstone project:**
+
+A deployed, tested full-stack application with an AI-powered feature, built by your team from a real brief: planned in sprints, reviewed through pull requests and demonstrated to mentors.
+
+## Outcomes
+
+When you finish, you will be able to:
+
+- Write, debug and structure programs with confidence
+- Use Git, pull requests and code review as part of a team
+- Design a database and expose it through a well-tested API
+- Deploy a working application to the cloud
+- Use AI coding assistants and coding agents such as GitHub Copilot, Claude Code, OpenAI Codex and Cursor productively, and review their output critically
+- Add LLM and RAG features to an application
+- Explain how mobile apps, extensions and AI plugins are built, and ship a first one
+- Pick up a ticket in an unfamiliar codebase and deliver it
+
+## Skills you will build
+
+- C# & .NET
+- Git & code review
+- APIs & databases
+- Testing
+- Azure deployment
+- Android & iOS intro
+- Extensions
+- Coding agents
+- AI coding assistants
+- Azure OpenAI
+- RAG

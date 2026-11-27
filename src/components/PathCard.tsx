@@ -1,8 +1,8 @@
 import { Link } from 'react-router-dom';
-import type { Path } from '../data/curriculum';
+import { lessonsOf, type Path } from '../data/curriculum';
 
 export function PathCard({ path }: { path: Path }) {
-  const lessonCount = path.modules.reduce((count, module) => count + module.lessons.length, 0);
+  const lessonCount = lessonsOf(path).length;
 
   return (
     <article className="path-card">
@@ -13,9 +13,9 @@ export function PathCard({ path }: { path: Path }) {
           <span>{path.level}</span>
         </div>
         <h3>{path.title}</h3>
-        <p>{path.description}</p>
+        <p>{path.tagline}</p>
         <div className="path-card__footer">
-          <span>{path.modules.length} modules · {lessonCount} lessons</span>
+          <span>{path.milestones.length} milestones · {lessonCount} lessons</span>
           <Link to={`/paths/${path.id}`} aria-label={`View ${path.title}`}>
             View path <span aria-hidden="true">→</span>
           </Link>

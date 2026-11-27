@@ -1,121 +1,118 @@
-# Path 1 Target Syllabus (2 Months)
+<!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->
 
-This is a target planning cadence. Learner progression remains milestone-based and can flex by pace.
+# Path 1 Syllabus: Foundations of Software Engineering
 
-## Delivery assumptions
+Start from zero and build your first real software projects.
 
-- Weekly effort target: 16 to 20 hours
-- Mentor-led sessions: 6 to 8 hours per week
-- Labs and projects: 8 to 12 hours per week
+Build strong software foundations before moving into advanced engineering and AI. You learn programming logic, clean coding habits, Git basics, data fundamentals, APIs and front-end essentials through guided projects and mentor reviews.
 
-## Week-by-week flow
+## At a glance
 
-### Week 1: Tech Foundations and Developer Workflow
+- **Who it's for:** School students, first-year learners and complete beginners
+- **Entry:** Open to beginners. No prior coding required.
+- **Pace:** Milestone-based. You move forward when your work is ready, not by calendar weeks.
+- **Format:** Mentor-led beginner batches with hands-on labs and weekly reviews
 
-Topics:
+## Before you start
 
-- client/server model, services, APIs, application categories
-- source control, environments, deployment basics
-- cloud platform introduction (Azure, AWS, GCP)
-- developer tooling and team workflow norms
+- Basic computer skills and a laptop you can install software on
+- No prior coding experience needed
+- Commitment to practise and build every week
 
-Output:
+## Milestones
 
-- glossary quiz
-- architecture sketch of a basic web app
+Work through the milestones in order. Each one groups related modules around a single goal and ends with a project that a mentor reviews before you move on.
 
-### Week 2: Programming Foundations with JavaScript and TypeScript
+### Milestone 1: Think like a developer
 
-Topics:
+**Goal:** Break down problems and write clear programs that solve them.
 
-- variables, types, control flow, functions
-- arrays/objects and error handling
-- TypeScript basics and debugging habits
+#### Programming foundations
 
-Output:
+- How software works
+- Variables and control flow
+- Functions and reusable logic
+- Debugging basics
 
-- coding kata pack 1
+#### Developer setup
 
-### Week 3: Python Fundamentals
+- Terminal basics
+- VS Code workflows
+- Running and testing code locally
 
-Topics:
+**Milestone project:**
 
-- Python syntax and collections
-- functions, modules, file I/O, exceptions
-- basic scripting and virtual environments
+- A console app that solves a real student workflow problem
 
-Output:
+### Milestone 2: Work with data
 
-- two CLI mini-tools
+**Goal:** Store and retrieve data through a simple API.
 
-### Week 4: Frontend Fundamentals with React
+#### Data fundamentals
 
-Topics:
+- Tables and records
+- SQL basics
+- CRUD operations
 
-- components, props/state, events and forms
-- conditional/list rendering and routing basics
-- reusable UI patterns
+#### API basics
 
-Output:
+- HTTP methods
+- JSON
+- Building your first API endpoint
 
-- mini React app with three screens
+**Milestone project:**
 
-### Week 5: Backend and API Basics (Node + Python Intro APIs)
+- A basic task-tracker API with data saved in a relational database
 
-Topics:
+### Milestone 3: Build complete web features
 
-- HTTP and REST basics
-- request/response lifecycle
-- Express basics and Python API basics (FastAPI or Flask)
-- validation concepts
+**Goal:** Connect UI and API into a working web application.
 
-Output:
+#### Front-end essentials
 
-- two small APIs (one Node, one Python)
+- HTML and CSS
+- JavaScript basics
+- Accessibility basics
 
-### Week 6: Data and Testing Fundamentals
+#### Version control and teamwork
 
-Topics:
+- Git basics
+- Branches and pull requests
+- Code review etiquette
 
-- SQL and schema basics, CRUD, joins
-- unit testing and API testing basics
-- linting and quality checks
+**Milestone project:**
 
-Output:
+- A web app that creates, updates and tracks real tasks end to end
 
-- API plus database mini assignment with tests
+### Milestone 4: Ship your first capstone (capstone)
 
-### Week 7: Integration and Engineering Readiness
+**Goal:** Plan and ship a complete beginner-friendly software product.
 
-Topics:
+#### Capstone execution
 
-- frontend-backend integration
-- auth concepts introduction
-- deployment flow basics and incident basics
-- teamwork workflow (branch, PR, review)
+- Planning
+- Build and testing
+- Demo and feedback
 
-Output:
+**Capstone project:**
 
-- pre-capstone integrated app skeleton
-- project plan
+A complete beginner-to-builder capstone where your team ships a working software product with a front end, API, data model and version-controlled workflow.
 
-### Week 8: Capstone Week
+## Outcomes
 
-Project requirement:
+When you finish, you will be able to:
 
-- beginner end-to-end product
-- required scope: frontend, API, database, tests, deployment, demo
+- Write clear, readable programs and debug them confidently
+- Use Git, branches and pull requests in a team workflow
+- Build basic APIs and connect them to a database
+- Build front-end interfaces that work with real backend data
+- Plan and ship a complete beginner-level project as a team
 
-Assessment focus:
+## Skills you will build
 
-- functionality
-- code quality
-- communication
-- documentation
-
-## Competency outcomes
-
-- Build and ship a basic full-stack app.
-- Use Git and GitHub workflow confidently.
-- Write basic code in JavaScript, TypeScript, and Python.
-- Understand software lifecycle from local development to production.
+- Programming basics
+- Git fundamentals
+- API basics
+- SQL fundamentals
+- AI-assisted debugging
+- AI for learning and code explanations

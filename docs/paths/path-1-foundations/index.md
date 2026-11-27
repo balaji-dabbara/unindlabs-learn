@@ -1,13 +1,15 @@
 ---
 contentType: path
 pathId: path-1
-title: "Path 1: Foundations of Software Engineering"
+title: 'Path 1: Foundations of Software Engineering'
 sequence: 1
-targetLearnerProfile: Beginners and career-switch learners who can write simple code but need engineering structure, collaboration habits, and delivery discipline.
+targetLearnerProfile: 'School students, first-year learners and complete beginners.'
 outcomes:
-  - Break product requests into implementable tasks with clear acceptance criteria.
-  - Use Git workflows and code review practices with confidence.
-  - Ship small software artefacts with tests and readable documentation.
+  - 'Write clear, readable programs and debug them confidently'
+  - 'Use Git, branches and pull requests in a team workflow'
+  - Build basic APIs and connect them to a database
+  - Build front-end interfaces that work with real backend data
+  - Plan and ship a complete beginner-level project as a team
 milestoneRefs:
   - milestone-se-basics
 moduleRefs:
@@ -21,17 +23,23 @@ tags:
 
 ## Path overview
 
-Build practical software engineering habits: decomposition, version control, quality checks, and reliable delivery.
+Start from zero and build your first real software projects.
+
+Build strong software foundations before moving into advanced engineering and AI. You learn programming logic, clean coding habits, Git basics, data fundamentals, APIs and front-end essentials through guided projects and mentor reviews.
 
 ## Target learner profile
 
-You are early in your journey and want to move from writing code occasionally to engineering software consistently.
+School students, first-year learners and complete beginners.
+
+Open to beginners. No prior coding required.
 
 ## Outcomes
 
-- Produce scoped work plans from vague requirements.
-- Collaborate in Git without losing context.
-- Deliver small projects with dependable quality.
+- Write clear, readable programs and debug them confidently
+- Use Git, branches and pull requests in a team workflow
+- Build basic APIs and connect them to a database
+- Build front-end interfaces that work with real backend data
+- Plan and ship a complete beginner-level project as a team
 
 ## Milestone map
 
@@ -39,7 +47,7 @@ You are early in your journey and want to move from writing code occasionally to
 
 ## Target syllabus
 
-1. [Path 1 Target Syllabus](syllabus.md)
+1. [Path 1 Syllabus](syllabus.md): 4 milestones, from "Think like a developer" to "Ship your first capstone".
 
 ## Module list
 

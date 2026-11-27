@@ -1,13 +1,15 @@
 ---
 contentType: path
 pathId: path-4
-title: "Path 4: Internship"
+title: 'Path 4: Internship in Product Lab'
 sequence: 4
-targetLearnerProfile: Learners who can build software features and now need to demonstrate workplace readiness, communication quality, and consistent execution.
+targetLearnerProfile: High-performing Path 3 graduates ready for client-grade delivery.
 outcomes:
-  - Deliver tasks with predictable quality and clear status reporting.
-  - Convert mentor feedback into measurable improvement actions.
-  - Present portfolio evidence aligned to internship expectations.
+  - Deliver production tickets in a live project with full team workflow
+  - 'Collaborate with engineers, leads and product stakeholders in sprint cycles'
+  - Ship and monitor real features with clear quality evidence
+  - Handle incidents and reliability improvements with ownership
+  - Build a portfolio based on real delivery impact and reviewed contributions
 milestoneRefs:
   - milestone-industry-readiness
 moduleRefs:
@@ -17,25 +19,35 @@ tags:
   - career-readiness
 ---
 
-# Path 4: Internship
+# Path 4: Internship in Product Lab
 
 ## Path overview
 
-Build confidence for real internship environments through practical delivery routines, communication habits, and portfolio storytelling.
+Work on real projects with mentors, delivery teams and real users.
+
+Move from simulations to live delivery. In this internship path, you join Product Lab squads, contribute to real software projects, attend sprint ceremonies, ship production work and support live systems. Limited paid internship placements are available for selected learners, based on project demand, legal eligibility and performance.
 
 ## Target learner profile
 
-You have technical capability and need stronger professional execution in team contexts.
+High-performing Path 3 graduates ready for client-grade delivery.
+
+By selection after Path 3, based on capstone quality, technical interviews and teamwork readiness.
 
 ## Outcomes
 
-- Communicate progress and blockers clearly.
-- Handle feedback constructively.
-- Showcase your work with convincing evidence.
+- Deliver production tickets in a live project with full team workflow
+- Collaborate with engineers, leads and product stakeholders in sprint cycles
+- Ship and monitor real features with clear quality evidence
+- Handle incidents and reliability improvements with ownership
+- Build a portfolio based on real delivery impact and reviewed contributions
 
 ## Milestone map
 
 1. [Demonstrate Internship Readiness](milestones/milestone-industry-readiness.md)
+
+## Target syllabus
+
+1. [Path 4 Syllabus](syllabus.md): 4 milestones, from "Join a delivery squad" to "Portfolio showcase capstone".
 
 ## Module list
 

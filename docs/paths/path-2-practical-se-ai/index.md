@@ -1,13 +1,18 @@
 ---
 contentType: path
 pathId: path-2
-title: "Path 2: Practical Software Engineering & AI"
+title: 'Path 2: Practical Software Engineering & AI'
 sequence: 2
-targetLearnerProfile: Learners who understand basic software development and want to deliver useful AI-enabled features with engineering discipline.
+targetLearnerProfile: Learners who completed Foundations or have equivalent core coding skills.
 outcomes:
-  - Build practical AI features with clear prompt contracts and guardrails.
-  - Integrate AI APIs into maintainable backend services.
-  - Evaluate quality and reliability using repeatable checks.
+  - 'Write, debug and structure programs with confidence'
+  - 'Use Git, pull requests and code review as part of a team'
+  - Design a database and expose it through a well-tested API
+  - Deploy a working application to the cloud
+  - 'Use AI coding assistants and coding agents such as GitHub Copilot, Claude Code, OpenAI Codex and Cursor productively, and review their output critically'
+  - Add LLM and RAG features to an application
+  - 'Explain how mobile apps, extensions and AI plugins are built, and ship a first one'
+  - Pick up a ticket in an unfamiliar codebase and deliver it
 milestoneRefs:
   - milestone-ai-feature-delivery
 moduleRefs:
@@ -21,17 +26,26 @@ tags:
 
 ## Path overview
 
-Move from fundamentals to practical product delivery by combining software engineering workflows with AI feature implementation.
+From core software skills to production-ready AI-powered applications.
+
+Learn to build software the way professional teams do, with AI in your toolkit from day one. You strengthen practical engineering depth across C# and .NET, Git, APIs, databases, tests, Azure, AI coding assistants and coding agents, and LLM-powered features, and finish as a confident contributor to a real codebase.
 
 ## Target learner profile
 
-You can already build small software projects and now want to integrate AI capabilities responsibly.
+Learners who completed Foundations or have equivalent core coding skills.
+
+For learners who have completed Path 1, or can demonstrate equivalent coding fundamentals.
 
 ## Outcomes
 
-- Design and operate AI feature contracts.
-- Build stable AI-backed APIs.
-- Measure feature quality with practical evaluation loops.
+- Write, debug and structure programs with confidence
+- Use Git, pull requests and code review as part of a team
+- Design a database and expose it through a well-tested API
+- Deploy a working application to the cloud
+- Use AI coding assistants and coding agents such as GitHub Copilot, Claude Code, OpenAI Codex and Cursor productively, and review their output critically
+- Add LLM and RAG features to an application
+- Explain how mobile apps, extensions and AI plugins are built, and ship a first one
+- Pick up a ticket in an unfamiliar codebase and deliver it
 
 ## Milestone map
 
@@ -39,7 +53,7 @@ You can already build small software projects and now want to integrate AI capab
 
 ## Target syllabus
 
-1. [Path 2 Target Syllabus](syllabus.md)
+1. [Path 2 Syllabus](syllabus.md): 6 milestones, from "Code like a professional" to "Deliver as a team: capstone".
 
 ## Module list
 

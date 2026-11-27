@@ -2,7 +2,7 @@ import { useMemo, useState } from 'react';
 import { Link, Navigate, Route, Routes, useParams } from 'react-router-dom';
 import { Header } from './components/Header';
 import { PathCard } from './components/PathCard';
-import { paths, type Path } from './data/curriculum';
+import { lessonsOf, modulesOf, paths, type Path } from './data/curriculum';
 
 function readProgress(pathId: string) {
   try {
@@ -19,7 +19,7 @@ function Home() {
     const term = search.toLowerCase().trim();
     if (!term) return paths;
     return paths.filter((path) =>
-      [path.title, path.description, path.level, ...path.outcomes]
+      [path.title, path.summary, path.level, ...path.outcomes, ...lessonsOf(path).map((item) => item.lesson.title)]
         .join(' ')
         .toLowerCase()
         .includes(term),
@@ -40,7 +40,7 @@ function Home() {
               <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20">
                 <path d="m21 21-4.35-4.35m1.35-5.15a6.5 6.5 0 1 1-13 0 6.5 6.5 0 0 1 13 0Z" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
               </svg>
-              <input value={search} onChange={(event) => setSearch(event.target.value)} placeholder="Search paths and outcomes" type="search" />
+              <input value={search} onChange={(event) => setSearch(event.target.value)} placeholder="Search paths, outcomes and topics" type="search" />
             </label>
           </div>
         </section>
@@ -105,6 +105,10 @@ function ResourcesPage() {
   );
 }
 
+const plural = (count: number, word: string) => `${count} ${word}${count === 1 ? '' : 's'}`;
+
+const lowerFirst = (text: string) => text.charAt(0).toLowerCase() + text.slice(1);
+
 function PathPage({ path }: { path: Path }) {
   const [progress, setProgress] = useState(() => readProgress(path.id));
 
@@ -118,8 +122,9 @@ function PathPage({ path }: { path: Path }) {
     });
   };
 
-  const lessonCount = path.modules.reduce((count, module) => count + module.lessons.length, 0);
-  const percentage = lessonCount ? Math.round((progress.length / lessonCount) * 100) : 0;
+  const lessonIds = lessonsOf(path).map((item) => item.lesson.id);
+  const done = progress.filter((id) => lessonIds.includes(id)).length;
+  const percentage = lessonIds.length ? Math.round((done / lessonIds.length) * 100) : 0;
 
   return (
     <>
@@ -135,17 +140,17 @@ function PathPage({ path }: { path: Path }) {
             <div className="progress-block__label"><span>Your progress</span><strong>{percentage}%</strong></div>
             <div className="progress-track"><span style={{ width: `${percentage}%` }} /></div>
           </div>
-          <nav className="module-nav" aria-label={`${path.title} modules`}>
-            {path.modules.map((module) => (
-              <section key={module.id}>
-                <h3>{module.title}</h3>
+          <nav className="module-nav" aria-label={`${path.title} milestones`}>
+            {path.milestones.map((milestone, index) => (
+              <section key={milestone.id}>
+                <h3>{index + 1}. {milestone.title}</h3>
                 <ul>
-                  {module.lessons.map((lesson) => (
-                    <li key={lesson.id}>
-                      <Link to={`/paths/${path.id}/lessons/${lesson.id}`}>
-                        <span className={progress.includes(lesson.id) ? 'status status--done' : 'status'} aria-hidden="true" />
-                        <span>{lesson.title}</span>
-                      </Link>
+                  {milestone.modules.map((module) => (
+                    <li key={module.id}>
+                      <a href={`#${milestone.id}`}>
+                        <span className={module.lessons.every((lesson) => progress.includes(lesson.id)) ? 'status status--done' : 'status'} aria-hidden="true" />
+                        <span>{module.title}</span>
+                      </a>
                     </li>
                   ))}
                 </ul>
@@ -158,7 +163,7 @@ function PathPage({ path }: { path: Path }) {
           <div className="path-hero">
             <p className="eyebrow">Path {path.number} · {path.level}</p>
             <h1>{path.title}</h1>
-            <p>{path.description}</p>
+            <p>{path.summary}</p>
           </div>
 
           <div className="path-info-grid">
@@ -172,40 +177,72 @@ function PathPage({ path }: { path: Path }) {
               <h2>Path overview</h2>
               <dl className="overview-list">
                 <div><dt>Level</dt><dd>{path.level}</dd></div>
-                <div><dt>Cadence</dt><dd>{path.cadence}</dd></div>
-                <div><dt>Structure</dt><dd>{path.modules.length} modules</dd></div>
+                <div><dt>Milestones</dt><dd>{path.milestones.length}</dd></div>
+                <div><dt>Modules</dt><dd>{modulesOf(path).length}</dd></div>
+                <div><dt>Lessons</dt><dd>{lessonIds.length}</dd></div>
               </dl>
+              <h3 className="info-card__subhead">Who it’s for</h3>
+              <p className="info-card__text">{path.audience}</p>
+              <h3 className="info-card__subhead">Before you start</h3>
+              <ul className="info-card__list">
+                {path.prerequisites.map((item) => <li key={item}>{item}</li>)}
+              </ul>
             </section>
           </div>
 
           <section className="curriculum">
             <div className="section-head">
               <div>
-                <p className="eyebrow">Curriculum</p>
-                <h2>Modules and lessons</h2>
+                <p className="eyebrow">Syllabus</p>
+                <h2>Milestones, modules and lessons</h2>
               </div>
             </div>
-            <div className="module-grid">
-              {path.modules.map((module, index) => (
-                <article className="module-card" key={module.id}>
-                  <div className="module-card__number">{String(index + 1).padStart(2, '0')}</div>
-                  <div>
-                    <h3>{module.title}</h3>
-                    <p>{module.summary}</p>
-                    <ul>
-                      {module.lessons.map((lesson) => (
-                        <li key={lesson.id}>
-                          <button type="button" onClick={() => toggleLesson(lesson.id)} className={progress.includes(lesson.id) ? 'lesson-check lesson-check--done' : 'lesson-check'} aria-label={progress.includes(lesson.id) ? `Mark ${lesson.title} incomplete` : `Mark ${lesson.title} complete`}>
-                            {progress.includes(lesson.id) ? '✓' : ''}
-                          </button>
-                          <Link to={`/paths/${path.id}/lessons/${lesson.id}`}>{lesson.title}</Link>
-                        </li>
-                      ))}
-                    </ul>
+            <p className="curriculum__lead">{path.pace} Each milestone ends with a project that a mentor reviews before you move on.</p>
+            <ol className="milestone-list">
+              {path.milestones.map((milestone, index) => (
+                <li className="milestone" id={milestone.id} key={milestone.id}>
+                  <div className="milestone__head">
+                    <span className="milestone__label">Milestone {index + 1}{milestone.capstone ? ' · Capstone' : ''}</span>
+                    <h3>{milestone.title}</h3>
+                    <p>{milestone.goal}</p>
                   </div>
-                </article>
+                  <div className="module-grid">
+                    {milestone.modules.map((module) => (
+                      <article className="module-card" key={module.id}>
+                        <div className="module-card__number">{plural(module.lessons.length, 'lesson')}</div>
+                        <div>
+                          <h4>{module.title}</h4>
+                          <ul>
+                            {module.lessons.map((lesson) => (
+                              <li key={lesson.id}>
+                                <button type="button" onClick={() => toggleLesson(lesson.id)} className={progress.includes(lesson.id) ? 'lesson-check lesson-check--done' : 'lesson-check'} aria-label={progress.includes(lesson.id) ? `Mark ${lesson.title} incomplete` : `Mark ${lesson.title} complete`}>
+                                  {progress.includes(lesson.id) ? '✓' : ''}
+                                </button>
+                                <Link to={`/paths/${path.id}/lessons/${lesson.id}`}>{lesson.title}</Link>
+                              </li>
+                            ))}
+                          </ul>
+                        </div>
+                      </article>
+                    ))}
+                  </div>
+                  {milestone.projects.length > 0 && (
+                    <div className="activity-card">
+                      <span>{milestone.projects.length === 1 ? 'Milestone project' : 'Milestone projects'}</span>
+                      <ul>
+                        {milestone.projects.map((project) => <li key={project}>{project}</li>)}
+                      </ul>
+                    </div>
+                  )}
+                  {milestone.capstone && (
+                    <div className="activity-card">
+                      <span>Capstone project</span>
+                      <p>{path.capstone}</p>
+                    </div>
+                  )}
+                </li>
               ))}
-            </div>
+            </ol>
           </section>
         </div>
       </main>
@@ -215,11 +252,14 @@ function PathPage({ path }: { path: Path }) {
 
 function LessonPage({ path }: { path: Path }) {
   const { lessonId } = useParams();
-  const lessonMatch = path.modules.flatMap((module) => module.lessons.map((lesson) => ({ lesson, moduleTitle: module.title })));
-  const match = lessonMatch.find((item) => item.lesson.id === lessonId);
+  const match = lessonsOf(path).find((item) => item.lesson.id === lessonId);
   const [complete, setComplete] = useState(() => readProgress(path.id).includes(lessonId || ''));
 
   if (!match) return <Navigate to={`/paths/${path.id}`} replace />;
+
+  const { lesson, module, milestone } = match;
+  const milestoneNumber = path.milestones.indexOf(milestone) + 1;
+  const project = milestone.projects[0];
 
   const toggleComplete = () => {
     const current = readProgress(path.id);
@@ -233,15 +273,15 @@ function LessonPage({ path }: { path: Path }) {
       <Header search="" onSearch={() => undefined} />
       <main className="lesson-layout">
         <aside className="lesson-nav">
-          <Link className="back-link" to={`/paths/${path.id}`}>← {path.shortTitle}</Link>
-          {path.modules.map((module) => (
-            <section key={module.id}>
-              <h2>{module.title}</h2>
+          <Link className="back-link" to={`/paths/${path.id}#${milestone.id}`}>← Milestone {milestoneNumber}: {milestone.title}</Link>
+          {milestone.modules.map((item) => (
+            <section key={item.id}>
+              <h2>{item.title}</h2>
               <ul>
-                {module.lessons.map((lesson) => (
-                  <li key={lesson.id}>
-                    <Link className={lesson.id === lessonId ? 'active' : ''} to={`/paths/${path.id}/lessons/${lesson.id}`}>
-                      {lesson.title}
+                {item.lessons.map((entry) => (
+                  <li key={entry.id}>
+                    <Link className={entry.id === lessonId ? 'active' : ''} to={`/paths/${path.id}/lessons/${entry.id}`}>
+                      {entry.title}
                     </Link>
                   </li>
                 ))}
@@ -251,17 +291,17 @@ function LessonPage({ path }: { path: Path }) {
         </aside>
 
         <article className="lesson-content">
-          <div className="breadcrumb"><Link to="/">Learning</Link><span>/</span><Link to={`/paths/${path.id}`}>{path.shortTitle}</Link><span>/</span><span>{match.moduleTitle}</span></div>
-          <p className="eyebrow">{match.moduleTitle}</p>
-          <h1>{match.lesson.title}</h1>
-          <p className="lesson-summary">{match.lesson.summary}</p>
+          <div className="breadcrumb"><Link to="/">Learning</Link><span>/</span><Link to={`/paths/${path.id}`}>{path.shortTitle}</Link><span>/</span><Link to={`/paths/${path.id}#${milestone.id}`}>Milestone {milestoneNumber}</Link><span>/</span><span>{module.title}</span></div>
+          <p className="eyebrow">{module.title}</p>
+          <h1>{lesson.title}</h1>
+          <p className="lesson-summary">Milestone {milestoneNumber}, {milestone.title}: {lowerFirst(milestone.goal)}</p>
 
           <section className="lesson-section">
             <h2>Learning objectives</h2>
             <ul>
-              <li>Explain the core concept in your own words.</li>
-              <li>Apply the concept to a small, testable implementation.</li>
-              <li>Document the trade-offs and questions raised.</li>
+              <li>Explain {lowerFirst(lesson.title)} in your own words and why teams use it.</li>
+              <li>Apply it in a small, testable piece of work.</li>
+              <li>Note the trade-offs and open questions to raise in review.</li>
             </ul>
           </section>
 
@@ -269,8 +309,8 @@ function LessonPage({ path }: { path: Path }) {
             <h2>Hands-on activity</h2>
             <div className="activity-card">
               <span>Practice</span>
-              <h3>Build an implementation checkpoint</h3>
-              <p>Create a small artefact that demonstrates this lesson concept. Keep a short implementation note covering assumptions, verification steps and remaining risks.</p>
+              <h3>{project ? 'Build towards your milestone project' : 'Build towards your capstone'}</h3>
+              <p>{project ? `${project}.` : path.capstone}</p>
               <ul>
                 <li>Define one clear acceptance criterion.</li>
                 <li>Implement the smallest useful example.</li>
@@ -283,7 +323,7 @@ function LessonPage({ path }: { path: Path }) {
             <div>
               <span>Checkpoint</span>
               <h2>Ready to continue?</h2>
-              <p>Mark this lesson complete when you can explain the concept and evidence a small implementation.</p>
+              <p>Mark this lesson complete when you can explain the concept and show a small implementation.</p>
             </div>
             <button type="button" className={complete ? 'button button--done' : 'button'} onClick={toggleComplete}>{complete ? 'Completed ✓' : 'Mark complete'}</button>
           </section>
@@ -293,11 +333,20 @@ function LessonPage({ path }: { path: Path }) {
   );
 }
 
+/** Launchpad links to `/academy/<launchpadId>`; send them to the matching LMS path. */
+function AcademyRedirect() {
+  const { launchpadId } = useParams();
+  const path = paths.find((item) => item.launchpadId === launchpadId);
+  return <Navigate to={path ? `/paths/${path.id}` : '/'} replace />;
+}
+
 export default function App() {
   return (
     <Routes>
       <Route path="/" element={<Home />} />
       <Route path="/resources" element={<ResourcesPage />} />
+      <Route path="/academy" element={<Navigate to="/" replace />} />
+      <Route path="/academy/:launchpadId" element={<AcademyRedirect />} />
       {paths.map((path) => (
         <Route key={path.id}>
           <Route path={`/paths/${path.id}`} element={<PathPage path={path} />} />

@@ -1,159 +1,194 @@
-# Path 3 Target Syllabus (3 Months)
+<!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->
 
-This schedule is a target cadence for planning. Progress remains milestone-based and can flex by learner pace.
+# Path 3 Syllabus: Production Engineering, System Design & Agentic AI
 
-## Delivery assumptions
+Design, ship and operate systems and AI agents that real users depend on.
 
-- Weekly effort target: 16 to 20 hours
-- Mentor-led sessions: 6 to 8 hours per week
-- Labs, design exercises, and production project work: 8 to 12 hours per week
+Learn what happens after the code is written. You design systems, build AI agents, automate delivery, run services in the cloud and keep them healthy under real-world conditions, from the first alert to the postmortem. It all comes together in a capstone project: a production-grade system your team takes from design to live operation.
 
-## Week-by-week flow
+## At a glance
 
-### Week 1: System Design Foundations
+- **Who it's for:** Path 2 graduates and developers with project experience
+- **Entry:** Completed Path 2, or shown equivalent skills through our assessment and a review of your work.
+- **Pace:** Milestone-based, built around large projects and production simulations.
+- **Format:** Mentor-led batches, architecture reviews and simulated on-call rotations
 
-Topics:
+## Before you start
 
-- requirements to architecture
-- scale basics, latency, throughput, consistency
-- design trade-offs and API-first practices
+- Completed Path 2, or passed our skills assessment
+- Comfortable building and testing a web API with a database
+- Working knowledge of Git, pull requests and code review
 
-Output:
+## Milestones
 
-- system design document 1
+Work through the milestones in order. Each one groups related modules around a single goal and ends with a project that a mentor reviews before you move on.
 
-### Week 2: Production Architecture Patterns
+### Milestone 1: Design systems
 
-Topics:
+**Goal:** Turn requirements into an architecture and defend the trade-offs in a review.
 
-- monolith versus services
-- event-driven basics, queues and jobs
-- fault tolerance, idempotency, resilience patterns
+#### System design & architecture
 
-Output:
+- Requirements & trade-offs
+- Service boundaries
+- Data & caching
+- Events & messaging
+- Design docs
 
-- architecture exercise with failure-mode mapping
+#### Security in production
 
-### Week 3: Cloud and Platform Engineering
+- Microsoft Entra ID & access control
+- Secrets with Azure Key Vault
+- Dependency hygiene
+- Secure defaults
 
-Topics:
+**Milestone project:**
 
-- cloud architecture on Azure, AWS, and GCP
-- networking basics, storage and compute choices
-- cost awareness and multi-environment strategy
+- A design document and architecture review for a multi-service system
 
-Output:
+### Milestone 2: Automate delivery on Azure
 
-- cloud reference architecture draft
+**Goal:** Provision infrastructure as code and ship every change through a safe pipeline.
 
-### Week 4: DevOps and CI/CD Excellence
+#### Cloud infrastructure on Azure
 
-Topics:
+- Networking
+- Compute & storage
+- Infrastructure as code with Bicep
+- Cost awareness
 
-- pipeline design and test gates
-- artefact strategy and release strategies
-- rollback and secrets management
+#### Containers & orchestration
 
-Output:
+- Docker
+- Azure Container Apps
+- AKS basics
+- Environments
 
-- CI/CD blueprint and sample pipeline config
+#### CI/CD pipelines
 
-### Week 5: Observability, SRE, and Incident Response
+- GitHub Actions & Azure DevOps Pipelines
+- Release strategies
+- Rollbacks
+- Feature flags
 
-Topics:
+**Milestone project:**
 
-- logs, metrics, traces
-- SLO and SLA basics, alerting and on-call
-- incident handling and postmortems
+- A containerised service with a CI/CD pipeline that tests and deploys automatically
 
-Output:
+### Milestone 3: Operate in production
 
-- monitoring dashboard specification
-- incident runbook
+**Goal:** Keep a live service healthy, and respond calmly when something breaks.
 
-### Week 6: Agentic AI Systems
+#### Observability
 
-Topics:
+- Azure Monitor & Application Insights
+- Structured logging & KQL
+- Tracing with OpenTelemetry
+- Alerting
 
-- tool-using agents and planning loops
-- memory patterns and orchestration
-- human-in-the-loop safeguards and safety constraints
+#### Reliability engineering
 
-Output:
+- SLIs & SLOs
+- Error budgets
+- Capacity planning
+- Scalability
 
-- agent workflow design and prototype specification
+#### Incident management
 
-### Week 7: Evaluation and Governance for AI Systems
+- On-call practice
+- Runbooks
+- Troubleshooting
+- Blameless postmortems
 
-Topics:
+**Milestone projects:**
 
-- eval datasets and rubric design
-- hallucination control and auditability
-- policy/compliance basics and versioning strategy
+- Dashboards, alerts and runbooks for a service running in the cloud
+- Production simulations: live incident drills, troubleshooting and on-call handovers
 
-Output:
+### Milestone 4: Build agentic AI
 
-- AI evaluation framework document
+**Goal:** Build, evaluate and operate AI agents and RAG systems that are safe to run.
 
-### Week 8: Production Readiness Gate
+#### Agentic AI systems
 
-Topics:
+- Agent architectures
+- Microsoft Agent Framework
+- Tool use & planning
+- Multi-agent workflows
+- Human-in-the-loop
 
-- architecture reviews and reliability checks
-- security checks and release checklist
-- stakeholder communication for launch readiness
+#### MCP & AI integrations
 
-Output:
+- Model Context Protocol (MCP)
+- Building MCP servers
+- Connecting agents to tools & data
+- Permissions & guardrails
 
-- production readiness review package
+#### Production RAG & LLMOps
 
-### Week 9: Production Project Sprint 1
+- Retrieval with Azure AI Search
+- Evaluations
+- LLM observability
+- Cost, latency & safety
 
-Topics:
+**Milestone projects:**
 
-- project initiation and architecture finalisation
-- task decomposition and sequencing
+- An AI agent that uses tools through MCP servers, with guardrails and evaluations
+- A production RAG service with retrieval-quality, cost and latency monitoring
 
-Output:
+### Milestone 5: Ship agents on platforms
 
-- project baseline and milestone plan
+**Goal:** Publish agents and plugins where people already work.
 
-### Week 10: Production Project Sprint 2
+#### Agents & apps on platforms
 
-Topics:
+- Microsoft Teams agents
+- ChatGPT apps & Claude connectors
+- GitHub Apps & Actions
+- Publishing, store review & distribution
 
-- implementation under constraints
-- integration with load-aware design
+**Milestone project:**
 
-Output:
+- An agent or plugin published to a platform such as Microsoft Teams, ChatGPT, Claude or GitHub
 
-- working production-grade core flows
+### Milestone 6: Run it live: capstone (capstone)
 
-### Week 11: Production Project Sprint 3
+**Goal:** Take a production-grade system from design to live operation as a team.
 
-Topics:
+#### Capstone delivery
 
-- hardening and observability
-- failure drills and reliability testing
+- Design review
+- Build & release
+- Go-live checklist
+- Incident drill
+- Postmortem & demo
 
-Output:
+**Capstone project:**
 
-- release candidate with runbook and metrics
+A production-grade system with an agentic AI component, taken from design to live operation, with automated delivery, observability, evaluations, an on-call runbook and a postmortem from a simulated incident.
 
-### Week 12: Production Project Sprint 4
+## Outcomes
 
-Topics:
+When you finish, you will be able to:
 
-- launch simulation and executive demo
-- postmortem and improvement planning
+- Design systems and defend the architecture trade-offs
+- Build pipelines that test, release and roll back safely
+- Run services in the cloud with monitoring, logging and alerting
+- Respond to incidents calmly and lead a blameless postmortem
+- Build, evaluate and operate AI agents and RAG systems safely
+- Connect agents to real tools and data with MCP
+- Ship agents and plugins on platforms like Microsoft Teams, ChatGPT, Claude and GitHub
+- Join a client project and support a live system from day one
 
-Output:
+## Skills you will build
 
-- final production project with complete documentation
-
-## Competency outcomes
-
-- Design and operate production-grade systems.
-- Build and evaluate agentic AI workflows responsibly.
-- Apply DevOps and SRE discipline consistently.
-- Lead complex engineering delivery end to end.
+- System design
+- Azure
+- CI/CD
+- Observability
+- Incident response
+- Agentic AI
+- MCP
+- Teams & chat agents
+- Production RAG
+- LLM evaluations

@@ -12,7 +12,8 @@
     "deploy:worker": "npm run build && wrangler deploy",
     "validate:content": "node tools/validate-content.mjs",
     "lint": "npm run validate:content && tsc -b --pretty false",
-    "test": "npm run validate:content"
+    "test": "npm run validate:content && node tools/generate-syllabus.mjs --check",
+    "generate:syllabus": "node tools/generate-syllabus.mjs"
   },
   "dependencies": {
     "ajv": "^8.17.1",
