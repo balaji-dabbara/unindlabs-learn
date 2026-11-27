@@ -20,7 +20,9 @@
     "globalMetadata": {
       "_appTitle": "UNIND Learning Platform",
       "_appName": "UNIND LMS",
-      "_appFooter": "UNIND Learning Platform",
+      "_appFooter": "UNIND Learning Platform (Subsidiary Learning App)",
+      "_appLogoPath": "assets/icons/icon-192.png",
+      "_appFaviconPath": "assets/icons/favicon.ico",
       "_disableContribution": true,
       "_disableBreadcrumb": false,
       "_enableSearch": true
