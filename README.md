@@ -56,3 +56,9 @@ npm run test
 - TypeScript: typed curriculum and component contracts.
 - AJV: validate structured content metadata against JSON schemas.
 - gray-matter: parse and validate frontmatter in curriculum markdown.
+
+## Development guidance
+
+- Repository-wide coding instructions: [AGENTS.md](AGENTS.md)
+- Claude Code import: [CLAUDE.md](CLAUDE.md)
+- GitHub Copilot instructions: [.github/copilot-instructions.md](.github/copilot-instructions.md)

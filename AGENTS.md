@@ -1,0 +1,98 @@
+# AGENTS.md
+
+Instructions for AI coding agents. Humans should start with [README.md](README.md).
+
+## Project overview
+
+This repository is the separate LMS web app for UNIND Learning Platform. It is not the
+marketing site and should not be merged into the Launchpad repository.
+
+- React 19 + TypeScript single-page app built with Vite
+- React Router controls learning catalogue, resources, path, and lesson routes
+- Launchpad-inspired visual system using navy and orange brand colours
+- Curriculum data is in `src/data/curriculum.ts`
+- Reusable UI is in `src/components/`
+- Shared visual styles are in `src/styles.css`
+- Authored curriculum and policy content remain in `docs/paths/`, `docs/resources/`, and `schemas/`
+- External resources include Microsoft Learn, OpenAI API documentation, and Claude Academy
+
+## Setup and commands
+
+- Node.js 20 or newer
+- Install dependencies: `npm install`
+- Start the LMS: `npm run dev`
+- Local URL: http://localhost:5173/
+- Build: `npm run build`
+- Preview the production build: `npm run preview`
+- Validate structured content: `npm run validate:content`
+- Run lint/TypeScript checks: `npm run lint`
+- Run tests/content checks: `npm run test`
+
+## Architecture
+
+- `src/main.tsx` creates the React application and BrowserRouter.
+- `src/App.tsx` owns the route table and top-level page compositions.
+- `src/components/` contains reusable navigation and catalogue components.
+- `src/data/curriculum.ts` contains typed path, module, and lesson catalogue data.
+- `src/styles.css` contains the complete design system and responsive rules.
+- `public/` contains Launchpad-shared favicon and app icon assets.
+- `docs/` contains structured curriculum source pages and mapping/policy documents.
+- `schemas/` contains JSON schemas for LMS content types.
+- `tools/validate-content.mjs` validates Markdown frontmatter and filename conventions.
+
+## Content conventions
+
+- Learning paths, not generic courses, are the primary unit of learner navigation.
+- The four path names and sequence must remain stable:
+  1. Foundations of Software Engineering
+  2. Practical Software Engineering & AI
+  3. Production Engineering, System Design & Agentic AI
+  4. Internship
+- Use British/Indian English in learner-facing copy.
+- Prefer milestone-based pacing. Do not promise fixed weeks or months as completion guarantees.
+- Do not add fees, prices, currency amounts, stipends, or fee tables.
+- External material must be attributed and linked to its official source.
+- Do not copy proprietary external content; summarise and link to the source.
+- Keep paths, modules, lessons, exercises, project briefs, and capstones structurally distinct.
+
+## Code style
+
+- Use strict TypeScript and functional React components.
+- Preserve the existing import style and component organisation.
+- Use plain CSS in `src/styles.css`; do not introduce Tailwind or CSS-in-JS without approval.
+- Reuse navy `#142b5c`, orange `#f26a21`, and existing spacing/radius conventions.
+- Keep the top navigation compact and quiet. Avoid default documentation-site chrome.
+- Use accessible labels, keyboard focus states, semantic headings, and mobile layouts.
+- Avoid adding dependencies for simple UI behaviour. Ask before introducing a package.
+
+## Testing and verification
+
+Before finishing a change:
+
+1. Run `npm run validate:content`.
+2. Run `npm run lint`.
+3. Run `npm run test`.
+4. Run `npm run build`.
+5. Verify the changed route in the browser at http://localhost:5173/.
+
+Update tests or validation rules with a content-model change. Add or update this file when project
+structure or commands change.
+
+## Git workflow
+
+- Work on a feature branch for implementation work.
+- Use short imperative commit messages.
+- Do not commit generated `dist/`, `node_modules/`, or build metadata.
+- Do not push unless the user explicitly asks.
+
+## Planned extensions
+
+- Authentication
+- Persistent learner progress
+- Graded quizzes
+- Cohort management
+- Certificates
+- Learner analytics
+
+Keep these features behind explicit future integrations. Phase 1 remains a content-first, local-state
+learning shell.
