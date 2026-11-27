@@ -9,7 +9,7 @@ Cloudflare Pages is the simplest deployment target for this Vite single-page app
 3. Select `balaji-dabbara/unindlabs-learn`.
 4. Configure the build:
    - Framework preset: **Vite**
-   - Production branch: `main`
+   - Production branch: `main` or `feat/canonical-syllabus` while validating the branch
    - Build command: `npm run build`
    - Build output directory: `dist`
    - Node.js version: `20` or newer
@@ -17,7 +17,7 @@ Cloudflare Pages is the simplest deployment target for this Vite single-page app
 
 Do not configure this repository under **Workers Builds** and then use Pages build settings. If Cloudflare displays the warning about `wrangler deploy`, verify that the project was created as **Pages** rather than a Worker.
 
-Client-side routes are handled by `public/_redirects`, which publishes a Vite build fallback for routes such as `/resources` and `/paths/foundations`.
+Do not use a `/* /index.html 200` rule for the Worker assets deployment. It conflicts with Cloudflare Worker assets fallback handling and can be reported as an infinite redirect loop.
 
 ## Worker assets alternative
 
