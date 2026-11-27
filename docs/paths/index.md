@@ -17,3 +17,8 @@ Each path includes:
 - hands-on exercises
 - project briefs
 - a capstone blueprint
+
+Programme references:
+
+- [Assessment Framework Across Paths](assessment-framework.md)
+- [Deliverables by Path](deliverables-by-path.md)
