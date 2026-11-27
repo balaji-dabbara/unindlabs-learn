@@ -1,8 +1,7 @@
-import { readFile } from "node:fs/promises";
+import { readFile, readdir } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import matter from "gray-matter";
-import { glob } from "glob";
 import Ajv2020 from "ajv/dist/2020.js";
 import addFormats from "ajv-formats";
 
@@ -29,11 +28,24 @@ for (const [type, fileName] of Object.entries(schemaMap)) {
   validators[type] = ajv.compile(JSON.parse(schemaText));
 }
 
-const markdownFiles = await glob("docs/**/*.md", { cwd: rootDir, nodir: true });
+async function getMarkdownFiles(dir) {
+  const results = [];
+  const entries = await readdir(dir, { withFileTypes: true });
+  for (const entry of entries) {
+    const resolved = path.resolve(dir, entry.name);
+    if (entry.isDirectory()) {
+      results.push(...await getMarkdownFiles(resolved));
+    } else if (entry.name.endsWith(".md")) {
+      results.push(resolved);
+    }
+  }
+  return results;
+}
+
+const markdownFiles = await getMarkdownFiles(path.join(rootDir, "docs"));
 let errors = 0;
 
-for (const relPath of markdownFiles) {
-  const absPath = path.join(rootDir, relPath);
+for (const absPath of markdownFiles) {
   const source = await readFile(absPath, "utf8");
   const parsed = matter(source);
   const data = parsed.data || {};
@@ -44,23 +56,23 @@ for (const relPath of markdownFiles) {
 
   const validator = validators[data.contentType];
   if (!validator) {
-    console.error(`Unknown contentType '${data.contentType}' in ${relPath}`);
+    console.error(`Unknown contentType '${data.contentType}' in ${path.relative(rootDir, absPath)}`);
     errors += 1;
     continue;
   }
 
   const valid = validator(data);
   if (!valid) {
-    console.error(`Validation failed for ${relPath}:`);
+    console.error(`Validation failed for ${path.relative(rootDir, absPath)}:`);
     for (const issue of validator.errors || []) {
       console.error(`  - ${issue.instancePath || "(root)"} ${issue.message}`);
     }
     errors += 1;
   }
 
-  const fileName = path.basename(relPath);
+  const fileName = path.basename(absPath);
   if (fileName !== fileName.toLowerCase()) {
-    console.error(`Naming rule failed for ${relPath}: file name must be lowercase.`);
+    console.error(`Naming rule failed for ${path.relative(rootDir, absPath)}: file name must be lowercase.`);
     errors += 1;
   }
 }

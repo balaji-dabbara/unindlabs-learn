@@ -1,64 +1,58 @@
-# UNIND LMS Foundation (Phase 1)
+# UNIND LMS Foundation
 
-This repository contains a separate LMS foundation built with DocFX and MDX-ready extensions.
+This repository contains a separate learning platform for the four UNIND academy paths.
 
-## Purpose
+## Learning paths
 
-- Keep LMS delivery separate from the marketing website.
-- Publish structured, searchable, mobile-friendly learning content.
-- Align curriculum to four academy paths:
-  1. Foundations of Software Engineering
-  2. Practical Software Engineering & AI
-  3. Production Engineering, System Design & Agentic AI
-  4. Internship
-- Reuse brand icon assets from the parent app at `D:/GitHub/launchpad/public`.
+1. Foundations of Software Engineering
+2. Practical Software Engineering & AI
+3. Production Engineering, System Design & Agentic AI
+4. Internship
 
 ## Quick start
 
 Prerequisites:
 
-- .NET SDK 8+
-- DocFX (`dotnet tool install -g docfx`)
 - Node.js 20+
 
-Install dependencies:
+Install and run:
 
 ```bash
 npm install
-dotnet tool restore
-```
-
-Run locally:
-
-```bash
 npm run dev
 ```
 
-Build site:
+Open <http://localhost:5173/>.
+
+Build and preview:
 
 ```bash
 npm run build
+npm run preview
 ```
 
 Run checks:
 
 ```bash
+npm run validate:content
 npm run lint
 npm run test
 ```
 
-Output will be generated in `_site/`.
+## Architecture
 
-## Architecture split
-
-- App shell: DocFX configuration and navigation (`docfx.json`, `docs/toc.yml`)
-- Content: path, syllabus, lesson, and resource content (`docs/paths`, `docs/resources`)
-- Components: MDX interactive blocks (`content/mdx`, `tools/mdx-components.mjs`, `assets/js/interactive-blocks.js`)
-- Integrations: academy mapping and redirect notes (`docs/integration/academy-mapping.md`)
+- App shell: Vite and React (`src/main.tsx`, `src/App.tsx`)
+- Components: reusable navigation and path cards (`src/components`)
+- Curriculum catalogue: typed path and lesson data (`src/data/curriculum.ts`)
+- Styles: Launchpad-inspired design system (`src/styles.css`)
+- Brand assets: shared Launchpad icons (`public`, `assets/icons`)
+- Source content: Doc-style curriculum and policy pages (`docs/paths`, `docs/resources`, `schemas`)
+- Validation: frontmatter schemas and content checks (`tools/validate-content.mjs`, `schemas`)
 
 ## Dependency rationale
 
-- `@mdx-js/mdx`, `react`, `react-dom`: compile MDX lessons and render interactive blocks.
-- `gray-matter`: parse frontmatter from markdown and MDX files.
-- `ajv`, `ajv-formats`: validate content schemas in CI.
-- `glob`: discover markdown and MDX files for generation and validation.
+- React and React Router: learner navigation, path pages, and lesson routes.
+- Vite: fast local development and static production builds.
+- TypeScript: typed curriculum and component contracts.
+- AJV: validate structured content metadata against JSON schemas.
+- gray-matter: parse and validate frontmatter in curriculum markdown.

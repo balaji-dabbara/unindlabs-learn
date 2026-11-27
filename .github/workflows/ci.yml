@@ -18,16 +18,8 @@ jobs:
           node-version: 20
           cache: npm
 
-      - name: Setup .NET SDK
-        uses: actions/setup-dotnet@v4
-        with:
-          dotnet-version: 8.0.x
-
-      - name: Install Node dependencies
+      - name: Install dependencies
         run: npm ci
-
-      - name: Restore local dotnet tools
-        run: dotnet tool restore
 
       - name: Lint
         run: npm run lint
@@ -35,5 +27,5 @@ jobs:
       - name: Test
         run: npm run test
 
-      - name: Build docs
+      - name: Build LMS
         run: npm run build
