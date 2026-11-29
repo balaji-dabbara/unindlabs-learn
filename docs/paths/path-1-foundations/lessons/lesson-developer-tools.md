@@ -80,4 +80,24 @@ Inspect an element on your notes page, change its colour live in the Elements pa
 
 - [Chrome DevTools](https://developer.chrome.com/docs/devtools)
 
+## Explore further
+
+**DevTools panels and when to use them**
+
+| Panel | Use it to |
+| --- | --- |
+| Elements | Inspect and live-edit HTML and CSS |
+| Console | See errors and run JavaScript |
+| Network | See every request, its status and timing |
+| Application | Inspect cookies, local storage and service workers |
+| Lighthouse | Audit performance, accessibility and SEO |
+
+**Words to search for:** Elements panel, inspect element, computed styles, device mode, Lighthouse, Application panel, local storage.
+
+**Further reading:**
+
+- [Firefox DevTools user docs](https://firefox-source-docs.mozilla.org/devtools-user/)
+- [Microsoft Edge DevTools overview](https://learn.microsoft.com/en-us/microsoft-edge/devtools/overview)
+- [Lighthouse overview (Chrome for Developers)](https://developer.chrome.com/docs/lighthouse/overview)
+
 Next: the module lab, [Debug a web page with developer tools](../exercises/exercise-browser-developer-tools.md). On the learning platform: <https://learn.unindlabs.com/paths/foundations/lessons/developer-tools>

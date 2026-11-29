@@ -99,4 +99,23 @@ Run Lighthouse’s accessibility check on your page, fix every issue and record 
 
 - [WCAG 2.2 quick reference (W3C)](https://www.w3.org/WAI/WCAG22/quickref/)
 
+## Explore further
+
+**WCAG contrast targets**
+
+| Text | Level AA | Level AAA |
+| --- | --- | --- |
+| Normal text | 4.5 : 1 | 7 : 1 |
+| Large text (about 24px, or 19px bold) | 3 : 1 | 4.5 : 1 |
+| Icons and borders of controls | 3 : 1 | Not specified |
+
+**Words to search for:** contrast ratio, WCAG AA and AAA, colour blindness, automated accessibility testing, axe, screen reader testing, NVDA, VoiceOver.
+
+**Further reading:**
+
+- [WebAIM contrast checker](https://webaim.org/resources/contrastchecker/)
+- [axe DevTools browser extension (Deque)](https://www.deque.com/axe/devtools/)
+- [Easy checks: a first review of accessibility (W3C WAI)](https://www.w3.org/WAI/test-evaluate/preliminary/)
+- [NVDA screen reader](https://www.nvaccess.org/download/)
+
 Next: the module lab, [Make the notes page accessible](../exercises/exercise-accessibility-fundamentals.md). On the learning platform: <https://learn.unindlabs.com/paths/foundations/lessons/colour-contrast-and-testing>

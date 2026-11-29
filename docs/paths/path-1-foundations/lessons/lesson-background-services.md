@@ -108,4 +108,22 @@ List three jobs a college portal might do in the background, and say when each o
 
 - [Worker services in .NET (Microsoft Learn)](https://learn.microsoft.com/en-us/dotnet/core/extensions/workers)
 
+## Explore further
+
+**Running work in the background on each cloud**
+
+| Need | Azure | AWS | Google Cloud |
+| --- | --- | --- | --- |
+| Queue of jobs | Service Bus or Queue Storage | SQS | Pub/Sub or Cloud Tasks |
+| Run code on a schedule | Functions timer trigger | EventBridge Scheduler with Lambda | Cloud Scheduler |
+| Long-running worker | Container Apps jobs | ECS or Batch | Cloud Run jobs |
+
+**Words to search for:** worker service, message queue, scheduled job, cron expression, retry and back-off, idempotency, event-driven architecture.
+
+**Further reading:**
+
+- [Background jobs (Azure Architecture Center)](https://learn.microsoft.com/en-us/azure/architecture/best-practices/background-jobs)
+- [What is a message queue? (AWS)](https://aws.amazon.com/message-queue/)
+- [Queue-Based Load Leveling pattern (Azure Architecture Center)](https://learn.microsoft.com/en-us/azure/architecture/patterns/queue-based-load-leveling)
+
 Next: the module lab, [Classify real software](../exercises/exercise-types-of-applications.md). On the learning platform: <https://learn.unindlabs.com/paths/foundations/lessons/background-services>

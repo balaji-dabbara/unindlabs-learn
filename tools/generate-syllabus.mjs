@@ -327,6 +327,19 @@ function renderExercise(p, m, mod) {
   return page(data, body);
 }
 
+const languageNames = { csharp: "C#", java: "Java", python: "Python", javascript: "JavaScript" };
+
+const cell = (text) => text.replace(/\|/g, "\\|").replace(/\n/g, " ");
+function markdownTable(table) {
+  return [
+    `**${table.caption}**`,
+    "",
+    `| ${table.columns.map(cell).join(" | ")} |`,
+    `| ${table.columns.map(() => "---").join(" | ")} |`,
+    ...table.rows.map((row) => `| ${row.map(cell).join(" | ")} |`),
+  ].join("\n");
+}
+
 function renderLesson(p, m, mod, topic) {
   const content = lessonContent[p.id][slugify(topic)];
   const data = {
@@ -351,6 +364,25 @@ function renderLesson(p, m, mod, topic) {
     list(content.concepts),
     "",
     ...renderDiagram(lessonDiagrams[`${p.id}/${slugify(topic)}`]),
+    ...(content.compare
+      ? [
+          "## Across languages",
+          "",
+          content.compare.intro,
+          "",
+          ...content.compare.snippets.flatMap((snippet) => [`### ${languageNames[snippet.language]}`, "", "```" + snippet.language, snippet.source, "```", ""]),
+          "**Output (the same in every language):**",
+          "",
+          "```",
+          content.compare.output,
+          "```",
+          "",
+          "**How the languages differ:**",
+          "",
+          list(content.compare.differences),
+          "",
+        ]
+      : []),
     ...(content.examples?.length
       ? [
           "## In the real world",
@@ -383,6 +415,19 @@ function renderLesson(p, m, mod, topic) {
     "",
     list(content.references.map(([title, url]) => `[${title}](${url})`)),
     "",
+    ...(content.explore
+      ? [
+          "## Explore further",
+          "",
+          ...(content.explore.table ? [markdownTable(content.explore.table), ""] : []),
+          `**Words to search for:** ${content.explore.terms.join(", ")}.`,
+          "",
+          "**Further reading:**",
+          "",
+          list(content.explore.links.map(([title, url]) => `[${title}](${url})`)),
+          "",
+        ]
+      : []),
     `Next: the module lab, [${mod.lab.title}](../exercises/${ids(p, m, mod).exerciseId}.md). On the learning platform: <${learnUrl(p, `/lessons/${slugify(topic)}`)}>`,
   ].join("\n");
   return page(data, body);

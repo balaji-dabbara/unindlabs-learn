@@ -94,4 +94,23 @@ Make your API return a friendly error for a database failure while logging the f
 
 - [Handle errors in ASP.NET Core (Microsoft Learn)](https://learn.microsoft.com/en-us/aspnet/core/fundamentals/error-handling)
 
+## Explore further
+
+**Tracking errors in production**
+
+| Tool | From | Notes |
+| --- | --- | --- |
+| Application Insights | Azure | Built into Azure Monitor |
+| CloudWatch and X-Ray | AWS | Logs, metrics and traces |
+| Error Reporting | Google Cloud | Groups similar errors |
+| Sentry | Independent | Works with most languages; free tier |
+
+**Words to search for:** exception handling, global error handler, Problem Details, error budget, alerting, Sentry, Application Insights.
+
+**Further reading:**
+
+- [Handle errors in ASP.NET Core APIs (Microsoft Learn)](https://learn.microsoft.com/en-us/aspnet/core/fundamentals/error-handling-api)
+- [Application Insights overview (Microsoft Learn)](https://learn.microsoft.com/en-us/azure/azure-monitor/app/app-insights-overview)
+- [Error Handling Cheat Sheet (OWASP)](https://cheatsheetseries.owasp.org/cheatsheets/Error_Handling_Cheat_Sheet.html)
+
 Next: the module lab, [Make the app observable](../exercises/exercise-monitoring-basics.md). On the learning platform: <https://learn.unindlabs.com/paths/foundations/lessons/errors>

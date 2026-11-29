@@ -83,4 +83,23 @@ Create a branch for a small feature, commit to it, switch back to `main` and see
 - [Source control in VS Code](https://code.visualstudio.com/docs/sourcecontrol/overview)
 - [Pro Git book](https://git-scm.com/book/en/v2)
 
+## Explore further
+
+**Branching strategies**
+
+| Strategy | How it works | Suits |
+| --- | --- | --- |
+| GitHub Flow | Short-lived branches off `main`, merged by pull request | Most teams that deploy often |
+| Trunk-based development | Tiny changes merged to `main` daily, often behind feature flags | Teams with strong automated tests |
+| Git Flow | Long-lived `develop` and `release` branches | Software shipped in scheduled versions |
+
+**Words to search for:** feature branch, main branch, merge, rebase, merge conflict, trunk-based development, GitHub Flow, branch protection.
+
+**Further reading:**
+
+- [GitHub flow (GitHub Docs)](https://docs.github.com/en/get-started/using-github/github-flow)
+- [Branches in a nutshell (Pro Git)](https://git-scm.com/book/en/v2/Git-Branching-Branches-in-a-Nutshell)
+- [Resolving a merge conflict on GitHub](https://docs.github.com/en/pull-requests/how-tos/merge-and-close-pull-requests/resolving-a-merge-conflict-on-github)
+- [Trunk-based development](https://trunkbaseddevelopment.com/)
+
 Next: the module lab, [Review swap](../exercises/exercise-github-workflow.md). On the learning platform: <https://learn.unindlabs.com/paths/foundations/lessons/branches>

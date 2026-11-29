@@ -38,7 +38,31 @@ type RawMilestone = {
 };
 type RawPath = Omit<Path, 'milestones'> & { milestones: RawMilestone[] };
 
-export type CodeLanguage = 'csharp' | 'sql' | 'html' | 'css' | 'javascript' | 'json' | 'http' | 'bash' | 'yaml' | 'markdown' | 'text';
+export type CodeLanguage = 'csharp' | 'java' | 'python' | 'sql' | 'html' | 'css' | 'javascript' | 'json' | 'http' | 'bash' | 'yaml' | 'markdown' | 'text';
+
+/** "Explore further": search terms, an optional comparison table and extra reading for one lesson. */
+export type LessonExplore = {
+  /** Related words and ideas learners can search for on their own. */
+  terms: string[];
+  /** A short table comparing options (for example tech stacks), shown when it helps. */
+  table?: { caption: string; columns: string[]; rows: string[][] };
+  /** Further reading, as [title, url]. */
+  links: [string, string][];
+};
+
+/** The languages a concept is compared in, in display order. */
+export const comparisonLanguages = ['csharp', 'java', 'python', 'javascript'] as const;
+export type ComparisonLanguage = (typeof comparisonLanguages)[number];
+
+/** One concept written in several languages. Every snippet prints the same output. */
+export type LanguageComparison = {
+  intro: string;
+  snippets: { language: ComparisonLanguage; source: string }[];
+  /** What every snippet prints. */
+  output: string;
+  /** How the languages differ for this concept. */
+  differences: string[];
+};
 
 /** One tool to install before the path starts. */
 export type SetupItem = {
@@ -78,6 +102,10 @@ export type LessonContent = {
   examples?: LessonExample[];
   /** One or two sentences connecting this lesson to the one before it. */
   leadIn?: string;
+  /** Search terms, a comparison table and further reading for learners who want to go deeper. */
+  explore?: LessonExplore;
+  /** The same concept in C#, Java, Python and JavaScript. */
+  compare?: LanguageComparison;
 };
 
 export type LessonDiagram =
@@ -200,6 +228,8 @@ export type Path = {
   moduleIntrosRequired?: boolean;
   /** When true, the validator requires a lead-in for every lesson in the path. */
   leadInsRequired?: boolean;
+  /** When true, the validator requires an "Explore further" section for every lesson in the path. */
+  exploreRequired?: boolean;
   /** "Before you start" setup guide: the minimum tools to install before the first milestone. */
   setup?: PathSetup;
 };
@@ -265,7 +295,6 @@ export const labsOf = (path: Path) =>
     milestone.modules.map((module) => ({ lab: module.lab, module, milestone })),
   );
 
-/** Everything a learner completes in a path: every lesson and every module lab. */
 /** Estimated effort for a module: its lessons plus its lab. */
 export const moduleMinutes = (module: Module) =>
   module.lessons.reduce((total, lesson) => total + lesson.content.minutes, 0) + module.lab.minutes;
@@ -277,6 +306,7 @@ export const milestoneMinutes = (milestone: Milestone) =>
 export const pathMinutes = (path: Path) =>
   path.milestones.reduce((total, milestone) => total + milestoneMinutes(milestone), 0);
 
+/** Everything a learner completes in a path: every lesson and every module lab. */
 export const progressIdsOf = (path: Path) => [
   ...lessonsOf(path).map((item) => item.lesson.id),
   ...labsOf(path).map((item) => item.lab.id),

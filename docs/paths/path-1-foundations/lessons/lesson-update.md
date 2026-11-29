@@ -91,4 +91,23 @@ Mark one loan as returned with an UPDATE, then check that only that row changed.
 
 - [UPDATE (SQLite)](https://www.sqlite.org/lang_update.html)
 
+## Explore further
+
+**Updating safely**
+
+| Habit | Why |
+| --- | --- |
+| Run the `WHERE` as a `SELECT` first | See exactly which rows will change |
+| Check the number of affected rows | 0 or 1000 when you expected 1 means a bug |
+| Wrap related changes in a transaction | All succeed or none do |
+| Keep an `updated_at` column | Know when a row last changed |
+
+**Words to search for:** UPDATE … SET … WHERE, affected rows, transaction, rollback, optimistic concurrency, audit column (updated_at).
+
+**Further reading:**
+
+- [Updates (PostgreSQL tutorial)](https://www.postgresql.org/docs/current/tutorial-update.html)
+- [Transactions in SQLite](https://www.sqlite.org/lang_transaction.html)
+- [Optimistic concurrency (Wikipedia)](https://en.wikipedia.org/wiki/Optimistic_concurrency_control)
+
 Next: the module lab, [Query the library](../exercises/exercise-sql-fundamentals.md). On the learning platform: <https://learn.unindlabs.com/paths/foundations/lessons/update>

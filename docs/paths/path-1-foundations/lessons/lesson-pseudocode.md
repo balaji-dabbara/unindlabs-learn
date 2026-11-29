@@ -105,4 +105,23 @@ Write pseudocode for finding the highest mark in a list, then translate it line 
 
 - [Pseudocode (Wikipedia)](https://en.wikipedia.org/wiki/Pseudocode)
 
+## Explore further
+
+**Pseudocode keywords and how languages write them**
+
+| Pseudocode | C# | Python |
+| --- | --- | --- |
+| IF … THEN … ELSE | `if (…) { } else { }` | `if …:` / `else:` |
+| WHILE … DO | `while (…) { }` | `while …:` |
+| FOR EACH item IN list | `foreach (var item in list)` | `for item in list:` |
+| OUTPUT x | `Console.WriteLine(x);` | `print(x)` |
+
+**Words to search for:** pseudocode conventions, structured English, algorithm design, dry run, trace table, step-wise refinement.
+
+**Further reading:**
+
+- [Pseudocode (BBC Bitesize)](https://www.bbc.co.uk/bitesize/guides/z3bq7ty/revision/1)
+- [Trace tables (Isaac Computer Science)](https://isaaccomputerscience.org/concepts/prog_trace_tables)
+- [Stepwise refinement (Wikipedia)](https://en.wikipedia.org/wiki/Top-down_and_bottom-up_design)
+
 Next: the module lab, [Plan before you code](../exercises/exercise-problem-solving.md). On the learning platform: <https://learn.unindlabs.com/paths/foundations/lessons/pseudocode>

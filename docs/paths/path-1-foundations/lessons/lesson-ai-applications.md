@@ -86,4 +86,24 @@ Use an AI assistant and write down what you typed, what came back and one way an
 
 - [Azure OpenAI documentation (Microsoft Learn)](https://learn.microsoft.com/en-us/azure/ai-services/openai/)
 
+## Explore further
+
+**Ways AI shows up inside applications**
+
+| Pattern | What it does | Example |
+| --- | --- | --- |
+| Chat assistant | Answers questions in conversation | A support bot on a shopping site |
+| Retrieval-augmented generation | Finds your documents, then answers from them | An HR policy assistant |
+| Classification or extraction | Turns text into labels or fields | Reading invoice totals from emails |
+| Agent | Plans steps and calls tools to finish a task | A coding assistant that runs tests |
+
+**Words to search for:** large language model (LLM), prompt, token, context window, retrieval-augmented generation (RAG), embedding, hallucination, AI agent.
+
+**Further reading:**
+
+- [What is generative AI? (AWS)](https://aws.amazon.com/what-is/generative-ai/)
+- [Retrieval-augmented generation in Azure AI Search (Microsoft Learn)](https://learn.microsoft.com/en-us/azure/search/retrieval-augmented-generation-overview)
+- [Building effective agents (Anthropic)](https://www.anthropic.com/research/building-effective-agents)
+- [Generative AI for beginners (Microsoft, GitHub)](https://github.com/microsoft/generative-ai-for-beginners)
+
 Next: the module lab, [Classify real software](../exercises/exercise-types-of-applications.md). On the learning platform: <https://learn.unindlabs.com/paths/foundations/lessons/ai-applications>

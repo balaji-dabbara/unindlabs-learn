@@ -88,4 +88,25 @@ Write six test cases for creating a task: two normal, two edge and two error cas
 
 - [Testing in .NET (Microsoft Learn)](https://learn.microsoft.com/en-us/dotnet/core/testing/)
 
+## Explore further
+
+**Test cases for a mark from 0 to 100**
+
+| Case | Input | Expected |
+| --- | --- | --- |
+| Lowest valid | 0 | Band F |
+| Just below a pass | 39 | Band F |
+| Exactly a pass | 40 | Band C |
+| Highest valid | 100 | Band A |
+| Out of range | 101 | An error message |
+| Not a number | “abc” | An error message |
+
+**Words to search for:** test case, precondition, expected result, equivalence partitioning, boundary value analysis, happy path, negative test.
+
+**Further reading:**
+
+- [Equivalence partitioning (Wikipedia)](https://en.wikipedia.org/wiki/Equivalence_partitioning)
+- [Test case (Wikipedia)](https://en.wikipedia.org/wiki/Test_case)
+- [ISTQB glossary of testing terms](https://glossary.istqb.org/)
+
 Next: the module lab, [Test the task tracker](../exercises/exercise-testing-fundamentals.md). On the learning platform: <https://learn.unindlabs.com/paths/foundations/lessons/test-cases>

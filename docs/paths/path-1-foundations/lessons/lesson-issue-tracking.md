@@ -83,4 +83,24 @@ Create five issues for your project, each with acceptance criteria, a label and 
 
 - [GitHub Issues (GitHub Docs)](https://docs.github.com/en/issues)
 
+## Explore further
+
+**A good bug report**
+
+| Part | Example |
+| --- | --- |
+| Title | “Search returns no results for names with spaces” |
+| Steps to reproduce | 1. Open search 2. Type “Asha Rao” 3. Press Enter |
+| Expected | One result |
+| Actual | “No results” message |
+| Environment | Chrome on Windows 11, version 1.4 |
+
+**Words to search for:** issue, bug report, feature request, label, milestone, project board, triage, definition of done.
+
+**Further reading:**
+
+- [About Projects (GitHub Docs)](https://docs.github.com/en/issues/planning-and-tracking-with-projects/learning-about-projects/about-projects)
+- [Managing labels (GitHub Docs)](https://docs.github.com/en/issues/using-labels-and-milestones-to-track-work/managing-labels)
+- [Configuring issue templates (GitHub Docs)](https://docs.github.com/en/communities/using-templates-to-encourage-useful-issues-and-pull-requests/configuring-issue-templates-for-your-repository)
+
 Next: the module lab, [Make your project professional](../exercises/exercise-professional-engineering.md). On the learning platform: <https://learn.unindlabs.com/paths/foundations/lessons/issue-tracking>

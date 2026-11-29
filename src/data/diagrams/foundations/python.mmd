@@ -1,0 +1,21 @@
+---
+title: How Python runs your code
+---
+%% caption: The python command runs a script from the top, or opens the interactive prompt. Each project keeps its own packages in a virtual environment.
+flowchart LR
+  script["hello.py<br/>your script"]
+  repl["python<br/>interactive prompt"]
+  interp["Python interpreter"]
+  result(["Output in the terminal"])
+  pypi[("PyPI<br/>package index")]
+  pip["pip install"]
+  venv[(".venv<br/>this project's packages")]
+  script --> interp
+  repl --> interp
+  interp --> result
+  pypi --> pip --> venv
+  venv -. imported by .-> interp
+  class script,repl client
+  class interp,pip service
+  class venv,pypi data
+  class result user

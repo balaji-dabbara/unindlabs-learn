@@ -93,4 +93,22 @@ Create students, courses and enrolments tables, and enrol three students on two 
 
 - [Foreign key support (SQLite)](https://www.sqlite.org/foreignkeys.html)
 
+## Explore further
+
+**Relationship types**
+
+| Type | Example | How to store it |
+| --- | --- | --- |
+| One-to-one | A user and their profile | Foreign key with a unique constraint |
+| One-to-many | A customer and their orders | Foreign key on the “many” side |
+| Many-to-many | Students and courses | A join table such as `enrolments` |
+
+**Words to search for:** one-to-one, one-to-many, many-to-many, join table, cardinality, referential integrity, cascade delete.
+
+**Further reading:**
+
+- [Joins between tables (PostgreSQL tutorial)](https://www.postgresql.org/docs/current/tutorial-join.html)
+- [Foreign keys (PostgreSQL tutorial)](https://www.postgresql.org/docs/current/tutorial-fk.html)
+- [Relationships in EF Core (Microsoft Learn)](https://learn.microsoft.com/en-us/ef/core/modeling/relationships)
+
 Next: the module lab, [First database](../exercises/exercise-relational-databases.md). On the learning platform: <https://learn.unindlabs.com/paths/foundations/lessons/relationships>

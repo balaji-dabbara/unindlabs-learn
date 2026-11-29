@@ -18,7 +18,7 @@ exerciseRefs:
 
 Part of [Think like a developer](../milestones/milestone-basic-think-like-a-developer.md).
 
-Real programs handle many values at once: a class of students, a basket of items, a list of tasks. Collections such as arrays, lists and dictionaries hold them, and choosing the right one keeps code simple and fast. In this module you learn when to use each, and in the lab you build a class marks register that stores, sorts and looks up students.
+Real programs handle many values at once: a class of students, a basket of items, a list of tasks. Collections such as arrays, lists and dictionaries hold them in every language, and choosing the right one keeps code simple and fast. In this module you learn when to use each and see how C#, Java, Python and JavaScript name and use them. In the lab you build a class marks register in C# that stores, sorts and looks up students.
 
 
 ## Lessons

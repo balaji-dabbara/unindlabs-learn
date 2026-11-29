@@ -83,4 +83,23 @@ For a task tracker, write each CRUD operation with its SQL statement and its HTT
 
 - [Minimal APIs overview (Microsoft Learn)](https://learn.microsoft.com/en-us/aspnet/core/fundamentals/minimal-apis)
 
+## Explore further
+
+**CRUD in SQL and HTTP**
+
+| Operation | SQL | HTTP | Example route |
+| --- | --- | --- | --- |
+| Create | `INSERT` | `POST` | `POST /students` |
+| Read | `SELECT` | `GET` | `GET /students/42` |
+| Update | `UPDATE` | `PUT` or `PATCH` | `PUT /students/42` |
+| Delete | `DELETE` | `DELETE` | `DELETE /students/42` |
+
+**Words to search for:** CRUD, REST resource, idempotent, ORM, repository pattern, data access layer.
+
+**Further reading:**
+
+- [Create, read, update and delete (Wikipedia)](https://en.wikipedia.org/wiki/Create,_read,_update_and_delete)
+- [Tutorial: create a minimal API with ASP.NET Core (Microsoft Learn)](https://learn.microsoft.com/en-us/aspnet/core/tutorials/min-web-api)
+- [Entity Framework Core overview (Microsoft Learn)](https://learn.microsoft.com/en-us/ef/core/)
+
 Next: the module lab, [Query the library](../exercises/exercise-sql-fundamentals.md). On the learning platform: <https://learn.unindlabs.com/paths/foundations/lessons/crud-concepts>

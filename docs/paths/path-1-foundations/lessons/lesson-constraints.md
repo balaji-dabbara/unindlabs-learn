@@ -98,4 +98,23 @@ Add constraints to your library tables, then write three inserts that break them
 
 - [CREATE TABLE (SQLite)](https://www.sqlite.org/lang_createtable.html)
 
+## Explore further
+
+**Constraints and what they stop**
+
+| Constraint | Stops | Example |
+| --- | --- | --- |
+| `NOT NULL` | Missing values | Every student has a name |
+| `UNIQUE` | Duplicates | No two students share an email |
+| `CHECK` | Values outside a rule | `marks BETWEEN 0 AND 100` |
+| `FOREIGN KEY` | Links to rows that do not exist | An enrolment for a deleted course |
+
+**Words to search for:** NOT NULL, UNIQUE, CHECK, DEFAULT, FOREIGN KEY, data integrity, validation in depth.
+
+**Further reading:**
+
+- [Constraints (PostgreSQL)](https://www.postgresql.org/docs/current/ddl-constraints.html)
+- [Foreign key support in SQLite](https://www.sqlite.org/foreignkeys.html#fk_enable)
+- [Data integrity (Wikipedia)](https://en.wikipedia.org/wiki/Data_integrity)
+
 Next: the module lab, [Model a college library](../exercises/exercise-data-modelling.md). On the learning platform: <https://learn.unindlabs.com/paths/foundations/lessons/constraints>

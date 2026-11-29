@@ -82,4 +82,23 @@ Write the steps you would follow to release a new version of an app, and mark wh
 
 - [GitHub Actions documentation](https://docs.github.com/en/actions)
 
+## Explore further
+
+**Deployment strategies**
+
+| Strategy | How it works | Risk |
+| --- | --- | --- |
+| All at once | Replace the old version everywhere | Highest: everyone gets any bug |
+| Rolling | Update servers a few at a time | Medium |
+| Blue-green | Run the new version beside the old, then switch traffic | Low: switch back fast |
+| Canary | Send a small share of users to the new version first | Lowest: problems hit few users |
+
+**Words to search for:** deployment, environment (dev, test, production), release, rollback, blue-green deployment, continuous delivery, artifact, infrastructure as code.
+
+**Further reading:**
+
+- [What is continuous delivery? (AWS)](https://aws.amazon.com/devops/continuous-delivery/)
+- [Safe deployment practices (Azure Well-Architected)](https://learn.microsoft.com/en-us/azure/well-architected/operational-excellence/safe-deployments)
+- [The Twelve-Factor App](https://12factor.net/)
+
 Next: the module lab, [Trace the lifecycle of a feature](../exercises/exercise-software-engineering-workflow.md). On the learning platform: <https://learn.unindlabs.com/paths/foundations/lessons/deploy>

@@ -98,4 +98,24 @@ List three external services a ride-hailing app probably uses, and what it asks 
 
 - [HTTP (MDN Web Docs)](https://developer.mozilla.org/en-US/docs/Web/HTTP)
 
+## Explore further
+
+**Ways services talk to each other**
+
+| Style | How it works | Seen in |
+| --- | --- | --- |
+| REST over HTTP | Resources at URLs, read and changed with GET, POST, PUT and DELETE | Most public APIs, such as GitHub and payment gateways |
+| GraphQL | The client asks for exactly the fields it needs in one query | GitHub’s second API, Shopify |
+| gRPC | Fast binary calls between services, defined in a schema | Internal service-to-service calls |
+| Webhooks | A service calls your URL when something happens | Payment confirmations, GitHub push events |
+
+**Words to search for:** REST, endpoint, HTTP methods, status codes, JSON, API key, microservice, GraphQL, gRPC, webhook.
+
+**Further reading:**
+
+- [What is an API? (AWS)](https://aws.amazon.com/what-is/api/)
+- [Introduction to web APIs (MDN)](https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Client-side_APIs/Introduction)
+- [RESTful web API design (Azure Architecture Center)](https://learn.microsoft.com/en-us/azure/architecture/best-practices/api-design)
+- [GraphQL: introduction](https://graphql.org/learn/)
+
 Next: the module lab, [Map an app you use](../exercises/exercise-how-software-works.md). On the learning platform: <https://learn.unindlabs.com/paths/foundations/lessons/apis-and-services>

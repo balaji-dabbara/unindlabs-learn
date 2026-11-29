@@ -85,4 +85,25 @@ For a food delivery app, list what happens in the frontend, the backend and the 
 
 - [Architecture styles (Azure Architecture Center)](https://learn.microsoft.com/en-us/azure/architecture/guide/architecture-styles/)
 
+## Explore further
+
+**Common tech stacks and what each layer uses**
+
+| Stack | Front end | Back end | Database |
+| --- | --- | --- | --- |
+| .NET (this path) | HTML, CSS, JavaScript or Blazor | C# with ASP.NET Core | SQL Server, PostgreSQL or SQLite |
+| MERN | React | Node.js with Express | MongoDB |
+| Python web | HTML templates or React | Python with Django or FastAPI | PostgreSQL |
+| Java enterprise | Angular or React | Java with Spring Boot | Oracle or PostgreSQL |
+| Serverless on a cloud | A static site | Functions (Azure Functions, AWS Lambda) | A managed database (Cosmos DB, DynamoDB) |
+
+**Words to search for:** client–server model, tech stack, full-stack developer, server-side rendering, single-page application, ORM, SQL vs NoSQL, three-tier architecture.
+
+**Further reading:**
+
+- [Client–server overview (MDN)](https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Server-side/First_steps/Client-Server_overview)
+- [N-tier architecture style (Azure Architecture Center)](https://learn.microsoft.com/en-us/azure/architecture/guide/architecture-styles/n-tier)
+- [What is a database? (AWS)](https://aws.amazon.com/what-is/database/)
+- [Developer roadmaps: frontend and backend (roadmap.sh)](https://roadmap.sh/)
+
 Next: the module lab, [Map an app you use](../exercises/exercise-how-software-works.md). On the learning platform: <https://learn.unindlabs.com/paths/foundations/lessons/frontend-backend-and-database>

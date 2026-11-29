@@ -81,4 +81,23 @@ Insert ten books with a single statement, then insert one from a C# program usin
 - [INSERT (SQLite)](https://www.sqlite.org/lang_insert.html)
 - [OWASP Top 10](https://owasp.org/www-project-top-ten/)
 
+## Explore further
+
+**Safe and unsafe ways to insert user input**
+
+| Approach | Example | Safe? |
+| --- | --- | --- |
+| String concatenation | `"... VALUES ('" + name + "')"` | No: SQL injection |
+| Parameters in C# | `VALUES ($name)` with `AddWithValue` | Yes |
+| Parameters in Python | `cursor.execute("... VALUES (?)", (name,))` | Yes |
+| An ORM (EF Core, SQLAlchemy) | `db.Students.Add(student)` | Yes |
+
+**Words to search for:** parameterised query, SQL injection, RETURNING, default values, bulk insert, transaction, upsert.
+
+**Further reading:**
+
+- [SQL Injection Prevention Cheat Sheet (OWASP)](https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html)
+- [sqlite3: placeholders in Python](https://docs.python.org/3/library/sqlite3.html#sqlite3-placeholders)
+- [Microsoft.Data.Sqlite overview (Microsoft Learn)](https://learn.microsoft.com/en-us/dotnet/standard/data/sqlite/)
+
 Next: the module lab, [Query the library](../exercises/exercise-sql-fundamentals.md). On the learning platform: <https://learn.unindlabs.com/paths/foundations/lessons/insert>

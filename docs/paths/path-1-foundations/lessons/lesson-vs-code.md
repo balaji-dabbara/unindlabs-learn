@@ -94,4 +94,24 @@ Open a project folder in VS Code, install the C# extension, use the integrated t
 
 - [VS Code documentation](https://code.visualstudio.com/docs)
 
+## Explore further
+
+**Editors and IDEs developers use**
+
+| Tool | Best for | Cost |
+| --- | --- | --- |
+| VS Code | Any language, with extensions | Free |
+| Visual Studio | Large .NET and C++ projects on Windows | Free Community edition |
+| JetBrains Rider, IntelliJ IDEA, PyCharm | C#, Java and Python with deep tooling | Free for some uses |
+| Cursor | VS Code-based editor with built-in AI | Free tier |
+
+**Words to search for:** IDE vs code editor, IntelliSense, command palette, extension, workspace, debugger, keyboard shortcuts, Dev Containers.
+
+**Further reading:**
+
+- [VS Code user interface tour](https://code.visualstudio.com/docs/editing/getting-started/userinterface)
+- [C# in VS Code](https://code.visualstudio.com/docs/languages/csharp)
+- [Python in VS Code](https://code.visualstudio.com/docs/languages/python)
+- [VS Code keyboard shortcuts](https://code.visualstudio.com/docs/configure/keybindings)
+
 Next: the module lab, [Set up your workbench](../exercises/exercise-developer-setup.md). On the learning platform: <https://learn.unindlabs.com/paths/foundations/lessons/vs-code>

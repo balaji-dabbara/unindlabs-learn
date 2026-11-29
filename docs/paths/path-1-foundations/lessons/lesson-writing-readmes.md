@@ -102,4 +102,24 @@ Rewrite your project README, then ask a classmate to set it up using only the RE
 
 - [About READMEs (GitHub Docs)](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-readmes)
 
+## Explore further
+
+**Sections of a useful README**
+
+| Section | Answers |
+| --- | --- |
+| What it is | What does this project do, and for whom? |
+| Quick start | How do I run it in five minutes? |
+| Configuration | What settings or secrets does it need? |
+| Testing | How do I run the tests? |
+| Contributing | How do I propose a change? |
+
+**Words to search for:** README, Markdown, quick start, badges, CONTRIBUTING.md, LICENSE, docs as code.
+
+**Further reading:**
+
+- [Basic writing and formatting syntax (GitHub Docs)](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
+- [Make a README](https://www.makeareadme.com/)
+- [Choose an open source license](https://choosealicense.com/)
+
 Next: the module lab, [Make your project professional](../exercises/exercise-professional-engineering.md). On the learning platform: <https://learn.unindlabs.com/paths/foundations/lessons/writing-readmes>

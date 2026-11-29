@@ -89,4 +89,23 @@ Insert five students as rows, then select them all and count them.
 
 - [INSERT (SQLite)](https://www.sqlite.org/lang_insert.html)
 
+## Explore further
+
+**Rows, columns and cells**
+
+| Term | Also called | Example in a `students` table |
+| --- | --- | --- |
+| Row | Record | Everything about one student |
+| Column | Field or attribute | `name`, `email`, `joined_on` |
+| Cell | Value | `asha@example.com` |
+| NULL | No value | A student with no phone number yet |
+
+**Words to search for:** record, tuple, NULL, default value, seed data, bulk insert, row count.
+
+**Further reading:**
+
+- [NULL handling in SQLite](https://www.sqlite.org/nulls.html)
+- [SQL tutorial: tables and rows (PostgreSQL)](https://www.postgresql.org/docs/current/tutorial-table.html)
+- [SQLBolt: interactive SQL lessons](https://sqlbolt.com/)
+
 Next: the module lab, [First database](../exercises/exercise-relational-databases.md). On the learning platform: <https://learn.unindlabs.com/paths/foundations/lessons/rows>

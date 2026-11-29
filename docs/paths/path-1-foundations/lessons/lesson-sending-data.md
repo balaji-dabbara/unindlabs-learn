@@ -84,4 +84,22 @@ Make your form POST a new note to the API and add the note returned by the serve
 
 - [Using the Fetch API (MDN)](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch)
 
+## Explore further
+
+**Ways a page sends data**
+
+| Way | Body format | Use when |
+| --- | --- | --- |
+| HTML form submit | `application/x-www-form-urlencoded` | Simple forms with a full page reload |
+| `fetch` with JSON | `application/json` | Talking to a JSON API without reloading |
+| `fetch` with `FormData` | `multipart/form-data` | Uploading files |
+
+**Words to search for:** POST request, request body, Content-Type: application/json, form submission, FormData, idempotency key, optimistic update.
+
+**Further reading:**
+
+- [Sending form data (MDN)](https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Forms/Sending_and_retrieving_form_data)
+- [FormData (MDN)](https://developer.mozilla.org/en-US/docs/Web/API/FormData)
+- [POST method (MDN)](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Methods/POST)
+
 Next: the module lab, [Connect the page to an API](../exercises/exercise-api-integration.md). On the learning platform: <https://learn.unindlabs.com/paths/foundations/lessons/sending-data>

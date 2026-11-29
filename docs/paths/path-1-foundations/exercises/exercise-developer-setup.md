@@ -7,8 +7,8 @@ title: Set up your workbench
 task: 'Prepare the machine and accounts you will use for the whole path, and prove they work together.'
 acceptanceCriteria:
   - SETUP.md lists the tool versions and the commands you ran.
-  - '`dotnet run` works from a fresh clone by following only the README.'
-  - 'No build output (`bin/`, `obj/`) is committed.'
+  - '`dotnet run` and `python hello.py` work from a fresh clone by following only the README.'
+  - 'No build output or environments (`bin/`, `obj/`, `.venv/`) are committed.'
 submissionType: code
 ---
 
@@ -22,22 +22,23 @@ Prepare the machine and accounts you will use for the whole path, and prove they
 
 ## Tasks
 
-1. Install VS Code, the .NET SDK and Git, and record each version from the terminal in SETUP.md.
+1. Install VS Code, the .NET SDK, Python and Git, and record each version from the terminal in SETUP.md.
 2. Create a GitHub account if you do not have one, and set your Git name and email.
 3. Create a console project with `dotnet new console`, run it and commit it.
-4. Push it to a new GitHub repository and check every file is there in the browser.
+4. Add `hello.py` that prints a greeting, run it with `python hello.py` and commit it.
+5. Push both to a new GitHub repository and check every file is there in the browser.
 
 ## Acceptance criteria
 
 The lab is complete only when every criterion is met and you can show the evidence.
 
 - SETUP.md lists the tool versions and the commands you ran.
-- `dotnet run` works from a fresh clone by following only the README.
-- No build output (`bin/`, `obj/`) is committed.
+- `dotnet run` and `python hello.py` work from a fresh clone by following only the README.
+- No build output or environments (`bin/`, `obj/`, `.venv/`) are committed.
 
 ## Estimated time
 
-About 2 h of focused work, not counting the stretch goal.
+About 2 h 15 min of focused work, not counting the stretch goal.
 
 ## Submit
 

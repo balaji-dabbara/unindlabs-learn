@@ -85,4 +85,24 @@ Open your browser’s developer tools on any site and record the method, URL, st
 
 - [HTTP response status codes (MDN)](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status)
 
+## Explore further
+
+**Status code families**
+
+| Range | Meaning | Common codes |
+| --- | --- | --- |
+| 1xx | Informational | 101 Switching Protocols |
+| 2xx | Success | 200 OK, 201 Created, 204 No Content |
+| 3xx | Redirect | 301 Moved Permanently, 304 Not Modified |
+| 4xx | Client error | 400 Bad Request, 401 Unauthorized, 404 Not Found |
+| 5xx | Server error | 500 Internal Server Error, 503 Service Unavailable |
+
+**Words to search for:** HTTP method, status code, header, HTTPS and TLS, stateless, cookie, HTTP/2, CORS.
+
+**Further reading:**
+
+- [An overview of HTTP (MDN)](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Overview)
+- [HTTP request methods (MDN)](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Methods)
+- [HTTP Cats: status codes explained with cats](https://http.cat/)
+
 Next: the module lab, [Inspect a real API](../exercises/exercise-introduction-to-apis.md). On the learning platform: <https://learn.unindlabs.com/paths/foundations/lessons/http>

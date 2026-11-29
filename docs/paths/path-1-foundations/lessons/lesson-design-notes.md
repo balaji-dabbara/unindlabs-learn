@@ -98,4 +98,22 @@ Write a one-page design note for your next feature with a Mermaid diagram and on
 
 - [Architecture decision records](https://adr.github.io/)
 
+## Explore further
+
+**Kinds of design writing**
+
+| Document | Length | Captures |
+| --- | --- | --- |
+| Design note | One page | The problem, the plan and the main trade-off |
+| ADR | Half a page | One decision, its context and consequences |
+| Design doc or RFC | Several pages | A larger change, reviewed before building |
+
+**Words to search for:** architecture decision record (ADR), design doc, trade-off, alternatives considered, C4 model, RFC process.
+
+**Further reading:**
+
+- [Documenting architecture decisions (Michael Nygard)](https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions)
+- [The C4 model for software architecture](https://c4model.com/)
+- [Architecture decision record (Azure Well-Architected)](https://learn.microsoft.com/en-us/azure/well-architected/architect-role/architecture-decision-record)
+
 Next: the module lab, [Make your project professional](../exercises/exercise-professional-engineering.md). On the learning platform: <https://learn.unindlabs.com/paths/foundations/lessons/design-notes>

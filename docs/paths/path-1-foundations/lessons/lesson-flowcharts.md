@@ -83,4 +83,24 @@ Draw a Mermaid flowchart for ‘keep asking for a password until it is correct, 
 - [Flowchart (Wikipedia)](https://en.wikipedia.org/wiki/Flowchart)
 - [Mermaid documentation](https://mermaid.js.org/intro/)
 
+## Explore further
+
+**Flowchart shapes**
+
+| Shape | Means | In Mermaid |
+| --- | --- | --- |
+| Rounded box | Start or end | `A([Start])` |
+| Rectangle | A step | `B[Add the marks]` |
+| Diamond | A yes/no decision | `C{Mark ≥ 40?}` |
+| Parallelogram | Input or output | `D[/Read a mark/]` |
+
+**Words to search for:** flowchart symbols, decision diamond, terminator, swimlane diagram, UML activity diagram, diagrams as code, Mermaid.
+
+**Further reading:**
+
+- [Mermaid flowchart syntax](https://mermaid.js.org/syntax/flowchart.html)
+- [Mermaid Live Editor](https://mermaid.live/)
+- [Excalidraw: hand-drawn style diagrams](https://excalidraw.com/)
+- [draw.io (diagrams.net)](https://www.drawio.com/)
+
 Next: the module lab, [Plan before you code](../exercises/exercise-problem-solving.md). On the learning platform: <https://learn.unindlabs.com/paths/foundations/lessons/flowcharts>

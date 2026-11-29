@@ -94,4 +94,23 @@ Create a GitHub repository, push your project, add a README and clone it into a 
 
 - [Get started with GitHub (GitHub Docs)](https://docs.github.com/en/get-started)
 
+## Explore further
+
+**Places to host Git repositories**
+
+| Service | Known for |
+| --- | --- |
+| GitHub | Open source, pull requests, Actions, Copilot |
+| GitLab | Built-in CI/CD, self-hosting |
+| Azure Repos | Part of Azure DevOps, common in enterprises |
+| Bitbucket | Works closely with Jira |
+
+**Words to search for:** remote, push and pull, clone, fork, GitHub Actions, GitHub Pages, Codespaces, GitHub Student Developer Pack.
+
+**Further reading:**
+
+- [Hello World (GitHub Docs quickstart)](https://docs.github.com/en/get-started/using-github/hello-world)
+- [GitHub Skills: interactive courses](https://skills.github.com/)
+- [GitHub Student Developer Pack](https://education.github.com/pack)
+
 Next: the module lab, [Set up your workbench](../exercises/exercise-developer-setup.md). On the learning platform: <https://learn.unindlabs.com/paths/foundations/lessons/github>

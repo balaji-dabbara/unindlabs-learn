@@ -84,4 +84,23 @@ List three signals that would tell you a college results website is in trouble o
 
 - [Operational excellence (Azure Well-Architected)](https://learn.microsoft.com/en-us/azure/well-architected/operational-excellence/)
 
+## Explore further
+
+**Monitoring tools on each cloud**
+
+| Cloud | Metrics and logs | Application monitoring |
+| --- | --- | --- |
+| Azure | Azure Monitor | Application Insights |
+| AWS | CloudWatch | CloudWatch Application Signals, X-Ray |
+| Google Cloud | Cloud Monitoring and Cloud Logging | Cloud Trace |
+| Any cloud | OpenTelemetry with Grafana or Prometheus | OpenTelemetry tracing |
+
+**Words to search for:** monitoring, observability, incident, on-call, SLA and SLO, uptime, postmortem, site reliability engineering (SRE).
+
+**Further reading:**
+
+- [Site Reliability Engineering book (Google)](https://sre.google/sre-book/table-of-contents/)
+- [Azure Monitor overview (Microsoft Learn)](https://learn.microsoft.com/en-us/azure/azure-monitor/fundamentals/overview)
+- [What is observability? (OpenTelemetry)](https://opentelemetry.io/docs/concepts/observability-primer/)
+
 Next: the module lab, [Trace the lifecycle of a feature](../exercises/exercise-software-engineering-workflow.md). On the learning platform: <https://learn.unindlabs.com/paths/foundations/lessons/operate>

@@ -91,4 +91,24 @@ Build a tiny console app in three commits: first print a message, then read inpu
 
 - [What is DevOps? (Microsoft Learn)](https://learn.microsoft.com/en-us/devops/what-is-devops)
 
+## Explore further
+
+**Build tools and package managers by language**
+
+| Language | Build tool | Package manager | Project file |
+| --- | --- | --- | --- |
+| C# | `dotnet build` | NuGet | `.csproj` |
+| Java | Maven or Gradle | Maven Central | `pom.xml` or `build.gradle` |
+| Python | No build step for scripts | pip (PyPI) | `pyproject.toml` or `requirements.txt` |
+| JavaScript | npm scripts, Vite | npm | `package.json` |
+
+**Words to search for:** build, compile, dependency, package manager, NuGet, pip, npm, reproducible build.
+
+**Further reading:**
+
+- [An introduction to NuGet (Microsoft Learn)](https://learn.microsoft.com/en-us/nuget/what-is-nuget)
+- [Installing packages with pip (Python Packaging User Guide)](https://packaging.python.org/en/latest/tutorials/installing-packages/)
+- [About npm (npm Docs)](https://docs.npmjs.com/about-npm/)
+- [Maven in 5 minutes](https://maven.apache.org/guides/getting-started/maven-in-five-minutes.html)
+
 Next: the module lab, [Trace the lifecycle of a feature](../exercises/exercise-software-engineering-workflow.md). On the learning platform: <https://learn.unindlabs.com/paths/foundations/lessons/build>

@@ -26,6 +26,7 @@ Store and query many values at once using the right collection for each job.
 2. Keep a `List<string>` of students who need extra help (mark below 40).
 3. Print every student sorted by mark, highest first.
 4. Look up one student by name, handling a name that does not exist.
+5. In the README, add a table naming the equivalent of each collection you used in Java, Python and JavaScript.
 
 ## Acceptance criteria
 
@@ -37,7 +38,7 @@ The lab is complete only when every criterion is met and you can show the eviden
 
 ## Estimated time
 
-About 1 h 30 min of focused work, not counting the stretch goal.
+About 1 h 40 min of focused work, not counting the stretch goal.
 
 ## Submit
 

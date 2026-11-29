@@ -94,4 +94,25 @@ Write queries for all books by one author, every loan with the member’s name, 
 
 - [SELECT (SQLite)](https://www.sqlite.org/lang_select.html)
 
+## Explore further
+
+**Parts of a SELECT, in the order you write them**
+
+| Clause | Does | Example |
+| --- | --- | --- |
+| `SELECT` | Chooses columns | `SELECT name, marks` |
+| `FROM` | Chooses the table | `FROM students` |
+| `WHERE` | Filters rows | `WHERE marks >= 40` |
+| `GROUP BY` | Groups rows for totals | `GROUP BY course_id` |
+| `ORDER BY` | Sorts the result | `ORDER BY marks DESC` |
+| `LIMIT` | Returns only the first rows | `LIMIT 10` |
+
+**Words to search for:** WHERE, ORDER BY, LIMIT, aggregate functions, GROUP BY, JOIN, index, query plan.
+
+**Further reading:**
+
+- [SQLBolt: SELECT queries](https://sqlbolt.com/lesson/select_queries_introduction)
+- [Querying a table (PostgreSQL tutorial)](https://www.postgresql.org/docs/current/tutorial-select.html)
+- [Aggregate functions in SQLite](https://www.sqlite.org/lang_aggfunc.html)
+
 Next: the module lab, [Query the library](../exercises/exercise-sql-fundamentals.md). On the learning platform: <https://learn.unindlabs.com/paths/foundations/lessons/select>

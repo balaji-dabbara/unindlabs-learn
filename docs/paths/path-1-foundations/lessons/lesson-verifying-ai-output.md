@@ -96,4 +96,23 @@ Ask an AI assistant three C# questions. Run each answer, check it on Microsoft L
 
 - [C# documentation (Microsoft Learn)](https://learn.microsoft.com/en-us/dotnet/csharp/)
 
+## Explore further
+
+**How to check what an AI gives you**
+
+| AI gave you | Check it by |
+| --- | --- |
+| Code | Building it, running it and testing edge cases |
+| An API or method name | Finding it in the official documentation |
+| A command | Reading what each flag does before running it |
+| A fact or number | Finding a primary source |
+
+**Words to search for:** hallucination, code review, test before you trust, official documentation, deprecated API, source verification, licence of generated code.
+
+**Further reading:**
+
+- [Review AI-generated code (GitHub Docs)](https://docs.github.com/en/copilot/tutorials/review-ai-generated-code)
+- [.NET API browser (Microsoft Learn)](https://learn.microsoft.com/en-us/dotnet/api/)
+- [Python standard library reference](https://docs.python.org/3/library/index.html)
+
 Next: the module lab, [Learn a concept with AI, then prove it](../exercises/exercise-learning-with-ai.md). On the learning platform: <https://learn.unindlabs.com/paths/foundations/lessons/verifying-ai-output>

@@ -96,4 +96,23 @@ For books, members and loans, list the attributes with a data type and say which
 
 - [CREATE TABLE (SQLite)](https://www.sqlite.org/lang_createtable.html)
 
+## Explore further
+
+**Choosing a column type**
+
+| Attribute | Good type | Avoid |
+| --- | --- | --- |
+| Price | `DECIMAL` or whole paise as `INTEGER` | `FLOAT`, which rounds |
+| Date of birth | `DATE` (or ISO text in SQLite) | Free text like “5th June” |
+| Phone number | `TEXT` | `INTEGER`, which drops leading zeros and “+” |
+| Is active | `BOOLEAN` (`INTEGER` 0/1 in SQLite) | “yes”/“no” text |
+
+**Words to search for:** attribute, column type, derived attribute, atomic value, nullable, naming conventions, snake_case columns.
+
+**Further reading:**
+
+- [Data types (PostgreSQL)](https://www.postgresql.org/docs/current/datatype.html)
+- [Date and time functions in SQLite](https://www.sqlite.org/lang_datefunc.html)
+- [ISO 8601 date format (Wikipedia)](https://en.wikipedia.org/wiki/ISO_8601)
+
 Next: the module lab, [Model a college library](../exercises/exercise-data-modelling.md). On the learning platform: <https://learn.unindlabs.com/paths/foundations/lessons/attributes>

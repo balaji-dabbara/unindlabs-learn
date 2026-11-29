@@ -78,4 +78,24 @@ Review a classmate’s pull request with three comments: a question, a suggestio
 
 - [About pull request reviews (GitHub Docs)](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/reviewing-changes-in-pull-requests/about-pull-request-reviews)
 
+## Explore further
+
+**What reviewers look for, in order of importance**
+
+| Check | Question |
+| --- | --- |
+| Correctness | Does it do what the PR says, including edge cases? |
+| Security | Is input validated and are secrets kept out? |
+| Tests | Is the change tested, and do the tests pass? |
+| Readability | Will the next person understand it? |
+| Style | Does it follow the team’s conventions? (Let tools catch most of this.) |
+
+**Words to search for:** code review, review comment, approve vs request changes, nit, reviewer checklist, CODEOWNERS, pair programming.
+
+**Further reading:**
+
+- [Google engineering practices: code review](https://google.github.io/eng-practices/review/)
+- [How to do a code review (Google)](https://google.github.io/eng-practices/review/reviewer/)
+- [About code owners (GitHub Docs)](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners)
+
 Next: the module lab, [Review swap](../exercises/exercise-github-workflow.md). On the learning platform: <https://learn.unindlabs.com/paths/foundations/lessons/reviews>

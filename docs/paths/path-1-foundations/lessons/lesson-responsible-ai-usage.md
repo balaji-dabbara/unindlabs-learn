@@ -92,4 +92,23 @@ Write an AI usage note for your repository: which tools you use, what for, what 
 
 - [Azure AI Content Safety (Microsoft Learn)](https://learn.microsoft.com/en-us/azure/ai-services/content-safety/)
 
+## Explore further
+
+**Responsible AI principles, as large providers describe them**
+
+| Principle | What it means for you |
+| --- | --- |
+| Privacy and security | Never paste passwords, keys or other people’s personal data |
+| Fairness | Check outputs do not treat groups of people unfairly |
+| Transparency | Say when AI helped with your work |
+| Accountability | You are responsible for what you submit or ship |
+
+**Words to search for:** responsible AI, bias and fairness, privacy, personal data, academic integrity, transparency, human in the loop.
+
+**Further reading:**
+
+- [Microsoft responsible AI principles](https://www.microsoft.com/en-us/ai/principles-and-approach)
+- [Google AI principles](https://ai.google/principles/)
+- [NIST AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework)
+
 Next: the module lab, [Learn a concept with AI, then prove it](../exercises/exercise-learning-with-ai.md). On the learning platform: <https://learn.unindlabs.com/paths/foundations/lessons/responsible-ai-usage>

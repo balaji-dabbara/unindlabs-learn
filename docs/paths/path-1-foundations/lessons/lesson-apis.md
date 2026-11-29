@@ -100,4 +100,24 @@ Find a public API, such as a public holidays API, and read its documentation. Wr
 
 - [Minimal APIs overview (Microsoft Learn)](https://learn.microsoft.com/en-us/aspnet/core/fundamentals/minimal-apis)
 
+## Explore further
+
+**Frameworks for building an API**
+
+| Language | Framework | Minimal example style |
+| --- | --- | --- |
+| C# | ASP.NET Core minimal APIs | `app.MapGet("/orders", ...)` |
+| Java | Spring Boot | `@GetMapping("/orders")` on a method |
+| Python | FastAPI or Flask | `@app.get("/orders")` on a function |
+| JavaScript | Express on Node.js | `app.get("/orders", ...)` |
+
+**Words to search for:** REST API, OpenAPI (Swagger), endpoint, route, request body, authentication, rate limiting, API versioning.
+
+**Further reading:**
+
+- [Tutorial: create a minimal API (Microsoft Learn)](https://learn.microsoft.com/en-us/aspnet/core/tutorials/min-web-api)
+- [OpenAPI specification](https://spec.openapis.org/oas/latest.html)
+- [FastAPI tutorial](https://fastapi.tiangolo.com/tutorial/)
+- [Express: getting started](https://expressjs.com/en/starter/hello-world/)
+
 Next: the module lab, [Classify real software](../exercises/exercise-types-of-applications.md). On the learning platform: <https://learn.unindlabs.com/paths/foundations/lessons/apis>

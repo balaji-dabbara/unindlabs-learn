@@ -87,4 +87,25 @@ Find three services Microsoft Azure offers and write in one sentence what each w
 
 - [What is cloud computing? (Microsoft Azure)](https://azure.microsoft.com/en-us/resources/cloud-computing-dictionary/what-is-cloud-computing)
 
+## Explore further
+
+**The same building blocks on the three largest clouds**
+
+| Need | Microsoft Azure | Amazon Web Services | Google Cloud |
+| --- | --- | --- | --- |
+| Run a web app without managing servers | App Service | Elastic Beanstalk or App Runner | Cloud Run or App Engine |
+| Run code on an event | Azure Functions | AWS Lambda | Cloud Run functions |
+| Virtual machines | Virtual Machines | EC2 | Compute Engine |
+| Store files | Blob Storage | S3 | Cloud Storage |
+| Managed SQL database | Azure SQL Database | RDS | Cloud SQL |
+
+**Words to search for:** IaaS, PaaS, SaaS, serverless, region and availability zone, scalability, pay-as-you-go, shared responsibility model.
+
+**Further reading:**
+
+- [What is cloud computing? (AWS)](https://aws.amazon.com/what-is-cloud-computing/)
+- [What is cloud computing? (Google Cloud)](https://cloud.google.com/learn/what-is-cloud-computing)
+- [Types of cloud computing: IaaS, PaaS, SaaS (Azure)](https://azure.microsoft.com/en-us/resources/cloud-computing-dictionary/what-is-iaas)
+- [Shared responsibility in the cloud (Microsoft Learn)](https://learn.microsoft.com/en-us/azure/security/fundamentals/shared-responsibility)
+
 Next: the module lab, [Map an app you use](../exercises/exercise-how-software-works.md). On the learning platform: <https://learn.unindlabs.com/paths/foundations/lessons/cloud-overview>

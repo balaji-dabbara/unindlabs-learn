@@ -17,7 +17,7 @@ estimatedEffort: about 35 min
 
 Module: [Developer setup](../modules/module-developer-setup.md)
 
-_Where this fits: You can now create and run programs. Before you write more, you need a way to save each working step, which is the job of Git._
+_Where this fits: You can now create and run programs in C# and Python. Before you write more, you need a way to save each working step, which is the job of Git._
 
 Git records the history of your project as a series of commits, so you can see what changed and undo mistakes. Every professional team uses it.
 
@@ -94,5 +94,26 @@ Initialise a repository, make three small changes and commit each with a clear m
 
 - [About Git (GitHub Docs)](https://docs.github.com/en/get-started/using-git/about-git)
 - [Pro Git book](https://git-scm.com/book/en/v2)
+
+## Explore further
+
+**Everyday Git commands**
+
+| Command | What it does |
+| --- | --- |
+| `git status` | Show what changed and what is staged |
+| `git add <file>` | Stage a change for the next commit |
+| `git commit -m "..."` | Save the staged changes with a message |
+| `git log --oneline` | List commits, one per line |
+| `git diff` | Show line-by-line changes not yet staged |
+
+**Words to search for:** repository, commit, staging area, diff, `.gitignore`, HEAD, revert vs reset, Conventional Commits.
+
+**Further reading:**
+
+- [Git cheat sheet (GitHub Education)](https://education.github.com/git-cheat-sheet-education.pdf)
+- [Ignoring files (GitHub Docs)](https://docs.github.com/en/get-started/git-basics/ignoring-files)
+- [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/)
+- [Learn Git Branching (interactive)](https://learngitbranching.js.org/)
 
 Next: the module lab, [Set up your workbench](../exercises/exercise-developer-setup.md). On the learning platform: <https://learn.unindlabs.com/paths/foundations/lessons/git>

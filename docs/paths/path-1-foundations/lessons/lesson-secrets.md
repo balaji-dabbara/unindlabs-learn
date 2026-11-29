@@ -95,4 +95,25 @@ Move your connection string into .NET user secrets and confirm it no longer appe
 
 - [Safe storage of app secrets (Microsoft Learn)](https://learn.microsoft.com/en-us/aspnet/core/security/app-secrets)
 
+## Explore further
+
+**Secret stores on each cloud**
+
+| Where | Service |
+| --- | --- |
+| Your machine (.NET) | User secrets (`dotnet user-secrets`) |
+| Azure | Key Vault |
+| AWS | Secrets Manager |
+| Google Cloud | Secret Manager |
+| GitHub Actions | Repository and environment secrets |
+
+**Words to search for:** secret, API key, connection string, environment variable, secret manager, key rotation, secret scanning, `.env` file.
+
+**Further reading:**
+
+- [Secrets Management Cheat Sheet (OWASP)](https://cheatsheetseries.owasp.org/cheatsheets/Secrets_Management_Cheat_Sheet.html)
+- [About secret scanning (GitHub Docs)](https://docs.github.com/en/code-security/concepts/secret-security/secret-scanning)
+- [Using secrets in GitHub Actions (GitHub Docs)](https://docs.github.com/en/actions/how-tos/write-workflows/choose-what-workflows-do/use-secrets)
+- [Azure Key Vault overview (Microsoft Learn)](https://learn.microsoft.com/en-us/azure/key-vault/general/overview)
+
 Next: the module lab, [Secure the task tracker](../exercises/exercise-security-awareness.md). On the learning platform: <https://learn.unindlabs.com/paths/foundations/lessons/secrets>

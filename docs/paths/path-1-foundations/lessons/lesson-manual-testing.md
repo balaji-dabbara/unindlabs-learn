@@ -97,4 +97,23 @@ Run your six test cases against the API and record pass or fail, with a screensh
 
 - [Use .http files (Microsoft Learn)](https://learn.microsoft.com/en-us/aspnet/core/test/http-files)
 
+## Explore further
+
+**Kinds of manual testing**
+
+| Kind | When | Goal |
+| --- | --- | --- |
+| Smoke test | After every deploy | Does the app start and do the main thing? |
+| Scripted | Before a release | Follow written steps and record results |
+| Exploratory | Any time | Find what nobody wrote a test for |
+| Acceptance | At a demo | Does it meet what the user asked for? |
+
+**Words to search for:** exploratory testing, test charter, smoke test, regression test, acceptance testing, bug bash, test session notes.
+
+**Further reading:**
+
+- [Exploratory testing (Wikipedia)](https://en.wikipedia.org/wiki/Exploratory_testing)
+- [Smoke testing (Wikipedia)](https://en.wikipedia.org/wiki/Smoke_testing_(software))
+- [Acceptance testing (Wikipedia)](https://en.wikipedia.org/wiki/Acceptance_testing)
+
 Next: the module lab, [Test the task tracker](../exercises/exercise-testing-fundamentals.md). On the learning platform: <https://learn.unindlabs.com/paths/foundations/lessons/manual-testing>

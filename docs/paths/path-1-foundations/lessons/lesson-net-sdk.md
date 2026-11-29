@@ -93,4 +93,25 @@ Install the .NET SDK, list the available templates with `dotnet new list` and cr
 - [Install .NET on Windows (Microsoft Learn)](https://learn.microsoft.com/en-us/dotnet/core/install/windows)
 - [dotnet command-line tools (Microsoft Learn)](https://learn.microsoft.com/en-us/dotnet/core/tools/)
 
+## Explore further
+
+**The `dotnet` commands you will use most**
+
+| Command | What it does |
+| --- | --- |
+| `dotnet new console -o App` | Create a new project from a template |
+| `dotnet build` | Compile the project and report errors |
+| `dotnet run` | Build, then run the project |
+| `dotnet test` | Run the tests in a test project |
+| `dotnet add package <name>` | Add a NuGet package |
+
+**Words to search for:** SDK vs runtime, long-term support (LTS), target framework, NuGet package, project template, `.csproj` file, CLR (common language runtime).
+
+**Further reading:**
+
+- [.NET support policy and releases](https://dotnet.microsoft.com/en-us/platform/support/policy/dotnet-core)
+- [dotnet new templates (Microsoft Learn)](https://learn.microsoft.com/en-us/dotnet/core/tools/dotnet-new)
+- [NuGet Gallery](https://www.nuget.org/)
+- [What is .NET? (dotnet.microsoft.com)](https://dotnet.microsoft.com/en-us/learn/dotnet/what-is-dotnet)
+
 Next: the module lab, [Set up your workbench](../exercises/exercise-developer-setup.md). On the learning platform: <https://learn.unindlabs.com/paths/foundations/lessons/net-sdk>

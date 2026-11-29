@@ -88,4 +88,25 @@ Open a website you use, view its page source and find one HTML element, one styl
 
 - [Learn web development (MDN)](https://developer.mozilla.org/en-US/docs/Learn_web_development)
 
+## Explore further
+
+**Popular technologies for building web applications**
+
+| Layer | Options | Notes |
+| --- | --- | --- |
+| Page structure and style | HTML and CSS | The same in every web app |
+| Front-end framework | React, Angular, Vue, Blazor | Build interactive pages from components |
+| Back-end framework | ASP.NET Core (C#), Spring Boot (Java), Django or FastAPI (Python), Express (Node.js) | Handle requests, business rules and data |
+| Database | PostgreSQL, SQL Server, MySQL, MongoDB | Relational databases suit most business data |
+| Hosting | Azure App Service, AWS, Google Cloud Run, Cloudflare, Vercel | Where the app runs on the internet |
+
+**Words to search for:** browser, URL, HTTP request, server-side rendering (SSR), single-page application (SPA), progressive web app (PWA), web framework, hosting.
+
+**Further reading:**
+
+- [How the web works (MDN)](https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Web_standards/How_the_web_works)
+- [ASP.NET Core overview (Microsoft Learn)](https://learn.microsoft.com/en-us/aspnet/core/overview)
+- [What are progressive web apps? (web.dev)](https://web.dev/explore/progressive-web-apps)
+- [Server-side website programming (MDN)](https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Server-side)
+
 Next: the module lab, [Classify real software](../exercises/exercise-types-of-applications.md). On the learning platform: <https://learn.unindlabs.com/paths/foundations/lessons/web-applications>

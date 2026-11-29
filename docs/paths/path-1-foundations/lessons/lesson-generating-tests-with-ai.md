@@ -98,4 +98,22 @@ Ask an assistant for unit tests for one function, run them, and keep only the on
 
 - [Unit testing with dotnet test (Microsoft Learn)](https://learn.microsoft.com/en-us/dotnet/core/testing/unit-testing-with-dotnet-test)
 
+## Explore further
+
+**Asking AI for tests, and checking them**
+
+| Ask for | Then check |
+| --- | --- |
+| Boundary cases (0, 39, 40, 100) | Each expected value against the rules yourself |
+| Invalid input | The test fails if you break the code on purpose |
+| One behaviour per test | Test names say what is being proved |
+
+**Words to search for:** test generation, edge case, boundary value, test oracle, mutation testing, flaky test, AAA pattern (arrange, act, assert).
+
+**Further reading:**
+
+- [Writing tests with GitHub Copilot (GitHub Docs)](https://docs.github.com/en/copilot/tutorials/write-tests)
+- [Boundary-value analysis (Wikipedia)](https://en.wikipedia.org/wiki/Boundary-value_analysis)
+- [Mutation testing (Wikipedia)](https://en.wikipedia.org/wiki/Mutation_testing)
+
 Next: the module lab, [Improve code with an AI assistant](../exercises/exercise-ai-assisted-development.md). On the learning platform: <https://learn.unindlabs.com/paths/foundations/lessons/generating-tests-with-ai>

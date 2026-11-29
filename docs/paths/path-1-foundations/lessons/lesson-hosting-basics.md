@@ -95,4 +95,23 @@ Compare Azure App Service and running a container for your task tracker, coverin
 
 - [Azure App Service documentation (Microsoft Learn)](https://learn.microsoft.com/en-us/azure/app-service/)
 
+## Explore further
+
+**Where to host what**
+
+| What you built | Azure | AWS | Google Cloud | Others |
+| --- | --- | --- | --- | --- |
+| Static site | Static Web Apps | S3 with CloudFront, or Amplify | Firebase Hosting | GitHub Pages, Cloudflare Pages |
+| Web API | App Service | Elastic Beanstalk or App Runner | Cloud Run | Render, Railway |
+| Container | Container Apps | ECS or App Runner | Cloud Run | Fly.io |
+
+**Words to search for:** hosting, domain name, DNS, TLS certificate, static hosting, container, platform as a service (PaaS), free tier.
+
+**Further reading:**
+
+- [What is a domain name? (MDN)](https://developer.mozilla.org/en-US/docs/Learn_web_development/Howto/Web_mechanics/What_is_a_domain_name)
+- [Publishing your website (MDN)](https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Your_first_website/Publishing_your_website)
+- [Azure for students](https://azure.microsoft.com/en-us/free/students)
+- [Cloud Run quickstarts (Google Cloud)](https://docs.cloud.google.com/run/docs/quickstarts)
+
 Next: the module lab, [Plan a deployment](../exercises/exercise-deployment-concepts.md). On the learning platform: <https://learn.unindlabs.com/paths/foundations/lessons/hosting-basics>

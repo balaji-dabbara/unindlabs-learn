@@ -397,3 +397,33 @@ code { font-family: var(--mono); }
   .setup-card__number { display: none; }
 }
 .setup-item__verify em { font-style: normal; color: var(--text); }
+
+/* Across languages: one concept in C#, Java, Python and JavaScript */
+.compare > p { margin-top: 8px; }
+.compare__frame { margin-top: 12px; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; background: #fff; }
+.compare__tabs { display: flex; flex-wrap: wrap; gap: 4px; padding: 8px 10px; border-bottom: 1px solid var(--line); background: var(--surface); }
+.compare__tab { border: 1px solid transparent; border-radius: 8px; background: transparent; color: var(--muted); padding: 5px 12px; font: inherit; font-size: 14px; font-weight: 700; cursor: pointer; }
+.compare__tab:hover { color: var(--ink); background: #fff; }
+.compare__tab[aria-selected="true"] { color: var(--ink); background: #fff; border-color: var(--line); box-shadow: 0 1px 2px rgba(15, 29, 61, .06); }
+.compare__tab:focus-visible { outline: 2px solid var(--brand); outline-offset: 2px; }
+.compare__frame .code-block { margin: 0; border-radius: 0; }
+.compare__output { padding: 10px 16px 14px; border-top: 1px solid var(--line); }
+.compare__output span { display: block; color: var(--muted); font-size: 12px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; }
+.compare__output pre { margin: 6px 0 0; font-family: var(--mono); font-size: 13.5px; white-space: pre-wrap; color: var(--ink); }
+.compare h3 { margin-top: 18px; font-size: 17px; }
+.compare > ul { margin: 8px 0 0; padding-left: 20px; display: grid; gap: 6px; }
+
+/* Explore further: comparison table, search terms and further reading */
+.explore { display: grid; gap: 20px; margin-top: 12px; }
+.explore h3 { font-size: 17px; }
+.explore__terms p { margin-top: 4px; color: var(--muted); font-size: 14px; }
+.explore__terms ul { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0 0; padding: 0; list-style: none; }
+.explore__terms li { padding: 4px 10px; border: 1px solid var(--line); border-radius: 999px; background: var(--surface); font-size: 14px; }
+.explore__links .reference-list { margin-top: 8px; }
+.explore__table { overflow-x: auto; border: 1px solid var(--line); border-radius: 12px; background: #fff; }
+.explore__table table { width: 100%; border-collapse: collapse; font-size: 14px; }
+.explore__table caption { padding: 12px 14px 8px; text-align: left; font-weight: 800; color: var(--ink); }
+.explore__table th, .explore__table td { padding: 8px 14px; border-top: 1px solid var(--line); text-align: left; vertical-align: top; }
+.explore__table thead th { background: var(--surface); font-size: 12px; letter-spacing: .04em; text-transform: uppercase; color: var(--muted); }
+.explore__table tbody th { font-weight: 700; white-space: nowrap; }
+.compare__run { margin: 0; padding: 8px 16px; border-top: 1px solid var(--line); background: var(--success-soft); color: var(--text); font-size: 14px; }

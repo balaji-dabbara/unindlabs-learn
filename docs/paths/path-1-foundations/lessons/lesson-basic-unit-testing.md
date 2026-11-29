@@ -97,4 +97,24 @@ Create an xUnit project and write three tests for your task rules, such as ‘a 
 - [Unit testing with dotnet test (Microsoft Learn)](https://learn.microsoft.com/en-us/dotnet/core/testing/unit-testing-with-dotnet-test)
 - [xUnit.net](https://xunit.net/)
 
+## Explore further
+
+**Unit test frameworks by language**
+
+| Language | Popular frameworks | Run with |
+| --- | --- | --- |
+| C# | xUnit, NUnit, MSTest | `dotnet test` |
+| Java | JUnit | `mvn test` or `gradle test` |
+| Python | pytest, unittest | `pytest` |
+| JavaScript | Vitest, Jest, Node test runner | `npm test` |
+
+**Words to search for:** unit test, assertion, test runner, test fixture, arrange, act, assert, code coverage, test double (mock, stub).
+
+**Further reading:**
+
+- [Unit testing C# with xUnit (Microsoft Learn)](https://learn.microsoft.com/en-us/dotnet/core/testing/unit-testing-csharp-with-xunit)
+- [unittest: unit testing framework (Python)](https://docs.python.org/3/library/unittest.html)
+- [JUnit user guide](https://docs.junit.org/)
+- [Vitest: getting started](https://vitest.dev/guide/)
+
 Next: the module lab, [Test the task tracker](../exercises/exercise-testing-fundamentals.md). On the learning platform: <https://learn.unindlabs.com/paths/foundations/lessons/basic-unit-testing>

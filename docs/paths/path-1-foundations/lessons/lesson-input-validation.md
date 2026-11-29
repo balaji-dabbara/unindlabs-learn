@@ -99,4 +99,23 @@ Add server-side validation to your task API for title length and due date, and t
 
 - [Input validation cheat sheet (OWASP)](https://cheatsheetseries.owasp.org/cheatsheets/Input_Validation_Cheat_Sheet.html)
 
+## Explore further
+
+**Where validation happens**
+
+| Layer | Purpose | Can it be skipped by an attacker? |
+| --- | --- | --- |
+| Browser (HTML `required`, `type`, JavaScript) | Quick feedback for users | Yes |
+| API (server code) | The real check | No |
+| Database constraints | The last line of defence | No |
+
+**Words to search for:** allow-list validation, server-side validation, client-side validation, sanitisation, output encoding, cross-site scripting (XSS), SQL injection.
+
+**Further reading:**
+
+- [OWASP Top 10](https://owasp.org/www-project-top-ten/)
+- [Cross Site Scripting Prevention Cheat Sheet (OWASP)](https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html)
+- [Client-side form validation (MDN)](https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Forms/Form_validation)
+- [Model validation in ASP.NET Core (Microsoft Learn)](https://learn.microsoft.com/en-us/aspnet/core/mvc/models/validation)
+
 Next: the module lab, [Secure the task tracker](../exercises/exercise-security-awareness.md). On the learning platform: <https://learn.unindlabs.com/paths/foundations/lessons/input-validation>

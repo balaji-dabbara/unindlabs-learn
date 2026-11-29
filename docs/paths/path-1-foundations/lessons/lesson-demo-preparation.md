@@ -79,4 +79,23 @@ Write a demo script for your capstone with two user journeys and one error case,
 
 - [The Scrum Guide](https://scrumguides.org/scrum-guide.html)
 
+## Explore further
+
+**A five-minute demo plan**
+
+| Minute | Do |
+| --- | --- |
+| 0–1 | The problem and who has it |
+| 1–3 | The main user journey, live, with realistic data |
+| 3–4 | One thing you are proud of and one trade-off |
+| 4–5 | What is next, then questions |
+
+**Words to search for:** sprint review, demo script, happy path, seed data, backup plan, storytelling, audience.
+
+**Further reading:**
+
+- [Sprint review (Scrum.org)](https://www.scrum.org/resources/what-is-a-sprint-review)
+- [Sprint reviews (Atlassian)](https://www.atlassian.com/agile/scrum/sprint-reviews)
+- [Mermaid: diagrams for demo slides and READMEs](https://mermaid.js.org/intro/)
+
 Next: the module lab, [Rehearse, gather feedback, improve](../exercises/exercise-product-delivery.md). On the learning platform: <https://learn.unindlabs.com/paths/foundations/lessons/demo-preparation>

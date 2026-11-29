@@ -87,4 +87,24 @@ Choose a mobile app you use and list three device features it uses that a websit
 - [What is .NET MAUI? (Microsoft Learn)](https://learn.microsoft.com/en-us/dotnet/maui/what-is-maui)
 - [Jetpack Compose (Android Developers)](https://developer.android.com/compose)
 
+## Explore further
+
+**Ways to build a mobile app**
+
+| Approach | Languages and tools | Trade-off |
+| --- | --- | --- |
+| Native Android | Kotlin with Jetpack Compose | Best Android experience, one platform |
+| Native iOS | Swift with SwiftUI | Best iPhone experience, one platform |
+| Cross-platform | .NET MAUI (C#), Flutter (Dart), React Native (JavaScript) | One code base for both, sometimes less native |
+| Mobile web or PWA | HTML, CSS, JavaScript | No app store, fewer device features |
+
+**Words to search for:** native app, cross-platform, app store review, push notification, offline-first, Kotlin, Swift, mobile back end.
+
+**Further reading:**
+
+- [Get started with Android development](https://developer.android.com/get-started/overview)
+- [SwiftUI (Apple Developer)](https://developer.apple.com/swiftui/)
+- [Flutter documentation](https://docs.flutter.dev/)
+- [React Native: introduction](https://reactnative.dev/docs/getting-started)
+
 Next: the module lab, [Classify real software](../exercises/exercise-types-of-applications.md). On the learning platform: <https://learn.unindlabs.com/paths/foundations/lessons/mobile-applications>

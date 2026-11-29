@@ -70,4 +70,24 @@ Load your notes page with the Network tab open, find the API call, and record it
 
 - [Inspect network activity (Chrome DevTools)](https://developer.chrome.com/docs/devtools/network)
 
+## Explore further
+
+**Reading a request in the Network tab**
+
+| Tab or column | Tells you |
+| --- | --- |
+| Status | Whether it worked (200) or failed (404, 500) |
+| Headers | The URL, method and headers sent and received |
+| Payload | What the page sent in the body |
+| Response or Preview | What the server sent back |
+| Timing | Where the time went |
+
+**Words to search for:** request waterfall, status column, request headers, response preview, throttling, cache, HAR file.
+
+**Further reading:**
+
+- [Inspect network activity (Chrome for Developers)](https://developer.chrome.com/docs/devtools/network/overview)
+- [Network Monitor (Firefox DevTools)](https://firefox-source-docs.mozilla.org/devtools-user/network_monitor/)
+- [HTTP caching (MDN)](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Caching)
+
 Next: the module lab, [Debug a web page with developer tools](../exercises/exercise-browser-developer-tools.md). On the learning platform: <https://learn.unindlabs.com/paths/foundations/lessons/network-tab>

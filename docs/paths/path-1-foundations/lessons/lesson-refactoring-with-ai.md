@@ -95,4 +95,24 @@ Ask an assistant to refactor one long method, apply it in small commits and run 
 
 - [GitHub Copilot documentation](https://docs.github.com/en/copilot)
 
+## Explore further
+
+**Common refactorings**
+
+| Smell | Refactoring |
+| --- | --- |
+| A long function | Extract smaller functions |
+| Copied code | Move it into one shared function |
+| Unclear names | Rename variables and functions |
+| Magic numbers such as `199` | Replace with a named constant |
+| Deeply nested `if`s | Return early (guard clauses) |
+
+**Words to search for:** refactoring, code smell, extract method, rename, duplicate code, behaviour-preserving change, technical debt.
+
+**Further reading:**
+
+- [Refactoring catalogue (Martin Fowler)](https://refactoring.com/catalog/)
+- [Refactoring source code in VS Code](https://code.visualstudio.com/docs/editing/refactoring)
+- [Code smells and refactorings (Refactoring Guru)](https://refactoring.guru/refactoring/smells)
+
 Next: the module lab, [Improve code with an AI assistant](../exercises/exercise-ai-assisted-development.md). On the learning platform: <https://learn.unindlabs.com/paths/foundations/lessons/refactoring-with-ai>

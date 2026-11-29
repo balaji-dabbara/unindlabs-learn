@@ -86,4 +86,23 @@ Create a console app that asks for your name and favourite subject and prints a 
 
 - [Tour of C# (Microsoft Learn)](https://learn.microsoft.com/en-us/dotnet/csharp/tour-of-csharp/)
 
+## Explore further
+
+**Console tools you may already use**
+
+| Tool | What it does | Built with |
+| --- | --- | --- |
+| git | Version control from the terminal | C |
+| dotnet | Creates, builds and runs .NET projects | C# |
+| pip | Installs Python packages | Python |
+| az, aws, gcloud | Manage cloud resources from scripts | Python |
+
+**Words to search for:** command-line interface (CLI), standard input and output, command-line arguments, exit code, script, automation, cron job.
+
+**Further reading:**
+
+- [Tutorial: create a .NET console application (Microsoft Learn)](https://learn.microsoft.com/en-us/dotnet/core/tutorials/create-console-app?pivots=vscode)
+- [Command line crash course (MDN)](https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Environment_setup/Command_line)
+- [Command-line apps in Python: argparse tutorial](https://docs.python.org/3/howto/argparse.html)
+
 Next: the module lab, [Classify real software](../exercises/exercise-types-of-applications.md). On the learning platform: <https://learn.unindlabs.com/paths/foundations/lessons/console-applications>

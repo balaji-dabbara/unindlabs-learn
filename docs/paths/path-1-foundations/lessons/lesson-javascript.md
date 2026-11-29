@@ -89,4 +89,24 @@ Make the form add a note to the list without reloading the page, and show a live
 - [JavaScript (MDN)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 - [JavaScript Guide (MDN)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide)
 
+## Explore further
+
+**Where JavaScript runs**
+
+| Place | Engine or runtime | Used for |
+| --- | --- | --- |
+| Chrome, Edge | V8 | Web pages |
+| Firefox | SpiderMonkey | Web pages |
+| Safari | JavaScriptCore | Web pages |
+| Servers and tools | Node.js, Deno, Bun | APIs, build tools, scripts |
+
+**Words to search for:** DOM, event listener, ES modules, async and await, promise, TypeScript, npm, framework vs library.
+
+**Further reading:**
+
+- [JavaScript first steps (MDN)](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting)
+- [javascript.info: the modern JavaScript tutorial](https://javascript.info/)
+- [TypeScript for JavaScript programmers](https://www.typescriptlang.org/docs/handbook/typescript-in-5-minutes.html)
+- [Node.js: introduction](https://nodejs.org/learn/getting-started/introduction-to-nodejs)
+
 Next: the module lab, [Notes page layout](../exercises/exercise-front-end-foundations.md). On the learning platform: <https://learn.unindlabs.com/paths/foundations/lessons/javascript>

@@ -85,4 +85,23 @@ Add a primary key to your students table and try inserting two students with the
 
 - [Foreign key support (SQLite)](https://www.sqlite.org/foreignkeys.html)
 
+## Explore further
+
+**Kinds of key**
+
+| Key | What it does | Example |
+| --- | --- | --- |
+| Primary key | Identifies each row uniquely | `students.id` |
+| Foreign key | Points to a row in another table | `enrolments.student_id` |
+| Unique key | Prevents duplicates in a column | `students.email` |
+| Composite key | Uniqueness from two columns together | `(student_id, course_id)` |
+
+**Words to search for:** primary key, foreign key, natural key vs surrogate key, auto-increment, UUID, composite key, index.
+
+**Further reading:**
+
+- [Primary keys and ROWID in SQLite](https://www.sqlite.org/lang_createtable.html#rowid)
+- [Constraints: primary and foreign keys (PostgreSQL)](https://www.postgresql.org/docs/current/ddl-constraints.html)
+- [Surrogate key (Wikipedia)](https://en.wikipedia.org/wiki/Surrogate_key)
+
 Next: the module lab, [First database](../exercises/exercise-relational-databases.md). On the learning platform: <https://learn.unindlabs.com/paths/foundations/lessons/keys>

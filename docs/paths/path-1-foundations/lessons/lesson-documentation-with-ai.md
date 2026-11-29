@@ -91,4 +91,24 @@ Ask an assistant to document one module, then correct every inaccuracy and remov
 
 - [About READMEs (GitHub Docs)](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-readmes)
 
+## Explore further
+
+**Code comments for documentation in each language**
+
+| Language | Style | Example |
+| --- | --- | --- |
+| C# | XML doc comments | `/// <summary>Works out the fee.</summary>` |
+| Java | Javadoc | `/** Works out the fee. */` |
+| Python | Docstring | `"""Work out the fee."""` |
+| JavaScript | JSDoc | `/** Works out the fee. */` |
+
+**Words to search for:** XML documentation comments, docstring, JSDoc, API reference, changelog, Diátaxis framework, docs review.
+
+**Further reading:**
+
+- [Diátaxis: a framework for technical documentation](https://diataxis.fr/)
+- [XML documentation comments in C# (Microsoft Learn)](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/xmldoc/)
+- [PEP 257: docstring conventions](https://peps.python.org/pep-0257/)
+- [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
+
 Next: the module lab, [Improve code with an AI assistant](../exercises/exercise-ai-assisted-development.md). On the learning platform: <https://learn.unindlabs.com/paths/foundations/lessons/documentation-with-ai>

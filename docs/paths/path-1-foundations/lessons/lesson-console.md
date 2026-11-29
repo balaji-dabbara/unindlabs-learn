@@ -93,4 +93,23 @@ Add a deliberate JavaScript error to your page, find it in the Console, fix it, 
 
 - [Console overview (Chrome DevTools)](https://developer.chrome.com/docs/devtools/console)
 
+## Explore further
+
+**Useful console methods**
+
+| Method | Does |
+| --- | --- |
+| `console.log(x)` | Prints a value |
+| `console.error(x)` | Prints an error in red |
+| `console.table(rows)` | Prints an array of objects as a table |
+| `console.time("a")` and `console.timeEnd("a")` | Measures how long something takes |
+
+**Words to search for:** console.log, console.error, console.table, uncaught exception, source map, breakpoint in Sources.
+
+**Further reading:**
+
+- [console (MDN Web API reference)](https://developer.mozilla.org/en-US/docs/Web/API/console)
+- [Console API reference (Chrome for Developers)](https://developer.chrome.com/docs/devtools/console/api)
+- [Debug JavaScript in Chrome DevTools](https://developer.chrome.com/docs/devtools/javascript)
+
 Next: the module lab, [Debug a web page with developer tools](../exercises/exercise-browser-developer-tools.md). On the learning platform: <https://learn.unindlabs.com/paths/foundations/lessons/console>

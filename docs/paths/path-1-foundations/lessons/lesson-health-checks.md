@@ -89,4 +89,22 @@ Add ASP.NET Core health checks with a database check, then stop the database and
 
 - [Health checks in ASP.NET Core (Microsoft Learn)](https://learn.microsoft.com/en-us/aspnet/core/host-and-deploy/health-checks)
 
+## Explore further
+
+**Kinds of health check**
+
+| Check | Answers | Used by |
+| --- | --- | --- |
+| Liveness | Is the process running? | The platform, to restart a stuck app |
+| Readiness | Can it serve requests now (database reachable)? | Load balancers, to send traffic |
+| External uptime | Can users reach it from the internet? | Monitoring services and on-call staff |
+
+**Words to search for:** health endpoint, liveness probe, readiness probe, uptime monitoring, dependency check, status page.
+
+**Further reading:**
+
+- [Health Endpoint Monitoring pattern (Azure Architecture Center)](https://learn.microsoft.com/en-us/azure/architecture/patterns/health-endpoint-monitoring)
+- [Liveness, readiness and startup probes (Kubernetes)](https://kubernetes.io/docs/concepts/workloads/pods/probes/)
+- [Health check in App Service (Microsoft Learn)](https://learn.microsoft.com/en-us/azure/app-service/monitor-instances-health-check)
+
 Next: the module lab, [Make the app observable](../exercises/exercise-monitoring-basics.md). On the learning platform: <https://learn.unindlabs.com/paths/foundations/lessons/health-checks>

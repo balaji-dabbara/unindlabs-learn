@@ -86,4 +86,23 @@ Create a SQLite table for students with an id, name and email, and list its stru
 
 - [CREATE TABLE (SQLite)](https://www.sqlite.org/lang_createtable.html)
 
+## Explore further
+
+**Popular relational databases**
+
+| Database | Known for | Managed in the cloud as |
+| --- | --- | --- |
+| SQLite | A single file, no server; great for learning and apps | Not usually hosted; embedded in the app |
+| PostgreSQL | Open source, feature-rich | Azure Database for PostgreSQL, Amazon RDS, Cloud SQL |
+| SQL Server | Common with .NET in enterprises | Azure SQL Database, Amazon RDS |
+| MySQL | Widely used for web apps | Azure Database for MySQL, Amazon RDS, Cloud SQL |
+
+**Words to search for:** relational database, schema, column data type, DDL (data definition language), RDBMS, normalisation, migration.
+
+**Further reading:**
+
+- [What is a relational database? (Google Cloud)](https://cloud.google.com/learn/what-is-a-relational-database)
+- [Datatypes in SQLite](https://www.sqlite.org/datatype3.html)
+- [DB Browser for SQLite](https://sqlitebrowser.org/)
+
 Next: the module lab, [First database](../exercises/exercise-relational-databases.md). On the learning platform: <https://learn.unindlabs.com/paths/foundations/lessons/tables>

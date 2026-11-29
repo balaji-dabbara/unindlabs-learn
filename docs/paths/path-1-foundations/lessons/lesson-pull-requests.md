@@ -85,4 +85,24 @@ Push a branch and open a pull request that explains the change, the reason and h
 
 - [About pull requests (GitHub Docs)](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests)
 
+## Explore further
+
+**What a good pull request includes**
+
+| Part | Example |
+| --- | --- |
+| Title that says what changed | “Add search by student name” |
+| Why the change is needed | “Mentors could not find a learner quickly” |
+| How to test it | “Run the app, search ‘Asha’, expect one result” |
+| Linked issue | “Closes #42” |
+| Screenshots for UI changes | Before and after |
+
+**Words to search for:** pull request (PR), merge request, draft PR, PR template, status checks, squash merge, linked issue.
+
+**Further reading:**
+
+- [Creating a pull request (GitHub Docs)](https://docs.github.com/en/pull-requests/how-tos/create-pull-requests/creating-a-pull-request)
+- [Linking a pull request to an issue (GitHub Docs)](https://docs.github.com/en/issues/tracking-your-work-with-issues/using-issues/linking-a-pull-request-to-an-issue)
+- [About merge methods on GitHub](https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/configuring-pull-request-merges/about-merge-methods-on-github)
+
 Next: the module lab, [Review swap](../exercises/exercise-github-workflow.md). On the learning platform: <https://learn.unindlabs.com/paths/foundations/lessons/pull-requests>

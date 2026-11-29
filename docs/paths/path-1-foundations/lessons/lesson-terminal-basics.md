@@ -94,4 +94,24 @@ Without the mouse, create a folder called `workbench`, add three files, rename o
 
 - [PowerShell documentation (Microsoft Learn)](https://learn.microsoft.com/en-us/powershell/)
 
+## Explore further
+
+**The same task in PowerShell and Bash (macOS, Linux)**
+
+| Task | PowerShell | Bash or zsh |
+| --- | --- | --- |
+| Where am I? | `pwd` (or `Get-Location`) | `pwd` |
+| List files | `ls` (or `Get-ChildItem`) | `ls -la` |
+| Make a folder | `mkdir notes` | `mkdir notes` |
+| Delete a file | `Remove-Item old.txt` | `rm old.txt` |
+| Show an environment variable | `$env:PATH` | `echo $PATH` |
+
+**Words to search for:** shell, PowerShell, Bash, zsh, working directory, absolute vs relative path, environment variable, PATH.
+
+**Further reading:**
+
+- [Command line crash course (MDN)](https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Environment_setup/Command_line)
+- [Integrated terminal in VS Code](https://code.visualstudio.com/docs/terminal/basics)
+- [The Missing Semester: the shell (MIT)](https://missing.csail.mit.edu/2020/course-shell/)
+
 Next: the module lab, [Set up your workbench](../exercises/exercise-developer-setup.md). On the learning platform: <https://learn.unindlabs.com/paths/foundations/lessons/terminal-basics>

@@ -95,4 +95,24 @@ Set a breakpoint inside a loop, step through three iterations and write down how
 
 - [Debug a .NET console app with VS Code (Microsoft Learn)](https://learn.microsoft.com/en-us/dotnet/core/tutorials/debugging-with-visual-studio-code)
 
+## Explore further
+
+**Debugger controls in VS Code**
+
+| Action | Key (Windows) | What it does |
+| --- | --- | --- |
+| Start debugging | F5 | Run with breakpoints active |
+| Step over | F10 | Run the current line, then pause |
+| Step into | F11 | Go inside the function on this line |
+| Step out | Shift+F11 | Finish this function and pause in the caller |
+| Continue | F5 | Run to the next breakpoint |
+
+**Words to search for:** breakpoint, step over, step into, step out, watch expression, call stack, conditional breakpoint, rubber duck debugging, logpoint.
+
+**Further reading:**
+
+- [Debugging in VS Code](https://code.visualstudio.com/docs/debugtest/debugging)
+- [Python debugging in VS Code](https://code.visualstudio.com/docs/python/debugging)
+- [Rubber duck debugging (Wikipedia)](https://en.wikipedia.org/wiki/Rubber_duck_debugging)
+
 Next: the module lab, [Fix a broken program](../exercises/exercise-debugging-fundamentals.md). On the learning platform: <https://learn.unindlabs.com/paths/foundations/lessons/debugger-basics>

@@ -107,4 +107,25 @@ Build a notes page with a header, a main section containing a list of notes and 
 - [HTML (MDN)](https://developer.mozilla.org/en-US/docs/Web/HTML)
 - [Structuring content with HTML (MDN)](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content)
 
+## Explore further
+
+**Semantic elements and what they are for**
+
+| Element | Use for |
+| --- | --- |
+| `<header>` and `<footer>` | Site or section header and footer |
+| `<nav>` | A group of navigation links |
+| `<main>` | The main content, once per page |
+| `<article>` and `<section>` | Self-contained content; a themed group |
+| `<button>` | Something you click to do an action |
+| `<a href>` | Something you click to go somewhere |
+
+**Words to search for:** element, attribute, semantic HTML, document outline, form, DOM, HTML validator.
+
+**Further reading:**
+
+- [HTML elements reference (MDN)](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements)
+- [Learn HTML (web.dev)](https://web.dev/learn/html)
+- [W3C Markup Validation Service](https://validator.w3.org/)
+
 Next: the module lab, [Notes page layout](../exercises/exercise-front-end-foundations.md). On the learning platform: <https://learn.unindlabs.com/paths/foundations/lessons/html>

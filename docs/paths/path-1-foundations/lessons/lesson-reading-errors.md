@@ -89,4 +89,23 @@ Cause three errors on purpose: a typo, a wrong type and dividing by zero. For ea
 
 - [Exceptions (Microsoft Learn)](https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/exceptions/)
 
+## Explore further
+
+**What the same mistake looks like in each language**
+
+| Mistake | C# | Python | JavaScript |
+| --- | --- | --- | --- |
+| Divide a whole number by zero | `DivideByZeroException` | `ZeroDivisionError` | No error: the result is `Infinity` |
+| Use something that is null | `NullReferenceException` | `AttributeError` on `None` | `TypeError: Cannot read properties of null` |
+| Read past the end of a list | `ArgumentOutOfRangeException` | `IndexError` | No error: `undefined` |
+| Misspell a name | Compiler error `CS0103` | `NameError` when the line runs | `ReferenceError` when the line runs |
+
+**Words to search for:** compile-time error, runtime error, exception, stack trace, traceback, error code, logic error.
+
+**Further reading:**
+
+- [Errors and exceptions (Python tutorial)](https://docs.python.org/3/tutorial/errors.html)
+- [JavaScript error reference (MDN)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Errors)
+- [C# compiler errors (Microsoft Learn)](https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/compiler-messages/)
+
 Next: the module lab, [Fix a broken program](../exercises/exercise-debugging-fundamentals.md). On the learning platform: <https://learn.unindlabs.com/paths/foundations/lessons/reading-errors>

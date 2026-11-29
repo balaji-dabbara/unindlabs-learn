@@ -91,4 +91,23 @@ Write a user story and three acceptance criteria for ‘students can reset their
 
 - [What is DevOps? (Microsoft Learn)](https://learn.microsoft.com/en-us/devops/what-is-devops)
 
+## Explore further
+
+**Common ways teams plan work**
+
+| Approach | How it works | Suits |
+| --- | --- | --- |
+| Scrum | Fixed sprints with planning, review and retrospective | Teams that ship in regular cycles |
+| Kanban | A board with limits on work in progress | Support and continuous flow of work |
+| Waterfall | Each phase finishes before the next starts | Fixed, well-understood requirements |
+
+**Words to search for:** requirements, user story, acceptance criteria, backlog, MVP (minimum viable product), Scrum, Kanban, estimation.
+
+**Further reading:**
+
+- [The Scrum Guide](https://scrumguides.org/scrum-guide.html)
+- [Manifesto for Agile Software Development](https://agilemanifesto.org/)
+- [User stories (Atlassian)](https://www.atlassian.com/agile/project-management/user-stories)
+- [What is Kanban? (Atlassian)](https://www.atlassian.com/agile/kanban)
+
 Next: the module lab, [Trace the lifecycle of a feature](../exercises/exercise-software-engineering-workflow.md). On the learning platform: <https://learn.unindlabs.com/paths/foundations/lessons/plan>

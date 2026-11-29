@@ -105,4 +105,23 @@ Write a GitHub Actions workflow that builds and tests your project on every push
 
 - [GitHub Actions documentation](https://docs.github.com/en/actions)
 
+## Explore further
+
+**CI/CD services**
+
+| Service | Configured in | Common with |
+| --- | --- | --- |
+| GitHub Actions | `.github/workflows/*.yml` | Projects on GitHub |
+| Azure Pipelines | `azure-pipelines.yml` | Azure DevOps teams |
+| GitLab CI/CD | `.gitlab-ci.yml` | Projects on GitLab |
+| AWS CodePipeline, Google Cloud Build | Cloud console or YAML | Teams deploying to that cloud |
+
+**Words to search for:** continuous integration (CI), continuous delivery (CD), pipeline, workflow, build artifact, status check, environment approval.
+
+**Further reading:**
+
+- [Understanding GitHub Actions (GitHub Docs)](https://docs.github.com/en/actions/get-started/understand-github-actions)
+- [Building and testing .NET with GitHub Actions](https://docs.github.com/en/actions/tutorials/build-and-test-code/net)
+- [Continuous integration (Martin Fowler)](https://martinfowler.com/articles/continuousIntegration.html)
+
 Next: the module lab, [Plan a deployment](../exercises/exercise-deployment-concepts.md). On the learning platform: <https://learn.unindlabs.com/paths/foundations/lessons/ci-cd-overview>

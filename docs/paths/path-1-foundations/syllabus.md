@@ -29,7 +29,7 @@ Work through the lessons, then finish the module lab. A lab is complete only whe
 
 **Goal:** Explain how software is built, deployed and maintained, and set up a professional developer workstation.
 
-**Estimated effort:** about 16 h of lessons and labs, plus the milestone project.
+**Estimated effort:** about 17 h of lessons and labs, plus the milestone project.
 
 #### How software works (about 2 h 30 min)
 
@@ -124,15 +124,16 @@ Done when:
 
 Estimated time: about 1 h. Submit: Written notes. Stretch: Turn your write-up into a Mermaid flowchart with the artefacts on the arrows.
 
-#### Developer setup (about 4 h 45 min)
+#### Developer setup (about 5 h 35 min)
 
-Every engineer works from a set of tools: a terminal, an editor, a language toolkit and version control. In this module you install and learn the ones you will use for the whole path, VS Code, the .NET SDK, Git and GitHub, and learn the terminal commands that tie them together. By the end of the lab your first project is running and published on GitHub.
+Every engineer works from a set of tools: a terminal, an editor, language toolkits and version control. In this module you install and learn the ones you will use for the whole path: VS Code, the .NET SDK for C#, Python, Git and GitHub, and the terminal commands that tie them together. By the end of the lab your first C# and Python programs are running and published on GitHub.
 
 Lessons:
 
 - Terminal basics (40 min)
 - VS Code (30 min)
 - .NET SDK (30 min)
+- Python (35 min)
 - Git (35 min)
 - GitHub (30 min)
 
@@ -142,18 +143,19 @@ Prepare the machine and accounts you will use for the whole path, and prove they
 
 Tasks:
 
-1. Install VS Code, the .NET SDK and Git, and record each version from the terminal in SETUP.md.
+1. Install VS Code, the .NET SDK, Python and Git, and record each version from the terminal in SETUP.md.
 2. Create a GitHub account if you do not have one, and set your Git name and email.
 3. Create a console project with `dotnet new console`, run it and commit it.
-4. Push it to a new GitHub repository and check every file is there in the browser.
+4. Add `hello.py` that prints a greeting, run it with `python hello.py` and commit it.
+5. Push both to a new GitHub repository and check every file is there in the browser.
 
 Done when:
 
 - SETUP.md lists the tool versions and the commands you ran.
-- `dotnet run` works from a fresh clone by following only the README.
-- No build output (`bin/`, `obj/`) is committed.
+- `dotnet run` and `python hello.py` work from a fresh clone by following only the README.
+- No build output or environments (`bin/`, `obj/`, `.venv/`) are committed.
 
-Estimated time: about 2 h. Submit: Code in your repository. Stretch: Add a GitHub profile README that links to the repository.
+Estimated time: about 2 h 15 min. Submit: Code in your repository. Stretch: Add a GitHub profile README that links to the repository.
 
 #### Learning with AI (about 2 h 35 min)
 
@@ -193,7 +195,7 @@ Estimated time: about 1 h. Submit: Written notes. Stretch: Write an AI usage not
 
 **Goal:** Break problems into steps and write, structure and debug C# programs that solve them.
 
-**Estimated effort:** about 13 h of lessons and labs, plus the milestone project.
+**Estimated effort:** about 14 h of lessons and labs, plus the milestone project.
 
 #### Problem solving (about 2 h 50 min)
 
@@ -225,12 +227,13 @@ Done when:
 
 Estimated time: about 1 h 15 min. Submit: Written notes. Stretch: Ask a classmate to follow your pseudocode by hand and fix any step they misread.
 
-#### Programming fundamentals (about 3 h 35 min)
+#### Programming fundamentals (about 4 h 35 min)
 
-Variables, data types, conditions, loops and functions are the building blocks of every program, in every language. This module teaches them in C#, one at a time, with small programs you can run and change. In the lab you combine them into a grade calculator that handles bad input without crashing.
+Variables, data types, conditions, loops and functions are the building blocks of every program, in every language. This module teaches them as ideas first, then shows each one side by side in C#, Java, Python and JavaScript, so you learn what carries across languages and what is only spelling. You write your own code in C#, with Python alongside. In the lab you build a grade calculator in C# that handles bad input without crashing, then port its logic to Python.
 
 Lessons:
 
+- How programming languages differ (30 min)
 - Variables (30 min)
 - Data types (20 min)
 - Conditions (25 min)
@@ -239,7 +242,7 @@ Lessons:
 
 **Module lab: Grade band calculator**
 
-Turn your planning skills into a working C# program built from small functions.
+Turn your planning skills into a working C# program built from small functions, then prove the logic carries over by porting it to Python.
 
 Tasks:
 
@@ -247,18 +250,20 @@ Tasks:
 2. Reject invalid input with `int.TryParse` and a helpful message.
 3. Repeat until the user types `q`, then print how many marks were entered.
 4. Put the grade logic in its own function and call it from the loop.
+5. Write the same grade function in Python (`grade.py`), using `try`/`except ValueError` for bad input.
 
 Done when:
 
-- The program never crashes on bad input.
-- Boundary marks (0, 39, 40, 100) give the right bands.
+- The program never crashes on bad input, in either language.
+- Boundary marks (0, 39, 40, 100) give the same, correct bands in C# and in Python.
 - No function is longer than about 25 lines.
+- The README lists three differences you noticed between the C# and Python versions.
 
-Estimated time: about 1 h 30 min. Submit: Code in your repository. Stretch: Add an option to show the average of all marks entered.
+Estimated time: about 2 h. Submit: Code in your repository. Stretch: Add an option to show the average of all marks entered, in both versions.
 
-#### Working with data (about 2 h 50 min)
+#### Working with data (about 3 h)
 
-Real programs handle many values at once: a class of students, a basket of items, a list of tasks. Collections such as arrays, lists and dictionaries hold them, and choosing the right one keeps code simple and fast. In this module you learn when to use each, and in the lab you build a class marks register that stores, sorts and looks up students.
+Real programs handle many values at once: a class of students, a basket of items, a list of tasks. Collections such as arrays, lists and dictionaries hold them in every language, and choosing the right one keeps code simple and fast. In this module you learn when to use each and see how C#, Java, Python and JavaScript name and use them. In the lab you build a class marks register in C# that stores, sorts and looks up students.
 
 Lessons:
 
@@ -276,6 +281,7 @@ Tasks:
 2. Keep a `List<string>` of students who need extra help (mark below 40).
 3. Print every student sorted by mark, highest first.
 4. Look up one student by name, handling a name that does not exist.
+5. In the README, add a table naming the equivalent of each collection you used in Java, Python and JavaScript.
 
 Done when:
 
@@ -283,7 +289,7 @@ Done when:
 - Looking up a missing name prints a clear message instead of crashing.
 - Results are correct for the sample data in the README.
 
-Estimated time: about 1 h 30 min. Submit: Code in your repository. Stretch: Load the students from a text file instead of hard-coding them.
+Estimated time: about 1 h 40 min. Submit: Code in your repository. Stretch: Load the students from a text file instead of hard-coding them.
 
 #### Debugging fundamentals (about 3 h 25 min)
 

@@ -104,4 +104,24 @@ Write a C# record for a task, convert a list of tasks to JSON, save it, read it 
 
 - [Working with JSON (MDN)](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/JSON)
 
+## Explore further
+
+**Reading and writing JSON in each language**
+
+| Language | Text to object | Object to text |
+| --- | --- | --- |
+| C# | `JsonSerializer.Deserialize<T>(text)` | `JsonSerializer.Serialize(obj)` |
+| Java | `mapper.readValue(text, T.class)` (Jackson) | `mapper.writeValueAsString(obj)` |
+| Python | `json.loads(text)` | `json.dumps(obj)` |
+| JavaScript | `JSON.parse(text)` | `JSON.stringify(obj)` |
+
+**Words to search for:** JSON object, array, serialisation, deserialisation, JSON Schema, camelCase property names, YAML.
+
+**Further reading:**
+
+- [Introducing JSON (json.org)](https://www.json.org/json-en.html)
+- [JSON serialisation in .NET (Microsoft Learn)](https://learn.microsoft.com/en-us/dotnet/standard/serialization/system-text-json/overview)
+- [json: JSON encoder and decoder (Python)](https://docs.python.org/3/library/json.html)
+- [JSON Schema: getting started](https://json-schema.org/learn/getting-started-step-by-step)
+
 Next: the module lab, [Inspect a real API](../exercises/exercise-introduction-to-apis.md). On the learning platform: <https://learn.unindlabs.com/paths/foundations/lessons/json>

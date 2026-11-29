@@ -95,4 +95,23 @@ Check every field, button, link and image on your page and fix any that lack a l
 - [Accessibility fundamentals (W3C WAI)](https://www.w3.org/WAI/fundamentals/)
 - [Accessibility (MDN)](https://developer.mozilla.org/en-US/docs/Web/Accessibility)
 
+## Explore further
+
+**Common fixes for accessible markup**
+
+| Problem | Fix |
+| --- | --- |
+| Input with only a placeholder | Add a `<label for>` linked to the input |
+| Clickable `<div>` | Use a `<button>` |
+| Image with no description | Add `alt` text (or `alt=""` if decorative) |
+| Headings chosen by size | Use `<h1>`–`<h6>` in order |
+
+**Words to search for:** accessibility (a11y), screen reader, accessible name, ARIA, landmark, form label, alt text, WCAG.
+
+**Further reading:**
+
+- [HTML: a good basis for accessibility (MDN)](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Accessibility/HTML)
+- [Labeling controls (W3C WAI tutorial)](https://www.w3.org/WAI/tutorials/forms/labels/)
+- [Learn accessibility (web.dev)](https://web.dev/learn/accessibility)
+
 Next: the module lab, [Make the notes page accessible](../exercises/exercise-accessibility-fundamentals.md). On the learning platform: <https://learn.unindlabs.com/paths/foundations/lessons/semantic-html-and-labels>

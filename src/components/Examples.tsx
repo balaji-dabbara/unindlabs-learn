@@ -2,8 +2,10 @@ import { useState } from 'react';
 import type { CodeLanguage, LessonExample } from '../data/curriculum';
 import { rich } from '../lib/text';
 
-const languageLabels: Record<CodeLanguage, string> = {
+export const languageLabels: Record<CodeLanguage, string> = {
   csharp: 'C#',
+  java: 'Java',
+  python: 'Python',
   sql: 'SQL',
   html: 'HTML',
   css: 'CSS',
@@ -16,7 +18,7 @@ const languageLabels: Record<CodeLanguage, string> = {
   text: 'Example',
 };
 
-function CodeBlock({ language, source }: { language: CodeLanguage; source: string }) {
+export function CodeBlock({ language, source }: { language: CodeLanguage; source: string }) {
   const [copied, setCopied] = useState(false);
   const copy = async () => {
     await navigator.clipboard.writeText(source);

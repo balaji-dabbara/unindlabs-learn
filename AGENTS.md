@@ -56,7 +56,7 @@ marketing site and should not be merged into the Launchpad repository.
   These are effort estimates, not calendar promises. Edit the numbers directly when real batches
   show they are off.
 - Lessons can have `examples`: real-world examples (title, text, optional `code` with a language
-  such as `csharp`, `sql`, `html`, `javascript`, `bash`, `yaml`). Relate concepts to products learners
+  such as `csharp`, `python`, `java`, `sql`, `html`, `javascript`, `bash`, `yaml`). Relate concepts to products learners
   know (Uber, Amazon, Swiggy, UPI apps) and to Azure, AWS and Google Cloud, but describe products in
   general terms and never claim how a company built its systems. Code must be correct; standalone C#
   snippets should compile as a top-level program.
@@ -66,8 +66,18 @@ marketing site and should not be merged into the Launchpad repository.
 - A path can have a `setup` guide (`/paths/<id>/setup`, Step 0): tools to install before the first
   milestone, each with why, steps for Windows and macOS, official links and a check command. Verify
   every link and package id before adding it.
-- Paths can set `diagramsRequired`, `examplesRequired`, `moduleIntrosRequired` and `leadInsRequired`
-  to make those mandatory for every lesson or module (Path 1 sets all four).
+- Lessons can have `explore` ("Explore further"): at least 5 `terms` to search for, at least 3
+  further-reading `links` (never repeating the lesson's `references`) and an optional `table`
+  (`caption`, `columns`, `rows`) comparing options, such as tech stacks or the same service on Azure,
+  AWS and Google Cloud. Check every link resolves before adding it.
+- Lessons can have `compare` ("Across languages"): the same concept in C#, Java, Python and
+  JavaScript (one snippet each), the shared `output` and the `differences`. Every snippet must print
+  exactly `output`; run the C#, Python and JavaScript versions to check, and keep Java in the classic
+  `public class Main` form so it runs with `java Main.java` on Java 11 or later. Modules with
+  `compareLanguages: true` require a comparison on every lesson (Path 1 programming fundamentals and
+  working with data). The learner's chosen language tab is remembered across lessons.
+- Paths can set `diagramsRequired`, `examplesRequired`, `moduleIntrosRequired`, `leadInsRequired`
+  and `exploreRequired` to make those mandatory for every lesson or module (Path 1 sets all five).
 - Every milestone project is a brief (`summary`, `title`, `problem`, `deliverables`, `evaluation`)
   and every path has a `capstoneBrief` (`title`, `scenario`, `phases`, `rubric`).
 - Every module ends with a **lab** (`modules[].lab`): a title, a brief, at least 3 tasks, at least 3

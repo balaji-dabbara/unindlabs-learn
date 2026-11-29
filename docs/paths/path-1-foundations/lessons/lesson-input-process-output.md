@@ -94,4 +94,22 @@ For a bill-splitting app, write the inputs, the processing steps and the outputs
 
 - [Introduction to .NET (Microsoft Learn)](https://learn.microsoft.com/en-us/dotnet/core/introduction)
 
+## Explore further
+
+**Input, process and output in apps you know**
+
+| App | Input | Process | Output |
+| --- | --- | --- | --- |
+| Calculator | Two numbers and an operator | Do the arithmetic | The result |
+| Maps | Start and destination | Find the fastest route | Directions and time |
+| Payments app | Amount and receiver | Check balance, transfer money | Receipt and new balance |
+
+**Words to search for:** IPO model, standard input, validation, transformation, side effect, pure function, data flow.
+
+**Further reading:**
+
+- [IPO model (Wikipedia)](https://en.wikipedia.org/wiki/IPO_model)
+- [Read input in a console app (Microsoft Learn)](https://learn.microsoft.com/en-us/dotnet/api/system.console.readline)
+- [Input and output in Python (Python tutorial)](https://docs.python.org/3/tutorial/inputoutput.html)
+
 Next: the module lab, [Plan before you code](../exercises/exercise-problem-solving.md). On the learning platform: <https://learn.unindlabs.com/paths/foundations/lessons/input-process-output>

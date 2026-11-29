@@ -106,4 +106,23 @@ Stop your API, use the page, and make sure it shows a clear error. Then send inv
 
 - [HTTP response status codes (MDN)](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status)
 
+## Explore further
+
+**What can go wrong when calling an API**
+
+| Failure | How you notice | What to show |
+| --- | --- | --- |
+| No network | `fetch` throws | “You seem to be offline. Try again.” |
+| Bad input | Status 400 with details | The field-level messages |
+| Not signed in | Status 401 | A sign-in prompt |
+| Server bug | Status 500 | “Something went wrong” and log the details |
+
+**Words to search for:** try/catch, network error vs HTTP error, response.ok, retry, timeout, user-friendly error message, Problem Details (RFC 9457).
+
+**Further reading:**
+
+- [Response.ok (MDN)](https://developer.mozilla.org/en-US/docs/Web/API/Response/ok)
+- [RFC 9457: Problem Details for HTTP APIs](https://www.rfc-editor.org/info/rfc9457/)
+- [try...catch (MDN)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/try...catch)
+
 Next: the module lab, [Connect the page to an API](../exercises/exercise-api-integration.md). On the learning platform: <https://learn.unindlabs.com/paths/foundations/lessons/error-handling>

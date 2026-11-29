@@ -82,4 +82,23 @@ Break ‘make a timetable for exam revision’ into at least six steps, in order
 
 - [Get started with C# (Microsoft Learn training)](https://learn.microsoft.com/en-us/training/paths/get-started-c-sharp-part-1/)
 
+## Explore further
+
+**Computational thinking in four moves**
+
+| Move | Question to ask | Example: splitting a restaurant bill |
+| --- | --- | --- |
+| Decomposition | What smaller problems is this made of? | Read the total, read the people, divide, round |
+| Pattern recognition | Have I solved something like this before? | It is like averaging marks |
+| Abstraction | What details can I ignore? | The dish names do not matter |
+| Algorithm | What exact steps, in what order? | The numbered steps you will code |
+
+**Words to search for:** decomposition, algorithm, computational thinking, divide and conquer, edge case, requirements, abstraction.
+
+**Further reading:**
+
+- [Computational thinking (BBC Bitesize)](https://www.bbc.co.uk/bitesize/guides/zp92mp3/revision/1)
+- [Algorithm (Wikipedia)](https://en.wikipedia.org/wiki/Algorithm)
+- [How to solve it: Polya’s problem-solving method (Wikipedia)](https://en.wikipedia.org/wiki/How_to_Solve_It)
+
 Next: the module lab, [Plan before you code](../exercises/exercise-problem-solving.md). On the learning platform: <https://learn.unindlabs.com/paths/foundations/lessons/breaking-problems-into-steps>

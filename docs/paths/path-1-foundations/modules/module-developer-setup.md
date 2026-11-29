@@ -3,11 +3,12 @@ contentType: module
 moduleId: module-developer-setup
 pathId: path-1
 title: Developer setup
-summary: 'Terminal basics, VS Code, .NET SDK, Git, GitHub. Ends with the lab "Set up your workbench".'
+summary: 'Terminal basics, VS Code, .NET SDK, Python, Git, GitHub. Ends with the lab "Set up your workbench".'
 lessonRefs:
   - lesson-terminal-basics
   - lesson-vs-code
   - lesson-net-sdk
+  - lesson-python
   - lesson-git
   - lesson-github
 exerciseRefs:
@@ -20,7 +21,7 @@ exerciseRefs:
 
 Part of [Software engineering foundations](../milestones/milestone-basic-engineering-foundations.md).
 
-Every engineer works from a set of tools: a terminal, an editor, a language toolkit and version control. In this module you install and learn the ones you will use for the whole path, VS Code, the .NET SDK, Git and GitHub, and learn the terminal commands that tie them together. By the end of the lab your first project is running and published on GitHub.
+Every engineer works from a set of tools: a terminal, an editor, language toolkits and version control. In this module you install and learn the ones you will use for the whole path: VS Code, the .NET SDK for C#, Python, Git and GitHub, and the terminal commands that tie them together. By the end of the lab your first C# and Python programs are running and published on GitHub.
 
 
 ## Lessons
@@ -28,8 +29,9 @@ Every engineer works from a set of tools: a terminal, an editor, a language tool
 1. [Terminal basics](../lessons/lesson-terminal-basics.md)
 2. [VS Code](../lessons/lesson-vs-code.md)
 3. [.NET SDK](../lessons/lesson-net-sdk.md)
-4. [Git](../lessons/lesson-git.md)
-5. [GitHub](../lessons/lesson-github.md)
+4. [Python](../lessons/lesson-python.md)
+5. [Git](../lessons/lesson-git.md)
+6. [GitHub](../lessons/lesson-github.md)
 
 ## Module lab
 

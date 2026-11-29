@@ -78,4 +78,23 @@ Solve a small problem yourself first, then ask an AI assistant to review your so
 
 - [GitHub Copilot documentation](https://docs.github.com/en/copilot)
 
+## Explore further
+
+**AI coding assistants**
+
+| Assistant | Where it runs | Good first use |
+| --- | --- | --- |
+| GitHub Copilot | Inside VS Code and on github.com | Explain code and suggest the next lines |
+| Claude Code | Terminal, VS Code and desktop | Explore a project and make multi-file changes |
+| OpenAI Codex | Terminal, IDE and cloud | Delegate a small, well-described task |
+| Cursor | Its own VS Code-based editor | Chat about the open project |
+
+**Words to search for:** AI pair programmer, code completion, chat vs agent mode, context, hallucination, AI-assisted learning, explain this code.
+
+**Further reading:**
+
+- [Best practices for using GitHub Copilot (GitHub Docs)](https://docs.github.com/en/copilot/get-started/best-practices)
+- [Claude Code overview (Anthropic)](https://code.claude.com/docs/en/overview)
+- [Cursor documentation](https://cursor.com/docs)
+
 Next: the module lab, [Learn a concept with AI, then prove it](../exercises/exercise-learning-with-ai.md). On the learning platform: <https://learn.unindlabs.com/paths/foundations/lessons/using-ai-effectively>

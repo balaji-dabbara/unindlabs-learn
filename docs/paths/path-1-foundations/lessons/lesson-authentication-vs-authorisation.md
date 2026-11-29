@@ -87,4 +87,24 @@ For your task tracker, write who can create, edit and delete tasks, and say whic
 
 - [Authentication vs authorisation (Microsoft Learn)](https://learn.microsoft.com/en-us/entra/identity-platform/authentication-vs-authorization)
 
+## Explore further
+
+**Sign-in services and standards**
+
+| Service | From | Standard |
+| --- | --- | --- |
+| Microsoft Entra ID | Microsoft | OpenID Connect, OAuth 2.0 |
+| Amazon Cognito | AWS | OpenID Connect, OAuth 2.0 |
+| Firebase Authentication | Google | OpenID Connect |
+| Auth0 | Okta | OpenID Connect, OAuth 2.0 |
+
+**Words to search for:** authentication (AuthN), authorisation (AuthZ), OAuth 2.0, OpenID Connect, JWT, session cookie, role-based access control, multi-factor authentication.
+
+**Further reading:**
+
+- [Authentication Cheat Sheet (OWASP)](https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html)
+- [Authorization Cheat Sheet (OWASP)](https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html)
+- [Overview of ASP.NET Core authentication (Microsoft Learn)](https://learn.microsoft.com/en-us/aspnet/core/security/authentication/)
+- [Introduction to JSON Web Tokens (jwt.io)](https://www.jwt.io/introduction)
+
 Next: the module lab, [Secure the task tracker](../exercises/exercise-security-awareness.md). On the learning platform: <https://learn.unindlabs.com/paths/foundations/lessons/authentication-vs-authorisation>

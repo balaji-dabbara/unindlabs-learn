@@ -103,4 +103,23 @@ Write a `.http` file with a GET and a POST to a public API, run them and label e
 
 - [Use .http files (Microsoft Learn)](https://learn.microsoft.com/en-us/aspnet/core/test/http-files)
 
+## Explore further
+
+**Tools to send requests by hand**
+
+| Tool | Where | Good for |
+| --- | --- | --- |
+| `.http` files | VS Code (REST Client) and Visual Studio | Requests saved next to your code |
+| curl | Any terminal | Quick one-off requests and scripts |
+| Browser DevTools | Network tab | Seeing what a web page really sends |
+| Postman or Bruno | Desktop apps | Collections of requests for a team |
+
+**Words to search for:** request line, headers, body, Content-Type, query string, path parameter, curl, REST Client.
+
+**Further reading:**
+
+- [HTTP messages (MDN)](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Messages)
+- [REST Client extension for VS Code](https://marketplace.visualstudio.com/items?itemName=humao.rest-client)
+- [curl tutorial](https://curl.se/docs/tutorial.html)
+
 Next: the module lab, [Inspect a real API](../exercises/exercise-introduction-to-apis.md). On the learning platform: <https://learn.unindlabs.com/paths/foundations/lessons/requests-and-responses>

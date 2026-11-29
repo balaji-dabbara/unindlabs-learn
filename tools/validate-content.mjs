@@ -81,7 +81,8 @@ for (const absPath of markdownFiles) {
 const syllabus = JSON.parse(await readFile(path.join(rootDir, "src", "data", "syllabus.json"), "utf8"));
 const slugify = (text) => text.toLowerCase().replace(/c#/gi, "csharp").replace(/&/g, " and ").replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
 const submissionTypes = ["code", "notes", "report", "demo", "presentation"];
-const codeLanguages = ["csharp", "sql", "html", "css", "javascript", "json", "http", "bash", "yaml", "markdown", "text"];
+const comparisonLanguages = ["csharp", "java", "python", "javascript"];
+const codeLanguages = ["csharp", "java", "python", "sql", "html", "css", "javascript", "json", "http", "bash", "yaml", "markdown", "text"];
 const fail = (message) => {
   console.error(`Syllabus: ${message}`);
   errors += 1;
@@ -97,6 +98,7 @@ for (const p of syllabus.paths) {
     fail(`${p.id} needs exactly one capstone milestone, and it must be last`);
   }
   const lessonIds = [];
+  const compareTopics = new Set(); // lessons in modules marked `compareLanguages: true`
   const moduleIds = [];
   for (const m of p.milestones) {
     if (!m.goal || !m.modules.length) fail(`${p.id}/${m.id} needs a goal and modules`);
@@ -106,6 +108,7 @@ for (const p of syllabus.paths) {
       if (!mod.topics.length) fail(`${where} has no topics`);
       if (p.moduleIntrosRequired && (!mod.intro || mod.intro.length < 120)) fail(`${where} needs an introduction of at least 120 characters`);
       lessonIds.push(...mod.topics.map(slugify));
+      if (mod.compareLanguages) mod.topics.forEach((topic) => compareTopics.add(slugify(topic)));
       moduleIds.push(slugify(mod.title));
       // Every module ends with a rigorous, checkable lab.
       const lab = mod.lab;
@@ -189,6 +192,38 @@ for (const p of syllabus.paths) {
     }
     // Lead-ins connect each lesson to the one before it.
     if (p.leadInsRequired && (!lesson.leadIn || lesson.leadIn.length < 40)) fail(`${where} needs a lead-in connecting it to the previous lesson`);
+    // Explore further: search terms, an optional comparison table and further reading.
+    if (p.exploreRequired && !lesson.explore) fail(`${where} needs an "explore" section (terms, links and an optional table)`);
+    if (lesson.explore) {
+      const { terms, links, table } = lesson.explore;
+      if (!Array.isArray(terms) || terms.length < 5 || new Set(terms).size !== terms.length) fail(`${where} explore needs at least 5 distinct search terms`);
+      if (!Array.isArray(links) || links.length < 3 || !links.every((l) => Array.isArray(l) && l.length === 2 && l[0] && /^https:\/\//.test(l[1]))) {
+        fail(`${where} explore needs at least 3 further-reading links as [title, https URL]`);
+      } else {
+        const urls = links.map((l) => l[1]);
+        const referenced = new Set((lesson.references || []).map((r) => r[1]));
+        if (new Set(urls).size !== urls.length) fail(`${where} explore links repeat a URL`);
+        for (const url of urls) if (referenced.has(url)) fail(`${where} explore link ${url} repeats an official source`);
+      }
+      if (table) {
+        const okShape = table.caption && Array.isArray(table.columns) && table.columns.length >= 2 && Array.isArray(table.rows) && table.rows.length >= 2;
+        if (!okShape || !table.rows.every((row) => Array.isArray(row) && row.length === table.columns.length && row.every((cell) => typeof cell === "string" && cell.trim()))) {
+          fail(`${where} explore table needs a caption, 2+ columns and 2+ complete rows`);
+        }
+      }
+    }
+    // Across languages: the same concept in C#, Java, Python and JavaScript.
+    if (compareTopics.has(id) && !lesson.compare) fail(`${where} is in a module with "compareLanguages" and needs a language comparison`);
+    if (lesson.compare) {
+      const { intro, snippets, output, differences } = lesson.compare;
+      const languages = (snippets || []).map((snippet) => snippet.language);
+      const missing = comparisonLanguages.filter((language) => !languages.includes(language));
+      if (!intro || intro.length < 40) fail(`${where} comparison needs an introduction of at least 40 characters`);
+      if (missing.length || languages.length !== comparisonLanguages.length) fail(`${where} comparison needs exactly one snippet each in ${comparisonLanguages.join(", ")}`);
+      if (!(snippets || []).every((snippet) => snippet.source?.trim())) fail(`${where} comparison snippets cannot be empty`);
+      if (!output?.trim()) fail(`${where} comparison needs the shared output`);
+      if (!Array.isArray(differences) || differences.length < 2) fail(`${where} comparison needs at least 2 differences`);
+    }
     for (const ref of lesson.references || []) {
       if (!Array.isArray(ref) || ref.length !== 2 || !ref[0] || !/^https:\/\//.test(ref[1])) fail(`${where} references must be [title, https URL]`);
     }

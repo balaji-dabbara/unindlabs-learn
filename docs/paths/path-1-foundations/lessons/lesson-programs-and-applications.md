@@ -99,4 +99,22 @@ Pick three applications on your phone. For each, write the problem it solves, wh
 
 - [Introduction to .NET (Microsoft Learn)](https://learn.microsoft.com/en-us/dotnet/core/introduction)
 
+## Explore further
+
+**Program, application and system**
+
+| Term | What it is | Example |
+| --- | --- | --- |
+| Program | One set of instructions that runs as a process | A script that resizes photos |
+| Application | Programs, data and an interface that solve a problem for people | A food-delivery app |
+| System | Several applications and services working together | Ordering, payments, delivery tracking and support |
+
+**Words to search for:** source code, compiler, runtime, executable, operating system, process, software architecture, monolith vs microservices.
+
+**Further reading:**
+
+- [Computer program (Wikipedia)](https://en.wikipedia.org/wiki/Computer_program)
+- [How the web works (MDN)](https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Web_standards/How_the_web_works)
+- [Microservices (Martin Fowler)](https://martinfowler.com/articles/microservices.html)
+
 Next: the module lab, [Map an app you use](../exercises/exercise-how-software-works.md). On the learning platform: <https://learn.unindlabs.com/paths/foundations/lessons/programs-and-applications>

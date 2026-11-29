@@ -84,4 +84,24 @@ Add logging to each API endpoint in your task tracker, recording the request and
 
 - [Logging in .NET (Microsoft Learn)](https://learn.microsoft.com/en-us/dotnet/core/extensions/logging)
 
+## Explore further
+
+**Log levels and when to use them**
+
+| Level | Use for | Example |
+| --- | --- | --- |
+| Debug | Detail while developing | “Parsed 3 items from the basket” |
+| Information | Normal events worth recording | “Order 42 placed” |
+| Warning | Something odd but handled | “Payment retry 2 of 3” |
+| Error | A failure in one operation | “Could not save order 42” |
+| Critical | The app cannot continue | “Database unreachable” |
+
+**Words to search for:** log level, structured logging, correlation ID, log aggregation, retention, personally identifiable information (PII), OpenTelemetry.
+
+**Further reading:**
+
+- [Logging Cheat Sheet (OWASP)](https://cheatsheetseries.owasp.org/cheatsheets/Logging_Cheat_Sheet.html)
+- [logging HOWTO (Python)](https://docs.python.org/3/howto/logging.html)
+- [OpenTelemetry: logs](https://opentelemetry.io/docs/concepts/signals/logs/)
+
 Next: the module lab, [Make the app observable](../exercises/exercise-monitoring-basics.md). On the learning platform: <https://learn.unindlabs.com/paths/foundations/lessons/logs>

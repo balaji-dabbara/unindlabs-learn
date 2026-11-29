@@ -64,4 +64,23 @@ Read a short description of a college library and list every entity you can find
 
 - [SQL tutorial (PostgreSQL documentation)](https://www.postgresql.org/docs/current/tutorial-sql.html)
 
+## Explore further
+
+**Entities in apps you know**
+
+| App | Main entities |
+| --- | --- |
+| Food delivery | Customer, Restaurant, MenuItem, Order, Rider |
+| Ride hailing | Rider, Driver, Vehicle, Trip, Payment |
+| Online shop | Customer, Product, Cart, Order, Review |
+| Learning platform | Learner, Path, Lesson, Lab, Submission |
+
+**Words to search for:** entity–relationship (ER) diagram, domain model, noun analysis, entity vs attribute, conceptual vs logical model, Mermaid ER diagram.
+
+**Further reading:**
+
+- [Entity–relationship model (Wikipedia)](https://en.wikipedia.org/wiki/Entity%E2%80%93relationship_model)
+- [Mermaid entity relationship diagrams](https://mermaid.js.org/syntax/entityRelationshipDiagram.html)
+- [dbdiagram.io: draw database diagrams](https://dbdiagram.io/)
+
 Next: the module lab, [Model a college library](../exercises/exercise-data-modelling.md). On the learning platform: <https://learn.unindlabs.com/paths/foundations/lessons/entities>

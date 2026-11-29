@@ -95,4 +95,23 @@ Try to delete a member who still has loans, record what happens, then design a s
 
 - [DELETE (SQLite)](https://www.sqlite.org/lang_delete.html)
 
+## Explore further
+
+**Ways to remove data**
+
+| Approach | What happens | Use when |
+| --- | --- | --- |
+| `DELETE … WHERE` | Rows are gone for good | The data truly should not exist |
+| Soft delete | Set `deleted_at`; hide the row in queries | You may need to restore or audit it |
+| `ON DELETE CASCADE` | Child rows are deleted too | Children make no sense without the parent |
+| Archive | Move old rows to another table | Keep history without slowing queries |
+
+**Words to search for:** DELETE … WHERE, soft delete, cascade, TRUNCATE, backup and restore, data retention.
+
+**Further reading:**
+
+- [Deletions (PostgreSQL tutorial)](https://www.postgresql.org/docs/current/tutorial-delete.html)
+- [ON DELETE actions for foreign keys in SQLite](https://www.sqlite.org/foreignkeys.html#fk_actions)
+- [Soft delete in EF Core with query filters (Microsoft Learn)](https://learn.microsoft.com/en-us/ef/core/querying/filters)
+
 Next: the module lab, [Query the library](../exercises/exercise-sql-fundamentals.md). On the learning platform: <https://learn.unindlabs.com/paths/foundations/lessons/delete>

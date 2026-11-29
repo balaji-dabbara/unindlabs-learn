@@ -79,4 +79,23 @@ After a rehearsal demo, collect feedback from another team and turn every point 
 
 - [GitHub Issues (GitHub Docs)](https://docs.github.com/en/issues)
 
+## Explore further
+
+**Ways to collect feedback**
+
+| Method | Gives you | Effort |
+| --- | --- | --- |
+| Watch someone use it | Where people get stuck | Low, very valuable |
+| Short survey | Opinions from many people | Low |
+| Analytics | What people actually do | Medium |
+| Retrospective | What the team should change | Low |
+
+**Words to search for:** user feedback, usability testing, survey, NPS, feature request triage, retrospective, feedback loop.
+
+**Further reading:**
+
+- [Usability testing 101 (Nielsen Norman Group)](https://www.nngroup.com/articles/usability-testing-101/)
+- [Why you only need to test with 5 users (Nielsen Norman Group)](https://www.nngroup.com/articles/why-you-only-need-to-test-with-5-users/)
+- [Retrospectives (Atlassian Team Playbook)](https://www.atlassian.com/team-playbook/plays/retrospective)
+
 Next: the module lab, [Rehearse, gather feedback, improve](../exercises/exercise-product-delivery.md). On the learning platform: <https://learn.unindlabs.com/paths/foundations/lessons/feedback>

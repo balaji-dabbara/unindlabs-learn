@@ -86,4 +86,23 @@ Ask an AI to explain loops three times: a one-line prompt, then with context, th
 
 - [Prompt engineering techniques (Microsoft Learn)](https://learn.microsoft.com/en-us/azure/ai-services/openai/concepts/prompt-engineering)
 
+## Explore further
+
+**From a weak prompt to a strong one**
+
+| Part | Weak | Strong |
+| --- | --- | --- |
+| Goal | “Fix my code” | “This C# loop should stop at 10 but never ends” |
+| Context | No code | The function, the input and the full error message |
+| Constraints | None | “Use only a `for` loop; I am a beginner” |
+| Output | Whatever comes back | “Explain the cause, then show the fix” |
+
+**Words to search for:** prompt engineering, system prompt, few-shot examples, context, constraints, iterating on a prompt, temperature.
+
+**Further reading:**
+
+- [Prompt engineering overview (Anthropic)](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview)
+- [Prompt engineering for GitHub Copilot Chat (GitHub Docs)](https://docs.github.com/en/copilot/concepts/prompting-and-context/prompt-engineering)
+- [Prompt engineering guide (OpenAI)](https://developers.openai.com/api/docs/guides/prompt-engineering)
+
 Next: the module lab, [Learn a concept with AI, then prove it](../exercises/exercise-learning-with-ai.md). On the learning platform: <https://learn.unindlabs.com/paths/foundations/lessons/prompting-basics>

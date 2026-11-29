@@ -101,4 +101,24 @@ Style your notes page with flexbox so the form sits beside the list on a laptop 
 - [CSS (MDN)](https://developer.mozilla.org/en-US/docs/Web/CSS)
 - [CSS styling basics (MDN)](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics)
 
+## Explore further
+
+**Ways to style a web app**
+
+| Approach | What it is | Seen in |
+| --- | --- | --- |
+| Plain CSS | Stylesheets you write yourself | This learning platform |
+| Utility classes | Small classes combined in HTML, such as Tailwind CSS | Many start-ups and dashboards |
+| Component library | Ready-made styled components, such as Bootstrap or Fluent UI | Admin panels, enterprise apps |
+| CSS-in-JS or CSS modules | Styles scoped to a component | React apps |
+
+**Words to search for:** selector, cascade and specificity, box model, Flexbox, Grid, responsive design, media query, CSS custom properties.
+
+**Further reading:**
+
+- [Learn CSS (web.dev)](https://web.dev/learn/css)
+- [Flexbox (MDN)](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout/Flexbox)
+- [Grid layout (MDN)](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout/Grids)
+- [Flexbox Froggy: a game for learning Flexbox](https://flexboxfroggy.com/)
+
 Next: the module lab, [Notes page layout](../exercises/exercise-front-end-foundations.md). On the learning platform: <https://learn.unindlabs.com/paths/foundations/lessons/css>

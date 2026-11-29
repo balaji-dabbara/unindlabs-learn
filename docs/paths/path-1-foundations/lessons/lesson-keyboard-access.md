@@ -91,4 +91,24 @@ Use your page with only the keyboard. Write down anything you could not reach or
 
 - [WCAG 2.2 quick reference (W3C)](https://www.w3.org/WAI/WCAG22/quickref/)
 
+## Explore further
+
+**Keys every interface should support**
+
+| Key | Expected behaviour |
+| --- | --- |
+| Tab / Shift+Tab | Move to the next / previous control |
+| Enter | Follow a link or press a button |
+| Space | Press a button, tick a checkbox |
+| Arrow keys | Move within tabs, menus and radio groups |
+| Escape | Close a dialog or menu |
+
+**Words to search for:** focus, tab order, focus indicator, skip link, keyboard trap, tabindex, roving tabindex.
+
+**Further reading:**
+
+- [Keyboard accessibility (WebAIM)](https://webaim.org/techniques/keyboard/)
+- [ARIA Authoring Practices Guide: patterns (W3C)](https://www.w3.org/WAI/ARIA/apg/patterns/)
+- [Focus (web.dev Learn Accessibility)](https://web.dev/learn/accessibility/focus)
+
 Next: the module lab, [Make the notes page accessible](../exercises/exercise-accessibility-fundamentals.md). On the learning platform: <https://learn.unindlabs.com/paths/foundations/lessons/keyboard-access>

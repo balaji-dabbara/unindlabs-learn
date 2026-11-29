@@ -77,4 +77,23 @@ Give an AI assistant a bug and its error, list its suggested causes, and test ea
 
 - [GitHub Copilot documentation](https://docs.github.com/en/copilot)
 
+## Explore further
+
+**What to give an AI assistant when you are stuck**
+
+| Include | Why |
+| --- | --- |
+| The exact error message and stack trace | It names the problem and the line |
+| The smallest code that shows the bug | Less noise, better answers |
+| What you expected and what happened | Shows the gap to close |
+| What you have already tried | Avoids repeated suggestions |
+
+**Words to search for:** minimal reproducible example, root cause, hypothesis, explain this error, regression test, fix verification.
+
+**Further reading:**
+
+- [How to create a minimal, reproducible example (Stack Overflow)](https://stackoverflow.com/help/minimal-reproducible-example)
+- [Debugging errors with GitHub Copilot (GitHub Docs)](https://docs.github.com/en/copilot/tutorials/copilot-cookbook/debug-errors)
+- [How do I ask a good question? (Stack Overflow)](https://stackoverflow.com/help/how-to-ask)
+
 Next: the module lab, [Fix a broken program](../exercises/exercise-debugging-fundamentals.md). On the learning platform: <https://learn.unindlabs.com/paths/foundations/lessons/ai-assisted-debugging>

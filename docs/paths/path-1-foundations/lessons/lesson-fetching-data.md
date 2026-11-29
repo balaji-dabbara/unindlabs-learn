@@ -91,4 +91,23 @@ Load notes from your API when the page opens and render them as a list, with a â
 
 - [Using the Fetch API (MDN)](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch)
 
+## Explore further
+
+**Calling an API from each language**
+
+| Language | Built-in client | Example |
+| --- | --- | --- |
+| JavaScript | `fetch` | `await fetch("/api/tasks")` |
+| C# | `HttpClient` | `await client.GetFromJsonAsync<Task[]>("/api/tasks")` |
+| Python | `urllib.request` (or the `requests` package) | `requests.get(url).json()` |
+| Java | `HttpClient` | `client.send(request, BodyHandlers.ofString())` |
+
+**Words to search for:** fetch API, promise, async and await, loading state, CORS, caching, axios.
+
+**Further reading:**
+
+- [Fetching data from the server (MDN)](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/Network_requests)
+- [async function (MDN)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/async_function)
+- [Cross-Origin Resource Sharing (MDN)](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CORS)
+
 Next: the module lab, [Connect the page to an API](../exercises/exercise-api-integration.md). On the learning platform: <https://learn.unindlabs.com/paths/foundations/lessons/fetching-data>

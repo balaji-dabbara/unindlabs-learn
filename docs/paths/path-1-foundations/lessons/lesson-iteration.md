@@ -77,4 +77,22 @@ Choose the most important feedback issue, deliver it through a pull request and 
 
 - [What is DevOps? (Microsoft Learn)](https://learn.microsoft.com/en-us/devops/what-is-devops)
 
+## Explore further
+
+**Deciding what to do next**
+
+| Method | How it works |
+| --- | --- |
+| MoSCoW | Sort work into Must, Should, Could and Won’t |
+| Impact vs effort | Do high-impact, low-effort work first |
+| Fix what blocks users | Bugs that stop the main journey come first |
+
+**Words to search for:** iteration, MVP, build–measure–learn, prioritisation, MoSCoW, release notes, semantic versioning.
+
+**Further reading:**
+
+- [Semantic Versioning](https://semver.org/)
+- [MoSCoW method (Wikipedia)](https://en.wikipedia.org/wiki/MoSCoW_method)
+- [Minimum viable product (Wikipedia)](https://en.wikipedia.org/wiki/Minimum_viable_product)
+
 Next: the module lab, [Rehearse, gather feedback, improve](../exercises/exercise-product-delivery.md). On the learning platform: <https://learn.unindlabs.com/paths/foundations/lessons/iteration>

@@ -1,0 +1,26 @@
+---
+title: From source code to a running program
+---
+%% caption: C# and Java are compiled to bytecode that a runtime runs. Python and JavaScript are run directly by an interpreter or engine. All four end up running the same ideas.
+flowchart LR
+  cs["Program.cs<br/>C#"]
+  java["Main.java<br/>Java"]
+  py["app.py<br/>Python"]
+  js["app.js<br/>JavaScript"]
+  csc["dotnet build<br/>compiler"]
+  javac["javac<br/>compiler"]
+  il[("IL bytecode")]
+  jbc[("Java bytecode")]
+  clr[".NET runtime"]
+  jvm["Java virtual machine"]
+  cpy["Python interpreter"]
+  v8["JavaScript engine<br/>browser or Node.js"]
+  out(["Running program"])
+  cs --> csc --> il --> clr --> out
+  java --> javac --> jbc --> jvm --> out
+  py --> cpy --> out
+  js --> v8 --> out
+  class cs,java,py,js client
+  class csc,javac,clr,jvm,cpy,v8 service
+  class il,jbc data
+  class out user

@@ -6,7 +6,7 @@ moduleId: module-working-with-data
 title: Dictionaries
 objectives:
   - Adding and updating entries by key
-  - Looking up safely with `TryGetValue`
+  - 'Looking up safely when a key might be missing (`TryGetValue` in C#, `get()` in Python)'
   - Keys must be unique
 estimatedEffort: about 30 min
 ---
@@ -19,12 +19,12 @@ Module: [Working with data](../modules/module-working-with-data.md)
 
 _Where this fits: Lists keep items in order. Dictionaries let you find an item instantly by a key, such as a mark by a student’s name._
 
-A dictionary stores pairs of keys and values, so you can look things up instantly by key, such as a mark by a student’s name.
+A dictionary stores pairs of keys and values, so you can look things up instantly by key, such as a mark by a student’s name. It is `Dictionary` in C#, `HashMap` in Java, `dict` in Python and `Map` in JavaScript.
 
 ## Key concepts
 
 - Adding and updating entries by key
-- Looking up safely with `TryGetValue`
+- Looking up safely when a key might be missing (`TryGetValue` in C#, `get()` in Python)
 - Keys must be unique
 
 ## Diagram
@@ -54,6 +54,88 @@ flowchart LR
   classDef agent fill:#fde7d9,stroke:#c2500f,color:#7a3410
   classDef external fill:#ffffff,stroke:#68738b,color:#2b3550,stroke-dasharray:6 4
 ```
+
+## Across languages
+
+Look up areas by PIN code: add an entry, find one that exists, handle one that does not, and count the entries.
+
+### C#
+
+```csharp
+var areas = new Dictionary<string, string>
+{
+    ["500081"] = "Madhapur",
+    ["560034"] = "Koramangala"
+};
+areas["400050"] = "Bandra";
+
+Console.WriteLine($"500081: {areas.GetValueOrDefault("500081", "Unknown PIN code")}");
+Console.WriteLine($"110001: {areas.GetValueOrDefault("110001", "Unknown PIN code")}");
+Console.WriteLine($"Areas: {areas.Count}");
+```
+
+### Java
+
+```java
+import java.util.HashMap;
+import java.util.Map;
+
+public class Main {
+    public static void main(String[] args) {
+        Map<String, String> areas = new HashMap<>();
+        areas.put("500081", "Madhapur");
+        areas.put("560034", "Koramangala");
+        areas.put("400050", "Bandra");
+
+        System.out.println("500081: " + areas.getOrDefault("500081", "Unknown PIN code"));
+        System.out.println("110001: " + areas.getOrDefault("110001", "Unknown PIN code"));
+        System.out.println("Areas: " + areas.size());
+    }
+}
+```
+
+### Python
+
+```python
+areas = {
+    "500081": "Madhapur",
+    "560034": "Koramangala",
+}
+areas["400050"] = "Bandra"
+
+print(f"500081: {areas.get('500081', 'Unknown PIN code')}")
+print(f"110001: {areas.get('110001', 'Unknown PIN code')}")
+print(f"Areas: {len(areas)}")
+```
+
+### JavaScript
+
+```javascript
+const areas = new Map([
+  ["500081", "Madhapur"],
+  ["560034", "Koramangala"],
+]);
+areas.set("400050", "Bandra");
+
+console.log(`500081: ${areas.get("500081") ?? "Unknown PIN code"}`);
+console.log(`110001: ${areas.get("110001") ?? "Unknown PIN code"}`);
+console.log(`Areas: ${areas.size}`);
+```
+
+**Output (the same in every language):**
+
+```
+500081: Madhapur
+110001: Unknown PIN code
+Areas: 3
+```
+
+**How the languages differ:**
+
+- The key–value collection is `Dictionary<TKey, TValue>` in C#, `HashMap` (used through `Map`) in Java, `dict` in Python and `Map` (or a plain object) in JavaScript.
+- A missing key behaves differently: `areas["110001"]` throws `KeyNotFoundException` in C# and `KeyError` in Python, while Java’s `get` returns `null` and JavaScript’s `get` returns `undefined`. Use the safe lookups shown here.
+- Python `dict` and JavaScript `Map` keep keys in the order you added them. C# `Dictionary` and Java `HashMap` do not promise any order; use `SortedDictionary` or `LinkedHashMap` when order matters.
+- In all four, keys are unique: assigning to an existing key replaces its value.
 
 ## In the real world
 
@@ -94,10 +176,30 @@ Store students and their marks in a dictionary, update one mark, and look up a n
 ## Check your understanding
 
 1. When is a dictionary better than a list?
-2. What does `TryGetValue` do?
+2. What happens when you look up a missing key in C# and in Python?
 
 ## Learn more from official sources
 
-- [Dictionary<TKey,TValue> class (Microsoft Learn)](https://learn.microsoft.com/en-us/dotnet/api/system.collections.generic.dictionary-2)
+- [Dictionary<TKey,TValue> class (.NET API)](https://learn.microsoft.com/en-us/dotnet/api/system.collections.generic.dictionary-2)
+- [Dictionaries (Python tutorial)](https://docs.python.org/3/tutorial/datastructures.html#dictionaries)
+
+## Explore further
+
+**Dictionaries across languages**
+
+| Task | C# `Dictionary` | Java `HashMap` | Python `dict` | JavaScript `Map` |
+| --- | --- | --- | --- | --- |
+| Add or replace | `d[key] = value` | `put(key, value)` | `d[key] = value` | `set(key, value)` |
+| Safe lookup | `TryGetValue` or `GetValueOrDefault` | `getOrDefault(key, fallback)` | `get(key, fallback)` | `get(key) ?? fallback` |
+| Missing key with `[]` or `get` | Throws `KeyNotFoundException` | `get` returns `null` | Raises `KeyError` | `get` returns `undefined` |
+| Keeps insertion order? | Not guaranteed | No (use `LinkedHashMap`) | Yes | Yes |
+
+**Words to search for:** key–value pair, hash table, hash map, lookup, unique key, insertion order, associative array, JSON object.
+
+**Further reading:**
+
+- [Keyed collections: Map and Set (MDN)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Keyed_collections)
+- [Hash table (Wikipedia)](https://en.wikipedia.org/wiki/Hash_table)
+- [Maps in the Collections Framework (dev.java)](https://dev.java/learn/api/collections-framework/maps/)
 
 Next: the module lab, [Class marks register](../exercises/exercise-working-with-data.md). On the learning platform: <https://learn.unindlabs.com/paths/foundations/lessons/dictionaries>

@@ -1,6 +1,8 @@
 import { Link, Navigate, useParams } from 'react-router-dom';
 import { Header } from '../components/Header';
 import { Examples } from '../components/Examples';
+import { Explore } from '../components/Explore';
+import { LanguageCompare } from '../components/LanguageCompare';
 import { LessonDiagram } from '../components/LessonDiagram';
 import { ModuleNav, RouteBlock, Toc } from '../components/Route';
 import { moduleMinutes, type Path } from '../data/curriculum';
@@ -22,11 +24,13 @@ export function LessonPage({ path }: { path: Path }) {
   const toc = [
     { id: 'learn', label: 'What you’ll learn' },
     ...(lesson.diagram ? [{ id: 'diagram', label: 'Diagram' }] : []),
+    ...(lesson.content.compare ? [{ id: 'compare', label: 'Across languages' }] : []),
     ...(lesson.content.examples?.length ? [{ id: 'examples', label: 'In the real world' }] : []),
     { id: 'try', label: 'Try it' },
     { id: 'mistakes', label: 'Common mistakes' },
     { id: 'check', label: 'Check your understanding' },
     { id: 'sources', label: 'Official sources' },
+    ...(lesson.content.explore ? [{ id: 'explore', label: 'Explore further' }] : []),
     { id: 'lab', label: 'Module lab' },
     { id: 'keep-going', label: 'Keep going' },
   ];
@@ -79,6 +83,13 @@ export function LessonPage({ path }: { path: Path }) {
             </section>
           )}
 
+          {lesson.content.compare && (
+            <section className="lesson-section" id="compare">
+              <h2>Across languages</h2>
+              <LanguageCompare comparison={lesson.content.compare} />
+            </section>
+          )}
+
           {lesson.content.examples?.length ? (
             <section className="lesson-section" id="examples">
               <h2>In the real world</h2>
@@ -114,6 +125,13 @@ export function LessonPage({ path }: { path: Path }) {
               ))}
             </ul>
           </section>
+
+          {lesson.content.explore && (
+            <section className="lesson-section" id="explore">
+              <h2>Explore further</h2>
+              <Explore explore={lesson.content.explore} />
+            </section>
+          )}
 
           <section className="lesson-section" id="lab">
             <h2>Apply it in the module lab</h2>

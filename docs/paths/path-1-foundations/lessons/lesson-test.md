@@ -86,4 +86,23 @@ For a ‘divide two numbers’ program, list one normal, one edge and one error 
 
 - [Testing in .NET (Microsoft Learn)](https://learn.microsoft.com/en-us/dotnet/core/testing/)
 
+## Explore further
+
+**Kinds of tests**
+
+| Kind | What it checks | Speed |
+| --- | --- | --- |
+| Unit | One function or class on its own | Milliseconds |
+| Integration | Parts working together, such as code and a database | Seconds |
+| End-to-end | A whole user journey through the real app | Seconds to minutes |
+| Manual or exploratory | What a person notices that scripts miss | Minutes to hours |
+
+**Words to search for:** unit test, integration test, end-to-end test, test pyramid, regression, test coverage, test-driven development (TDD).
+
+**Further reading:**
+
+- [The practical test pyramid (Martin Fowler)](https://martinfowler.com/articles/practical-test-pyramid.html)
+- [Unit testing best practices for .NET (Microsoft Learn)](https://learn.microsoft.com/en-us/dotnet/core/testing/unit-testing-best-practices)
+- [pytest: get started](https://docs.pytest.org/en/stable/getting-started.html)
+
 Next: the module lab, [Trace the lifecycle of a feature](../exercises/exercise-software-engineering-workflow.md). On the learning platform: <https://learn.unindlabs.com/paths/foundations/lessons/test>
