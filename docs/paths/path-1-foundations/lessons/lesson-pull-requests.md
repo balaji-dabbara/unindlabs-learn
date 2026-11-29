@@ -8,7 +8,7 @@ objectives:
   - 'A clear title and description: what, why and how it was tested'
   - Linking the pull request to its issue
   - Keeping pull requests small enough to review
-estimatedEffort: milestone-based
+estimatedEffort: about 20 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->
@@ -38,6 +38,26 @@ stateDiagram-v2
   InReview --> Approved: looks good
   Approved --> Merged: merge into main
   Merged --> [*]
+```
+
+## In the real world
+
+_Real products are simplified here to show the idea._
+
+### A good pull request description
+
+Reviewers should know what changed, why, and how it was tested.
+
+```markdown
+## What
+Adds due dates to tasks and shows overdue tasks in red.
+
+## Why
+Closes #12. Students asked to see what is overdue.
+
+## How I tested
+- Unit tests for the overdue rule
+- Manually created tasks due yesterday, today and tomorrow
 ```
 
 ## Try it

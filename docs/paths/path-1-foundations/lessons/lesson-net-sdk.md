@@ -8,7 +8,7 @@ objectives:
   - Installing the SDK and checking it with `dotnet --version`
   - Creating projects with `dotnet new` templates
   - Building and running with `dotnet build` and `dotnet run`
-estimatedEffort: milestone-based
+estimatedEffort: about 30 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->
@@ -50,6 +50,21 @@ flowchart LR
   classDef queue fill:#f5f7fb,stroke:#68738b,color:#2b3550
   classDef agent fill:#fde7d9,stroke:#c2500f,color:#7a3410
   classDef external fill:#ffffff,stroke:#68738b,color:#2b3550,stroke-dasharray:6 4
+```
+
+## In the real world
+
+_Real products are simplified here to show the idea._
+
+### Create, build and run
+
+The `dotnet` command does everything from creating a project to running it.
+
+```bash
+dotnet --version
+dotnet new console -o HelloApp
+cd HelloApp
+dotnet run
 ```
 
 ## Try it

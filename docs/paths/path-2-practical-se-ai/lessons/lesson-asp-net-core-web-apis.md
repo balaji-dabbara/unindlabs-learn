@@ -8,7 +8,7 @@ objectives:
   - 'Controllers or minimal APIs, routing and model binding'
   - Dependency injection and service lifetimes
   - 'Validation, problem details and OpenAPI documentation'
-estimatedEffort: milestone-based
+estimatedEffort: about 45 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

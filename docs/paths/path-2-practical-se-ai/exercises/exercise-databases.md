@@ -35,6 +35,10 @@ The lab is complete only when every criterion is met and you can show the eviden
 - Constraints reject invalid data.
 - The main list endpoint has no N+1 queries, shown in the logs.
 
+## Estimated time
+
+About 3 h of focused work, not counting the stretch goal.
+
 ## Submit
 
 Code in your repository, shared with your mentor for review.

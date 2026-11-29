@@ -35,6 +35,10 @@ The lab is complete only when every criterion is met and you can show the eviden
 - Every UPDATE and DELETE has a WHERE clause.
 - The CRUD mapping is complete and correct.
 
+## Estimated time
+
+About 2 h of focused work, not counting the stretch goal.
+
 ## Submit
 
 Code in your repository, shared with your mentor for review.

@@ -8,7 +8,7 @@ objectives:
   - Context and acceptance criteria in every issue
   - 'Labels, owners and milestones'
   - Linking pull requests to the issues they close
-estimatedEffort: milestone-based
+estimatedEffort: about 25 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->
@@ -37,6 +37,25 @@ stateDiagram-v2
   InProgress --> InReview: pull request opened
   InReview --> Done: PR merged, issue closed
   Done --> [*]
+```
+
+## In the real world
+
+_Real products are simplified here to show the idea._
+
+### An actionable issue
+
+Anyone could pick this up and know when it is done.
+
+```markdown
+Title: Show overdue tasks in red
+
+As a student, I want overdue tasks highlighted so I notice them.
+
+Acceptance criteria:
+- [ ] Tasks past their due date show in red
+- [ ] Completed tasks are never shown as overdue
+- [ ] The colour is not the only signal (add an "Overdue" label)
 ```
 
 ## Try it

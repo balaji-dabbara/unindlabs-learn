@@ -35,6 +35,10 @@ The lab is complete only when every criterion is met and you can show the eviden
 - The unit tests pass with `dotnet test`.
 - Every bug found has a matching test.
 
+## Estimated time
+
+About 2 h 15 min of focused work, not counting the stretch goal.
+
 ## Submit
 
 Code in your repository, shared with your mentor for review.

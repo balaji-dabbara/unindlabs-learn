@@ -8,7 +8,7 @@ objectives:
   - 'Arrays, lists, stacks, queues, hash maps and trees'
   - 'Breaking a problem down: examples, edge cases, a plan, then code'
   - Thinking about how the work grows as the input grows
-estimatedEffort: milestone-based
+estimatedEffort: about 20 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

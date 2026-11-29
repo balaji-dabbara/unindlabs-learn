@@ -8,7 +8,7 @@ objectives:
   - Least-privilege permissions for each tool
   - Approving actions that change data
   - Untrusted content in tool results can carry instructions
-estimatedEffort: milestone-based
+estimatedEffort: about 40 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

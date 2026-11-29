@@ -8,7 +8,7 @@ objectives:
   - 'Leaks through responses, tool calls, URLs and images'
   - Keeping secrets out of the context entirely
   - Output filtering and logging for detection
-estimatedEffort: milestone-based
+estimatedEffort: about 40 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

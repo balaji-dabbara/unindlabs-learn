@@ -8,7 +8,7 @@ objectives:
   - Rolling back code versus rolling forward with a fix
   - Database changes that stay backwards compatible
   - Practising rollbacks before you need them
-estimatedEffort: milestone-based
+estimatedEffort: about 25 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

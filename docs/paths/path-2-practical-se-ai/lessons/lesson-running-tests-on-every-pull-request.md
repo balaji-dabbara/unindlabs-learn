@@ -8,7 +8,7 @@ objectives:
   - Triggering on `pull_request`
   - Caching dependencies to keep runs fast
   - Publishing test results where reviewers see them
-estimatedEffort: milestone-based
+estimatedEffort: about 45 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

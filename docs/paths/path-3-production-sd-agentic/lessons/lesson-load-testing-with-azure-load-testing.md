@@ -8,7 +8,7 @@ objectives:
   - 'Load, stress and soak tests'
   - Writing realistic test scenarios
   - 'Reading results: latency percentiles, errors and throughput'
-estimatedEffort: milestone-based
+estimatedEffort: about 45 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

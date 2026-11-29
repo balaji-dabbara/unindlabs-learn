@@ -8,7 +8,7 @@ objectives:
   - Vulnerability scanning and automated update pull requests
   - Pinning and reviewing updates
   - Removing unused dependencies
-estimatedEffort: milestone-based
+estimatedEffort: about 45 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

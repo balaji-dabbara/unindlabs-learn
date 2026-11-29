@@ -8,7 +8,7 @@ objectives:
   - 'Writing for the reader, not for engineers'
   - 'What changed, who is affected and what they need to do'
   - Linking to issues and documentation
-estimatedEffort: milestone-based
+estimatedEffort: about 40 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

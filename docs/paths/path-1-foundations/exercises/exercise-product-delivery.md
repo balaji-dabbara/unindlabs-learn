@@ -35,6 +35,10 @@ The lab is complete only when every criterion is met and you can show the eviden
 - Every feedback point has an issue.
 - The improvement is merged and shown working.
 
+## Estimated time
+
+About 1 h 15 min of focused work, not counting the stretch goal.
+
 ## Submit
 
 Presentation, shared with your mentor for review.

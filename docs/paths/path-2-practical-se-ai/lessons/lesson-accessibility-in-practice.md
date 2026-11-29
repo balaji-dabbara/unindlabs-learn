@@ -8,7 +8,7 @@ objectives:
   - 'Labels, errors and focus management in forms'
   - Accessible names and roles for custom components
   - Announcing dynamic changes with live regions
-estimatedEffort: milestone-based
+estimatedEffort: about 40 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

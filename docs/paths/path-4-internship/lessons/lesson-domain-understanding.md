@@ -8,7 +8,7 @@ objectives:
   - Who the users are and what they are trying to do
   - 'The key terms the business uses, and a shared glossary'
   - How the product makes or saves money
-estimatedEffort: milestone-based
+estimatedEffort: about 40 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

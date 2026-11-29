@@ -8,7 +8,7 @@ objectives:
   - Chunking strategies and metadata
   - Hybrid search and semantic ranking
   - Filtering by user permissions
-estimatedEffort: milestone-based
+estimatedEffort: about 25 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

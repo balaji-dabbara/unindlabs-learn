@@ -8,7 +8,7 @@ objectives:
   - Choosing SLIs such as availability and latency for a user journey
   - Setting realistic SLOs
   - SLOs versus SLAs
-estimatedEffort: milestone-based
+estimatedEffort: about 25 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

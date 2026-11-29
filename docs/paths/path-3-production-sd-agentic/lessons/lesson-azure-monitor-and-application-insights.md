@@ -8,7 +8,7 @@ objectives:
   - 'Metrics, logs and traces'
   - 'Application Insights for requests, dependencies and exceptions'
   - Workbooks and dashboards
-estimatedEffort: milestone-based
+estimatedEffort: about 40 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

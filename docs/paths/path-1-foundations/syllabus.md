@@ -29,14 +29,16 @@ Work through the lessons, then finish the module lab. A lab is complete only whe
 
 **Goal:** Explain how software is built, deployed and maintained, and set up a professional developer workstation.
 
-#### How software works
+**Estimated effort:** about 16 h of lessons and labs, plus the milestone project.
+
+#### How software works (about 2 h 30 min)
 
 Lessons:
 
-- Programs and applications
-- Frontend, backend and database
-- APIs and services
-- Cloud overview
+- Programs and applications (30 min)
+- Frontend, backend and database (20 min)
+- APIs and services (15 min)
+- Cloud overview (25 min)
 
 **Module lab: Map an app you use**
 
@@ -55,18 +57,18 @@ Done when:
 - Each arrow is labelled with what travels along it, such as a request or data.
 - You can explain the diagram to your mentor without notes.
 
-Submit: Written notes. Stretch: Compare your diagram with a classmate’s for a different app and list three differences.
+Estimated time: about 1 h. Submit: Written notes. Stretch: Compare your diagram with a classmate’s for a different app and list three differences.
 
-#### Types of applications
+#### Types of applications (about 3 h 25 min)
 
 Lessons:
 
-- Console applications
-- Web applications
-- Mobile applications
-- APIs
-- Background services
-- AI applications
+- Console applications (25 min)
+- Web applications (25 min)
+- Mobile applications (15 min)
+- APIs (35 min)
+- Background services (15 min)
+- AI applications (30 min)
 
 **Module lab: Classify real software**
 
@@ -85,17 +87,17 @@ Done when:
 - At least one item combines two or more types, and you explain how.
 - The three explanations name a real strength of the type, such as offline use or reach.
 
-Submit: Written notes. Stretch: Find one product that started as one type and later added another, and explain why.
+Estimated time: about 1 h. Submit: Written notes. Stretch: Find one product that started as one type and later added another, and explain why.
 
-#### Software engineering workflow
+#### Software engineering workflow (about 2 h 45 min)
 
 Lessons:
 
-- Plan
-- Build
-- Test
-- Deploy
-- Operate
+- Plan (25 min)
+- Build (25 min)
+- Test (15 min)
+- Deploy (25 min)
+- Operate (15 min)
 
 **Module lab: Trace the lifecycle of a feature**
 
@@ -114,17 +116,17 @@ Done when:
 - The ‘skipped stage’ notes describe a realistic failure.
 - The write-up fits on one page.
 
-Submit: Written notes. Stretch: Turn your write-up into a Mermaid flowchart with the artefacts on the arrows.
+Estimated time: about 1 h. Submit: Written notes. Stretch: Turn your write-up into a Mermaid flowchart with the artefacts on the arrows.
 
-#### Developer setup
+#### Developer setup (about 4 h 45 min)
 
 Lessons:
 
-- Terminal basics
-- VS Code
-- .NET SDK
-- Git
-- GitHub
+- Terminal basics (40 min)
+- VS Code (30 min)
+- .NET SDK (30 min)
+- Git (35 min)
+- GitHub (30 min)
 
 **Module lab: Set up your workbench**
 
@@ -143,16 +145,16 @@ Done when:
 - `dotnet run` works from a fresh clone by following only the README.
 - No build output (`bin/`, `obj/`) is committed.
 
-Submit: Code in your repository. Stretch: Add a GitHub profile README that links to the repository.
+Estimated time: about 2 h. Submit: Code in your repository. Stretch: Add a GitHub profile README that links to the repository.
 
-#### Learning with AI
+#### Learning with AI (about 2 h 35 min)
 
 Lessons:
 
-- Using AI effectively
-- Prompting basics
-- Verifying AI output
-- Responsible AI usage
+- Using AI effectively (15 min)
+- Prompting basics (20 min)
+- Verifying AI output (35 min)
+- Responsible AI usage (25 min)
 
 **Module lab: Learn a concept with AI, then prove it**
 
@@ -171,7 +173,7 @@ Done when:
 - At least one claim is confirmed and one is corrected or qualified, with a source link.
 - Your own explanation is accurate and in your own words.
 
-Submit: Written notes. Stretch: Write an AI usage note for your repository: tools you use, what you never share and how you check output.
+Estimated time: about 1 h. Submit: Written notes. Stretch: Write an AI usage note for your repository: tools you use, what you never share and how you check output.
 
 **Milestone project:**
 
@@ -181,14 +183,16 @@ Submit: Written notes. Stretch: Write an AI usage note for your repository: tool
 
 **Goal:** Break problems into steps and write, structure and debug C# programs that solve them.
 
-#### Problem solving
+**Estimated effort:** about 13 h of lessons and labs, plus the milestone project.
+
+#### Problem solving (about 2 h 50 min)
 
 Lessons:
 
-- Breaking problems into steps
-- Input, process, output
-- Pseudocode
-- Flowcharts
+- Breaking problems into steps (25 min)
+- Input, process, output (30 min)
+- Pseudocode (25 min)
+- Flowcharts (15 min)
 
 **Module lab: Plan before you code**
 
@@ -207,17 +211,17 @@ Done when:
 - The pseudocode handles at least one invalid input.
 - Both test examples give the expected result when traced through the flowchart.
 
-Submit: Written notes. Stretch: Ask a classmate to follow your pseudocode by hand and fix any step they misread.
+Estimated time: about 1 h 15 min. Submit: Written notes. Stretch: Ask a classmate to follow your pseudocode by hand and fix any step they misread.
 
-#### Programming fundamentals
+#### Programming fundamentals (about 3 h 35 min)
 
 Lessons:
 
-- Variables
-- Data types
-- Conditions
-- Loops
-- Functions
+- Variables (30 min)
+- Data types (20 min)
+- Conditions (25 min)
+- Loops (25 min)
+- Functions (25 min)
 
 **Module lab: Grade band calculator**
 
@@ -236,15 +240,15 @@ Done when:
 - Boundary marks (0, 39, 40, 100) give the right bands.
 - No function is longer than about 25 lines.
 
-Submit: Code in your repository. Stretch: Add an option to show the average of all marks entered.
+Estimated time: about 1 h 30 min. Submit: Code in your repository. Stretch: Add an option to show the average of all marks entered.
 
-#### Working with data
+#### Working with data (about 2 h 50 min)
 
 Lessons:
 
-- Arrays
-- Lists
-- Dictionaries
+- Arrays (25 min)
+- Lists (25 min)
+- Dictionaries (30 min)
 
 **Module lab: Class marks register**
 
@@ -263,15 +267,15 @@ Done when:
 - Looking up a missing name prints a clear message instead of crashing.
 - Results are correct for the sample data in the README.
 
-Submit: Code in your repository. Stretch: Load the students from a text file instead of hard-coding them.
+Estimated time: about 1 h 30 min. Submit: Code in your repository. Stretch: Load the students from a text file instead of hard-coding them.
 
-#### Debugging fundamentals
+#### Debugging fundamentals (about 3 h 25 min)
 
 Lessons:
 
-- Reading errors
-- Debugger basics
-- AI-assisted debugging
+- Reading errors (35 min)
+- Debugger basics (25 min)
+- AI-assisted debugging (25 min)
 
 **Module lab: Fix a broken program**
 
@@ -290,7 +294,7 @@ Done when:
 - NOTES.md explains the root cause of each bug, not just the fix.
 - You can explain every changed line without the assistant.
 
-Submit: Code in your repository. Stretch: Write a short guide for classmates: your steps for debugging any program.
+Estimated time: about 2 h. Submit: Code in your repository. Stretch: Write a short guide for classmates: your steps for debugging any program.
 
 **Milestone project:**
 
@@ -300,14 +304,16 @@ Submit: Code in your repository. Stretch: Write a short guide for classmates: yo
 
 **Goal:** Design a relational database, query it with SQL and expose it through a simple API.
 
-#### Relational databases
+**Estimated effort:** about 12 h of lessons and labs, plus the milestone project.
+
+#### Relational databases (about 3 h 30 min)
 
 Lessons:
 
-- Tables
-- Rows
-- Keys
-- Relationships
+- Tables (25 min)
+- Rows (15 min)
+- Keys (25 min)
+- Relationships (25 min)
 
 **Module lab: First database**
 
@@ -326,15 +332,15 @@ Done when:
 - The foreign keys reject the invalid enrolment.
 - The script runs on an empty database without errors.
 
-Submit: Code in your repository. Stretch: Draw your tables as a Mermaid ER diagram.
+Estimated time: about 2 h. Submit: Code in your repository. Stretch: Draw your tables as a Mermaid ER diagram.
 
-#### Data modelling
+#### Data modelling (about 2 h 10 min)
 
 Lessons:
 
-- Entities
-- Attributes
-- Constraints
+- Entities (15 min)
+- Attributes (15 min)
+- Constraints (25 min)
 
 **Module lab: Model a college library**
 
@@ -353,17 +359,17 @@ Done when:
 - Every constraint has a reason written next to it.
 - The ER diagram matches the attribute list.
 
-Submit: Written report. Stretch: Add a reservations entity and explain how it changes the model.
+Estimated time: about 1 h 15 min. Submit: Written report. Stretch: Add a reservations entity and explain how it changes the model.
 
-#### SQL fundamentals
+#### SQL fundamentals (about 3 h 35 min)
 
 Lessons:
 
-- SELECT
-- INSERT
-- UPDATE
-- DELETE
-- CRUD concepts
+- SELECT (25 min)
+- INSERT (15 min)
+- UPDATE (15 min)
+- DELETE (15 min)
+- CRUD concepts (25 min)
 
 **Module lab: Query the library**
 
@@ -382,15 +388,15 @@ Done when:
 - Every UPDATE and DELETE has a WHERE clause.
 - The CRUD mapping is complete and correct.
 
-Submit: Code in your repository. Stretch: Add an index and explain which query it speeds up.
+Estimated time: about 2 h. Submit: Code in your repository. Stretch: Add an index and explain which query it speeds up.
 
-#### Introduction to APIs
+#### Introduction to APIs (about 2 h 15 min)
 
 Lessons:
 
-- HTTP
-- Requests and responses
-- JSON
+- HTTP (20 min)
+- Requests and responses (30 min)
+- JSON (25 min)
 
 **Module lab: Inspect a real API**
 
@@ -409,7 +415,7 @@ Done when:
 - The JSON types are all identified.
 - The failed request is explained in plain language.
 
-Submit: Written notes. Stretch: Draw the request and response as a Mermaid sequence diagram.
+Estimated time: about 1 h. Submit: Written notes. Stretch: Draw the request and response as a Mermaid sequence diagram.
 
 **Milestone projects:**
 
@@ -420,13 +426,15 @@ Submit: Written notes. Stretch: Draw the request and response as a Mermaid seque
 
 **Goal:** Build accessible web pages that send and receive data from your API, and debug them with browser tools.
 
-#### Front-end foundations
+**Estimated effort:** about 12 h of lessons and labs, plus the milestone project.
+
+#### Front-end foundations (about 3 h 10 min)
 
 Lessons:
 
-- HTML
-- CSS
-- JavaScript
+- HTML (30 min)
+- CSS (15 min)
+- JavaScript (25 min)
 
 **Module lab: Notes page layout**
 
@@ -445,15 +453,15 @@ Done when:
 - The layout works at phone and laptop widths.
 - Adding notes works without a page reload.
 
-Submit: Code in your repository. Stretch: Let users delete a note, with a confirmation step.
+Estimated time: about 2 h. Submit: Code in your repository. Stretch: Let users delete a note, with a confirmation step.
 
-#### Browser developer tools
+#### Browser developer tools (about 2 h 30 min)
 
 Lessons:
 
-- Developer tools
-- Network tab
-- Console
+- Developer tools (20 min)
+- Network tab (30 min)
+- Console (25 min)
 
 **Module lab: Debug a web page with developer tools**
 
@@ -472,15 +480,15 @@ Done when:
 - The bug is found with developer tools and fixed in a commit.
 - You can explain what the Network tab shows for a failed request.
 
-Submit: Written notes. Stretch: Throttle the network to a slow 3G profile and note what changes.
+Estimated time: about 1 h 15 min. Submit: Written notes. Stretch: Throttle the network to a slow 3G profile and note what changes.
 
-#### API integration
+#### API integration (about 3 h 5 min)
 
 Lessons:
 
-- Fetching data
-- Sending data
-- Error handling
+- Fetching data (25 min)
+- Sending data (25 min)
+- Error handling (30 min)
 
 **Module lab: Connect the page to an API**
 
@@ -499,15 +507,15 @@ Done when:
 - Every response is checked with `response.ok`.
 - Loading, empty and error states are all visible when they happen.
 
-Submit: Code in your repository. Stretch: Retry a failed request once before showing the error.
+Estimated time: about 1 h 45 min. Submit: Code in your repository. Stretch: Retry a failed request once before showing the error.
 
-#### Accessibility fundamentals
+#### Accessibility fundamentals (about 2 h 45 min)
 
 Lessons:
 
-- Semantic HTML and labels
-- Keyboard access
-- Colour contrast and testing
+- Semantic HTML and labels (25 min)
+- Keyboard access (25 min)
+- Colour contrast and testing (25 min)
 
 **Module lab: Make the notes page accessible**
 
@@ -526,7 +534,7 @@ Done when:
 - All text meets contrast requirements.
 - The Lighthouse accessibility score is 90 or above, with before and after screenshots.
 
-Submit: Written report. Stretch: Try the page with a screen reader and fix one thing that sounded confusing.
+Estimated time: about 1 h 30 min. Submit: Written report. Stretch: Try the page with a screen reader and fix one thing that sounded confusing.
 
 **Milestone projects:**
 
@@ -537,13 +545,15 @@ Submit: Written report. Stretch: Try the page with a screen reader and fix one t
 
 **Goal:** Work on shared code through branches, pull requests and reviews, and test and document what you build.
 
-#### GitHub workflow
+**Estimated effort:** about 12 h of lessons and labs, plus the milestone project.
+
+#### GitHub workflow (about 2 h 55 min)
 
 Lessons:
 
-- Branches
-- Pull requests
-- Reviews
+- Branches (30 min)
+- Pull requests (20 min)
+- Reviews (20 min)
 
 **Module lab: Review swap**
 
@@ -562,15 +572,15 @@ Done when:
 - No direct commits to `main` after the exercise starts.
 - Both changes still work after the conflict is resolved.
 
-Submit: Code in your repository. Stretch: Add a pull request template to the repository.
+Estimated time: about 1 h 45 min. Submit: Code in your repository. Stretch: Add a pull request template to the repository.
 
-#### Professional engineering
+#### Professional engineering (about 2 h 35 min)
 
 Lessons:
 
-- Writing READMEs
-- Design notes
-- Issue tracking
+- Writing READMEs (15 min)
+- Design notes (25 min)
+- Issue tracking (25 min)
 
 **Module lab: Make your project professional**
 
@@ -589,15 +599,15 @@ Done when:
 - The design note includes a diagram and a recorded trade-off.
 - Every issue has acceptance criteria and a label.
 
-Submit: Written report. Stretch: Add a CONTRIBUTING.md describing your branch and review rules.
+Estimated time: about 1 h 30 min. Submit: Written report. Stretch: Add a CONTRIBUTING.md describing your branch and review rules.
 
-#### AI-assisted development
+#### AI-assisted development (about 2 h 50 min)
 
 Lessons:
 
-- Generating tests with AI
-- Documentation with AI
-- Refactoring with AI
+- Generating tests with AI (25 min)
+- Documentation with AI (15 min)
+- Refactoring with AI (25 min)
 
 **Module lab: Improve code with an AI assistant**
 
@@ -616,15 +626,15 @@ Done when:
 - The documentation matches the code exactly.
 - The refactored code passes the same tests as before.
 
-Submit: Code in your repository. Stretch: Compare two assistants on the same refactoring and note the differences.
+Estimated time: about 1 h 45 min. Submit: Code in your repository. Stretch: Compare two assistants on the same refactoring and note the differences.
 
-#### Testing fundamentals
+#### Testing fundamentals (about 3 h 35 min)
 
 Lessons:
 
-- Test cases
-- Manual testing
-- Basic unit testing
+- Test cases (25 min)
+- Manual testing (25 min)
+- Basic unit testing (30 min)
 
 **Module lab: Test the task tracker**
 
@@ -643,7 +653,7 @@ Done when:
 - The unit tests pass with `dotnet test`.
 - Every bug found has a matching test.
 
-Submit: Code in your repository. Stretch: Run your unit tests automatically on every push with a simple GitHub Actions workflow.
+Estimated time: about 2 h 15 min. Submit: Code in your repository. Stretch: Run your unit tests automatically on every push with a simple GitHub Actions workflow.
 
 **Milestone projects:**
 
@@ -654,13 +664,15 @@ Submit: Code in your repository. Stretch: Run your unit tests automatically on e
 
 **Goal:** Make your application secure, deployable and observable, then deliver and demo a complete product as a team.
 
-#### Security awareness
+**Estimated effort:** about 11 h of lessons and labs, plus the capstone project.
+
+#### Security awareness (about 3 h 20 min)
 
 Lessons:
 
-- Authentication vs authorisation
-- Input validation
-- Secrets
+- Authentication vs authorisation (30 min)
+- Input validation (25 min)
+- Secrets (25 min)
 
 **Module lab: Secure the task tracker**
 
@@ -679,14 +691,14 @@ Done when:
 - No secrets are in the code or the repository.
 - Your notes explain authentication and authorisation with an example from your app.
 
-Submit: Code in your repository. Stretch: Add a simple sign-in so that only signed-in users can delete tasks.
+Estimated time: about 2 h. Submit: Code in your repository. Stretch: Add a simple sign-in so that only signed-in users can delete tasks.
 
-#### Deployment concepts
+#### Deployment concepts (about 2 h 10 min)
 
 Lessons:
 
-- Hosting basics
-- CI/CD overview
+- Hosting basics (15 min)
+- CI/CD overview (25 min)
 
 **Module lab: Plan a deployment**
 
@@ -705,15 +717,15 @@ Done when:
 - The workflow runs and shows a passing check.
 - The deployment diagram includes build, test and deploy steps.
 
-Submit: Written report. Stretch: Deploy the app to a free hosting tier and share the link.
+Estimated time: about 1 h 30 min. Submit: Written report. Stretch: Deploy the app to a free hosting tier and share the link.
 
-#### Monitoring basics
+#### Monitoring basics (about 3 h 20 min)
 
 Lessons:
 
-- Logs
-- Errors
-- Health checks
+- Logs (30 min)
+- Errors (25 min)
+- Health checks (25 min)
 
 **Module lab: Make the app observable**
 
@@ -732,15 +744,15 @@ Done when:
 - No internal error details are returned to the user.
 - The health check fails when the database is unavailable.
 
-Submit: Code in your repository. Stretch: Count errors per endpoint and print a summary when the app stops.
+Estimated time: about 2 h. Submit: Code in your repository. Stretch: Count errors per endpoint and print a summary when the app stops.
 
-#### Product delivery
+#### Product delivery (about 2 h 10 min)
 
 Lessons:
 
-- Demo preparation
-- Feedback
-- Iteration
+- Demo preparation (25 min)
+- Feedback (15 min)
+- Iteration (15 min)
 
 **Module lab: Rehearse, gather feedback, improve**
 
@@ -759,7 +771,7 @@ Done when:
 - Every feedback point has an issue.
 - The improvement is merged and shown working.
 
-Submit: Presentation. Stretch: Record the demo so that absent teammates can watch it.
+Estimated time: about 1 h 15 min. Submit: Presentation. Stretch: Record the demo so that absent teammates can watch it.
 
 **Capstone project:**
 

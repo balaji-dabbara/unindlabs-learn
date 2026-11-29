@@ -8,7 +8,7 @@ objectives:
   - 'Classes, records and interfaces, and when to use each'
   - 'Encapsulation: keeping state private and exposing behaviour'
   - 'Composition over inheritance, and dependency injection for testability'
-estimatedEffort: milestone-based
+estimatedEffort: about 40 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

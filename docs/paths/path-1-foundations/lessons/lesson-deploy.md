@@ -8,7 +8,7 @@ objectives:
   - 'Environments such as development, staging and production'
   - Automated pipelines deploy the same way every time
   - Every release needs a way to roll back
-estimatedEffort: milestone-based
+estimatedEffort: about 25 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->
@@ -49,6 +49,18 @@ flowchart LR
   classDef agent fill:#fde7d9,stroke:#c2500f,color:#7a3410
   classDef external fill:#ffffff,stroke:#68738b,color:#2b3550,stroke-dasharray:6 4
 ```
+
+## In the real world
+
+_Real products are simplified here to show the idea._
+
+### Staged rollouts in app stores
+
+Large apps often release a new version to a small share of users first and watch for crashes before releasing to everyone. If something breaks, they stop the rollout.
+
+### Deploying to the cloud
+
+Azure App Service, AWS Elastic Beanstalk and Google Cloud Run all accept a new version of your app and switch traffic to it, usually from an automated pipeline.
 
 ## Try it
 

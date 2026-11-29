@@ -8,7 +8,7 @@ objectives:
   - 'Authentication: signing in with a password or account'
   - 'Authorisation: roles and permissions, such as ‘only owners can delete’'
   - Check authorisation on the server for every request
-estimatedEffort: milestone-based
+estimatedEffort: about 30 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->
@@ -41,6 +41,24 @@ sequenceDiagram
   App->>API: DELETE /tasks/7 as Asha
   API->>API: does Asha own task 7? (authorisation)
   API-->>App: 403 Forbidden, not the owner
+```
+
+## In the real world
+
+_Real products are simplified here to show the idea._
+
+### Signing in with Google or Microsoft
+
+“Sign in with Google” is authentication: it proves who you are. Whether you can then delete a shared document is authorisation, decided by the app using your role.
+
+### Authorisation in ASP.NET Core
+
+Only signed-in users can call this endpoint, and only admins can delete.
+
+```csharp
+app.MapGet("/api/tasks", GetTasks).RequireAuthorization();
+app.MapDelete("/api/tasks/{id}", DeleteTask)
+   .RequireAuthorization(policy => policy.RequireRole("admin"));
 ```
 
 ## Try it

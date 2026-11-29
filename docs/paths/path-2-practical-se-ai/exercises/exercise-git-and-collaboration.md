@@ -35,6 +35,10 @@ The lab is complete only when every criterion is met and you can show the eviden
 - `main` builds and passes tests after every merge.
 - The history tells the story of each change.
 
+## Estimated time
+
+About 2 h 45 min of focused work, not counting the stretch goal.
+
 ## Submit
 
 Code in your repository, shared with your mentor for review.

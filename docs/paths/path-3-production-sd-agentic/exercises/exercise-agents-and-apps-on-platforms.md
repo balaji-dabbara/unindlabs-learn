@@ -35,6 +35,10 @@ The lab is complete only when every criterion is met and you can show the eviden
 - A privacy note states what data is used and stored.
 - User feedback and your fixes are documented.
 
+## Estimated time
+
+About 3 h 45 min of focused work, not counting the stretch goal.
+
 ## Submit
 
 Live demo, shared with your mentor for review.

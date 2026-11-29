@@ -8,7 +8,7 @@ objectives:
   - Production readiness review items
   - 'Evidence for each item, not just a tick'
   - Owners for open risks
-estimatedEffort: milestone-based
+estimatedEffort: about 20 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

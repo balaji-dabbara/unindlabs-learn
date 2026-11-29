@@ -8,7 +8,7 @@ objectives:
   - Giving each tool only the access it needs
   - 'Per-user, short-lived credentials'
   - Allow-lists for actions and destinations
-estimatedEffort: milestone-based
+estimatedEffort: about 45 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

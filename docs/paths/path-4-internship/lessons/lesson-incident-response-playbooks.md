@@ -8,7 +8,7 @@ objectives:
   - Incident severity levels
   - 'Roles: commander, communicator and responders'
   - Status updates and escalation paths
-estimatedEffort: milestone-based
+estimatedEffort: about 20 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

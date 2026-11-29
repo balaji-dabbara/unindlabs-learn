@@ -35,6 +35,10 @@ The lab is complete only when every criterion is met and you can show the eviden
 - The workflow runs and shows a passing check.
 - The deployment diagram includes build, test and deploy steps.
 
+## Estimated time
+
+About 1 h 30 min of focused work, not counting the stretch goal.
+
 ## Submit
 
 Written report, shared with your mentor for review.

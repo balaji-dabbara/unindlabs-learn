@@ -8,7 +8,7 @@ objectives:
   - 'GitHub Apps, webhooks and fine-grained permissions'
   - Custom actions for workflows
   - Installation and token scopes
-estimatedEffort: milestone-based
+estimatedEffort: about 40 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

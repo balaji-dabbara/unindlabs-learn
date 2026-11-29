@@ -8,7 +8,7 @@ objectives:
   - 'Pre-release, release and post-release steps'
   - Who needs to know about the release
   - A tested rollback plan
-estimatedEffort: milestone-based
+estimatedEffort: about 50 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

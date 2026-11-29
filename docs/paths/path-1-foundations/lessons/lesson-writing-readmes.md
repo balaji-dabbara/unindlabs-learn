@@ -8,7 +8,7 @@ objectives:
   - What it is and why it exists
   - 'How to install, run and test it, step by step'
   - How to contribute and where to get help
-estimatedEffort: milestone-based
+estimatedEffort: about 15 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->
@@ -48,6 +48,33 @@ flowchart TB
   classDef queue fill:#f5f7fb,stroke:#68738b,color:#2b3550
   classDef agent fill:#fde7d9,stroke:#c2500f,color:#7a3410
   classDef external fill:#ffffff,stroke:#68738b,color:#2b3550,stroke-dasharray:6 4
+```
+
+## In the real world
+
+_Real products are simplified here to show the idea._
+
+### A README skeleton
+
+Start with these sections.
+
+```markdown
+# Task Tracker
+
+A simple API and web app for a study group's tasks.
+
+## Run it
+```bash
+dotnet run --project src/TaskTracker.Api
+```
+
+## Test it
+```bash
+dotnet test
+```
+
+## Contributing
+Open an issue first, then a pull request from a branch.
 ```
 
 ## Try it

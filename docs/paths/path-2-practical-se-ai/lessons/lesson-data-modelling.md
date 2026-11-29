@@ -8,7 +8,7 @@ objectives:
   - Normalisation and when to denormalise
   - 'Constraints: keys, unique, check and not-null'
   - 'Modelling time, status and history'
-estimatedEffort: milestone-based
+estimatedEffort: about 40 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

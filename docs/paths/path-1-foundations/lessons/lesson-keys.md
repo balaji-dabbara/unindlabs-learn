@@ -8,7 +8,7 @@ objectives:
   - Primary keys uniquely identify each row
   - Foreign keys point to a primary key in another table
   - Keys stop duplicate and orphaned data
-estimatedEffort: milestone-based
+estimatedEffort: about 25 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->
@@ -41,6 +41,22 @@ erDiagram
     int student_id FK
     string course_code
   }
+```
+
+## In the real world
+
+_Real products are simplified here to show the idea._
+
+### Order numbers
+
+Every order in a shopping app has a unique order number, so support can find exactly that order. That number works like a primary key.
+
+```sql
+CREATE TABLE enrolment (
+    id          INTEGER PRIMARY KEY,
+    student_id  INTEGER NOT NULL REFERENCES student(id),
+    course_code TEXT NOT NULL
+);
 ```
 
 ## Try it

@@ -8,7 +8,7 @@ objectives:
   - 'Joins, aggregates and subqueries in T-SQL'
   - Indexes and reading a query plan
   - 'Managed databases: backups, scaling and security'
-estimatedEffort: milestone-based
+estimatedEffort: about 35 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

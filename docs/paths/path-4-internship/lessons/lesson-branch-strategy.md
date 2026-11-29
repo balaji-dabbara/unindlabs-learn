@@ -8,7 +8,7 @@ objectives:
   - The squad’s branch naming and flow
   - Keeping branches up to date with `main`
   - Hotfix branches and when they are used
-estimatedEffort: milestone-based
+estimatedEffort: about 25 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

@@ -35,6 +35,10 @@ The lab is complete only when every criterion is met and you can show the eviden
 - Permissions are least-privilege and documented.
 - At least two risks are listed, each with a mitigation.
 
+## Estimated time
+
+About 1 h 45 min of focused work, not counting the stretch goal.
+
 ## Submit
 
 Written notes, shared with your mentor for review.

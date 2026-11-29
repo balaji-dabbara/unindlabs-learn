@@ -8,7 +8,7 @@ objectives:
   - 'Sprint planning, the daily stand-up, review and retrospective'
   - A sprint goal that gives the team focus
   - A definition of done the whole team agrees
-estimatedEffort: milestone-based
+estimatedEffort: about 40 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

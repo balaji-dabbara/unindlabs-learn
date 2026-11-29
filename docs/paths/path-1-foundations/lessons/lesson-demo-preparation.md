@@ -8,7 +8,7 @@ objectives:
   - 'Plan around user journeys, not code'
   - Prepare realistic data and a backup plan
   - Show one error case to prove it is robust
-estimatedEffort: milestone-based
+estimatedEffort: about 25 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->
@@ -50,6 +50,14 @@ flowchart LR
   classDef agent fill:#fde7d9,stroke:#c2500f,color:#7a3410
   classDef external fill:#ffffff,stroke:#68738b,color:#2b3550,stroke-dasharray:6 4
 ```
+
+## In the real world
+
+_Real products are simplified here to show the idea._
+
+### Product launches
+
+Product launches and conference keynotes are rehearsed many times with prepared data and backup recordings, because live demos fail in surprising ways.
 
 ## Try it
 

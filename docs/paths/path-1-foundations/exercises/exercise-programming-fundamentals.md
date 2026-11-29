@@ -35,6 +35,10 @@ The lab is complete only when every criterion is met and you can show the eviden
 - Boundary marks (0, 39, 40, 100) give the right bands.
 - No function is longer than about 25 lines.
 
+## Estimated time
+
+About 1 h 30 min of focused work, not counting the stretch goal.
+
 ## Submit
 
 Code in your repository, shared with your mentor for review.

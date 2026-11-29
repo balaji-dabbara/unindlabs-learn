@@ -8,7 +8,7 @@ objectives:
   - Sampling real interactions safely
   - Checking retrieval relevance and answer correctness
   - Following privacy rules when reviewing data
-estimatedEffort: milestone-based
+estimatedEffort: about 25 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

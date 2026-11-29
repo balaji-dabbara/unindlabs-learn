@@ -8,7 +8,7 @@ objectives:
   - The Elements panel for HTML and CSS
   - Device mode for testing phone layouts
   - Opening tools with F12 or right-click and Inspect
-estimatedEffort: milestone-based
+estimatedEffort: about 20 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->
@@ -51,6 +51,14 @@ flowchart LR
   classDef agent fill:#fde7d9,stroke:#c2500f,color:#7a3410
   classDef external fill:#ffffff,stroke:#68738b,color:#2b3550,stroke-dasharray:6 4
 ```
+
+## In the real world
+
+_Real products are simplified here to show the idea._
+
+### Seeing how a big site is built
+
+Open developer tools on any site you use, such as Amazon or YouTube, and inspect a button: you can see its HTML and every CSS rule that styles it, and edit them live (only on your screen).
 
 ## Try it
 

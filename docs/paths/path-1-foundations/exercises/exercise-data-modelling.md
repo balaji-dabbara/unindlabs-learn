@@ -35,6 +35,10 @@ The lab is complete only when every criterion is met and you can show the eviden
 - Every constraint has a reason written next to it.
 - The ER diagram matches the attribute list.
 
+## Estimated time
+
+About 1 h 15 min of focused work, not counting the stretch goal.
+
 ## Submit
 
 Written report, shared with your mentor for review.

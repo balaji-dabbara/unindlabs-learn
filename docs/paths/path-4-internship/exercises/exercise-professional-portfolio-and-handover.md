@@ -35,6 +35,10 @@ The lab is complete only when every criterion is met and you can show the eviden
 - Someone can continue your open work without asking you.
 - Mentor feedback is reflected in the final version.
 
+## Estimated time
+
+About 2 h 45 min of focused work, not counting the stretch goal.
+
 ## Submit
 
 Presentation, shared with your mentor for review.

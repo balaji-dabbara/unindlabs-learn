@@ -35,6 +35,10 @@ The lab is complete only when every criterion is met and you can show the eviden
 - The bug is found with developer tools and fixed in a commit.
 - You can explain what the Network tab shows for a failed request.
 
+## Estimated time
+
+About 1 h 15 min of focused work, not counting the stretch goal.
+
 ## Submit
 
 Written notes, shared with your mentor for review.

@@ -35,6 +35,10 @@ The lab is complete only when every criterion is met and you can show the eviden
 - The on-call engineer reviews and agrees your root-cause analysis.
 - Your runbook change is merged.
 
+## Estimated time
+
+About 2 h of focused work, not counting the stretch goal.
+
 ## Submit
 
 Written report, shared with your mentor for review.

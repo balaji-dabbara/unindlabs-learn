@@ -8,7 +8,7 @@ objectives:
   - Orchestrator and worker patterns
   - Passing context between agents
   - When multiple agents are worth the complexity
-estimatedEffort: milestone-based
+estimatedEffort: about 45 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

@@ -8,7 +8,7 @@ objectives:
   - Checking `response.ok` and the status code
   - Catching network errors with `try` and `catch`
   - Showing errors near where they happened
-estimatedEffort: milestone-based
+estimatedEffort: about 30 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->
@@ -54,6 +54,31 @@ flowchart TB
   classDef agent fill:#fde7d9,stroke:#c2500f,color:#7a3410
   classDef external fill:#ffffff,stroke:#68738b,color:#2b3550,stroke-dasharray:6 4
 ```
+
+## In the real world
+
+_Real products are simplified here to show the idea._
+
+### Handling every outcome
+
+Network failures throw; error statuses do not, so check `response.ok`.
+
+```javascript
+try {
+  const response = await fetch("/api/notes");
+  if (!response.ok) {
+    showError(`The server said ${response.status}. Please try again.`);
+    return;
+  }
+  render(await response.json());
+} catch {
+  showError("Cannot reach the server. Check your connection.");
+}
+```
+
+### Offline messages in apps you use
+
+WhatsApp shows ‘Waiting for network’ and YouTube shows ‘You’re offline’ instead of a blank screen. That is error handling designed for real users.
 
 ## Try it
 

@@ -35,6 +35,10 @@ The lab is complete only when every criterion is met and you can show the eviden
 - No write action happens without approval.
 - The logs explain every decision the agent made.
 
+## Estimated time
+
+About 4 h of focused work, not counting the stretch goal.
+
 ## Submit
 
 Code in your repository, shared with your mentor for review.

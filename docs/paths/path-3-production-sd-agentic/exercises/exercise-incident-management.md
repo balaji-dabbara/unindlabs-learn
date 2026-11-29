@@ -35,6 +35,10 @@ The lab is complete only when every criterion is met and you can show the eviden
 - The timeline and impact are recorded accurately.
 - Every postmortem action has an owner.
 
+## Estimated time
+
+About 3 h of focused work, not counting the stretch goal.
+
 ## Submit
 
 Written report, shared with your mentor for review.

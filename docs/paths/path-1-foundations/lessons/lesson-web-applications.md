@@ -8,7 +8,7 @@ objectives:
   - 'The browser downloads HTML, CSS and JavaScript from a server'
   - The page calls APIs on the backend for data
   - Updates reach every user the next time they load the page
-estimatedEffort: milestone-based
+estimatedEffort: about 25 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->
@@ -39,6 +39,28 @@ sequenceDiagram
   Browser->>API: GET /api/events
   API-->>Browser: JSON data
   Browser->>Browser: shows the page
+```
+
+## In the real world
+
+_Real products are simplified here to show the idea._
+
+### Gmail, IRCTC and Canva
+
+You use these in a browser with nothing to install. When IRCTC changes its booking page, every user sees the new version the next time they load it.
+
+### The smallest web page
+
+A browser turns HTML like this into a page. Real web apps add CSS for style and JavaScript for behaviour.
+
+```html
+<!doctype html>
+<html lang="en">
+  <body>
+    <h1>Campus events</h1>
+    <p>Welcome! Events load here.</p>
+  </body>
+</html>
 ```
 
 ## Try it

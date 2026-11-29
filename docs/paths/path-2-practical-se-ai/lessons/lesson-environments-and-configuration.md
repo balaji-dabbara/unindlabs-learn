@@ -8,7 +8,7 @@ objectives:
   - App settings and connection strings per environment
   - Matching staging to production as closely as practical
   - Keeping secrets out of the repository and the pipeline logs
-estimatedEffort: milestone-based
+estimatedEffort: about 40 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

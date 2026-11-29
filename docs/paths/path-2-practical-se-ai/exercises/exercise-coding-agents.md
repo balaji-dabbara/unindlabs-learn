@@ -35,6 +35,10 @@ The lab is complete only when every criterion is met and you can show the eviden
 - Review comments show at least one real defect you caught.
 - The comparison is backed by evidence from the pull requests, not opinion.
 
+## Estimated time
+
+About 2 h of focused work, not counting the stretch goal.
+
 ## Submit
 
 Written report, shared with your mentor for review.

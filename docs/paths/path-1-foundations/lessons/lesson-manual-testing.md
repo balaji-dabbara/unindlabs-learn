@@ -8,7 +8,7 @@ objectives:
   - Following test cases step by step
   - Recording actual results and evidence
   - Reporting bugs with steps to reproduce
-estimatedEffort: milestone-based
+estimatedEffort: about 25 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->
@@ -51,6 +51,25 @@ flowchart LR
   classDef queue fill:#f5f7fb,stroke:#68738b,color:#2b3550
   classDef agent fill:#fde7d9,stroke:#c2500f,color:#7a3410
   classDef external fill:#ffffff,stroke:#68738b,color:#2b3550,stroke-dasharray:6 4
+```
+
+## In the real world
+
+_Real products are simplified here to show the idea._
+
+### A useful bug report
+
+Steps to reproduce let anyone see the bug for themselves.
+
+```markdown
+Title: Deleting a task returns 500
+
+Steps:
+1. POST /api/tasks with title "Test"
+2. DELETE /api/tasks/{id} twice
+
+Expected: second delete returns 404
+Actual: second delete returns 500
 ```
 
 ## Try it

@@ -8,7 +8,7 @@ objectives:
   - Writing a blameless postmortem
   - Demoing the live system and its operations
   - Reflecting on what you would change
-estimatedEffort: milestone-based
+estimatedEffort: about 45 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

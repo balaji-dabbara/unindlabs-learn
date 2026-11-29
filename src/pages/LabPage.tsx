@@ -4,7 +4,7 @@ import { Header } from '../components/Header';
 import { ModuleNav, RouteBlock, Toc } from '../components/Route';
 import { submissionLabels, type Path } from '../data/curriculum';
 import { stepsOf, useProgress } from '../lib/progress';
-import { rich } from '../lib/text';
+import { formatMinutes, rich } from '../lib/text';
 
 function readChecks(key: string) {
   try {
@@ -73,6 +73,7 @@ export function LabPage({ path }: { path: Path }) {
           <p className="lesson-summary">{rich(lab.brief)}</p>
 
           <dl className="lab-facts">
+            <div><dt>Estimated time</dt><dd>About {formatMinutes(lab.minutes)}</dd></div>
             <div><dt>Submit</dt><dd>{submissionLabels[lab.submission]}</dd></div>
             <div><dt>Reviewed by</dt><dd>Your mentor</dd></div>
             <div><dt>Checklist</dt><dd>{ticked} of {itemKeys.length} done</dd></div>

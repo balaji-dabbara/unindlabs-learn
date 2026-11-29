@@ -8,7 +8,7 @@ objectives:
   - 'Choosing relational, document and key-value stores'
   - 'Cache-aside, expiry and invalidation'
   - Read replicas and consistency
-estimatedEffort: milestone-based
+estimatedEffort: about 45 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

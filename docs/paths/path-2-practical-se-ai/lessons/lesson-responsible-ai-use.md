@@ -8,7 +8,7 @@ objectives:
   - Keeping secrets and personal data out of prompts
   - Licence and attribution risks in generated code
   - Being transparent about AI use in your work
-estimatedEffort: milestone-based
+estimatedEffort: about 40 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

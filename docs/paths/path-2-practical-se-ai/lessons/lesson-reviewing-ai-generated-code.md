@@ -8,7 +8,7 @@ objectives:
   - 'Checking logic, edge cases, error handling and security'
   - Writing tests for generated code before trusting it
   - Watching for invented APIs and outdated patterns
-estimatedEffort: milestone-based
+estimatedEffort: about 40 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

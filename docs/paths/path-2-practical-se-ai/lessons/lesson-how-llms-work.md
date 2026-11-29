@@ -8,7 +8,7 @@ objectives:
   - 'Tokens, context windows and temperature'
   - Why models can sound confident and still be wrong
   - 'System, user and assistant messages'
-estimatedEffort: milestone-based
+estimatedEffort: about 20 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

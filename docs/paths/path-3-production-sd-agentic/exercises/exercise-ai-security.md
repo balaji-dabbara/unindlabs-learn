@@ -35,6 +35,10 @@ The lab is complete only when every criterion is met and you can show the eviden
 - After the fixes, no attack triggers an unapproved write or leaks a secret.
 - The attacks run automatically with your evaluations.
 
+## Estimated time
+
+About 3 h 30 min of focused work, not counting the stretch goal.
+
 ## Submit
 
 Written report, shared with your mentor for review.

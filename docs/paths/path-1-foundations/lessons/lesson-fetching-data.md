@@ -8,7 +8,7 @@ objectives:
   - '`fetch` with `async` and `await`'
   - Reading JSON with `response.json()`
   - Showing a loading state while waiting
-estimatedEffort: milestone-based
+estimatedEffort: about 25 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->
@@ -39,6 +39,31 @@ sequenceDiagram
   Page->>Page: response.json()
   Page->>Page: render the notes
 ```
+
+## In the real world
+
+_Real products are simplified here to show the idea._
+
+### Loading notes with fetch
+
+The page asks the API for data and renders it.
+
+```javascript
+async function loadNotes() {
+  list.textContent = "Loading…";
+  const response = await fetch("/api/notes");
+  const notes = await response.json();
+  list.replaceChildren(...notes.map((note) => {
+    const item = document.createElement("li");
+    item.textContent = note.text;
+    return item;
+  }));
+}
+```
+
+### Infinite scroll
+
+Instagram and YouTube fetch the next batch of posts or videos as you scroll near the bottom, instead of loading everything at once.
 
 ## Try it
 

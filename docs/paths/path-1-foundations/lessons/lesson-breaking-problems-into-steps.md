@@ -8,7 +8,7 @@ objectives:
   - Split a problem into smaller problems you can solve one at a time
   - Order the steps so each one builds on the last
   - Solve and test each step before moving on
-estimatedEffort: milestone-based
+estimatedEffort: about 25 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->
@@ -53,6 +53,14 @@ flowchart TB
   classDef agent fill:#fde7d9,stroke:#c2500f,color:#7a3410
   classDef external fill:#ffffff,stroke:#68738b,color:#2b3550,stroke-dasharray:6 4
 ```
+
+## In the real world
+
+_Real products are simplified here to show the idea._
+
+### Ordering food, step by step
+
+Even “order food” is many steps: find restaurants near you, show their menus, build a basket, check the address, take payment, send the order to the restaurant and track delivery. Each step can be built and tested on its own.
 
 ## Try it
 

@@ -8,7 +8,7 @@ objectives:
   - 'Resources, URLs and methods'
   - Status codes and problem details for errors
   - 'Pagination, filtering and versioning'
-estimatedEffort: milestone-based
+estimatedEffort: about 20 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

@@ -8,7 +8,7 @@ objectives:
   - Bounded contexts and data ownership
   - 'Monolith, modular monolith and microservices'
   - 'Coupling, cohesion and the cost of distribution'
-estimatedEffort: milestone-based
+estimatedEffort: about 50 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

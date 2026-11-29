@@ -8,7 +8,7 @@ objectives:
   - Structured logging with `ILogger`
   - 'Requests, dependencies, exceptions and traces in Application Insights'
   - Finding one user’s request by its operation id
-estimatedEffort: milestone-based
+estimatedEffort: about 40 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

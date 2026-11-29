@@ -8,7 +8,7 @@ objectives:
   - 'Cloud providers rent compute, storage and databases on demand'
   - You can scale up for busy times and down when it is quiet
   - Managed services take over work such as backups and patching
-estimatedEffort: milestone-based
+estimatedEffort: about 25 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->
@@ -54,6 +54,18 @@ flowchart LR
   classDef agent fill:#fde7d9,stroke:#c2500f,color:#7a3410
   classDef external fill:#ffffff,stroke:#68738b,color:#2b3550,stroke-dasharray:6 4
 ```
+
+## In the real world
+
+_Real products are simplified here to show the idea._
+
+### The three big clouds
+
+Microsoft Azure, Amazon Web Services (AWS) and Google Cloud all rent the same building blocks: virtual machines, app hosting, databases, storage and AI services. Azure App Service, AWS Elastic Beanstalk and Google App Engine all host web apps without you managing servers.
+
+### Results day on a college portal
+
+A results website is quiet all year and then overloaded for a day. On a cloud platform it can scale out to many servers for results day and back down afterwards, so the college pays for the busy day only.
 
 ## Try it
 

@@ -8,7 +8,7 @@ objectives:
   - Fetching data in effects or with a data library
   - 'Loading, empty, error and success states'
   - Showing server validation errors next to the right field
-estimatedEffort: milestone-based
+estimatedEffort: about 45 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

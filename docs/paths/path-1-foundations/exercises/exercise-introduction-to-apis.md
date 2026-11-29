@@ -35,6 +35,10 @@ The lab is complete only when every criterion is met and you can show the eviden
 - The JSON types are all identified.
 - The failed request is explained in plain language.
 
+## Estimated time
+
+About 1 h of focused work, not counting the stretch goal.
+
 ## Submit
 
 Written notes, shared with your mentor for review.

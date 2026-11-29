@@ -8,7 +8,7 @@ objectives:
   - 'One-to-many: one course has many lessons'
   - 'Many-to-many: students and courses, through an enrolments table'
   - Foreign keys enforce relationships
-estimatedEffort: milestone-based
+estimatedEffort: about 25 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->
@@ -47,6 +47,25 @@ erDiagram
     date enrolled_on
   }
 ```
+
+## In the real world
+
+_Real products are simplified here to show the idea._
+
+### Students and courses
+
+One student takes many courses and one course has many students, so a linking table holds the pairs.
+
+```sql
+SELECT s.name, e.course_code
+FROM student s
+JOIN enrolment e ON e.student_id = s.id
+ORDER BY s.name;
+```
+
+### Customers and orders
+
+In an online shop, one customer has many orders, but each order belongs to one customer: a one-to-many relationship.
 
 ## Try it
 

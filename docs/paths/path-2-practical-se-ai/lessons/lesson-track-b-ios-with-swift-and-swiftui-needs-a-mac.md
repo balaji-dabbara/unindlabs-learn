@@ -8,7 +8,7 @@ objectives:
   - Swift basics for C# developers
   - SwiftUI views and state
   - Calling an API with `async`/`await`
-estimatedEffort: milestone-based
+estimatedEffort: about 40 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

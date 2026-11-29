@@ -8,7 +8,7 @@ objectives:
   - What embeddings are and how similarity works
   - Chunking documents and indexing them
   - 'Vector, keyword and hybrid search'
-estimatedEffort: milestone-based
+estimatedEffort: about 20 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

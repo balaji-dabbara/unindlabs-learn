@@ -8,7 +8,7 @@ objectives:
   - 'Review for correctness, readability and tests'
   - 'Comments that are specific, kind and actionable'
   - Responding with changes or a clear reason
-estimatedEffort: milestone-based
+estimatedEffort: about 20 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->
@@ -39,6 +39,24 @@ sequenceDiagram
   Reviewer-->>Author: approves
   Author->>Author: merges into main
 ```
+
+## In the real world
+
+_Real products are simplified here to show the idea._
+
+### Helpful review comments
+
+Specific, kind and actionable.
+
+```
+Question: what happens if dueOn is in the past when the task is created?
+Suggestion: could we move this check into Task.Validate() so the API and tests share it?
+Nice: the test names make the rules very clear.
+```
+
+### Review at scale
+
+Open-source projects such as .NET and React accept changes only after review by maintainers, often with automated checks first.
 
 ## Try it
 

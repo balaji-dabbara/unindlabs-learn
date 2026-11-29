@@ -8,7 +8,7 @@ objectives:
   - 'App Service plans, apps and deployment slots'
   - Deploying a .NET app and serving a front end
   - Health checks and HTTPS by default
-estimatedEffort: milestone-based
+estimatedEffort: about 35 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

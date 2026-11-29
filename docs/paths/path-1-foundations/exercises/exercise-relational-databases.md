@@ -35,6 +35,10 @@ The lab is complete only when every criterion is met and you can show the eviden
 - The foreign keys reject the invalid enrolment.
 - The script runs on an empty database without errors.
 
+## Estimated time
+
+About 2 h of focused work, not counting the stretch goal.
+
 ## Submit
 
 Code in your repository, shared with your mentor for review.

@@ -8,7 +8,7 @@ objectives:
   - Deploy jobs that run after tests pass
   - Environments with approvals for production
   - Authenticating to Azure without long-lived secrets (OpenID Connect)
-estimatedEffort: milestone-based
+estimatedEffort: about 35 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

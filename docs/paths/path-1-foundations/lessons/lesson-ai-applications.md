@@ -8,7 +8,7 @@ objectives:
   - The app sends a prompt to a model API and gets a response
   - 'Good AI apps add your own data, rules and checks around the model'
   - 'Model answers can be wrong, so apps must handle that'
-estimatedEffort: milestone-based
+estimatedEffort: about 30 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->
@@ -53,6 +53,18 @@ flowchart LR
   classDef agent fill:#fde7d9,stroke:#c2500f,color:#7a3410
   classDef external fill:#ffffff,stroke:#68738b,color:#2b3550,stroke-dasharray:6 4
 ```
+
+## In the real world
+
+_Real products are simplified here to show the idea._
+
+### ChatGPT, Microsoft Copilot and Google Gemini
+
+These assistants send your message to a large language model and show its answer. Many other apps now use the same idea, such as a shopping site summarising product reviews.
+
+### Cloud AI services
+
+Azure OpenAI, Amazon Bedrock and Google Vertex AI let developers call AI models from their own apps through an API, with the provider running the model.
 
 ## Try it
 

@@ -8,7 +8,7 @@ objectives:
   - 'Validate type, length, format and range'
   - Validate on the server even if the browser also checks
   - Return clear 400 errors that say what to fix
-estimatedEffort: milestone-based
+estimatedEffort: about 25 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->
@@ -53,6 +53,24 @@ flowchart LR
   classDef queue fill:#f5f7fb,stroke:#68738b,color:#2b3550
   classDef agent fill:#fde7d9,stroke:#c2500f,color:#7a3410
   classDef external fill:#ffffff,stroke:#68738b,color:#2b3550,stroke-dasharray:6 4
+```
+
+## In the real world
+
+_Real products are simplified here to show the idea._
+
+### Validating on the server
+
+Reject bad input with a clear 400 response.
+
+```csharp
+app.MapPost("/api/tasks", (TaskInput input) =>
+{
+    if (string.IsNullOrWhiteSpace(input.Title) || input.Title.Length > 100)
+        return Results.BadRequest("Title is required and must be 100 characters or fewer.");
+    // save the task...
+    return Results.Created("/api/tasks", input);
+});
 ```
 
 ## Try it

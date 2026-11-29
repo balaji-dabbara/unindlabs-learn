@@ -8,7 +8,7 @@ objectives:
   - Approval before actions that change data or cost money
   - Showing the agent’s reasoning and proposed action clearly
   - Escalating when confidence is low
-estimatedEffort: milestone-based
+estimatedEffort: about 50 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

@@ -8,7 +8,7 @@ objectives:
   - 'Common patterns: two pointers, sliding window, hash maps, BFS and DFS'
   - Talking through your approach before coding
   - Testing your solution with edge cases
-estimatedEffort: milestone-based
+estimatedEffort: about 20 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

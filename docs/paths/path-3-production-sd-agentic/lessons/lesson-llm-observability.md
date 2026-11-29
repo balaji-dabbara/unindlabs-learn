@@ -8,7 +8,7 @@ objectives:
   - Tracing model calls and tool calls
   - 'Tracking tokens, cost and latency'
   - Privacy when logging prompts and responses
-estimatedEffort: milestone-based
+estimatedEffort: about 50 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

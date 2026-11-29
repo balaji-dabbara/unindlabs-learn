@@ -8,7 +8,7 @@ objectives:
   - 'DNS, TCP and TLS in a request’s journey'
   - 'Browsers, servers, proxies and caches'
   - Statelessness and how cookies and tokens carry state
-estimatedEffort: milestone-based
+estimatedEffort: about 25 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

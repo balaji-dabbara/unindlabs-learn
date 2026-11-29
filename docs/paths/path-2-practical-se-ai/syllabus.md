@@ -29,15 +29,17 @@ Work through the lessons, then finish the module lab. A lab is complete only whe
 
 **Goal:** Write well-structured C#, work in Git like a team engineer, and use AI assistants critically from the first day.
 
-#### Professional C# and .NET
+**Estimated effort:** about 22 h of lessons and labs, plus the milestone project.
+
+#### Professional C# and .NET (about 5 h 35 min)
 
 Lessons:
 
-- Object-oriented design
-- Collections & LINQ
-- Async & error handling
-- Data structures & problem solving
-- Clean, readable code
+- Object-oriented design (40 min)
+- Collections & LINQ (40 min)
+- Async & error handling (40 min)
+- Data structures & problem solving (20 min)
+- Clean, readable code (30 min)
 
 **Module lab: Library domain model**
 
@@ -56,16 +58,16 @@ Done when:
 - No duplicated logic, and no method longer than about 30 lines.
 - The code passes `dotnet format` and builds with no warnings.
 
-Submit: Code in your repository. Stretch: Load the data asynchronously from a JSON file.
+Estimated time: about 2 h 45 min. Submit: Code in your repository. Stretch: Load the data asynchronously from a JSON file.
 
-#### Developer tooling
+#### Developer tooling (about 5 h 45 min)
 
 Lessons:
 
-- Terminal & PowerShell
-- Visual Studio & VS Code debugging
-- NuGet & npm
-- Environment setup & configuration
+- Terminal & PowerShell (40 min)
+- Visual Studio & VS Code debugging (35 min)
+- NuGet & npm (40 min)
+- Environment setup & configuration (35 min)
 
 **Module lab: Script your setup**
 
@@ -84,16 +86,16 @@ Done when:
 - No secrets or machine-specific paths are in the repository.
 - The root-cause note explains the bug in two or three sentences.
 
-Submit: Code in your repository. Stretch: Add a dev container definition so the project opens ready to run.
+Estimated time: about 3 h 15 min. Submit: Code in your repository. Stretch: Add a dev container definition so the project opens ready to run.
 
-#### Git & collaboration
+#### Git & collaboration (about 4 h 45 min)
 
 Lessons:
 
-- Branching strategies
-- Pull requests on GitHub
-- Code review
-- Resolving conflicts
+- Branching strategies (35 min)
+- Pull requests on GitHub (25 min)
+- Code review (20 min)
+- Resolving conflicts (40 min)
 
 **Module lab: Team feature branches**
 
@@ -112,16 +114,16 @@ Done when:
 - `main` builds and passes tests after every merge.
 - The history tells the story of each change.
 
-Submit: Code in your repository. Stretch: Add a CODEOWNERS file.
+Estimated time: about 2 h 45 min. Submit: Code in your repository. Stretch: Add a CODEOWNERS file.
 
-#### AI-assisted development
+#### AI-assisted development (about 5 h 55 min)
 
 Lessons:
 
-- AI coding assistants in the editor
-- Prompting and planning tasks
-- Reviewing AI-generated code
-- Responsible AI use
+- AI coding assistants in the editor (40 min)
+- Prompting and planning tasks (40 min)
+- Reviewing AI-generated code (40 min)
+- Responsible AI use (40 min)
 
 **Module lab: Pair with an assistant**
 
@@ -140,7 +142,7 @@ Done when:
 - The pull request names at least one defect you caught in the AI output.
 - You can explain all merged code without the assistant.
 
-Submit: Code in your repository. Stretch: Compare two assistants on the same task and record the differences.
+Estimated time: about 3 h 15 min. Submit: Code in your repository. Stretch: Compare two assistants on the same task and record the differences.
 
 **Milestone project:**
 
@@ -150,15 +152,17 @@ Submit: Code in your repository. Stretch: Compare two assistants on the same tas
 
 **Goal:** Design a database and expose it through a well-tested ASP.NET Core API that CI checks on every change.
 
-#### Web & APIs with ASP.NET Core
+**Estimated effort:** about 21 h of lessons and labs, plus the milestone project.
+
+#### Web & APIs with ASP.NET Core (about 5 h 40 min)
 
 Lessons:
 
-- How the web works
-- HTTP & REST
-- ASP.NET Core Web APIs
-- Real-time with SignalR
-- Authentication basics
+- How the web works (25 min)
+- HTTP & REST (20 min)
+- ASP.NET Core Web APIs (45 min)
+- Real-time with SignalR (35 min)
+- Authentication basics (35 min)
 
 **Module lab: Event booking API**
 
@@ -177,16 +181,16 @@ Done when:
 - Booking without signing in returns 401.
 - An event cannot be overbooked, even when two clients book at the same moment.
 
-Submit: Code in your repository. Stretch: Add rate limiting to the booking endpoint.
+Estimated time: about 3 h. Submit: Code in your repository. Stretch: Add rate limiting to the booking endpoint.
 
-#### Databases
+#### Databases (about 5 h 30 min)
 
 Lessons:
 
-- SQL & Azure SQL
-- Data modelling
-- Entity Framework Core
-- Migrations
+- SQL & Azure SQL (35 min)
+- Data modelling (40 min)
+- Entity Framework Core (35 min)
+- Migrations (40 min)
 
 **Module lab: Schema and migrations**
 
@@ -205,15 +209,15 @@ Done when:
 - Constraints reject invalid data.
 - The main list endpoint has no N+1 queries, shown in the logs.
 
-Submit: Code in your repository. Stretch: Write a migration that changes a column without losing data.
+Estimated time: about 3 h. Submit: Code in your repository. Stretch: Write a migration that changes a column without losing data.
 
-#### Testing & quality
+#### Testing & quality (about 5 h 20 min)
 
 Lessons:
 
-- Unit & integration tests with xUnit
-- Linting & formatting
-- Test-driven habits
+- Unit & integration tests with xUnit (35 min)
+- Linting & formatting (40 min)
+- Test-driven habits (35 min)
 
 **Module lab: Test the API**
 
@@ -232,15 +236,15 @@ Done when:
 - All tests run with one command and need no manual setup.
 - Zero analyser warnings.
 
-Submit: Code in your repository. Stretch: Measure coverage and add tests for the weakest area.
+Estimated time: about 3 h 30 min. Submit: Code in your repository. Stretch: Measure coverage and add tests for the weakest area.
 
-#### Continuous integration
+#### Continuous integration (about 4 h 45 min)
 
 Lessons:
 
-- GitHub Actions basics
-- Running tests on every pull request
-- Branch protection & required checks
+- GitHub Actions basics (40 min)
+- Running tests on every pull request (45 min)
+- Branch protection & required checks (20 min)
 
 **Module lab: CI pipeline**
 
@@ -259,7 +263,7 @@ Done when:
 - A pull request with a failing test cannot be merged.
 - The workflow file is readable and commented.
 
-Submit: Code in your repository. Stretch: Publish test results as a summary on the pull request.
+Estimated time: about 3 h. Submit: Code in your repository. Stretch: Publish test results as a summary on the pull request.
 
 **Milestone project:**
 
@@ -269,14 +273,16 @@ Submit: Code in your repository. Stretch: Publish test results as a summary on t
 
 **Goal:** Build a React front end for your API and deploy the whole app to Azure through a pipeline.
 
-#### React with TypeScript
+**Estimated effort:** about 11 h of lessons and labs, plus the milestone project.
+
+#### React with TypeScript (about 5 h 25 min)
 
 Lessons:
 
-- TypeScript essentials
-- Components, props & state
-- Calling APIs & handling errors
-- Accessibility in practice
+- TypeScript essentials (20 min)
+- Components, props & state (40 min)
+- Calling APIs & handling errors (45 min)
+- Accessibility in practice (40 min)
 
 **Module lab: Booking front end**
 
@@ -295,16 +301,16 @@ Done when:
 - Every API state has a visible UI.
 - The Lighthouse accessibility score is 90 or above.
 
-Submit: Code in your repository. Stretch: Add component tests for the booking form.
+Estimated time: about 3 h. Submit: Code in your repository. Stretch: Add component tests for the booking form.
 
-#### Cloud basics on Azure
+#### Cloud basics on Azure (about 5 h 30 min)
 
 Lessons:
 
-- Deploying to Azure App Service
-- Environments & configuration
-- Deploying from GitHub Actions
-- Logs & Application Insights
+- Deploying to Azure App Service (35 min)
+- Environments & configuration (40 min)
+- Deploying from GitHub Actions (35 min)
+- Logs & Application Insights (40 min)
 
 **Module lab: Deploy through a pipeline**
 
@@ -323,7 +329,7 @@ Done when:
 - A production deploy needs an approval.
 - You can show a request trace in Application Insights.
 
-Submit: Live demo. Stretch: Add a health-check endpoint and an alert when it fails.
+Estimated time: about 3 h. Submit: Live demo. Stretch: Add a health-check endpoint and an alert when it fails.
 
 **Milestone project:**
 
@@ -333,14 +339,16 @@ Submit: Live demo. Stretch: Add a health-check endpoint and an alert when it fai
 
 **Goal:** Delegate work to coding agents safely, add LLM and RAG features to an app, and connect agents to tools with MCP.
 
-#### Coding agents
+**Estimated effort:** about 13 h of lessons and labs, plus the milestone project.
+
+#### Coding agents (about 3 h 55 min)
 
 Lessons:
 
-- Coding agents: GitHub Copilot, Claude Code, OpenAI Codex & Cursor
-- Delegating a ticket to an agent
-- Agent instruction files & context
-- Reviewing agent pull requests
+- Coding agents: GitHub Copilot, Claude Code, OpenAI Codex & Cursor (35 min)
+- Delegating a ticket to an agent (20 min)
+- Agent instruction files & context (40 min)
+- Reviewing agent pull requests (20 min)
 
 **Module lab: Agent sprint**
 
@@ -359,16 +367,16 @@ Done when:
 - Review comments show at least one real defect you caught.
 - The comparison is backed by evidence from the pull requests, not opinion.
 
-Submit: Written report. Stretch: Give the same issue to a second agent and compare the results.
+Estimated time: about 2 h. Submit: Written report. Stretch: Give the same issue to a second agent and compare the results.
 
-#### Building with LLMs
+#### Building with LLMs (about 5 h 10 min)
 
 Lessons:
 
-- How LLMs work
-- Azure OpenAI APIs & tool calling
-- Embeddings & Azure AI Search
-- Intro to RAG
+- How LLMs work (20 min)
+- Azure OpenAI APIs & tool calling (35 min)
+- Embeddings & Azure AI Search (20 min)
+- Intro to RAG (40 min)
 
 **Module lab: Ask your documents**
 
@@ -387,15 +395,15 @@ Done when:
 - The score on your test set is recorded, and each failure is analysed.
 - No prompts with secrets and no keys are in source code.
 
-Submit: Code in your repository. Stretch: Compare two chunking strategies on your test set.
+Estimated time: about 3 h 15 min. Submit: Code in your repository. Stretch: Compare two chunking strategies on your test set.
 
-#### Intro to MCP
+#### Intro to MCP (about 3 h 45 min)
 
 Lessons:
 
-- What MCP is
-- Connecting an agent to MCP servers
-- Using MCP tools safely
+- What MCP is (45 min)
+- Connecting an agent to MCP servers (35 min)
+- Using MCP tools safely (40 min)
 
 **Module lab: Connect an MCP server**
 
@@ -414,7 +422,7 @@ Done when:
 - Permissions are least-privilege and documented.
 - At least two risks are listed, each with a mitigation.
 
-Submit: Written notes. Stretch: Write a small MCP server with one read-only tool.
+Estimated time: about 1 h 45 min. Submit: Written notes. Stretch: Write a small MCP server with one read-only tool.
 
 **Milestone project:**
 
@@ -424,14 +432,16 @@ Submit: Written notes. Stretch: Write a small MCP server with one read-only tool
 
 **Goal:** Understand how mobile apps, extensions and AI apps are built, and ship a first build on the platform track you choose.
 
-#### Introduction to platforms
+**Estimated effort:** about 5 h 20 min of lessons and labs, plus the milestone project.
+
+#### Introduction to platforms (about 5 h 20 min)
 
 Lessons:
 
-- Track A: Android with Kotlin & Jetpack Compose
-- Track B: iOS with Swift & SwiftUI (needs a Mac)
-- Track C: Browser & VS Code extensions
-- A first look at ChatGPT, Claude & Teams apps
+- Track A: Android with Kotlin & Jetpack Compose (40 min)
+- Track B: iOS with Swift & SwiftUI (needs a Mac) (40 min)
+- Track C: Browser & VS Code extensions (35 min)
+- A first look at ChatGPT, Claude & Teams apps (40 min)
 
 **Module lab: First build on your track**
 
@@ -450,7 +460,7 @@ Done when:
 - Errors are handled with clear messages.
 - The README explains how the platform differs from the web app you built.
 
-Submit: Live demo. Stretch: Publish to a test channel, such as internal testing, TestFlight or an unlisted store listing.
+Estimated time: about 2 h 45 min. Submit: Live demo. Stretch: Publish to a test channel, such as internal testing, TestFlight or an unlisted store listing.
 
 **Milestone project:**
 
@@ -460,14 +470,16 @@ Submit: Live demo. Stretch: Publish to a test channel, such as internal testing,
 
 **Goal:** Plan, build and demo a real product with your team, and get ready to explain your work in interviews.
 
-#### Project execution
+**Estimated effort:** about 8 h 40 min of lessons and labs, plus the capstone project.
+
+#### Project execution (about 4 h 35 min)
 
 Lessons:
 
-- Agile sprints
-- Issue tracking
-- Estimation
-- Demos & retrospectives
+- Agile sprints (40 min)
+- Issue tracking (30 min)
+- Estimation (35 min)
+- Demos & retrospectives (35 min)
 
 **Module lab: Sprint zero**
 
@@ -486,17 +498,17 @@ Done when:
 - The definition of done includes tests, review and deployment.
 - Your mentor approves the sprint plan.
 
-Submit: Written report. Stretch: Set up a project board with automation for issue status.
+Estimated time: about 2 h 15 min. Submit: Written report. Stretch: Set up a project board with automation for issue status.
 
-#### Interview readiness
+#### Interview readiness (about 4 h 5 min)
 
 Lessons:
 
-- Data structures & algorithms practice
-- Complexity analysis (Big O)
-- System design basics for interviews
-- Explaining your projects
-- Mock technical interviews
+- Data structures & algorithms practice (20 min)
+- Complexity analysis (Big O) (20 min)
+- System design basics for interviews (20 min)
+- Explaining your projects (30 min)
+- Mock technical interviews (35 min)
 
 **Module lab: Mock interview loop**
 
@@ -515,7 +527,7 @@ Done when:
 - Mock interview feedback is recorded with an action for each point.
 - Your walkthrough is short, clear and names your own contribution.
 
-Submit: Presentation. Stretch: Do a second mock interview with a different mentor.
+Estimated time: about 2 h. Submit: Presentation. Stretch: Do a second mock interview with a different mentor.
 
 **Capstone project:**
 

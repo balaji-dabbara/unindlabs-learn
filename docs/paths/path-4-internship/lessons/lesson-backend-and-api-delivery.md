@@ -8,7 +8,7 @@ objectives:
   - Backwards-compatible API changes
   - Safe database changes on live data
   - Validating behaviour with tests and logs
-estimatedEffort: milestone-based
+estimatedEffort: about 20 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

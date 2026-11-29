@@ -8,7 +8,7 @@ objectives:
   - 'App registrations, tokens and scopes'
   - Role-based access control for users and for Azure resources
   - Managed identities for services
-estimatedEffort: milestone-based
+estimatedEffort: about 40 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

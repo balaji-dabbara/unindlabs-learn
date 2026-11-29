@@ -8,7 +8,7 @@ objectives:
   - 'Inline completions, chat and edits in the editor'
   - 'Giving context: open files, comments and clear names'
   - Accepting suggestions only after reading them
-estimatedEffort: milestone-based
+estimatedEffort: about 40 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

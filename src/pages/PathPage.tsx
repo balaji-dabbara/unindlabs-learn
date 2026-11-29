@@ -2,9 +2,9 @@ import { useEffect } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { Header } from '../components/Header';
 import { ProgressBar, StepMark } from '../components/Progress';
-import { labsOf, lessonsOf, modulesOf, paths, type Path } from '../data/curriculum';
+import { labsOf, lessonsOf, milestoneMinutes, moduleMinutes, modulesOf, pathMinutes, paths, type Module, type Path } from '../data/curriculum';
 import { isModuleDone, stepsOf, summarise, useProgress } from '../lib/progress';
-import { plural } from '../lib/text';
+import { formatMinutes, plural } from '../lib/text';
 
 export function PathPage({ path }: { path: Path }) {
   const { done } = useProgress(path.id);
@@ -21,6 +21,15 @@ export function PathPage({ path }: { path: Path }) {
 
   const stepNumber = (id: string) => steps.findIndex((step) => step.id === id) + 1;
   const stateOf = (id: string) => (done.includes(id) ? 'done' : summary.next?.id === id ? 'current' : 'todo');
+  /** Estimated time still to do in these modules, counting only unfinished lessons and labs. */
+  const remaining = (modules: Module[]) =>
+    modules.reduce(
+      (total, module) =>
+        total +
+        module.lessons.filter((lesson) => !done.includes(lesson.id)).reduce((sum, lesson) => sum + lesson.content.minutes, 0) +
+        (done.includes(module.lab.id) ? 0 : module.lab.minutes),
+      0,
+    );
 
   return (
     <>
@@ -38,6 +47,9 @@ export function PathPage({ path }: { path: Path }) {
             <p className="lp-card__meta">
               {path.level} · {plural(path.milestones.length, 'milestone')} · {plural(modulesOf(path).length, 'module')} · {plural(lessonsOf(path).length, 'lesson')} · {plural(labsOf(path).length, 'lab')}
             </p>
+            <p className="lp-card__meta">
+              About {formatMinutes(pathMinutes(path))} of lessons and labs, plus milestone projects · {path.pace}
+            </p>
             <p className="lp-path-hero__audience"><strong>Who it’s for:</strong> {path.audience}.</p>
           </div>
           <aside className="resume-card" aria-label="Your progress">
@@ -46,7 +58,7 @@ export function PathPage({ path }: { path: Path }) {
               <>
                 <p className="resume-card__next">
                   {summary.status === 'not-started' ? 'First step' : 'Up next'}: <strong>{summary.next.title}</strong>
-                  <span>{summary.next.kind === 'lab' ? 'Module lab' : 'Lesson'} · {summary.next.module.title}</span>
+                  <span>{summary.next.kind === 'lab' ? 'Module lab' : 'Lesson'} · {formatMinutes((summary.next.kind === 'lab' ? summary.next.item.minutes : summary.next.item.content.minutes))} · {summary.next.module.title}</span>
                 </p>
                 <Link className="button" to={summary.next.href}>
                   {summary.status === 'not-started' ? 'Start the path' : 'Continue'} <span aria-hidden="true">→</span>
@@ -88,14 +100,23 @@ export function PathPage({ path }: { path: Path }) {
                     <p className="stepper__label">
                       Milestone {index + 1}{milestone.capstone ? ' · Capstone' : ''} · {finished} of {ids.length} steps done
                     </p>
+                    <p className="stepper__time">
+                      <span>About {formatMinutes(milestoneMinutes(milestone))} of lessons and labs</span>
+                      {finished > 0 && finished < ids.length && <span> · {formatMinutes(remaining(milestone.modules))} left</span>}
+                      {milestone.projects.length > 0 && <span> · plus {milestone.projects.length === 1 ? 'the milestone project' : `${milestone.projects.length} milestone projects`}</span>}
+                      {milestone.capstone && <span> · plus the capstone project</span>}
+                    </p>
                     <h3>{milestone.title}</h3>
                     <p className="stepper__goal">{milestone.goal}</p>
 
                     {milestone.modules.map((module) => (
                       <section className="module-block" key={module.id} aria-label={module.title}>
                         <h4>
-                          {module.title}
+                          <span className="module-block__title">{module.title}</span>
                           {isModuleDone(module, done) && <span className="chip chip--done">Module complete</span>}
+                          <span className="module-block__time" aria-label={`Estimated time: ${formatMinutes(moduleMinutes(module))}`}>
+                            {formatMinutes(moduleMinutes(module))}
+                          </span>
                         </h4>
                         <ul className="step-list">
                           {module.lessons.map((lesson) => (
@@ -104,7 +125,7 @@ export function PathPage({ path }: { path: Path }) {
                                 <StepMark state={stateOf(lesson.id)} />
                                 <span className="step-row__type">Lesson {stepNumber(lesson.id)}</span>
                                 <span className="step-row__title">{lesson.title}</span>
-                                {lesson.diagram && <span className="chip">Diagram</span>}
+                                <span className="step-row__time">{formatMinutes(lesson.content.minutes)}</span>
                               </Link>
                             </li>
                           ))}
@@ -113,7 +134,7 @@ export function PathPage({ path }: { path: Path }) {
                               <StepMark state={stateOf(module.lab.id)} />
                               <span className="step-row__type">Lab</span>
                               <span className="step-row__title">{module.lab.title}</span>
-                              <span className="chip chip--accent">Hands-on</span>
+                              <span className="step-row__time">{formatMinutes(module.lab.minutes)}</span>
                             </Link>
                           </li>
                         </ul>

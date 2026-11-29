@@ -8,7 +8,7 @@ objectives:
   - 'Bots, message extensions and tabs'
   - Authentication with Entra ID single sign-on
   - Packaging and admin approval
-estimatedEffort: milestone-based
+estimatedEffort: about 20 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

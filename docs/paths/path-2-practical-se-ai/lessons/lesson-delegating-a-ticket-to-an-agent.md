@@ -8,7 +8,7 @@ objectives:
   - Writing well-scoped issues with acceptance criteria
   - Pointing the agent at tests and conventions
   - Checking the plan before letting it change code
-estimatedEffort: milestone-based
+estimatedEffort: about 20 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

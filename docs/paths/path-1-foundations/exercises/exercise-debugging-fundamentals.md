@@ -35,6 +35,10 @@ The lab is complete only when every criterion is met and you can show the eviden
 - NOTES.md explains the root cause of each bug, not just the fix.
 - You can explain every changed line without the assistant.
 
+## Estimated time
+
+About 2 h of focused work, not counting the stretch goal.
+
 ## Submit
 
 Code in your repository, shared with your mentor for review.

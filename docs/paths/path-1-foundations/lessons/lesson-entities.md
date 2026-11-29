@@ -8,7 +8,7 @@ objectives:
   - Entities usually come from the nouns in the problem
   - Each entity becomes a table
   - 'Events, such as a loan, can be entities too'
-estimatedEffort: milestone-based
+estimatedEffort: about 15 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->
@@ -35,6 +35,14 @@ erDiagram
   BOOK ||--o{ LOAN : "is lent in"
   AUTHOR ||--o{ BOOK : "writes"
 ```
+
+## In the real world
+
+_Real products are simplified here to show the idea._
+
+### Entities in a food delivery app
+
+Reading “customers order dishes from restaurants and partners deliver them” gives the entities: customer, order, dish, restaurant and delivery partner. The order is an event, but it is still an entity.
 
 ## Try it
 

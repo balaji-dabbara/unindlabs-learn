@@ -35,6 +35,10 @@ The lab is complete only when every criterion is met and you can show the eviden
 - No direct commits to `main` after the exercise starts.
 - Both changes still work after the conflict is resolved.
 
+## Estimated time
+
+About 1 h 45 min of focused work, not counting the stretch goal.
+
 ## Submit
 
 Code in your repository, shared with your mentor for review.

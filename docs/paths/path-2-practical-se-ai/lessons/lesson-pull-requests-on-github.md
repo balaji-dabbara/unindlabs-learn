@@ -8,7 +8,7 @@ objectives:
   - Descriptions that link the issue and explain the change
   - Draft pull requests for early feedback
   - Keeping pull requests small and focused
-estimatedEffort: milestone-based
+estimatedEffort: about 25 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

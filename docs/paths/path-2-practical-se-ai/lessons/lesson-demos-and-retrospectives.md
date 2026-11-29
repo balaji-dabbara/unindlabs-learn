@@ -8,7 +8,7 @@ objectives:
   - Demoing working software against the sprint goal
   - Running a blameless retrospective
   - Turning retrospective points into owned actions
-estimatedEffort: milestone-based
+estimatedEffort: about 35 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

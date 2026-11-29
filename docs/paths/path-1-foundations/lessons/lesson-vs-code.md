@@ -8,7 +8,7 @@ objectives:
   - 'Opening a project folder, not single files'
   - 'IntelliSense, the integrated terminal and the Problems panel'
   - 'Extensions, such as the C# Dev Kit'
-estimatedEffort: milestone-based
+estimatedEffort: about 30 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->
@@ -51,6 +51,23 @@ flowchart LR
   classDef agent fill:#fde7d9,stroke:#c2500f,color:#7a3410
   classDef external fill:#ffffff,stroke:#68738b,color:#2b3550,stroke-dasharray:6 4
 ```
+
+## In the real world
+
+_Real products are simplified here to show the idea._
+
+### Open a project from the terminal
+
+Opening the folder, not a single file, lets VS Code understand the whole project.
+
+```bash
+cd my-first-app
+code .
+```
+
+### Used by professionals
+
+VS Code is used widely across companies of every size, and the same editor works on Windows, macOS and Linux and in the browser through GitHub Codespaces.
 
 ## Try it
 

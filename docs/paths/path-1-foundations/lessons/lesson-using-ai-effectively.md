@@ -8,7 +8,7 @@ objectives:
   - 'Ask for explanations and reasons, not just answers'
   - Use AI to check your understanding after you try first
   - 'Keep ownership: you must understand what you submit'
-estimatedEffort: milestone-based
+estimatedEffort: about 15 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->
@@ -49,6 +49,14 @@ flowchart LR
   classDef agent fill:#fde7d9,stroke:#c2500f,color:#7a3410
   classDef external fill:#ffffff,stroke:#68738b,color:#2b3550,stroke-dasharray:6 4
 ```
+
+## In the real world
+
+_Real products are simplified here to show the idea._
+
+### GitHub Copilot, ChatGPT and Claude
+
+Developers use these assistants to explain unfamiliar code, suggest tests and draft documentation. The best results come from people who already tried the problem and ask specific questions.
 
 ## Try it
 

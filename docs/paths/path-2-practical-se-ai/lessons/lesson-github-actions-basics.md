@@ -8,7 +8,7 @@ objectives:
   - 'Workflows, jobs, steps and runners'
   - Triggers such as `push` and `pull_request`
   - Using marketplace actions and pinning versions
-estimatedEffort: milestone-based
+estimatedEffort: about 40 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

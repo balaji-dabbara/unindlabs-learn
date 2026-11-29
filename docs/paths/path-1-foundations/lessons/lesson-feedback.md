@@ -8,7 +8,7 @@ objectives:
   - 'Ask open questions, such as ‘what was confusing?’'
   - 'Write down feedback exactly, without arguing'
   - Turn each point into an issue
-estimatedEffort: milestone-based
+estimatedEffort: about 15 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->
@@ -50,6 +50,14 @@ flowchart LR
   classDef agent fill:#fde7d9,stroke:#c2500f,color:#7a3410
   classDef external fill:#ffffff,stroke:#68738b,color:#2b3550,stroke-dasharray:6 4
 ```
+
+## In the real world
+
+_Real products are simplified here to show the idea._
+
+### Beta programmes
+
+Apps such as WhatsApp release beta versions to volunteers to collect feedback and crash reports before features reach everyone.
 
 ## Try it
 

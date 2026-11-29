@@ -8,7 +8,7 @@ objectives:
   - 'DbContext, entities and relationships'
   - 'Querying with LINQ, tracking and `AsNoTracking`'
   - Spotting and fixing N+1 queries with `Include` or projection
-estimatedEffort: milestone-based
+estimatedEffort: about 35 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

@@ -8,7 +8,7 @@ objectives:
   - 'Mitigate first, then find the root cause'
   - 'Hypothesis, test, conclude'
   - Recent changes as prime suspects
-estimatedEffort: milestone-based
+estimatedEffort: about 20 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

@@ -8,7 +8,7 @@ objectives:
   - Conditional breakpoints and logpoints
   - 'The call stack, locals and watch windows'
   - Debugging tests and attaching to a running process
-estimatedEffort: milestone-based
+estimatedEffort: about 35 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

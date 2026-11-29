@@ -8,7 +8,7 @@ objectives:
   - Logs and monitoring show what the software is doing
   - Incidents are handled calmly and learned from
   - User feedback feeds the next plan
-estimatedEffort: milestone-based
+estimatedEffort: about 15 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->
@@ -51,6 +51,18 @@ flowchart LR
   classDef agent fill:#fde7d9,stroke:#c2500f,color:#7a3410
   classDef external fill:#ffffff,stroke:#68738b,color:#2b3550,stroke-dasharray:6 4
 ```
+
+## In the real world
+
+_Real products are simplified here to show the idea._
+
+### Ticket sales and IRCTC Tatkal
+
+Booking sites see huge spikes at fixed times. Their teams watch dashboards and alerts during those minutes so they can react before users give up.
+
+### Monitoring tools on each cloud
+
+Azure Monitor, Amazon CloudWatch and Google Cloud Monitoring collect logs and metrics from running apps and alert the team when something goes wrong.
 
 ## Try it
 

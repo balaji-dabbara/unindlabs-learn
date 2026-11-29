@@ -8,7 +8,7 @@ objectives:
   - 'Adding, updating and removing packages'
   - Version ranges and lock files for reproducible builds
   - Checking a package’s health and licence before you add it
-estimatedEffort: milestone-based
+estimatedEffort: about 40 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

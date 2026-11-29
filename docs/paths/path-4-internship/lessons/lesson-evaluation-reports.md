@@ -8,7 +8,7 @@ objectives:
   - 'Metrics over time, not single snapshots'
   - Examples that illustrate failures
   - Clear recommendations with expected impact
-estimatedEffort: milestone-based
+estimatedEffort: about 45 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

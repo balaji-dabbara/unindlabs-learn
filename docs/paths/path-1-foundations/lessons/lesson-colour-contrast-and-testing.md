@@ -8,7 +8,7 @@ objectives:
   - Contrast ratios for normal and large text
   - Using icons or text as well as colour
   - Testing with Lighthouse and by hand
-estimatedEffort: milestone-based
+estimatedEffort: about 25 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->
@@ -53,6 +53,25 @@ flowchart LR
   classDef queue fill:#f5f7fb,stroke:#68738b,color:#2b3550
   classDef agent fill:#fde7d9,stroke:#c2500f,color:#7a3410
   classDef external fill:#ffffff,stroke:#68738b,color:#2b3550,stroke-dasharray:6 4
+```
+
+## In the real world
+
+_Real products are simplified here to show the idea._
+
+### Accessibility laws
+
+Many governments, including India for public sector websites, require digital services to meet the WCAG accessibility guidelines, so accessibility is a requirement as well as good practice.
+
+### Visible focus in CSS
+
+Never remove focus outlines; style them instead.
+
+```css
+button:focus-visible {
+  outline: 3px solid #f26a21;
+  outline-offset: 2px;
+}
 ```
 
 ## Try it

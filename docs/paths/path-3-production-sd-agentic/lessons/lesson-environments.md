@@ -8,7 +8,7 @@ objectives:
   - 'Development, staging and production'
   - Configuration per environment
   - Promoting the same artefact through environments
-estimatedEffort: milestone-based
+estimatedEffort: about 40 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

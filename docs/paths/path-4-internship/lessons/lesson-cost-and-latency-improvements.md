@@ -8,7 +8,7 @@ objectives:
   - Measuring cost and latency per request
   - 'Caching, smaller models and prompt trimming'
   - Checking quality after every change
-estimatedEffort: milestone-based
+estimatedEffort: about 20 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

@@ -8,7 +8,7 @@ objectives:
   - 'Single agents, workflows and multi-agent systems'
   - 'The plan, act, observe loop'
   - When a fixed workflow beats an autonomous agent
-estimatedEffort: milestone-based
+estimatedEffort: about 30 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

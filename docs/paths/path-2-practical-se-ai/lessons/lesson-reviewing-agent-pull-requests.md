@@ -8,7 +8,7 @@ objectives:
   - 'Reviewing the diff, the tests and the commands the agent ran'
   - Checking for scope creep and unrelated changes
   - Requesting changes clearly so the agent can act on them
-estimatedEffort: milestone-based
+estimatedEffort: about 20 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

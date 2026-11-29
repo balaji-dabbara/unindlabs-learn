@@ -8,7 +8,7 @@ objectives:
   - 'Container apps, environments and revisions'
   - 'Scaling rules, including scale to zero'
   - Health probes and ingress
-estimatedEffort: milestone-based
+estimatedEffort: about 45 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

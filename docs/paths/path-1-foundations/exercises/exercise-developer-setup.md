@@ -35,6 +35,10 @@ The lab is complete only when every criterion is met and you can show the eviden
 - `dotnet run` works from a fresh clone by following only the README.
 - No build output (`bin/`, `obj/`) is committed.
 
+## Estimated time
+
+About 2 h of focused work, not counting the stretch goal.
+
 ## Submit
 
 Code in your repository, shared with your mentor for review.

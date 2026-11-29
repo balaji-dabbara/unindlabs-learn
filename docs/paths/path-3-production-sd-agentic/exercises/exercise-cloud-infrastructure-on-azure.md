@@ -35,6 +35,10 @@ The lab is complete only when every criterion is met and you can show the eviden
 - No manual changes are made in the Azure portal.
 - A cost estimate and a budget alert are in place.
 
+## Estimated time
+
+About 3 h 45 min of focused work, not counting the stretch goal.
+
 ## Submit
 
 Code in your repository, shared with your mentor for review.

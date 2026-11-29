@@ -35,6 +35,10 @@ The lab is complete only when every criterion is met and you can show the eviden
 - All text meets contrast requirements.
 - The Lighthouse accessibility score is 90 or above, with before and after screenshots.
 
+## Estimated time
+
+About 1 h 30 min of focused work, not counting the stretch goal.
+
 ## Submit
 
 Written report, shared with your mentor for review.

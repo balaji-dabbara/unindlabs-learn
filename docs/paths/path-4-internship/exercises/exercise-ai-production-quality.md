@@ -35,6 +35,10 @@ The lab is complete only when every criterion is met and you can show the eviden
 - Every guardrail gap is logged as an issue.
 - The improvement is measured before and after.
 
+## Estimated time
+
+About 2 h of focused work, not counting the stretch goal.
+
 ## Submit
 
 Written report, shared with your mentor for review.

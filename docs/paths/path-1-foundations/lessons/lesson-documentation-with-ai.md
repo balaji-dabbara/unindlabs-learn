@@ -8,7 +8,7 @@ objectives:
   - Drafting READMEs and code comments with AI
   - Checking every statement against the real code
   - 'Writing for the reader, not to fill space'
-estimatedEffort: milestone-based
+estimatedEffort: about 15 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->
@@ -49,6 +49,21 @@ flowchart LR
   classDef queue fill:#f5f7fb,stroke:#68738b,color:#2b3550
   classDef agent fill:#fde7d9,stroke:#c2500f,color:#7a3410
   classDef external fill:#ffffff,stroke:#68738b,color:#2b3550,stroke-dasharray:6 4
+```
+
+## In the real world
+
+_Real products are simplified here to show the idea._
+
+### An XML documentation comment
+
+AI can draft these; you check every word against the code.
+
+```csharp
+/// <summary>
+/// Returns true when the task is not done and its due date is before today.
+/// </summary>
+public bool IsOverdue(DateOnly today) => !Done && DueOn < today;
 ```
 
 ## Try it

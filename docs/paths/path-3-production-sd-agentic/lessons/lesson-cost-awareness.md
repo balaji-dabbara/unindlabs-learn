@@ -8,7 +8,7 @@ objectives:
   - Estimating cost before you build
   - 'Budgets, alerts and tagging'
   - 'Common savings: right-sizing, autoscaling and shutting down idle environments'
-estimatedEffort: milestone-based
+estimatedEffort: about 25 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

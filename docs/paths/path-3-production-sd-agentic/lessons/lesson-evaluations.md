@@ -8,7 +8,7 @@ objectives:
   - Evaluation sets with expected answers and sources
   - 'Metrics: groundedness, relevance and correctness'
   - Running evaluations automatically on every change
-estimatedEffort: milestone-based
+estimatedEffort: about 45 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

@@ -8,7 +8,7 @@ objectives:
   - 'Rotations, escalation and handovers'
   - 'Acknowledging, assessing and communicating'
   - Looking after yourself and the team
-estimatedEffort: milestone-based
+estimatedEffort: about 40 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

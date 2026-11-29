@@ -8,7 +8,7 @@ objectives:
   - 'O(1), O(log n), O(n), O(n log n) and O(n²)'
   - Time and space complexity
   - Spotting nested loops and repeated work
-estimatedEffort: milestone-based
+estimatedEffort: about 20 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

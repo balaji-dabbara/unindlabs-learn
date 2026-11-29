@@ -8,7 +8,7 @@ objectives:
   - A row holds one value for each column
   - Rows are added with `INSERT` and read with `SELECT`
   - Missing values are `NULL`
-estimatedEffort: milestone-based
+estimatedEffort: about 15 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->
@@ -47,6 +47,20 @@ flowchart TB
   classDef queue fill:#f5f7fb,stroke:#68738b,color:#2b3550
   classDef agent fill:#fde7d9,stroke:#c2500f,color:#7a3410
   classDef external fill:#ffffff,stroke:#68738b,color:#2b3550,stroke-dasharray:6 4
+```
+
+## In the real world
+
+_Real products are simplified here to show the idea._
+
+### Adding and reading rows
+
+Each INSERT adds a row; SELECT reads them back.
+
+```sql
+INSERT INTO student (name, email) VALUES ('Asha', 'asha@example.com');
+INSERT INTO student (name, email) VALUES ('Ravi', NULL);
+SELECT * FROM student;
 ```
 
 ## Try it

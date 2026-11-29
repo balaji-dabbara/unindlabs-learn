@@ -81,6 +81,7 @@ for (const absPath of markdownFiles) {
 const syllabus = JSON.parse(await readFile(path.join(rootDir, "src", "data", "syllabus.json"), "utf8"));
 const slugify = (text) => text.toLowerCase().replace(/c#/gi, "csharp").replace(/&/g, " and ").replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
 const submissionTypes = ["code", "notes", "report", "demo", "presentation"];
+const codeLanguages = ["csharp", "sql", "html", "css", "javascript", "json", "http", "bash", "yaml", "markdown", "text"];
 const fail = (message) => {
   console.error(`Syllabus: ${message}`);
   errors += 1;
@@ -119,6 +120,7 @@ for (const p of syllabus.paths) {
       }
       if (!submissionTypes.includes(lab.submission)) fail(`${where} lab submission must be one of ${submissionTypes.join(", ")}`);
       if (!lab.stretch) fail(`${where} lab needs a stretch goal`);
+      if (!Number.isInteger(lab.minutes) || lab.minutes < 15 || lab.minutes > 600) fail(`${where} lab needs an estimate in whole minutes (15 to 600)`);
     }
   }
   const moduleDupes = moduleIds.filter((id, i) => moduleIds.indexOf(id) !== i);
@@ -161,6 +163,16 @@ for (const p of syllabus.paths) {
       fail(`${where} needs at least 2 check-your-understanding questions`);
     }
     if (!Array.isArray(lesson.references) || !lesson.references.length) fail(`${where} needs at least one official reference`);
+    if (!Number.isInteger(lesson.minutes) || lesson.minutes < 5 || lesson.minutes > 180) fail(`${where} needs an estimate in whole minutes (5 to 180)`);
+    // Real-world examples: optional, but required on paths with `examplesRequired: true`.
+    if (p.examplesRequired && !lesson.examples?.length) fail(`${where} needs at least one real-world example`);
+    for (const example of lesson.examples || []) {
+      const minText = example.code ? 10 : 40; // code-led examples need only a short introduction
+      if (!example.title || !example.text || example.text.length < minText) fail(`${where} example "${example.title}" needs a title and an explanation of at least ${minText} characters`);
+      if (example.code && (!codeLanguages.includes(example.code.language) || !example.code.source?.trim())) {
+        fail(`${where} example "${example.title}" needs code in one of: ${codeLanguages.join(", ")}`);
+      }
+    }
     for (const ref of lesson.references || []) {
       if (!Array.isArray(ref) || ref.length !== 2 || !ref[0] || !/^https:\/\//.test(ref[1])) fail(`${where} references must be [title, https URL]`);
     }

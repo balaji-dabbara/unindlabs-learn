@@ -35,6 +35,10 @@ The lab is complete only when every criterion is met and you can show the eviden
 - No blocking findings are open at go-live.
 - Mentors sign off the review.
 
+## Estimated time
+
+About 3 h 30 min of focused work, not counting the stretch goal.
+
 ## Submit
 
 Presentation, shared with your mentor for review.

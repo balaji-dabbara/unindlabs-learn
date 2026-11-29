@@ -8,7 +8,7 @@ objectives:
   - Choosing metrics that show impact
   - Before and after comparisons
   - Attributing results honestly
-estimatedEffort: milestone-based
+estimatedEffort: about 20 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

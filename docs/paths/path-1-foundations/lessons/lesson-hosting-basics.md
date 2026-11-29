@@ -8,7 +8,7 @@ objectives:
   - Your app runs on a server with a public address
   - 'Options include app services, containers and serverless functions'
   - 'Configuration and secrets are set on the host, not in code'
-estimatedEffort: milestone-based
+estimatedEffort: about 15 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->
@@ -51,6 +51,22 @@ flowchart LR
   classDef queue fill:#f5f7fb,stroke:#68738b,color:#2b3550
   classDef agent fill:#fde7d9,stroke:#c2500f,color:#7a3410
   classDef external fill:#ffffff,stroke:#68738b,color:#2b3550,stroke-dasharray:6 4
+```
+
+## In the real world
+
+_Real products are simplified here to show the idea._
+
+### Where apps are hosted
+
+The same app could run on Azure App Service, AWS Elastic Beanstalk or Google Cloud Run. All three give it a public address, HTTPS and scaling, and differ in pricing and tooling.
+
+### Deploying with the Azure CLI
+
+One command can create and deploy a web app.
+
+```bash
+az webapp up --name task-tracker-demo --runtime "DOTNETCORE:8.0" --sku F1
 ```
 
 ## Try it

@@ -8,7 +8,7 @@ objectives:
   - Functional and non-functional requirements
   - Turning vague goals into measurable targets
   - 'Making trade-offs explicit, such as consistency versus availability'
-estimatedEffort: milestone-based
+estimatedEffort: about 40 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

@@ -8,7 +8,7 @@ objectives:
   - Relative sizing with story points or t-shirt sizes
   - Splitting large items until they are small enough
   - 'Using past delivery to plan, not wishful thinking'
-estimatedEffort: milestone-based
+estimatedEffort: about 35 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

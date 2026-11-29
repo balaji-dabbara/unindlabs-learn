@@ -8,7 +8,7 @@ objectives:
   - Success metrics for a feature
   - Logs and traces for its key paths
   - Dashboards the squad will actually use
-estimatedEffort: milestone-based
+estimatedEffort: about 40 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

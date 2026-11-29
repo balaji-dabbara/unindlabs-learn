@@ -29,15 +29,17 @@ Work through the lessons, then finish the module lab. A lab is complete only whe
 
 **Goal:** Turn requirements into a secure architecture and defend the trade-offs in a review.
 
-#### System design & architecture
+**Estimated effort:** about 14 h of lessons and labs, plus the milestone project.
+
+#### System design & architecture (about 6 h 15 min)
 
 Lessons:
 
-- Requirements & trade-offs
-- Service boundaries
-- Data & caching
-- Events & messaging
-- Design docs
+- Requirements & trade-offs (40 min)
+- Service boundaries (50 min)
+- Data & caching (45 min)
+- Events & messaging (45 min)
+- Design docs (45 min)
 
 **Module lab: Architecture review**
 
@@ -56,16 +58,16 @@ Done when:
 - Each ADR states the context, the decision and its consequences.
 - Every reviewer question is answered in the document.
 
-Submit: Written report. Stretch: Estimate the monthly Azure cost of the design.
+Estimated time: about 2 h 30 min. Submit: Written report. Stretch: Estimate the monthly Azure cost of the design.
 
-#### Security in production
+#### Security in production (about 7 h 35 min)
 
 Lessons:
 
-- Microsoft Entra ID & access control
-- Secrets with Azure Key Vault
-- Dependency hygiene
-- Secure defaults
+- Microsoft Entra ID & access control (40 min)
+- Secrets with Azure Key Vault (40 min)
+- Dependency hygiene (45 min)
+- Secure defaults (45 min)
 
 **Module lab: Threat model and secrets**
 
@@ -84,7 +86,7 @@ Done when:
 - A user without the right role gets 403.
 - The threat model lists a mitigation for each of the top five threats.
 
-Submit: Code in your repository. Stretch: Add secret scanning to CI.
+Estimated time: about 4 h 45 min. Submit: Code in your repository. Stretch: Add secret scanning to CI.
 
 **Milestone project:**
 
@@ -94,14 +96,16 @@ Submit: Code in your repository. Stretch: Add secret scanning to CI.
 
 **Goal:** Provision infrastructure as code and ship every change through a safe pipeline.
 
-#### Cloud infrastructure on Azure
+**Estimated effort:** about 20 h of lessons and labs, plus the milestone project.
+
+#### Cloud infrastructure on Azure (about 5 h 45 min)
 
 Lessons:
 
-- Networking
-- Compute & storage
-- Infrastructure as code with Bicep
-- Cost awareness
+- Networking (20 min)
+- Compute & storage (30 min)
+- Infrastructure as code with Bicep (45 min)
+- Cost awareness (25 min)
 
 **Module lab: Infrastructure as code**
 
@@ -120,16 +124,16 @@ Done when:
 - No manual changes are made in the Azure portal.
 - A cost estimate and a budget alert are in place.
 
-Submit: Code in your repository. Stretch: Show what-if previews of infrastructure changes on pull requests.
+Estimated time: about 3 h 45 min. Submit: Code in your repository. Stretch: Show what-if previews of infrastructure changes on pull requests.
 
-#### Containers & orchestration
+#### Containers & orchestration (about 7 h 35 min)
 
 Lessons:
 
-- Docker
-- Azure Container Apps
-- AKS basics
-- Environments
+- Docker (40 min)
+- Azure Container Apps (45 min)
+- AKS basics (45 min)
+- Environments (40 min)
 
 **Module lab: Containerise and run**
 
@@ -148,16 +152,16 @@ Done when:
 - Unhealthy containers are restarted automatically.
 - Scaling out and back in is shown with evidence.
 
-Submit: Code in your repository. Stretch: Deploy the same image to AKS.
+Estimated time: about 4 h 45 min. Submit: Code in your repository. Stretch: Deploy the same image to AKS.
 
-#### CI/CD pipelines
+#### CI/CD pipelines (about 6 h 15 min)
 
 Lessons:
 
-- GitHub Actions & Azure DevOps Pipelines
-- Release strategies
-- Rollbacks
-- Feature flags
+- GitHub Actions & Azure DevOps Pipelines (45 min)
+- Release strategies (45 min)
+- Rollbacks (25 min)
+- Feature flags (20 min)
 
 **Module lab: Safe release pipeline**
 
@@ -176,7 +180,7 @@ Done when:
 - Rollback restores the previous version without manual server changes.
 - Every production change traces back to a commit and an approval.
 
-Submit: Code in your repository. Stretch: Roll back automatically when health checks fail after a release.
+Estimated time: about 4 h. Submit: Code in your repository. Stretch: Roll back automatically when health checks fail after a release.
 
 **Milestone project:**
 
@@ -186,14 +190,16 @@ Submit: Code in your repository. Stretch: Roll back automatically when health ch
 
 **Goal:** Keep a live service healthy under load, and respond calmly when something breaks.
 
-#### Observability
+**Estimated effort:** about 19 h of lessons and labs, plus the milestone project.
+
+#### Observability (about 7 h 35 min)
 
 Lessons:
 
-- Azure Monitor & Application Insights
-- Structured logging & KQL
-- Tracing with OpenTelemetry
-- Alerting
+- Azure Monitor & Application Insights (40 min)
+- Structured logging & KQL (40 min)
+- Tracing with OpenTelemetry (45 min)
+- Alerting (45 min)
 
 **Module lab: Instrument the service**
 
@@ -212,17 +218,17 @@ Done when:
 - The dashboard shows at a glance whether the service is healthy.
 - Every alert links to a runbook.
 
-Submit: Code in your repository. Stretch: Add synthetic availability tests.
+Estimated time: about 4 h 45 min. Submit: Code in your repository. Stretch: Add synthetic availability tests.
 
-#### Reliability engineering
+#### Reliability engineering (about 6 h 15 min)
 
 Lessons:
 
-- SLIs & SLOs
-- Error budgets
-- Load testing with Azure Load Testing
-- Capacity planning
-- Scalability
+- SLIs & SLOs (25 min)
+- Error budgets (40 min)
+- Load testing with Azure Load Testing (45 min)
+- Capacity planning (45 min)
+- Scalability (40 min)
 
 **Module lab: SLOs and load testing**
 
@@ -241,16 +247,16 @@ Done when:
 - Load test results before and after the fix are recorded.
 - The capacity plan states the limits and what to do when you reach them.
 
-Submit: Written report. Stretch: Test what happens when a dependency fails, with a chaos experiment.
+Estimated time: about 3 h. Submit: Written report. Stretch: Test what happens when a dependency fails, with a chaos experiment.
 
-#### Incident management
+#### Incident management (about 5 h 20 min)
 
 Lessons:
 
-- On-call practice
-- Runbooks
-- Troubleshooting
-- Blameless postmortems
+- On-call practice (40 min)
+- Runbooks (40 min)
+- Troubleshooting (20 min)
+- Blameless postmortems (40 min)
 
 **Module lab: Incident drill**
 
@@ -269,7 +275,7 @@ Done when:
 - The timeline and impact are recorded accurately.
 - Every postmortem action has an owner.
 
-Submit: Written report. Stretch: Run the next drill as incident commander.
+Estimated time: about 3 h. Submit: Written report. Stretch: Run the next drill as incident commander.
 
 **Milestone projects:**
 
@@ -280,15 +286,17 @@ Submit: Written report. Stretch: Run the next drill as incident commander.
 
 **Goal:** Build, secure, evaluate and operate AI agents and RAG systems that are safe to run.
 
-#### Agentic AI systems
+**Estimated effort:** about 27 h of lessons and labs, plus the milestone project.
+
+#### Agentic AI systems (about 7 h 5 min)
 
 Lessons:
 
-- Agent architectures
-- Microsoft Agent Framework
-- Tool use & planning
-- Multi-agent workflows
-- Human-in-the-loop
+- Agent architectures (30 min)
+- Microsoft Agent Framework (40 min)
+- Tool use & planning (20 min)
+- Multi-agent workflows (45 min)
+- Human-in-the-loop (50 min)
 
 **Module lab: Build a bounded agent**
 
@@ -307,16 +315,16 @@ Done when:
 - No write action happens without approval.
 - The logs explain every decision the agent made.
 
-Submit: Code in your repository. Stretch: Split the work across two cooperating agents.
+Estimated time: about 4 h. Submit: Code in your repository. Stretch: Split the work across two cooperating agents.
 
-#### MCP & AI integrations
+#### MCP & AI integrations (about 7 h 10 min)
 
 Lessons:
 
-- Model Context Protocol (MCP)
-- Building MCP servers
-- Connecting agents to tools & data
-- Permissions & guardrails
+- Model Context Protocol (MCP) (20 min)
+- Building MCP servers (40 min)
+- Connecting agents to tools & data (40 min)
+- Permissions & guardrails (45 min)
 
 **Module lab: Ship an MCP server**
 
@@ -335,16 +343,16 @@ Done when:
 - Read and write tools have separate permissions.
 - The tests run in CI.
 
-Submit: Code in your repository. Stretch: Add OAuth so each user only reaches their own data.
+Estimated time: about 4 h 45 min. Submit: Code in your repository. Stretch: Add OAuth so each user only reaches their own data.
 
-#### AI security
+#### AI security (about 6 h 25 min)
 
 Lessons:
 
-- Prompt injection & jailbreaks
-- Tool permissions & least privilege
-- Data leakage & exfiltration
-- Red-teaming agents
+- Prompt injection & jailbreaks (50 min)
+- Tool permissions & least privilege (45 min)
+- Data leakage & exfiltration (40 min)
+- Red-teaming agents (40 min)
 
 **Module lab: Red-team your agent**
 
@@ -363,16 +371,16 @@ Done when:
 - After the fixes, no attack triggers an unapproved write or leaks a secret.
 - The attacks run automatically with your evaluations.
 
-Submit: Written report. Stretch: Swap attack sets with another team and test each other’s agents.
+Estimated time: about 3 h 30 min. Submit: Written report. Stretch: Swap attack sets with another team and test each other’s agents.
 
-#### Production RAG & LLMOps
+#### Production RAG & LLMOps (about 6 h 20 min)
 
 Lessons:
 
-- Retrieval with Azure AI Search
-- Evaluations
-- LLM observability
-- Cost, latency & safety
+- Retrieval with Azure AI Search (25 min)
+- Evaluations (45 min)
+- LLM observability (50 min)
+- Cost, latency & safety (20 min)
 
 **Module lab: Evaluate and monitor RAG**
 
@@ -391,7 +399,7 @@ Done when:
 - A prompt or model change that lowers quality is blocked.
 - The cost per request is known.
 
-Submit: Code in your repository. Stretch: A/B test two retrieval settings.
+Estimated time: about 4 h. Submit: Code in your repository. Stretch: A/B test two retrieval settings.
 
 **Milestone projects:**
 
@@ -402,14 +410,16 @@ Submit: Code in your repository. Stretch: A/B test two retrieval settings.
 
 **Goal:** Publish agents and plugins where people already work.
 
-#### Agents & apps on platforms
+**Estimated effort:** about 5 h 35 min of lessons and labs, plus the milestone project.
+
+#### Agents & apps on platforms (about 5 h 35 min)
 
 Lessons:
 
-- Microsoft Teams agents
-- ChatGPT apps & Claude connectors
-- GitHub Apps & Actions
-- Publishing, store review & distribution
+- Microsoft Teams agents (20 min)
+- ChatGPT apps & Claude connectors (25 min)
+- GitHub Apps & Actions (40 min)
+- Publishing, store review & distribution (25 min)
 
 **Module lab: Publish an agent**
 
@@ -428,7 +438,7 @@ Done when:
 - A privacy note states what data is used and stored.
 - User feedback and your fixes are documented.
 
-Submit: Live demo. Stretch: Ship the agent to a second platform.
+Estimated time: about 3 h 45 min. Submit: Live demo. Stretch: Ship the agent to a second platform.
 
 **Milestone project:**
 
@@ -438,15 +448,17 @@ Submit: Live demo. Stretch: Ship the agent to a second platform.
 
 **Goal:** Take a production-grade system from design to live operation as a team.
 
-#### Capstone delivery
+**Estimated effort:** about 6 h 5 min of lessons and labs, plus the capstone project.
+
+#### Capstone delivery (about 6 h 5 min)
 
 Lessons:
 
-- Design review
-- Build & release
-- Go-live checklist
-- Incident drill
-- Postmortem & demo
+- Design review (20 min)
+- Build & release (20 min)
+- Go-live checklist (20 min)
+- Incident drill (50 min)
+- Postmortem & demo (45 min)
 
 **Module lab: Go-live readiness review**
 
@@ -465,7 +477,7 @@ Done when:
 - No blocking findings are open at go-live.
 - Mentors sign off the review.
 
-Submit: Presentation. Stretch: Invite a reviewer from outside your team.
+Estimated time: about 3 h 30 min. Submit: Presentation. Stretch: Invite a reviewer from outside your team.
 
 **Capstone project:**
 

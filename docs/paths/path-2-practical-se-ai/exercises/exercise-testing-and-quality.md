@@ -35,6 +35,10 @@ The lab is complete only when every criterion is met and you can show the eviden
 - All tests run with one command and need no manual setup.
 - Zero analyser warnings.
 
+## Estimated time
+
+About 3 h 30 min of focused work, not counting the stretch goal.
+
 ## Submit
 
 Code in your repository, shared with your mentor for review.

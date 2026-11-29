@@ -8,7 +8,7 @@ objectives:
   - Input comes from the keyboard or arguments; output is text
   - 'Console apps are great for tools, scripts and automation'
   - You create one in .NET with `dotnet new console`
-estimatedEffort: milestone-based
+estimatedEffort: about 25 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->
@@ -40,6 +40,24 @@ sequenceDiagram
   User->>Terminal: Asha
   Terminal->>App: Asha
   App->>Terminal: Hello, Asha!
+```
+
+## In the real world
+
+_Real products are simplified here to show the idea._
+
+### Tools developers use every day
+
+The `git`, `dotnet` and `npm` commands are console applications. So are many automation scripts that rename files or back up data overnight.
+
+### A console app that asks a question
+
+Console apps read from the keyboard and write text back.
+
+```csharp
+Console.Write("What is your name? ");
+string? name = Console.ReadLine();
+Console.WriteLine($"Hello, {name}!");
 ```
 
 ## Try it

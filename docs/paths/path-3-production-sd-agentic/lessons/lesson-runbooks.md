@@ -8,7 +8,7 @@ objectives:
   - 'Structure: symptoms, impact, diagnosis, mitigation and escalation'
   - Linking runbooks from alerts
   - Testing and updating runbooks after incidents
-estimatedEffort: milestone-based
+estimatedEffort: about 40 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

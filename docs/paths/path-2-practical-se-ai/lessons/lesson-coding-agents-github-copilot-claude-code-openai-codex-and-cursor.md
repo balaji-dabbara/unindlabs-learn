@@ -8,7 +8,7 @@ objectives:
   - Editor assistants versus autonomous agents
   - 'How agents use the terminal, tests and repository context'
   - Where agents shine (well-defined tasks) and where they struggle (vague or novel work)
-estimatedEffort: milestone-based
+estimatedEffort: about 35 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

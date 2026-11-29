@@ -8,7 +8,7 @@ objectives:
   - 'Apps and connectors for ChatGPT and Claude, often built on MCP'
   - 'Teams apps, bots and message extensions'
   - Platform review and permission models
-estimatedEffort: milestone-based
+estimatedEffort: about 40 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

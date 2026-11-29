@@ -8,7 +8,7 @@ objectives:
   - 'Images, containers and layers'
   - Multi-stage builds and small images
   - Running as a non-root user
-estimatedEffort: milestone-based
+estimatedEffort: about 40 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

@@ -8,7 +8,7 @@ objectives:
   - 'Structure: context, goals, non-goals, design, alternatives and risks'
   - Architecture decision records (ADRs)
   - 'Diagrams at the right level, such as C4 context and container views'
-estimatedEffort: milestone-based
+estimatedEffort: about 45 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

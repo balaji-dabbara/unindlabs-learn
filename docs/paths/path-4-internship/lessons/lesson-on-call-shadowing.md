@@ -8,7 +8,7 @@ objectives:
   - What alerts fire and what they mean
   - How the on-call engineer decides what to do
   - Recording observations and questions
-estimatedEffort: milestone-based
+estimatedEffort: about 20 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

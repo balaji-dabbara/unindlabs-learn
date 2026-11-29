@@ -8,7 +8,7 @@ objectives:
   - Choosing which data and actions to expose
   - Scoping access per user
   - Handling large results and pagination
-estimatedEffort: milestone-based
+estimatedEffort: about 40 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

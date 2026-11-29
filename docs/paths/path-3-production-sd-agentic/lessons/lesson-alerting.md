@@ -8,7 +8,7 @@ objectives:
   - 'Alerting on symptoms, not causes'
   - 'Thresholds, windows and severity'
   - Every alert has a runbook and an owner
-estimatedEffort: milestone-based
+estimatedEffort: about 45 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

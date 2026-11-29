@@ -8,7 +8,7 @@ objectives:
   - Kotlin basics for C# developers
   - Composable functions and state
   - Calling an API and handling no network
-estimatedEffort: milestone-based
+estimatedEffort: about 40 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

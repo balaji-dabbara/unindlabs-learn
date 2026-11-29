@@ -8,7 +8,7 @@ objectives:
   - An API defines requests a client can make and the responses it gets back
   - A service is a running program that offers an API
   - 'Apps often call external services, such as maps, payments or email'
-estimatedEffort: milestone-based
+estimatedEffort: about 15 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->
@@ -51,6 +51,25 @@ flowchart LR
   classDef queue fill:#f5f7fb,stroke:#68738b,color:#2b3550
   classDef agent fill:#fde7d9,stroke:#c2500f,color:#7a3410
   classDef external fill:#ffffff,stroke:#68738b,color:#2b3550,stroke-dasharray:6 4
+```
+
+## In the real world
+
+_Real products are simplified here to show the idea._
+
+### Paying with UPI in a shopping app
+
+A shopping app does not move money itself. It calls a payment service’s API, the payment service talks to UPI and your bank, and the app gets back a result such as success or failed.
+
+### Calling an API from C#
+
+Programs call APIs over HTTP. This call asks a public API for India’s public holidays and prints the JSON it returns.
+
+```csharp
+using var http = new HttpClient();
+string json = await http.GetStringAsync(
+    "https://date.nager.at/api/v3/PublicHolidays/2026/IN");
+Console.WriteLine(json);
 ```
 
 ## Try it

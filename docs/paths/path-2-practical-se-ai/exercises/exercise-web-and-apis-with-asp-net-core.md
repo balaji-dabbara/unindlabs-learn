@@ -35,6 +35,10 @@ The lab is complete only when every criterion is met and you can show the eviden
 - Booking without signing in returns 401.
 - An event cannot be overbooked, even when two clients book at the same moment.
 
+## Estimated time
+
+About 3 h of focused work, not counting the stretch goal.
+
 ## Submit
 
 Code in your repository, shared with your mentor for review.

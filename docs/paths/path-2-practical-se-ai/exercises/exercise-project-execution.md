@@ -35,6 +35,10 @@ The lab is complete only when every criterion is met and you can show the eviden
 - The definition of done includes tests, review and deployment.
 - Your mentor approves the sprint plan.
 
+## Estimated time
+
+About 2 h 15 min of focused work, not counting the stretch goal.
+
 ## Submit
 
 Written report, shared with your mentor for review.

@@ -35,6 +35,10 @@ The lab is complete only when every criterion is met and you can show the eviden
 - The design note includes a diagram and a recorded trade-off.
 - Every issue has acceptance criteria and a label.
 
+## Estimated time
+
+About 1 h 30 min of focused work, not counting the stretch goal.
+
 ## Submit
 
 Written report, shared with your mentor for review.

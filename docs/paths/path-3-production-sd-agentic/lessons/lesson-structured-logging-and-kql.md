@@ -8,7 +8,7 @@ objectives:
   - Structured log fields and correlation ids
   - 'KQL basics: `where`, `summarize`, `project` and `render`'
   - Log levels and what not to log
-estimatedEffort: milestone-based
+estimatedEffort: about 40 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

@@ -8,7 +8,7 @@ objectives:
   - Prioritise the improvements that matter most to users
   - Deliver one small improvement at a time
   - Measure whether the change helped
-estimatedEffort: milestone-based
+estimatedEffort: about 15 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->
@@ -48,6 +48,14 @@ flowchart LR
   classDef agent fill:#fde7d9,stroke:#c2500f,color:#7a3410
   classDef external fill:#ffffff,stroke:#68738b,color:#2b3550,stroke-dasharray:6 4
 ```
+
+## In the real world
+
+_Real products are simplified here to show the idea._
+
+### Products that started small
+
+Many products launched with one core feature and grew in small iterations based on what users did. Online marketplaces and food delivery apps typically started in a handful of cities with a few categories before expanding.
 
 ## Try it
 

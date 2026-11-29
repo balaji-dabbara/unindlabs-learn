@@ -35,6 +35,10 @@ The lab is complete only when every criterion is met and you can show the eviden
 - Errors are handled with clear messages.
 - The README explains how the platform differs from the web app you built.
 
+## Estimated time
+
+About 2 h 45 min of focused work, not counting the stretch goal.
+
 ## Submit
 
 Live demo, shared with your mentor for review.

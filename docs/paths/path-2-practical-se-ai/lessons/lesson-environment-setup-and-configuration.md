@@ -8,7 +8,7 @@ objectives:
   - '`appsettings.json`, environment-specific files and environment variables'
   - User secrets for local development
   - Never committing secrets or machine-specific paths
-estimatedEffort: milestone-based
+estimatedEffort: about 35 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

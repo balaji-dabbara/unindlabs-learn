@@ -8,7 +8,7 @@ objectives:
   - 'An API application exposes endpoints that return data, often as JSON'
   - Its users are other developers and programs
   - Clear documentation and stable contracts matter more than looks
-estimatedEffort: milestone-based
+estimatedEffort: about 35 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->
@@ -52,6 +52,27 @@ flowchart LR
   classDef queue fill:#f5f7fb,stroke:#68738b,color:#2b3550
   classDef agent fill:#fde7d9,stroke:#c2500f,color:#7a3410
   classDef external fill:#ffffff,stroke:#68738b,color:#2b3550,stroke-dasharray:6 4
+```
+
+## In the real world
+
+_Real products are simplified here to show the idea._
+
+### Weather in many apps
+
+Weather widgets on phones, news sites and travel apps often come from the same weather API. The API has no screen; its users are other programs.
+
+### What an API returns
+
+An API endpoint such as `GET /forecast?city=Hyderabad` might return JSON like this, which any app can display in its own way.
+
+```json
+{
+  "city": "Hyderabad",
+  "date": "2026-11-28",
+  "maxTempC": 29,
+  "rainChance": 0.1
+}
 ```
 
 ## Try it

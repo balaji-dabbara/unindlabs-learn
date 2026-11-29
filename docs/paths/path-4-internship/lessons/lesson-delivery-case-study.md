@@ -8,7 +8,7 @@ objectives:
   - 'Problem, your contribution, decisions and results'
   - 'Evidence: pull requests, dashboards and reviews'
   - Respecting client confidentiality
-estimatedEffort: milestone-based
+estimatedEffort: about 20 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

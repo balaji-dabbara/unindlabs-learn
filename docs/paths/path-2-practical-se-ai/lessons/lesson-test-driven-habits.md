@@ -8,7 +8,7 @@ objectives:
   - 'Red, green, refactor'
   - Writing the smallest test that fails for the right reason
   - Using tests to drive simple design
-estimatedEffort: milestone-based
+estimatedEffort: about 35 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

@@ -63,6 +63,18 @@ const submissionLabels = { code: "Code in your repository", notes: "Written note
 const slugify = (text) => text.toLowerCase().replace(/c#/gi, "csharp").replace(/&/g, " and ").replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
 const list = (items) => items.map((item) => `- ${item}`).join("\n");
 const numbered = (items) => items.map((item, i) => `${i + 1}. ${item}`).join("\n");
+
+// Effort estimates (focused working time, not calendar time). Mirrors src/lib/text.tsx.
+const formatMinutes = (minutes) => {
+  if (minutes < 60) return `${minutes} min`;
+  const hours = Math.floor(minutes / 60);
+  const rest = minutes % 60;
+  if (hours >= 10) return `${Math.round(minutes / 60)} h`;
+  return rest ? `${hours} h ${rest} min` : `${hours} h`;
+};
+const lessonMinutes = (p, topic) => lessonContent[p.id][slugify(topic)].minutes;
+const moduleMinutes = (p, mod) => mod.topics.reduce((total, topic) => total + lessonMinutes(p, topic), 0) + mod.lab.minutes;
+const milestoneMinutes = (p, m) => m.modules.reduce((total, mod) => total + moduleMinutes(p, mod), 0);
 const page = (data, body) => matter.stringify(`\n${banner}\n\n${body.trim()}\n`, data, { lineWidth: -1 });
 const learnUrl = (p, suffix = "") => `https://learn.unindlabs.com/paths/${p.id}${suffix}`;
 
@@ -91,7 +103,7 @@ function renderLab(mod) {
     "",
     list(lab.acceptance),
     "",
-    `Submit: ${submissionLabels[lab.submission]}. Stretch: ${lab.stretch}`,
+    `Estimated time: about ${formatMinutes(lab.minutes)}. Submit: ${submissionLabels[lab.submission]}. Stretch: ${lab.stretch}`,
   ].join("\n");
 }
 
@@ -124,9 +136,25 @@ function renderSyllabus(p) {
     "",
   ];
   p.milestones.forEach((m, index) => {
-    lines.push(`### Milestone ${index + 1}: ${m.title}${m.capstone ? " (capstone)" : ""}`, "", `**Goal:** ${m.goal}`, "");
+    lines.push(
+      `### Milestone ${index + 1}: ${m.title}${m.capstone ? " (capstone)" : ""}`,
+      "",
+      `**Goal:** ${m.goal}`,
+      "",
+      `**Estimated effort:** about ${formatMinutes(milestoneMinutes(p, m))} of lessons and labs, plus ${m.capstone ? "the capstone project" : "the milestone project"}.`,
+      "",
+    );
     for (const mod of m.modules) {
-      lines.push(`#### ${mod.title}`, "", "Lessons:", "", list(mod.topics), "", renderLab(mod), "");
+      lines.push(
+        `#### ${mod.title} (about ${formatMinutes(moduleMinutes(p, mod))})`,
+        "",
+        "Lessons:",
+        "",
+        list(mod.topics.map((topic) => `${topic} (${formatMinutes(lessonMinutes(p, topic))})`)),
+        "",
+        renderLab(mod),
+        "",
+      );
     }
     if (m.projects.length) {
       lines.push(m.projects.length === 1 ? "**Milestone project:**" : "**Milestone projects:**", "", list(m.projects.map((project) => `[${project.title}](projects/${projectId(project)}.md): ${project.summary}`)), "");
@@ -278,6 +306,10 @@ function renderExercise(p, m, mod) {
     "",
     list(lab.acceptance),
     "",
+    "## Estimated time",
+    "",
+    `About ${formatMinutes(lab.minutes)} of focused work, not counting the stretch goal.`,
+    "",
     "## Submit",
     "",
     `${submissionLabels[lab.submission]}, shared with your mentor for review.`,
@@ -300,7 +332,7 @@ function renderLesson(p, m, mod, topic) {
     moduleId: ids(p, m, mod).moduleId,
     title: topic,
     objectives: content.concepts,
-    estimatedEffort: "milestone-based",
+    estimatedEffort: `about ${formatMinutes(content.minutes)}`,
   };
   const body = [
     `# Lesson: ${topic}`,
@@ -314,6 +346,21 @@ function renderLesson(p, m, mod, topic) {
     list(content.concepts),
     "",
     ...renderDiagram(lessonDiagrams[`${p.id}/${slugify(topic)}`]),
+    ...(content.examples?.length
+      ? [
+          "## In the real world",
+          "",
+          "_Real products are simplified here to show the idea._",
+          "",
+          ...content.examples.flatMap((example) => [
+            `### ${example.title}`,
+            "",
+            example.text,
+            "",
+            ...(example.code ? ["```" + (example.code.language === "text" ? "" : example.code.language), example.code.source, "```", ""] : []),
+          ]),
+        ]
+      : []),
     "## Try it",
     "",
     content.practice,

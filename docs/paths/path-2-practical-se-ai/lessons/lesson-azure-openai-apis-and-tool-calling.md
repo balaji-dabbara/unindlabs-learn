@@ -8,7 +8,7 @@ objectives:
   - Calling chat completions from C#
   - Defining tools with JSON schemas and running them safely
   - Structured output for reliable parsing
-estimatedEffort: milestone-based
+estimatedEffort: about 35 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

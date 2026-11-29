@@ -8,7 +8,7 @@ objectives:
   - '`Where`, `Select`, `OrderBy`, `GroupBy` and `Any`/`All`'
   - 'Deferred execution: queries run when you enumerate them'
   - 'Choosing the right collection: `List<T>`, `Dictionary`, `HashSet`'
-estimatedEffort: milestone-based
+estimatedEffort: about 40 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

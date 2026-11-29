@@ -8,7 +8,7 @@ objectives:
   - 'Assessing impact, urgency and effort'
   - Clarifying issues before they enter a sprint
   - Committing realistically as a team
-estimatedEffort: milestone-based
+estimatedEffort: about 20 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

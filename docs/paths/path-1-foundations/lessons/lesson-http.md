@@ -8,7 +8,7 @@ objectives:
   - 'Methods: GET, POST, PUT, PATCH and DELETE'
   - 'Status codes: 200, 201, 400, 404 and 500'
   - 'Headers carry extra information, such as the content type'
-estimatedEffort: milestone-based
+estimatedEffort: about 20 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->
@@ -39,6 +39,25 @@ sequenceDiagram
   Server-->>Client: 404 Not Found
   Client->>Server: POST /api/tasks with an empty title
   Server-->>Client: 400 Bad Request
+```
+
+## In the real world
+
+_Real products are simplified here to show the idea._
+
+### A request and its response
+
+This is the text a browser and a server actually exchange.
+
+```http
+GET /api/tasks/7 HTTP/1.1
+Host: tasks.example.com
+Accept: application/json
+
+HTTP/1.1 200 OK
+Content-Type: application/json
+
+{ "id": 7, "title": "Revise SQL", "done": false }
 ```
 
 ## Try it

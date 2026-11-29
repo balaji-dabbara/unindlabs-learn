@@ -8,7 +8,7 @@ objectives:
   - 'Sending JSON with `method`, `headers` and `body`'
   - Disabling the button while the request is in progress
   - Updating the page with the server’s response
-estimatedEffort: milestone-based
+estimatedEffort: about 25 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->
@@ -39,6 +39,23 @@ sequenceDiagram
   Page->>API: POST /api/notes with JSON body
   API-->>Page: 201 Created and the saved note
   Page->>Page: add the note, enable the button
+```
+
+## In the real world
+
+_Real products are simplified here to show the idea._
+
+### Posting a new note
+
+The body is JSON, and the header says so.
+
+```javascript
+const response = await fetch("/api/notes", {
+  method: "POST",
+  headers: { "Content-Type": "application/json" },
+  body: JSON.stringify({ text: form.note.value }),
+});
+const saved = await response.json();
 ```
 
 ## Try it

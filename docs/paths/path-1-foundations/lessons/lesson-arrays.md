@@ -8,7 +8,7 @@ objectives:
   - 'Creating arrays and reading items by index, starting at 0'
   - Looping over arrays with `for` and `foreach`
   - The length is fixed once created
-estimatedEffort: milestone-based
+estimatedEffort: about 25 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->
@@ -48,6 +48,21 @@ flowchart LR
   classDef queue fill:#f5f7fb,stroke:#68738b,color:#2b3550
   classDef agent fill:#fde7d9,stroke:#c2500f,color:#7a3410
   classDef external fill:#ffffff,stroke:#68738b,color:#2b3550,stroke-dasharray:6 4
+```
+
+## In the real world
+
+_Real products are simplified here to show the idea._
+
+### A week of temperatures
+
+Arrays suit a fixed number of values, such as seven days.
+
+```csharp
+int[] temps = { 31, 33, 29, 35, 34, 30, 32 };
+Console.WriteLine(temps[0]);        // Monday: 31
+Console.WriteLine(temps.Length);    // 7
+Console.WriteLine(temps.Max());     // 35
 ```
 
 ## Try it

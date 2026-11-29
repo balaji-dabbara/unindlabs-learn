@@ -29,14 +29,16 @@ Work through the lessons, then finish the module lab. A lab is complete only whe
 
 **Goal:** Understand the product, codebase and engineering workflow of a live team.
 
-#### Project onboarding and context
+**Estimated effort:** about 8 h 35 min of lessons and labs, plus the milestone project.
+
+#### Project onboarding and context (about 3 h 40 min)
 
 Lessons:
 
-- Domain understanding
-- Architecture walkthroughs
-- Issue triage and sprint planning
-- Definition of done
+- Domain understanding (40 min)
+- Architecture walkthroughs (20 min)
+- Issue triage and sprint planning (20 min)
+- Definition of done (20 min)
 
 **Module lab: Onboarding brief**
 
@@ -55,16 +57,16 @@ Done when:
 - Local setup works, and any gaps you found are fixed in the docs.
 - The issue is agreed with your lead before you start coding.
 
-Submit: Written notes. Stretch: Improve the project’s onboarding docs with a pull request.
+Estimated time: about 2 h. Submit: Written notes. Stretch: Improve the project’s onboarding docs with a pull request.
 
-#### Engineering baseline in the squad
+#### Engineering baseline in the squad (about 4 h 55 min)
 
 Lessons:
 
-- Branch strategy
-- Review expectations
-- Release workflow
-- Runbook usage
+- Branch strategy (25 min)
+- Review expectations (20 min)
+- Release workflow (20 min)
+- Runbook usage (20 min)
 
 **Module lab: First change to production**
 
@@ -83,7 +85,7 @@ Done when:
 - Every review comment is resolved, not ignored.
 - The release followed the runbook.
 
-Submit: Code in your repository. Stretch: Pair with a reviewer on someone else’s pull request.
+Estimated time: about 3 h 30 min. Submit: Code in your repository. Stretch: Pair with a reviewer on someone else’s pull request.
 
 **Milestone project:**
 
@@ -93,14 +95,16 @@ Submit: Code in your repository. Stretch: Pair with a reviewer on someone else�
 
 **Goal:** Ship features end-to-end with production-quality testing and observability.
 
-#### Feature engineering
+**Estimated effort:** about 10 h of lessons and labs, plus the milestone project.
+
+#### Feature engineering (about 5 h 15 min)
 
 Lessons:
 
-- Backend and API delivery
-- Front-end integration
-- Test automation in CI
-- Instrumentation and logging
+- Backend and API delivery (20 min)
+- Front-end integration (50 min)
+- Test automation in CI (40 min)
+- Instrumentation and logging (40 min)
 
 **Module lab: Feature slice**
 
@@ -119,16 +123,16 @@ Done when:
 - Tests in CI cover the slice.
 - The success metric is visible on a dashboard.
 
-Submit: Code in your repository. Stretch: Write the user documentation for the feature.
+Estimated time: about 2 h 45 min. Submit: Code in your repository. Stretch: Write the user documentation for the feature.
 
-#### Quality and release readiness
+#### Quality and release readiness (about 4 h 55 min)
 
 Lessons:
 
-- Regression strategy
-- Rollout checklists
-- Release notes
-- Post-release verification
+- Regression strategy (40 min)
+- Rollout checklists (50 min)
+- Release notes (40 min)
+- Post-release verification (30 min)
 
 **Module lab: Release with confidence**
 
@@ -147,7 +151,7 @@ Done when:
 - The rollback plan has been tested.
 - The post-release check is recorded with evidence.
 
-Submit: Written report. Stretch: Automate one manual regression check.
+Estimated time: about 2 h 15 min. Submit: Written report. Stretch: Automate one manual regression check.
 
 **Milestone project:**
 
@@ -157,14 +161,16 @@ Submit: Written report. Stretch: Automate one manual regression check.
 
 **Goal:** Handle incidents, reduce risk and improve reliability under real constraints.
 
-#### Production operations
+**Estimated effort:** about 7 h 10 min of lessons and labs, plus the milestone project.
+
+#### Production operations (about 3 h 20 min)
 
 Lessons:
 
-- On-call shadowing
-- Incident response playbooks
-- SLO-focused improvements
-- Root-cause analysis
+- On-call shadowing (20 min)
+- Incident response playbooks (20 min)
+- SLO-focused improvements (20 min)
+- Root-cause analysis (20 min)
 
 **Module lab: Shadow on-call**
 
@@ -183,16 +189,16 @@ Done when:
 - The on-call engineer reviews and agrees your root-cause analysis.
 - Your runbook change is merged.
 
-Submit: Written report. Stretch: Lead the next shift handover.
+Estimated time: about 2 h. Submit: Written report. Stretch: Lead the next shift handover.
 
-#### AI production quality
+#### AI production quality (about 3 h 50 min)
 
 Lessons:
 
-- Prompt and retrieval quality checks
-- Guardrail validation
-- Evaluation reports
-- Cost and latency improvements
+- Prompt and retrieval quality checks (25 min)
+- Guardrail validation (20 min)
+- Evaluation reports (45 min)
+- Cost and latency improvements (20 min)
 
 **Module lab: AI quality report**
 
@@ -211,7 +217,7 @@ Done when:
 - Every guardrail gap is logged as an issue.
 - The improvement is measured before and after.
 
-Submit: Written report. Stretch: Add your new test cases to the evaluation suite.
+Estimated time: about 2 h. Submit: Written report. Stretch: Add your new test cases to the evaluation suite.
 
 **Milestone project:**
 
@@ -221,14 +227,16 @@ Submit: Written report. Stretch: Add your new test cases to the evaluation suite
 
 **Goal:** Present real delivery impact with engineering evidence and reflections.
 
-#### Professional portfolio and handover
+**Estimated effort:** about 4 h 45 min of lessons and labs, plus the capstone project.
+
+#### Professional portfolio and handover (about 4 h 45 min)
 
 Lessons:
 
-- Delivery case study
-- Architecture and trade-off notes
-- Operational outcomes
-- Career readiness review
+- Delivery case study (20 min)
+- Architecture and trade-off notes (40 min)
+- Operational outcomes (20 min)
+- Career readiness review (40 min)
 
 **Module lab: Case study and handover**
 
@@ -247,7 +255,7 @@ Done when:
 - Someone can continue your open work without asking you.
 - Mentor feedback is reflected in the final version.
 
-Submit: Presentation. Stretch: Publish a public version that respects client confidentiality.
+Estimated time: about 2 h 45 min. Submit: Presentation. Stretch: Publish a public version that respects client confidentiality.
 
 **Capstone project:**
 

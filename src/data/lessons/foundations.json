@@ -20,6 +20,21 @@
         "Introduction to .NET (Microsoft Learn)",
         "https://learn.microsoft.com/en-us/dotnet/core/introduction"
       ]
+    ],
+    "minutes": 30,
+    "examples": [
+      {
+        "title": "Uber or Ola",
+        "text": "A ride-hailing app feels like one app, but it is several programs: the rider app on your phone, a driver app, a pricing program, a matching program that pairs riders with nearby drivers, and a payments program. Each can be changed and scaled on its own."
+      },
+      {
+        "title": "Your first program",
+        "text": "The smallest C# program is a single file with one instruction. A real application grows by adding many programs like this, plus data and an interface.",
+        "code": {
+          "language": "csharp",
+          "source": "Console.WriteLine(\"Hello from my first program!\");"
+        }
+      }
     ]
   },
   "frontend-backend-and-database": {
@@ -43,6 +58,17 @@
         "Architecture styles (Azure Architecture Center)",
         "https://learn.microsoft.com/en-us/azure/architecture/guide/architecture-styles/"
       ]
+    ],
+    "minutes": 20,
+    "examples": [
+      {
+        "title": "Ordering on Swiggy or Zomato",
+        "text": "The frontend is the app showing restaurants and your basket. When you tap Place order, the backend checks prices, the restaurant’s hours and your address, then the database saves the order so the restaurant, the delivery partner and you all see the same thing."
+      },
+      {
+        "title": "Amazon product page",
+        "text": "The product page you see is the frontend. Prices, stock and delivery dates come from backend services, which read them from databases. If the backend did not check the price, anyone could edit the page in their browser and pay less."
+      }
     ]
   },
   "apis-and-services": {
@@ -66,6 +92,21 @@
         "HTTP (MDN Web Docs)",
         "https://developer.mozilla.org/en-US/docs/Web/HTTP"
       ]
+    ],
+    "minutes": 15,
+    "examples": [
+      {
+        "title": "Paying with UPI in a shopping app",
+        "text": "A shopping app does not move money itself. It calls a payment service’s API, the payment service talks to UPI and your bank, and the app gets back a result such as success or failed."
+      },
+      {
+        "title": "Calling an API from C#",
+        "text": "Programs call APIs over HTTP. This call asks a public API for India’s public holidays and prints the JSON it returns.",
+        "code": {
+          "language": "csharp",
+          "source": "using var http = new HttpClient();\nstring json = await http.GetStringAsync(\n    \"https://date.nager.at/api/v3/PublicHolidays/2026/IN\");\nConsole.WriteLine(json);"
+        }
+      }
     ]
   },
   "cloud-overview": {
@@ -89,6 +130,17 @@
         "What is cloud computing? (Microsoft Azure)",
         "https://azure.microsoft.com/en-us/resources/cloud-computing-dictionary/what-is-cloud-computing"
       ]
+    ],
+    "minutes": 25,
+    "examples": [
+      {
+        "title": "The three big clouds",
+        "text": "Microsoft Azure, Amazon Web Services (AWS) and Google Cloud all rent the same building blocks: virtual machines, app hosting, databases, storage and AI services. Azure App Service, AWS Elastic Beanstalk and Google App Engine all host web apps without you managing servers."
+      },
+      {
+        "title": "Results day on a college portal",
+        "text": "A results website is quiet all year and then overloaded for a day. On a cloud platform it can scale out to many servers for results day and back down afterwards, so the college pays for the busy day only."
+      }
     ]
   },
   "console-applications": {
@@ -112,6 +164,21 @@
         "Tour of C# (Microsoft Learn)",
         "https://learn.microsoft.com/en-us/dotnet/csharp/tour-of-csharp/"
       ]
+    ],
+    "minutes": 25,
+    "examples": [
+      {
+        "title": "Tools developers use every day",
+        "text": "The `git`, `dotnet` and `npm` commands are console applications. So are many automation scripts that rename files or back up data overnight."
+      },
+      {
+        "title": "A console app that asks a question",
+        "text": "Console apps read from the keyboard and write text back.",
+        "code": {
+          "language": "csharp",
+          "source": "Console.Write(\"What is your name? \");\nstring? name = Console.ReadLine();\nConsole.WriteLine($\"Hello, {name}!\");"
+        }
+      }
     ]
   },
   "web-applications": {
@@ -135,6 +202,21 @@
         "Learn web development (MDN)",
         "https://developer.mozilla.org/en-US/docs/Learn_web_development"
       ]
+    ],
+    "minutes": 25,
+    "examples": [
+      {
+        "title": "Gmail, IRCTC and Canva",
+        "text": "You use these in a browser with nothing to install. When IRCTC changes its booking page, every user sees the new version the next time they load it."
+      },
+      {
+        "title": "The smallest web page",
+        "text": "A browser turns HTML like this into a page. Real web apps add CSS for style and JavaScript for behaviour.",
+        "code": {
+          "language": "html",
+          "source": "<!doctype html>\n<html lang=\"en\">\n  <body>\n    <h1>Campus events</h1>\n    <p>Welcome! Events load here.</p>\n  </body>\n</html>"
+        }
+      }
     ]
   },
   "mobile-applications": {
@@ -162,6 +244,17 @@
         "Jetpack Compose (Android Developers)",
         "https://developer.android.com/compose"
       ]
+    ],
+    "minutes": 15,
+    "examples": [
+      {
+        "title": "PhonePe and Google Pay",
+        "text": "UPI apps use the camera to scan QR codes, send notifications when money arrives and can lock with your fingerprint. Those device features are why they are mobile apps first."
+      },
+      {
+        "title": "Instagram on Android and iOS",
+        "text": "The same account works on an Android phone, an iPhone and the website, because all three apps call the same backend APIs."
+      }
     ]
   },
   "apis": {
@@ -185,6 +278,21 @@
         "Minimal APIs overview (Microsoft Learn)",
         "https://learn.microsoft.com/en-us/aspnet/core/fundamentals/minimal-apis"
       ]
+    ],
+    "minutes": 35,
+    "examples": [
+      {
+        "title": "Weather in many apps",
+        "text": "Weather widgets on phones, news sites and travel apps often come from the same weather API. The API has no screen; its users are other programs."
+      },
+      {
+        "title": "What an API returns",
+        "text": "An API endpoint such as `GET /forecast?city=Hyderabad` might return JSON like this, which any app can display in its own way.",
+        "code": {
+          "language": "json",
+          "source": "{\n  \"city\": \"Hyderabad\",\n  \"date\": \"2026-11-28\",\n  \"maxTempC\": 29,\n  \"rainChance\": 0.1\n}"
+        }
+      }
     ]
   },
   "background-services": {
@@ -208,6 +316,21 @@
         "Worker services in .NET (Microsoft Learn)",
         "https://learn.microsoft.com/en-us/dotnet/core/extensions/workers"
       ]
+    ],
+    "minutes": 15,
+    "examples": [
+      {
+        "title": "YouTube processing an upload",
+        "text": "When you upload a video, the site accepts it quickly and then background workers convert it into many resolutions. You see ‘Processing’ while that happens out of sight."
+      },
+      {
+        "title": "A .NET worker that runs every minute",
+        "text": "A worker service repeats a job in the background until the app stops.",
+        "code": {
+          "language": "csharp",
+          "source": "public class ReminderWorker : BackgroundService\n{\n    protected override async Task ExecuteAsync(CancellationToken stoppingToken)\n    {\n        while (!stoppingToken.IsCancellationRequested)\n        {\n            Console.WriteLine(\"Checking for due assignment reminders...\");\n            await Task.Delay(TimeSpan.FromMinutes(1), stoppingToken);\n        }\n    }\n}"
+        }
+      }
     ]
   },
   "ai-applications": {
@@ -231,6 +354,17 @@
         "Azure OpenAI documentation (Microsoft Learn)",
         "https://learn.microsoft.com/en-us/azure/ai-services/openai/"
       ]
+    ],
+    "minutes": 30,
+    "examples": [
+      {
+        "title": "ChatGPT, Microsoft Copilot and Google Gemini",
+        "text": "These assistants send your message to a large language model and show its answer. Many other apps now use the same idea, such as a shopping site summarising product reviews."
+      },
+      {
+        "title": "Cloud AI services",
+        "text": "Azure OpenAI, Amazon Bedrock and Google Vertex AI let developers call AI models from their own apps through an API, with the provider running the model."
+      }
     ]
   },
   "plan": {
@@ -254,6 +388,17 @@
         "What is DevOps? (Microsoft Learn)",
         "https://learn.microsoft.com/en-us/devops/what-is-devops"
       ]
+    ],
+    "minutes": 25,
+    "examples": [
+      {
+        "title": "Planning a password reset feature",
+        "text": "Before coding, the team writes the story and how they will know it is done.",
+        "code": {
+          "language": "text",
+          "source": "Story: As a student, I want to reset my password so that I can sign in if I forget it.\n\nAcceptance criteria:\n- A reset link is emailed within one minute\n- The link stops working after 30 minutes\n- The new password must be at least 12 characters"
+        }
+      }
     ]
   },
   "build": {
@@ -277,6 +422,17 @@
         "What is DevOps? (Microsoft Learn)",
         "https://learn.microsoft.com/en-us/devops/what-is-devops"
       ]
+    ],
+    "minutes": 25,
+    "examples": [
+      {
+        "title": "Small commits, one step at a time",
+        "text": "Professionals save working steps often. A history like this is easy to review and to undo.",
+        "code": {
+          "language": "bash",
+          "source": "git commit -m \"Print welcome message\"\ngit commit -m \"Read the student name from input\"\ngit commit -m \"Reject empty names with a clear message\""
+        }
+      }
     ]
   },
   "test": {
@@ -300,6 +456,17 @@
         "Testing in .NET (Microsoft Learn)",
         "https://learn.microsoft.com/en-us/dotnet/core/testing/"
       ]
+    ],
+    "minutes": 15,
+    "examples": [
+      {
+        "title": "Testing a bill splitter",
+        "text": "For an app like Splitwise, testers check normal splits, odd amounts that do not divide evenly and errors such as zero people.",
+        "code": {
+          "language": "text",
+          "source": "Normal: ₹300 between 3 people -> ₹100 each\nEdge:   ₹100 between 3 people -> ₹33.34, ₹33.33, ₹33.33\nError:  ₹100 between 0 people -> show an error"
+        }
+      }
     ]
   },
   "deploy": {
@@ -323,6 +490,17 @@
         "GitHub Actions documentation",
         "https://docs.github.com/en/actions"
       ]
+    ],
+    "minutes": 25,
+    "examples": [
+      {
+        "title": "Staged rollouts in app stores",
+        "text": "Large apps often release a new version to a small share of users first and watch for crashes before releasing to everyone. If something breaks, they stop the rollout."
+      },
+      {
+        "title": "Deploying to the cloud",
+        "text": "Azure App Service, AWS Elastic Beanstalk and Google Cloud Run all accept a new version of your app and switch traffic to it, usually from an automated pipeline."
+      }
     ]
   },
   "operate": {
@@ -346,6 +524,17 @@
         "Operational excellence (Azure Well-Architected)",
         "https://learn.microsoft.com/en-us/azure/well-architected/operational-excellence/"
       ]
+    ],
+    "minutes": 15,
+    "examples": [
+      {
+        "title": "Ticket sales and IRCTC Tatkal",
+        "text": "Booking sites see huge spikes at fixed times. Their teams watch dashboards and alerts during those minutes so they can react before users give up."
+      },
+      {
+        "title": "Monitoring tools on each cloud",
+        "text": "Azure Monitor, Amazon CloudWatch and Google Cloud Monitoring collect logs and metrics from running apps and alert the team when something goes wrong."
+      }
     ]
   },
   "terminal-basics": {
@@ -369,6 +558,17 @@
         "PowerShell documentation (Microsoft Learn)",
         "https://learn.microsoft.com/en-us/powershell/"
       ]
+    ],
+    "minutes": 40,
+    "examples": [
+      {
+        "title": "Everyday terminal commands",
+        "text": "These commands work in PowerShell, macOS and Linux terminals.",
+        "code": {
+          "language": "bash",
+          "source": "pwd                 # where am I?\nls                  # what is here?\nmkdir workbench     # make a folder\ncd workbench        # go into it\ncd ..               # go back up"
+        }
+      }
     ]
   },
   "vs-code": {
@@ -392,6 +592,21 @@
         "VS Code documentation",
         "https://code.visualstudio.com/docs"
       ]
+    ],
+    "minutes": 30,
+    "examples": [
+      {
+        "title": "Open a project from the terminal",
+        "text": "Opening the folder, not a single file, lets VS Code understand the whole project.",
+        "code": {
+          "language": "bash",
+          "source": "cd my-first-app\ncode ."
+        }
+      },
+      {
+        "title": "Used by professionals",
+        "text": "VS Code is used widely across companies of every size, and the same editor works on Windows, macOS and Linux and in the browser through GitHub Codespaces."
+      }
     ]
   },
   "net-sdk": {
@@ -419,6 +634,17 @@
         "dotnet command-line tools (Microsoft Learn)",
         "https://learn.microsoft.com/en-us/dotnet/core/tools/"
       ]
+    ],
+    "minutes": 30,
+    "examples": [
+      {
+        "title": "Create, build and run",
+        "text": "The `dotnet` command does everything from creating a project to running it.",
+        "code": {
+          "language": "bash",
+          "source": "dotnet --version\ndotnet new console -o HelloApp\ncd HelloApp\ndotnet run"
+        }
+      }
     ]
   },
   "git": {
@@ -446,6 +672,21 @@
         "Pro Git book",
         "https://git-scm.com/book/en/v2"
       ]
+    ],
+    "minutes": 35,
+    "examples": [
+      {
+        "title": "Your first repository",
+        "text": "Every Git project starts like this.",
+        "code": {
+          "language": "bash",
+          "source": "git init\ngit add Program.cs\ngit commit -m \"Add hello world program\"\ngit log --oneline"
+        }
+      },
+      {
+        "title": "Open-source at scale",
+        "text": "Large projects such as Linux, .NET and VS Code are developed in Git by thousands of contributors, each change recorded as a commit with an author and a message."
+      }
     ]
   },
   "github": {
@@ -469,6 +710,21 @@
         "Get started with GitHub (GitHub Docs)",
         "https://docs.github.com/en/get-started"
       ]
+    ],
+    "minutes": 30,
+    "examples": [
+      {
+        "title": "Push to GitHub",
+        "text": "Connect your local repository to GitHub and share it.",
+        "code": {
+          "language": "bash",
+          "source": "git remote add origin https://github.com/your-name/hello-app.git\ngit branch -M main\ngit push -u origin main"
+        }
+      },
+      {
+        "title": "Your public portfolio",
+        "text": "Recruiters often look at GitHub profiles. A clean repository with a clear README is evidence of real work that a certificate cannot show."
+      }
     ]
   },
   "using-ai-effectively": {
@@ -492,6 +748,13 @@
         "GitHub Copilot documentation",
         "https://docs.github.com/en/copilot"
       ]
+    ],
+    "minutes": 15,
+    "examples": [
+      {
+        "title": "GitHub Copilot, ChatGPT and Claude",
+        "text": "Developers use these assistants to explain unfamiliar code, suggest tests and draft documentation. The best results come from people who already tried the problem and ask specific questions."
+      }
     ]
   },
   "prompting-basics": {
@@ -515,6 +778,17 @@
         "Prompt engineering techniques (Microsoft Learn)",
         "https://learn.microsoft.com/en-us/azure/ai-services/openai/concepts/prompt-engineering"
       ]
+    ],
+    "minutes": 20,
+    "examples": [
+      {
+        "title": "A weak and a strong prompt",
+        "text": "The second prompt gives context, a task and a format, so the answer fits what you need.",
+        "code": {
+          "language": "text",
+          "source": "Weak:   explain loops\n\nStrong: I am learning C# and know variables and if statements.\n        Explain for and while loops with one short example each,\n        using a list of student marks. Keep it under 150 words."
+        }
+      }
     ]
   },
   "verifying-ai-output": {
@@ -538,6 +812,17 @@
         "C# documentation (Microsoft Learn)",
         "https://learn.microsoft.com/en-us/dotnet/csharp/"
       ]
+    ],
+    "minutes": 35,
+    "examples": [
+      {
+        "title": "An answer that compiles but is wrong",
+        "text": "An assistant might suggest this to average marks. It compiles, but integer division throws away the decimals: 7 / 2 gives 3, not 3.5. Testing with real numbers catches it.",
+        "code": {
+          "language": "csharp",
+          "source": "int total = 7;\nint count = 2;\ndouble average = total / count;   // 3, not 3.5!\ndouble fixedAverage = (double)total / count; // 3.5"
+        }
+      }
     ]
   },
   "responsible-ai-usage": {
@@ -561,6 +846,21 @@
         "Azure AI Content Safety (Microsoft Learn)",
         "https://learn.microsoft.com/en-us/azure/ai-services/content-safety/"
       ]
+    ],
+    "minutes": 25,
+    "examples": [
+      {
+        "title": "Leaked company code",
+        "text": "Several companies have restricted public AI tools after employees pasted confidential code into them. Many now provide approved AI tools with data protection for work."
+      },
+      {
+        "title": "An honest AI note in a pull request",
+        "text": "Disclosing AI use is simple and builds trust.",
+        "code": {
+          "language": "text",
+          "source": "AI use: I used GitHub Copilot to suggest the date validation.\nI changed it to reject past dates and added two tests for it."
+        }
+      }
     ]
   },
   "breaking-problems-into-steps": {
@@ -584,6 +884,13 @@
         "Get started with C# (Microsoft Learn training)",
         "https://learn.microsoft.com/en-us/training/paths/get-started-c-sharp-part-1/"
       ]
+    ],
+    "minutes": 25,
+    "examples": [
+      {
+        "title": "Ordering food, step by step",
+        "text": "Even “order food” is many steps: find restaurants near you, show their menus, build a basket, check the address, take payment, send the order to the restaurant and track delivery. Each step can be built and tested on its own."
+      }
     ]
   },
   "input-process-output": {
@@ -607,6 +914,17 @@
         "Introduction to .NET (Microsoft Learn)",
         "https://learn.microsoft.com/en-us/dotnet/core/introduction"
       ]
+    ],
+    "minutes": 30,
+    "examples": [
+      {
+        "title": "Splitting a bill",
+        "text": "Input, process and output are easy to see in a small program.",
+        "code": {
+          "language": "csharp",
+          "source": "// Input\ndecimal total = 1250m;\nint people = 4;\n\n// Process\ndecimal share = Math.Round(total / people, 2);\n\n// Output\nConsole.WriteLine($\"Each person pays ₹{share}\");"
+        }
+      }
     ]
   },
   "pseudocode": {
@@ -630,6 +948,25 @@
         "Pseudocode (Wikipedia)",
         "https://en.wikipedia.org/wiki/Pseudocode"
       ]
+    ],
+    "minutes": 25,
+    "examples": [
+      {
+        "title": "Find the highest mark",
+        "text": "Pseudocode first, then the same logic in C#.",
+        "code": {
+          "language": "text",
+          "source": "SET highest TO the first mark\nFOR EACH mark IN marks\n    IF mark > highest THEN SET highest TO mark\nPRINT highest"
+        }
+      },
+      {
+        "title": "The same logic in C#",
+        "text": "Each pseudocode line becomes a line of code.",
+        "code": {
+          "language": "csharp",
+          "source": "int[] marks = { 72, 88, 65, 91, 54 };\nint highest = marks[0];\nforeach (int mark in marks)\n{\n    if (mark > highest) highest = mark;\n}\nConsole.WriteLine(highest); // 91"
+        }
+      }
     ]
   },
   "flowcharts": {
@@ -657,6 +994,13 @@
         "Mermaid documentation",
         "https://mermaid.js.org/intro/"
       ]
+    ],
+    "minutes": 15,
+    "examples": [
+      {
+        "title": "ATM PIN entry",
+        "text": "Cash machines lock a card after a few wrong PIN attempts. That rule is a loop with a decision, exactly what a flowchart shows clearly before anyone writes code."
+      }
     ]
   },
   "variables": {
@@ -680,6 +1024,17 @@
         "Tour of C# (Microsoft Learn)",
         "https://learn.microsoft.com/en-us/dotnet/csharp/tour-of-csharp/"
       ]
+    ],
+    "minutes": 30,
+    "examples": [
+      {
+        "title": "Variables in C#",
+        "text": "Each variable has a name, a type and a value that can change.",
+        "code": {
+          "language": "csharp",
+          "source": "string name = \"Asha\";\nint age = 19;\nint marks = 72;\nmarks = marks + 5; // now 77\nConsole.WriteLine($\"{name} ({age}) scored {marks}\");"
+        }
+      }
     ]
   },
   "data-types": {
@@ -703,6 +1058,17 @@
         "Built-in types (Microsoft Learn)",
         "https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/built-in-types"
       ]
+    ],
+    "minutes": 20,
+    "examples": [
+      {
+        "title": "Money needs decimal",
+        "text": "Banking and shopping apps never use `double` for money, because it cannot store values like 0.1 exactly.",
+        "code": {
+          "language": "csharp",
+          "source": "double d = 0.1 + 0.2;   // 0.30000000000000004\ndecimal m = 0.1m + 0.2m; // 0.3\n\nif (int.TryParse(Console.ReadLine(), out int quantity))\n    Console.WriteLine($\"You ordered {quantity}\");\nelse\n    Console.WriteLine(\"Please enter a whole number\");"
+        }
+      }
     ]
   },
   "conditions": {
@@ -726,6 +1092,17 @@
         "Selection statements (Microsoft Learn)",
         "https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/statements/selection-statements"
       ]
+    ],
+    "minutes": 25,
+    "examples": [
+      {
+        "title": "Free delivery over ₹199",
+        "text": "Food and shopping apps decide delivery fees with conditions like this.",
+        "code": {
+          "language": "csharp",
+          "source": "decimal basket = 240m;\ndecimal delivery = basket >= 199m ? 0m : 30m;\n\nstring band = 72 switch\n{\n    >= 80 => \"A\",\n    >= 60 => \"B\",\n    >= 40 => \"C\",\n    _ => \"F\"\n};"
+        }
+      }
     ]
   },
   "loops": {
@@ -749,6 +1126,17 @@
         "Iteration statements (Microsoft Learn)",
         "https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/statements/iteration-statements"
       ]
+    ],
+    "minutes": 25,
+    "examples": [
+      {
+        "title": "Processing every order",
+        "text": "A restaurant dashboard loops over the day’s orders to total the sales.",
+        "code": {
+          "language": "csharp",
+          "source": "decimal[] orders = { 240m, 180m, 560m };\ndecimal total = 0;\nforeach (decimal order in orders)\n{\n    total += order;\n}\nConsole.WriteLine($\"Today: ₹{total}\");"
+        }
+      }
     ]
   },
   "functions": {
@@ -772,6 +1160,17 @@
         "Methods (Microsoft Learn)",
         "https://learn.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/methods"
       ]
+    ],
+    "minutes": 25,
+    "examples": [
+      {
+        "title": "A reusable function",
+        "text": "One function, called from many places, with one clear job.",
+        "code": {
+          "language": "csharp",
+          "source": "static decimal DeliveryFee(decimal basket) =>\n    basket >= 199m ? 0m : 30m;\n\nConsole.WriteLine(DeliveryFee(240m)); // 0\nConsole.WriteLine(DeliveryFee(150m)); // 30"
+        }
+      }
     ]
   },
   "arrays": {
@@ -795,6 +1194,17 @@
         "Arrays (Microsoft Learn)",
         "https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/arrays"
       ]
+    ],
+    "minutes": 25,
+    "examples": [
+      {
+        "title": "A week of temperatures",
+        "text": "Arrays suit a fixed number of values, such as seven days.",
+        "code": {
+          "language": "csharp",
+          "source": "int[] temps = { 31, 33, 29, 35, 34, 30, 32 };\nConsole.WriteLine(temps[0]);        // Monday: 31\nConsole.WriteLine(temps.Length);    // 7\nConsole.WriteLine(temps.Max());     // 35"
+        }
+      }
     ]
   },
   "lists": {
@@ -818,6 +1228,17 @@
         "List<T> class (Microsoft Learn)",
         "https://learn.microsoft.com/en-us/dotnet/api/system.collections.generic.list-1"
       ]
+    ],
+    "minutes": 25,
+    "examples": [
+      {
+        "title": "A shopping basket",
+        "text": "Baskets grow and shrink as you add and remove items, so lists suit them.",
+        "code": {
+          "language": "csharp",
+          "source": "var basket = new List<string> { \"Rice\", \"Dal\" };\nbasket.Add(\"Curd\");\nbasket.Remove(\"Dal\");\nConsole.WriteLine(string.Join(\", \", basket)); // Rice, Curd\nConsole.WriteLine(basket.Count);              // 2"
+        }
+      }
     ]
   },
   "dictionaries": {
@@ -841,6 +1262,17 @@
         "Dictionary<TKey,TValue> class (Microsoft Learn)",
         "https://learn.microsoft.com/en-us/dotnet/api/system.collections.generic.dictionary-2"
       ]
+    ],
+    "minutes": 30,
+    "examples": [
+      {
+        "title": "Looking up a PIN code",
+        "text": "Apps look up values by a key, such as an area by its PIN code.",
+        "code": {
+          "language": "csharp",
+          "source": "var areas = new Dictionary<string, string>\n{\n    [\"500081\"] = \"Madhapur\",\n    [\"560034\"] = \"Koramangala\"\n};\n\nif (areas.TryGetValue(\"500081\", out string? area))\n    Console.WriteLine(area);\nelse\n    Console.WriteLine(\"Unknown PIN code\");"
+        }
+      }
     ]
   },
   "reading-errors": {
@@ -864,6 +1296,17 @@
         "Exceptions (Microsoft Learn)",
         "https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/exceptions/"
       ]
+    ],
+    "minutes": 35,
+    "examples": [
+      {
+        "title": "Reading a runtime error",
+        "text": "The first line says what went wrong; the stack trace says where. Look for your own file and line first.",
+        "code": {
+          "language": "text",
+          "source": "Unhandled exception. System.DivideByZeroException:\n  Attempted to divide by zero.\n   at Program.<Main>$(String[] args) in C:\\apps\\Splitter\\Program.cs:line 6"
+        }
+      }
     ]
   },
   "debugger-basics": {
@@ -887,6 +1330,17 @@
         "Debug a .NET console app with VS Code (Microsoft Learn)",
         "https://learn.microsoft.com/en-us/dotnet/core/tutorials/debugging-with-visual-studio-code"
       ]
+    ],
+    "minutes": 25,
+    "examples": [
+      {
+        "title": "Where to put a breakpoint",
+        "text": "Pause inside the loop to watch `total` change each time round.",
+        "code": {
+          "language": "csharp",
+          "source": "decimal total = 0;\nforeach (decimal price in prices)\n{\n    total += price; // set a breakpoint here and watch total\n}"
+        }
+      }
     ]
   },
   "ai-assisted-debugging": {
@@ -910,6 +1364,17 @@
         "GitHub Copilot documentation",
         "https://docs.github.com/en/copilot"
       ]
+    ],
+    "minutes": 25,
+    "examples": [
+      {
+        "title": "A good debugging prompt",
+        "text": "Give the assistant everything it needs, and ask for causes, not just a fix.",
+        "code": {
+          "language": "text",
+          "source": "This C# method should return the average mark, but returns 3 for\nmarks 3 and 4. Here is the code: [code]. I expected 3.5.\nWhat are the likely causes, and how can I confirm each one?"
+        }
+      }
     ]
   },
   "tables": {
@@ -933,6 +1398,21 @@
         "CREATE TABLE (SQLite)",
         "https://www.sqlite.org/lang_createtable.html"
       ]
+    ],
+    "minutes": 25,
+    "examples": [
+      {
+        "title": "A table in SQL",
+        "text": "Every table has columns with names and types.",
+        "code": {
+          "language": "sql",
+          "source": "CREATE TABLE student (\n    id        INTEGER PRIMARY KEY,\n    name      TEXT NOT NULL,\n    email     TEXT UNIQUE,\n    joined_on TEXT\n);"
+        }
+      },
+      {
+        "title": "Tables everywhere",
+        "text": "An online shop keeps tables for customers, products and orders. A bank keeps tables for accounts and transactions."
+      }
     ]
   },
   "rows": {
@@ -956,6 +1436,17 @@
         "INSERT (SQLite)",
         "https://www.sqlite.org/lang_insert.html"
       ]
+    ],
+    "minutes": 15,
+    "examples": [
+      {
+        "title": "Adding and reading rows",
+        "text": "Each INSERT adds a row; SELECT reads them back.",
+        "code": {
+          "language": "sql",
+          "source": "INSERT INTO student (name, email) VALUES ('Asha', 'asha@example.com');\nINSERT INTO student (name, email) VALUES ('Ravi', NULL);\nSELECT * FROM student;"
+        }
+      }
     ]
   },
   "keys": {
@@ -979,6 +1470,17 @@
         "Foreign key support (SQLite)",
         "https://www.sqlite.org/foreignkeys.html"
       ]
+    ],
+    "minutes": 25,
+    "examples": [
+      {
+        "title": "Order numbers",
+        "text": "Every order in a shopping app has a unique order number, so support can find exactly that order. That number works like a primary key.",
+        "code": {
+          "language": "sql",
+          "source": "CREATE TABLE enrolment (\n    id          INTEGER PRIMARY KEY,\n    student_id  INTEGER NOT NULL REFERENCES student(id),\n    course_code TEXT NOT NULL\n);"
+        }
+      }
     ]
   },
   "relationships": {
@@ -1002,6 +1504,21 @@
         "Foreign key support (SQLite)",
         "https://www.sqlite.org/foreignkeys.html"
       ]
+    ],
+    "minutes": 25,
+    "examples": [
+      {
+        "title": "Students and courses",
+        "text": "One student takes many courses and one course has many students, so a linking table holds the pairs.",
+        "code": {
+          "language": "sql",
+          "source": "SELECT s.name, e.course_code\nFROM student s\nJOIN enrolment e ON e.student_id = s.id\nORDER BY s.name;"
+        }
+      },
+      {
+        "title": "Customers and orders",
+        "text": "In an online shop, one customer has many orders, but each order belongs to one customer: a one-to-many relationship."
+      }
     ]
   },
   "entities": {
@@ -1025,6 +1542,13 @@
         "SQL tutorial (PostgreSQL documentation)",
         "https://www.postgresql.org/docs/current/tutorial-sql.html"
       ]
+    ],
+    "minutes": 15,
+    "examples": [
+      {
+        "title": "Entities in a food delivery app",
+        "text": "Reading “customers order dishes from restaurants and partners deliver them” gives the entities: customer, order, dish, restaurant and delivery partner. The order is an event, but it is still an entity."
+      }
     ]
   },
   "attributes": {
@@ -1048,6 +1572,17 @@
         "CREATE TABLE (SQLite)",
         "https://www.sqlite.org/lang_createtable.html"
       ]
+    ],
+    "minutes": 15,
+    "examples": [
+      {
+        "title": "Attributes of a book",
+        "text": "Each attribute becomes a column with a type.",
+        "code": {
+          "language": "sql",
+          "source": "CREATE TABLE book (\n    id             INTEGER PRIMARY KEY,\n    title          TEXT NOT NULL,\n    author         TEXT NOT NULL,\n    isbn           TEXT UNIQUE,\n    published_year INTEGER\n);"
+        }
+      }
     ]
   },
   "constraints": {
@@ -1071,6 +1606,17 @@
         "CREATE TABLE (SQLite)",
         "https://www.sqlite.org/lang_createtable.html"
       ]
+    ],
+    "minutes": 25,
+    "examples": [
+      {
+        "title": "Constraints in SQL",
+        "text": "The database rejects bad rows itself.",
+        "code": {
+          "language": "sql",
+          "source": "CREATE TABLE loan (\n    id          INTEGER PRIMARY KEY,\n    book_id     INTEGER NOT NULL REFERENCES book(id),\n    borrowed_on TEXT NOT NULL,\n    due_on      TEXT NOT NULL,\n    CHECK (due_on > borrowed_on)\n);"
+        }
+      }
     ]
   },
   "select": {
@@ -1094,6 +1640,17 @@
         "SELECT (SQLite)",
         "https://www.sqlite.org/lang_select.html"
       ]
+    ],
+    "minutes": 25,
+    "examples": [
+      {
+        "title": "Finding overdue loans",
+        "text": "A librarian’s question, answered with one query.",
+        "code": {
+          "language": "sql",
+          "source": "SELECT m.name, b.title, l.due_on\nFROM loan l\nJOIN member m ON m.id = l.member_id\nJOIN book b   ON b.id = l.book_id\nWHERE l.returned_on IS NULL\n  AND l.due_on < DATE('now')\nORDER BY l.due_on;"
+        }
+      }
     ]
   },
   "insert": {
@@ -1121,6 +1678,17 @@
         "OWASP Top 10",
         "https://owasp.org/www-project-top-ten/"
       ]
+    ],
+    "minutes": 15,
+    "examples": [
+      {
+        "title": "Inserting safely from C#",
+        "text": "Parameters keep user input separate from the SQL, which prevents SQL injection.",
+        "code": {
+          "language": "csharp",
+          "source": "using var cmd = connection.CreateCommand();\ncmd.CommandText = \"INSERT INTO book (title, author) VALUES ($title, $author)\";\ncmd.Parameters.AddWithValue(\"$title\", title);\ncmd.Parameters.AddWithValue(\"$author\", author);\ncmd.ExecuteNonQuery();"
+        }
+      }
     ]
   },
   "update": {
@@ -1144,6 +1712,17 @@
         "UPDATE (SQLite)",
         "https://www.sqlite.org/lang_update.html"
       ]
+    ],
+    "minutes": 15,
+    "examples": [
+      {
+        "title": "Returning a book",
+        "text": "The WHERE clause limits the change to exactly one loan.",
+        "code": {
+          "language": "sql",
+          "source": "UPDATE loan\nSET returned_on = DATE('now')\nWHERE id = 7;"
+        }
+      }
     ]
   },
   "delete": {
@@ -1167,6 +1746,17 @@
         "DELETE (SQLite)",
         "https://www.sqlite.org/lang_delete.html"
       ]
+    ],
+    "minutes": 15,
+    "examples": [
+      {
+        "title": "A soft delete",
+        "text": "Many apps never truly delete accounts at once; they mark them inactive so that history and audits still work.",
+        "code": {
+          "language": "sql",
+          "source": "-- Soft delete: keep the row, hide it from the app\nUPDATE member SET active = 0 WHERE id = 3;\n\n-- Hard delete: remove the row for good\nDELETE FROM member WHERE id = 3;"
+        }
+      }
     ]
   },
   "crud-concepts": {
@@ -1190,6 +1780,17 @@
         "Minimal APIs overview (Microsoft Learn)",
         "https://learn.microsoft.com/en-us/aspnet/core/fundamentals/minimal-apis"
       ]
+    ],
+    "minutes": 25,
+    "examples": [
+      {
+        "title": "CRUD in a notes app",
+        "text": "Writing a note, opening it, editing it and deleting it in Google Keep or Apple Notes are create, read, update and delete.",
+        "code": {
+          "language": "text",
+          "source": "Create  POST   /notes      INSERT INTO note ...\nRead    GET    /notes/7    SELECT ... WHERE id = 7\nUpdate  PUT    /notes/7    UPDATE note ... WHERE id = 7\nDelete  DELETE /notes/7    DELETE FROM note WHERE id = 7"
+        }
+      }
     ]
   },
   "http": {
@@ -1213,6 +1814,17 @@
         "HTTP response status codes (MDN)",
         "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status"
       ]
+    ],
+    "minutes": 20,
+    "examples": [
+      {
+        "title": "A request and its response",
+        "text": "This is the text a browser and a server actually exchange.",
+        "code": {
+          "language": "http",
+          "source": "GET /api/tasks/7 HTTP/1.1\nHost: tasks.example.com\nAccept: application/json\n\nHTTP/1.1 200 OK\nContent-Type: application/json\n\n{ \"id\": 7, \"title\": \"Revise SQL\", \"done\": false }"
+        }
+      }
     ]
   },
   "requests-and-responses": {
@@ -1236,6 +1848,21 @@
         "Use .http files (Microsoft Learn)",
         "https://learn.microsoft.com/en-us/aspnet/core/test/http-files"
       ]
+    ],
+    "minutes": 30,
+    "examples": [
+      {
+        "title": "A POST in a .http file",
+        "text": "You can send requests from VS Code and read the response.",
+        "code": {
+          "language": "http",
+          "source": "POST https://localhost:5001/api/tasks\nContent-Type: application/json\n\n{\n  \"title\": \"Submit lab report\",\n  \"dueOn\": \"2026-12-05\"\n}"
+        }
+      },
+      {
+        "title": "What happens when you search",
+        "text": "When you search on Flipkart or Amazon, the app sends a request with your search words and gets back a response listing matching products, which it then displays."
+      }
     ]
   },
   "json": {
@@ -1259,6 +1886,17 @@
         "Working with JSON (MDN)",
         "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/JSON"
       ]
+    ],
+    "minutes": 25,
+    "examples": [
+      {
+        "title": "Turning objects into JSON in C#",
+        "text": "`System.Text.Json` converts between C# objects and JSON.",
+        "code": {
+          "language": "csharp",
+          "source": "using System.Text.Json;\n\nvar task = new TaskItem(\"Revise SQL\", false);\nstring json = JsonSerializer.Serialize(task);\n// {\"Title\":\"Revise SQL\",\"Done\":false}\nTaskItem? back = JsonSerializer.Deserialize<TaskItem>(json);\n\n// In a top-level program, types go after the statements.\nrecord TaskItem(string Title, bool Done);"
+        }
+      }
     ]
   },
   "html": {
@@ -1286,6 +1924,17 @@
         "Structuring content with HTML (MDN)",
         "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content"
       ]
+    ],
+    "minutes": 30,
+    "examples": [
+      {
+        "title": "A semantic page",
+        "text": "Semantic elements say what each part is, which helps screen readers and search engines.",
+        "code": {
+          "language": "html",
+          "source": "<header>\n  <h1>My notes</h1>\n</header>\n<main>\n  <ul id=\"notes\"></ul>\n  <form id=\"note-form\">\n    <label for=\"note\">New note</label>\n    <input id=\"note\" name=\"note\" required>\n    <button type=\"submit\">Add</button>\n  </form>\n</main>"
+        }
+      }
     ]
   },
   "css": {
@@ -1313,6 +1962,21 @@
         "CSS styling basics (MDN)",
         "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics"
       ]
+    ],
+    "minutes": 15,
+    "examples": [
+      {
+        "title": "A layout that adapts to phones",
+        "text": "Side by side on a laptop, stacked on a phone, using flexbox and a media query.",
+        "code": {
+          "language": "css",
+          "source": "main {\n  display: flex;\n  gap: 24px;\n}\n\n@media (max-width: 600px) {\n  main {\n    flex-direction: column;\n  }\n}"
+        }
+      },
+      {
+        "title": "Responsive sites you use",
+        "text": "Sites such as BBC News and Wikipedia rearrange the same content for phones and laptops with CSS, instead of building two separate websites."
+      }
     ]
   },
   "javascript": {
@@ -1340,6 +2004,17 @@
         "JavaScript Guide (MDN)",
         "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide"
       ]
+    ],
+    "minutes": 25,
+    "examples": [
+      {
+        "title": "Adding a note without reloading",
+        "text": "The event listener runs when the form is submitted and updates the page directly.",
+        "code": {
+          "language": "javascript",
+          "source": "const form = document.querySelector(\"#note-form\");\nconst list = document.querySelector(\"#notes\");\n\nform.addEventListener(\"submit\", (event) => {\n  event.preventDefault();\n  const item = document.createElement(\"li\");\n  item.textContent = form.note.value; // textContent, never innerHTML\n  list.append(item);\n  form.reset();\n});"
+        }
+      }
     ]
   },
   "developer-tools": {
@@ -1363,6 +2038,13 @@
         "Chrome DevTools",
         "https://developer.chrome.com/docs/devtools"
       ]
+    ],
+    "minutes": 20,
+    "examples": [
+      {
+        "title": "Seeing how a big site is built",
+        "text": "Open developer tools on any site you use, such as Amazon or YouTube, and inspect a button: you can see its HTML and every CSS rule that styles it, and edit them live (only on your screen)."
+      }
     ]
   },
   "network-tab": {
@@ -1386,6 +2068,13 @@
         "Inspect network activity (Chrome DevTools)",
         "https://developer.chrome.com/docs/devtools/network"
       ]
+    ],
+    "minutes": 30,
+    "examples": [
+      {
+        "title": "What happens when a page loads",
+        "text": "Open the Network tab on a site like Flipkart and reload: you will see dozens of requests for HTML, images, scripts and API calls, each with its status and time. Slow or red requests are the first place to look when something breaks."
+      }
     ]
   },
   "console": {
@@ -1409,6 +2098,17 @@
         "Console overview (Chrome DevTools)",
         "https://developer.chrome.com/docs/devtools/console"
       ]
+    ],
+    "minutes": 25,
+    "examples": [
+      {
+        "title": "Running code against the live page",
+        "text": "Type these into the Console on your notes page.",
+        "code": {
+          "language": "javascript",
+          "source": "document.querySelectorAll(\"#notes li\").length   // how many notes?\nconsole.table([...document.querySelectorAll(\"#notes li\")].map(li => li.textContent))"
+        }
+      }
     ]
   },
   "fetching-data": {
@@ -1432,6 +2132,21 @@
         "Using the Fetch API (MDN)",
         "https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch"
       ]
+    ],
+    "minutes": 25,
+    "examples": [
+      {
+        "title": "Loading notes with fetch",
+        "text": "The page asks the API for data and renders it.",
+        "code": {
+          "language": "javascript",
+          "source": "async function loadNotes() {\n  list.textContent = \"Loading…\";\n  const response = await fetch(\"/api/notes\");\n  const notes = await response.json();\n  list.replaceChildren(...notes.map((note) => {\n    const item = document.createElement(\"li\");\n    item.textContent = note.text;\n    return item;\n  }));\n}"
+        }
+      },
+      {
+        "title": "Infinite scroll",
+        "text": "Instagram and YouTube fetch the next batch of posts or videos as you scroll near the bottom, instead of loading everything at once."
+      }
     ]
   },
   "sending-data": {
@@ -1455,6 +2170,17 @@
         "Using the Fetch API (MDN)",
         "https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch"
       ]
+    ],
+    "minutes": 25,
+    "examples": [
+      {
+        "title": "Posting a new note",
+        "text": "The body is JSON, and the header says so.",
+        "code": {
+          "language": "javascript",
+          "source": "const response = await fetch(\"/api/notes\", {\n  method: \"POST\",\n  headers: { \"Content-Type\": \"application/json\" },\n  body: JSON.stringify({ text: form.note.value }),\n});\nconst saved = await response.json();"
+        }
+      }
     ]
   },
   "error-handling": {
@@ -1478,6 +2204,21 @@
         "HTTP response status codes (MDN)",
         "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status"
       ]
+    ],
+    "minutes": 30,
+    "examples": [
+      {
+        "title": "Handling every outcome",
+        "text": "Network failures throw; error statuses do not, so check `response.ok`.",
+        "code": {
+          "language": "javascript",
+          "source": "try {\n  const response = await fetch(\"/api/notes\");\n  if (!response.ok) {\n    showError(`The server said ${response.status}. Please try again.`);\n    return;\n  }\n  render(await response.json());\n} catch {\n  showError(\"Cannot reach the server. Check your connection.\");\n}"
+        }
+      },
+      {
+        "title": "Offline messages in apps you use",
+        "text": "WhatsApp shows ‘Waiting for network’ and YouTube shows ‘You’re offline’ instead of a blank screen. That is error handling designed for real users."
+      }
     ]
   },
   "semantic-html-and-labels": {
@@ -1505,6 +2246,17 @@
         "Accessibility (MDN)",
         "https://developer.mozilla.org/en-US/docs/Web/Accessibility"
       ]
+    ],
+    "minutes": 25,
+    "examples": [
+      {
+        "title": "A labelled field and a meaningful button",
+        "text": "Screen readers announce the label and the button text.",
+        "code": {
+          "language": "html",
+          "source": "<label for=\"email\">Email address</label>\n<input id=\"email\" type=\"email\" autocomplete=\"email\">\n\n<button type=\"submit\">Create account</button>\n<img src=\"logo.svg\" alt=\"Unind Labs\">"
+        }
+      }
     ]
   },
   "keyboard-access": {
@@ -1528,6 +2280,17 @@
         "WCAG 2.2 quick reference (W3C)",
         "https://www.w3.org/WAI/WCAG22/quickref/"
       ]
+    ],
+    "minutes": 25,
+    "examples": [
+      {
+        "title": "Use a real button",
+        "text": "A `div` with a click handler cannot be reached with Tab; a `button` works with Tab, Enter and Space for free.",
+        "code": {
+          "language": "html",
+          "source": "<!-- Not keyboard accessible -->\n<div onclick=\"addNote()\">Add</div>\n\n<!-- Keyboard accessible -->\n<button type=\"button\" onclick=\"addNote()\">Add</button>"
+        }
+      }
     ]
   },
   "colour-contrast-and-testing": {
@@ -1551,6 +2314,21 @@
         "WCAG 2.2 quick reference (W3C)",
         "https://www.w3.org/WAI/WCAG22/quickref/"
       ]
+    ],
+    "minutes": 25,
+    "examples": [
+      {
+        "title": "Accessibility laws",
+        "text": "Many governments, including India for public sector websites, require digital services to meet the WCAG accessibility guidelines, so accessibility is a requirement as well as good practice."
+      },
+      {
+        "title": "Visible focus in CSS",
+        "text": "Never remove focus outlines; style them instead.",
+        "code": {
+          "language": "css",
+          "source": "button:focus-visible {\n  outline: 3px solid #f26a21;\n  outline-offset: 2px;\n}"
+        }
+      }
     ]
   },
   "branches": {
@@ -1578,6 +2356,17 @@
         "Pro Git book",
         "https://git-scm.com/book/en/v2"
       ]
+    ],
+    "minutes": 30,
+    "examples": [
+      {
+        "title": "A feature branch",
+        "text": "Work on a branch, then open a pull request.",
+        "code": {
+          "language": "bash",
+          "source": "git switch -c feature/add-due-dates\n# edit, then commit\ngit commit -am \"Add due dates to tasks\"\ngit push -u origin feature/add-due-dates"
+        }
+      }
     ]
   },
   "pull-requests": {
@@ -1601,6 +2390,17 @@
         "About pull requests (GitHub Docs)",
         "https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests"
       ]
+    ],
+    "minutes": 20,
+    "examples": [
+      {
+        "title": "A good pull request description",
+        "text": "Reviewers should know what changed, why, and how it was tested.",
+        "code": {
+          "language": "markdown",
+          "source": "## What\nAdds due dates to tasks and shows overdue tasks in red.\n\n## Why\nCloses #12. Students asked to see what is overdue.\n\n## How I tested\n- Unit tests for the overdue rule\n- Manually created tasks due yesterday, today and tomorrow"
+        }
+      }
     ]
   },
   "reviews": {
@@ -1624,6 +2424,21 @@
         "About pull request reviews (GitHub Docs)",
         "https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/reviewing-changes-in-pull-requests/about-pull-request-reviews"
       ]
+    ],
+    "minutes": 20,
+    "examples": [
+      {
+        "title": "Helpful review comments",
+        "text": "Specific, kind and actionable.",
+        "code": {
+          "language": "text",
+          "source": "Question: what happens if dueOn is in the past when the task is created?\nSuggestion: could we move this check into Task.Validate() so the API and tests share it?\nNice: the test names make the rules very clear."
+        }
+      },
+      {
+        "title": "Review at scale",
+        "text": "Open-source projects such as .NET and React accept changes only after review by maintainers, often with automated checks first."
+      }
     ]
   },
   "writing-readmes": {
@@ -1647,6 +2462,17 @@
         "About READMEs (GitHub Docs)",
         "https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-readmes"
       ]
+    ],
+    "minutes": 15,
+    "examples": [
+      {
+        "title": "A README skeleton",
+        "text": "Start with these sections.",
+        "code": {
+          "language": "markdown",
+          "source": "# Task Tracker\n\nA simple API and web app for a study group's tasks.\n\n## Run it\n```bash\ndotnet run --project src/TaskTracker.Api\n```\n\n## Test it\n```bash\ndotnet test\n```\n\n## Contributing\nOpen an issue first, then a pull request from a branch."
+        }
+      }
     ]
   },
   "design-notes": {
@@ -1670,6 +2496,17 @@
         "Architecture decision records",
         "https://adr.github.io/"
       ]
+    ],
+    "minutes": 25,
+    "examples": [
+      {
+        "title": "A one-page design note",
+        "text": "Short enough to read in two minutes.",
+        "code": {
+          "language": "markdown",
+          "source": "# Design: due dates\n\nGoal: show students which tasks are overdue.\n\nDesign: add a due_on column; the API returns isOverdue.\n\nDecision: calculate isOverdue in the API, not the browser.\nRejected: calculating in the browser, because phone clocks can be wrong."
+        }
+      }
     ]
   },
   "issue-tracking": {
@@ -1693,6 +2530,17 @@
         "GitHub Issues (GitHub Docs)",
         "https://docs.github.com/en/issues"
       ]
+    ],
+    "minutes": 25,
+    "examples": [
+      {
+        "title": "An actionable issue",
+        "text": "Anyone could pick this up and know when it is done.",
+        "code": {
+          "language": "markdown",
+          "source": "Title: Show overdue tasks in red\n\nAs a student, I want overdue tasks highlighted so I notice them.\n\nAcceptance criteria:\n- [ ] Tasks past their due date show in red\n- [ ] Completed tasks are never shown as overdue\n- [ ] The colour is not the only signal (add an \"Overdue\" label)"
+        }
+      }
     ]
   },
   "generating-tests-with-ai": {
@@ -1716,6 +2564,17 @@
         "Unit testing with dotnet test (Microsoft Learn)",
         "https://learn.microsoft.com/en-us/dotnet/core/testing/unit-testing-with-dotnet-test"
       ]
+    ],
+    "minutes": 25,
+    "examples": [
+      {
+        "title": "Tests an assistant might suggest",
+        "text": "Keep the ones that check real rules; fix any that encode a bug.",
+        "code": {
+          "language": "csharp",
+          "source": "[Fact]\npublic void Task_with_empty_title_is_invalid()\n{\n    var task = new TaskItem(Title: \"\", DueOn: DateOnly.FromDateTime(DateTime.Today));\n    Assert.False(task.IsValid());\n}"
+        }
+      }
     ]
   },
   "documentation-with-ai": {
@@ -1739,6 +2598,17 @@
         "About READMEs (GitHub Docs)",
         "https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-readmes"
       ]
+    ],
+    "minutes": 15,
+    "examples": [
+      {
+        "title": "An XML documentation comment",
+        "text": "AI can draft these; you check every word against the code.",
+        "code": {
+          "language": "csharp",
+          "source": "/// <summary>\n/// Returns true when the task is not done and its due date is before today.\n/// </summary>\npublic bool IsOverdue(DateOnly today) => !Done && DueOn < today;"
+        }
+      }
     ]
   },
   "refactoring-with-ai": {
@@ -1762,6 +2632,17 @@
         "GitHub Copilot documentation",
         "https://docs.github.com/en/copilot"
       ]
+    ],
+    "minutes": 25,
+    "examples": [
+      {
+        "title": "Extract a method",
+        "text": "A small, safe refactoring: same behaviour, clearer code.",
+        "code": {
+          "language": "csharp",
+          "source": "// Before\nif (!task.Done && task.DueOn < today) Console.WriteLine(\"Overdue\");\n\n// After\nif (task.IsOverdue(today)) Console.WriteLine(\"Overdue\");"
+        }
+      }
     ]
   },
   "test-cases": {
@@ -1785,6 +2666,17 @@
         "Testing in .NET (Microsoft Learn)",
         "https://learn.microsoft.com/en-us/dotnet/core/testing/"
       ]
+    ],
+    "minutes": 25,
+    "examples": [
+      {
+        "title": "Test cases as a table",
+        "text": "Each case has input, steps and an expected result.",
+        "code": {
+          "language": "text",
+          "source": "Case            Input                       Expected\nNormal          title \"Revise SQL\"          201 Created\nEdge            title of 100 characters     201 Created\nError           empty title                 400 Bad Request\nError           due date not a date         400 Bad Request"
+        }
+      }
     ]
   },
   "manual-testing": {
@@ -1808,6 +2700,17 @@
         "Use .http files (Microsoft Learn)",
         "https://learn.microsoft.com/en-us/aspnet/core/test/http-files"
       ]
+    ],
+    "minutes": 25,
+    "examples": [
+      {
+        "title": "A useful bug report",
+        "text": "Steps to reproduce let anyone see the bug for themselves.",
+        "code": {
+          "language": "markdown",
+          "source": "Title: Deleting a task returns 500\n\nSteps:\n1. POST /api/tasks with title \"Test\"\n2. DELETE /api/tasks/{id} twice\n\nExpected: second delete returns 404\nActual: second delete returns 500"
+        }
+      }
     ]
   },
   "basic-unit-testing": {
@@ -1835,6 +2738,17 @@
         "xUnit.net",
         "https://xunit.net/"
       ]
+    ],
+    "minutes": 30,
+    "examples": [
+      {
+        "title": "An xUnit test",
+        "text": "Arrange, act, assert, run with `dotnet test`.",
+        "code": {
+          "language": "csharp",
+          "source": "public class DeliveryFeeTests\n{\n    [Theory]\n    [InlineData(250, 0)]\n    [InlineData(199, 0)]\n    [InlineData(150, 30)]\n    public void Fee_depends_on_basket(decimal basket, decimal expected)\n    {\n        Assert.Equal(expected, Pricing.DeliveryFee(basket));\n    }\n}"
+        }
+      }
     ]
   },
   "authentication-vs-authorisation": {
@@ -1858,6 +2772,21 @@
         "Authentication vs authorisation (Microsoft Learn)",
         "https://learn.microsoft.com/en-us/entra/identity-platform/authentication-vs-authorization"
       ]
+    ],
+    "minutes": 30,
+    "examples": [
+      {
+        "title": "Signing in with Google or Microsoft",
+        "text": "“Sign in with Google” is authentication: it proves who you are. Whether you can then delete a shared document is authorisation, decided by the app using your role."
+      },
+      {
+        "title": "Authorisation in ASP.NET Core",
+        "text": "Only signed-in users can call this endpoint, and only admins can delete.",
+        "code": {
+          "language": "csharp",
+          "source": "app.MapGet(\"/api/tasks\", GetTasks).RequireAuthorization();\napp.MapDelete(\"/api/tasks/{id}\", DeleteTask)\n   .RequireAuthorization(policy => policy.RequireRole(\"admin\"));"
+        }
+      }
     ]
   },
   "input-validation": {
@@ -1881,6 +2810,17 @@
         "Input validation cheat sheet (OWASP)",
         "https://cheatsheetseries.owasp.org/cheatsheets/Input_Validation_Cheat_Sheet.html"
       ]
+    ],
+    "minutes": 25,
+    "examples": [
+      {
+        "title": "Validating on the server",
+        "text": "Reject bad input with a clear 400 response.",
+        "code": {
+          "language": "csharp",
+          "source": "app.MapPost(\"/api/tasks\", (TaskInput input) =>\n{\n    if (string.IsNullOrWhiteSpace(input.Title) || input.Title.Length > 100)\n        return Results.BadRequest(\"Title is required and must be 100 characters or fewer.\");\n    // save the task...\n    return Results.Created(\"/api/tasks\", input);\n});"
+        }
+      }
     ]
   },
   "secrets": {
@@ -1904,6 +2844,21 @@
         "Safe storage of app secrets (Microsoft Learn)",
         "https://learn.microsoft.com/en-us/aspnet/core/security/app-secrets"
       ]
+    ],
+    "minutes": 25,
+    "examples": [
+      {
+        "title": "Leaked keys on GitHub",
+        "text": "Automated bots scan public repositories for cloud keys and misuse them within minutes, which is why GitHub now scans pushes for secrets and blocks many of them."
+      },
+      {
+        "title": "User secrets in .NET",
+        "text": "Keep the connection string out of the repository.",
+        "code": {
+          "language": "bash",
+          "source": "dotnet user-secrets init\ndotnet user-secrets set \"ConnectionStrings:Tasks\" \"Data Source=tasks.db\""
+        }
+      }
     ]
   },
   "hosting-basics": {
@@ -1927,6 +2882,21 @@
         "Azure App Service documentation (Microsoft Learn)",
         "https://learn.microsoft.com/en-us/azure/app-service/"
       ]
+    ],
+    "minutes": 15,
+    "examples": [
+      {
+        "title": "Where apps are hosted",
+        "text": "The same app could run on Azure App Service, AWS Elastic Beanstalk or Google Cloud Run. All three give it a public address, HTTPS and scaling, and differ in pricing and tooling."
+      },
+      {
+        "title": "Deploying with the Azure CLI",
+        "text": "One command can create and deploy a web app.",
+        "code": {
+          "language": "bash",
+          "source": "az webapp up --name task-tracker-demo --runtime \"DOTNETCORE:8.0\" --sku F1"
+        }
+      }
     ]
   },
   "ci-cd-overview": {
@@ -1950,6 +2920,21 @@
         "GitHub Actions documentation",
         "https://docs.github.com/en/actions"
       ]
+    ],
+    "minutes": 25,
+    "examples": [
+      {
+        "title": "A GitHub Actions workflow",
+        "text": "Build and test on every push.",
+        "code": {
+          "language": "yaml",
+          "source": "name: CI\non: [push, pull_request]\njobs:\n  build:\n    runs-on: ubuntu-latest\n    steps:\n      - uses: actions/checkout@v4\n      - uses: actions/setup-dotnet@v4\n        with:\n          dotnet-version: 8.0.x\n      - run: dotnet test"
+        }
+      },
+      {
+        "title": "Pipelines on each cloud",
+        "text": "Besides GitHub Actions, Azure DevOps Pipelines, AWS CodePipeline and Google Cloud Build all run the same build, test and deploy steps."
+      }
     ]
   },
   "logs": {
@@ -1973,6 +2958,17 @@
         "Logging in .NET (Microsoft Learn)",
         "https://learn.microsoft.com/en-us/dotnet/core/extensions/logging"
       ]
+    ],
+    "minutes": 30,
+    "examples": [
+      {
+        "title": "Structured logging in .NET",
+        "text": "Named values make logs searchable.",
+        "code": {
+          "language": "csharp",
+          "source": "app.MapPost(\"/api/tasks\", (TaskInput input, ILogger<Program> logger) =>\n{\n    logger.LogInformation(\"Creating task {Title}\", input.Title);\n    // ...\n});"
+        }
+      }
     ]
   },
   "errors": {
@@ -1996,6 +2992,17 @@
         "Handle errors in ASP.NET Core (Microsoft Learn)",
         "https://learn.microsoft.com/en-us/aspnet/core/fundamentals/error-handling"
       ]
+    ],
+    "minutes": 25,
+    "examples": [
+      {
+        "title": "A friendly error page",
+        "text": "When a big site fails, you see a friendly page, while engineers see the full details in their logs and dashboards.",
+        "code": {
+          "language": "csharp",
+          "source": "app.UseExceptionHandler(errorApp => errorApp.Run(async context =>\n{\n    context.Response.StatusCode = 500;\n    await context.Response.WriteAsJsonAsync(new { message = \"Something went wrong. Please try again.\" });\n}));"
+        }
+      }
     ]
   },
   "health-checks": {
@@ -2019,6 +3026,21 @@
         "Health checks in ASP.NET Core (Microsoft Learn)",
         "https://learn.microsoft.com/en-us/aspnet/core/host-and-deploy/health-checks"
       ]
+    ],
+    "minutes": 25,
+    "examples": [
+      {
+        "title": "Adding a health check",
+        "text": "Hosting platforms call `/health` to decide whether to restart your app.",
+        "code": {
+          "language": "csharp",
+          "source": "builder.Services.AddHealthChecks();\n// ...\napp.MapHealthChecks(\"/health\");"
+        }
+      },
+      {
+        "title": "Health checks on every cloud",
+        "text": "Azure App Service, AWS load balancers and Google Cloud Run can all call a health endpoint and stop sending traffic to an instance that reports unhealthy."
+      }
     ]
   },
   "demo-preparation": {
@@ -2042,6 +3064,13 @@
         "The Scrum Guide",
         "https://scrumguides.org/scrum-guide.html"
       ]
+    ],
+    "minutes": 25,
+    "examples": [
+      {
+        "title": "Product launches",
+        "text": "Product launches and conference keynotes are rehearsed many times with prepared data and backup recordings, because live demos fail in surprising ways."
+      }
     ]
   },
   "feedback": {
@@ -2065,6 +3094,13 @@
         "GitHub Issues (GitHub Docs)",
         "https://docs.github.com/en/issues"
       ]
+    ],
+    "minutes": 15,
+    "examples": [
+      {
+        "title": "Beta programmes",
+        "text": "Apps such as WhatsApp release beta versions to volunteers to collect feedback and crash reports before features reach everyone."
+      }
     ]
   },
   "iteration": {
@@ -2088,6 +3124,13 @@
         "What is DevOps? (Microsoft Learn)",
         "https://learn.microsoft.com/en-us/devops/what-is-devops"
       ]
+    ],
+    "minutes": 15,
+    "examples": [
+      {
+        "title": "Products that started small",
+        "text": "Many products launched with one core feature and grew in small iterations based on what users did. Online marketplaces and food delivery apps typically started in a handful of cities with a few categories before expanding."
+      }
     ]
   }
 }

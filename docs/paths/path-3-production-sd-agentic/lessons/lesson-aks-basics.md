@@ -8,7 +8,7 @@ objectives:
   - 'Pods, deployments and services'
   - 'Requests, limits and autoscaling'
   - When AKS is worth it compared with Container Apps
-estimatedEffort: milestone-based
+estimatedEffort: about 45 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

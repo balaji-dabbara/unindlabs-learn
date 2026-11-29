@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom';
 import type { Milestone, Path } from '../data/curriculum';
 import { moduleStepsOf, stepsOf, type Step } from '../lib/progress';
+import { formatMinutes } from '../lib/text';
 import { StepMark } from './Progress';
 
 /** Left navigation: every lesson and lab in the current milestone, with status. */
@@ -73,7 +74,7 @@ export function RouteBlock({ path, current, done }: { path: Path; current: Step;
         {previous ? <Link to={previous.href}>← Previous: {previous.title}</Link> : <span />}
         {next ? (
           <Link className="up-next" to={next.href}>
-            <span className="up-next__label">Up next · {next.kind === 'lab' ? 'Module lab' : 'Lesson'}</span>
+            <span className="up-next__label">Up next · {next.kind === 'lab' ? 'Module lab' : 'Lesson'} · {formatMinutes(next.kind === 'lab' ? next.item.minutes : next.item.content.minutes)}</span>
             <strong>{next.title}</strong>
             <span className="up-next__cta">Continue →</span>
           </Link>

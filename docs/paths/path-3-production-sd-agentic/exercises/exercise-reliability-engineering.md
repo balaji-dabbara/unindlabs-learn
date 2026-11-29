@@ -35,6 +35,10 @@ The lab is complete only when every criterion is met and you can show the eviden
 - Load test results before and after the fix are recorded.
 - The capacity plan states the limits and what to do when you reach them.
 
+## Estimated time
+
+About 3 h of focused work, not counting the stretch goal.
+
 ## Submit
 
 Written report, shared with your mentor for review.

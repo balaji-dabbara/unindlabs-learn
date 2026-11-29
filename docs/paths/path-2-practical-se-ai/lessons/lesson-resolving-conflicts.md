@@ -8,7 +8,7 @@ objectives:
   - Merge versus rebase and their effect on history
   - Resolving conflicts and re-running tests
   - Never rewriting shared history
-estimatedEffort: milestone-based
+estimatedEffort: about 40 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

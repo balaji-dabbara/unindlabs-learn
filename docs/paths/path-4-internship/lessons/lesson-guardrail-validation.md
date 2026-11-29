@@ -8,7 +8,7 @@ objectives:
   - Testing with adversarial and edge-case inputs
   - Checking content filters and refusals
   - Logging guardrail gaps as issues
-estimatedEffort: milestone-based
+estimatedEffort: about 20 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

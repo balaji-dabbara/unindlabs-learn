@@ -8,7 +8,7 @@ objectives:
   - 'Test the normal case, the edge cases and the error cases'
   - Manual tests are done by people; automated tests are code
   - Tests are proof for reviewers that a change works
-estimatedEffort: milestone-based
+estimatedEffort: about 15 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->
@@ -50,6 +50,20 @@ flowchart TB
   classDef queue fill:#f5f7fb,stroke:#68738b,color:#2b3550
   classDef agent fill:#fde7d9,stroke:#c2500f,color:#7a3410
   classDef external fill:#ffffff,stroke:#68738b,color:#2b3550,stroke-dasharray:6 4
+```
+
+## In the real world
+
+_Real products are simplified here to show the idea._
+
+### Testing a bill splitter
+
+For an app like Splitwise, testers check normal splits, odd amounts that do not divide evenly and errors such as zero people.
+
+```
+Normal: ₹300 between 3 people -> ₹100 each
+Edge:   ₹100 between 3 people -> ₹33.34, ₹33.33, ₹33.33
+Error:  ₹100 between 0 people -> show an error
 ```
 
 ## Try it

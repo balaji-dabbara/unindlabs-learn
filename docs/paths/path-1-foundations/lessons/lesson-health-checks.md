@@ -8,7 +8,7 @@ objectives:
   - A `/health` endpoint that returns healthy or unhealthy
   - Checking dependencies such as the database
   - Platforms poll health checks and act on failures
-estimatedEffort: milestone-based
+estimatedEffort: about 25 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->
@@ -44,6 +44,24 @@ sequenceDiagram
   App-->>Platform: Unhealthy, database down
   Platform->>App: restart or alert
 ```
+
+## In the real world
+
+_Real products are simplified here to show the idea._
+
+### Adding a health check
+
+Hosting platforms call `/health` to decide whether to restart your app.
+
+```csharp
+builder.Services.AddHealthChecks();
+// ...
+app.MapHealthChecks("/health");
+```
+
+### Health checks on every cloud
+
+Azure App Service, AWS load balancers and Google Cloud Run can all call a health endpoint and stop sending traffic to an instance that reports unhealthy.
 
 ## Try it
 

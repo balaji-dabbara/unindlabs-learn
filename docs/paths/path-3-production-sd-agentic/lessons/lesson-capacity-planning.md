@@ -8,7 +8,7 @@ objectives:
   - Forecasting load from data and events
   - Headroom and limits of each component
   - Autoscaling and its limits
-estimatedEffort: milestone-based
+estimatedEffort: about 45 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

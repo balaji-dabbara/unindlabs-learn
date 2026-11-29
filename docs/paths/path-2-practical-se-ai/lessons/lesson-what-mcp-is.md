@@ -8,7 +8,7 @@ objectives:
   - 'Hosts, clients and servers'
   - 'Tools, resources and prompts'
   - Why a standard protocol beats one-off integrations
-estimatedEffort: milestone-based
+estimatedEffort: about 45 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

@@ -8,7 +8,7 @@ objectives:
   - Creating an agent with instructions and tools
   - Workflows that combine agents and steps
   - Observability and state
-estimatedEffort: milestone-based
+estimatedEffort: about 40 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

@@ -8,7 +8,7 @@ objectives:
   - Direct injection and jailbreaks from the user
   - 'Indirect injection hidden in documents, web pages or tool results'
   - Treating all retrieved content as untrusted data
-estimatedEffort: milestone-based
+estimatedEffort: about 50 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

@@ -8,7 +8,7 @@ objectives:
   - Using an official MCP SDK
   - Defining tools with input schemas and clear descriptions
   - Validating input and returning useful errors
-estimatedEffort: milestone-based
+estimatedEffort: about 40 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

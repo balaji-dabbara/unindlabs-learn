@@ -8,7 +8,7 @@ objectives:
   - 'Ask for tests of normal, edge and error cases'
   - Check each generated test asserts real behaviour
   - Delete or fix tests that are wrong or meaningless
-estimatedEffort: milestone-based
+estimatedEffort: about 25 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->
@@ -53,6 +53,23 @@ flowchart LR
   classDef queue fill:#f5f7fb,stroke:#68738b,color:#2b3550
   classDef agent fill:#fde7d9,stroke:#c2500f,color:#7a3410
   classDef external fill:#ffffff,stroke:#68738b,color:#2b3550,stroke-dasharray:6 4
+```
+
+## In the real world
+
+_Real products are simplified here to show the idea._
+
+### Tests an assistant might suggest
+
+Keep the ones that check real rules; fix any that encode a bug.
+
+```csharp
+[Fact]
+public void Task_with_empty_title_is_invalid()
+{
+    var task = new TaskItem(Title: "", DueOn: DateOnly.FromDateTime(DateTime.Today));
+    Assert.False(task.IsValid());
+}
 ```
 
 ## Try it

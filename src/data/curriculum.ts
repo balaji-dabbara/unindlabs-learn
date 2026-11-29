@@ -38,6 +38,15 @@ type RawMilestone = {
 };
 type RawPath = Omit<Path, 'milestones'> & { milestones: RawMilestone[] };
 
+export type CodeLanguage = 'csharp' | 'sql' | 'html' | 'css' | 'javascript' | 'json' | 'http' | 'bash' | 'yaml' | 'markdown' | 'text';
+
+/** A real-world example: a product or platform people know, and an optional code snippet. */
+export type LessonExample = {
+  title: string;
+  text: string;
+  code?: { language: CodeLanguage; source: string };
+};
+
 /** The teaching content of one lesson. */
 export type LessonContent = {
   overview: string;
@@ -47,6 +56,10 @@ export type LessonContent = {
   check: string[];
   /** Official sources, as [title, url]. Summarise and link; never copy. */
   references: [string, string][];
+  /** Estimated focused effort, in minutes. An estimate of working time, not a calendar promise. */
+  minutes: number;
+  /** Real-world examples relating the concept to products and platforms, with code where it helps. */
+  examples?: LessonExample[];
 };
 
 export type LessonDiagram =
@@ -114,6 +127,8 @@ export type Lab = {
   acceptance: string[];
   submission: SubmissionType;
   stretch: string;
+  /** Estimated focused effort, in minutes (excluding the optional stretch goal). */
+  minutes: number;
 };
 
 export type Module = {
@@ -159,6 +174,8 @@ export type Path = {
   outcomes: string[];
   /** When true, the validator requires a diagram for every lesson in the path. */
   diagramsRequired?: boolean;
+  /** When true, the validator requires real-world examples for every lesson in the path. */
+  examplesRequired?: boolean;
 };
 
 export const slugify = (text: string) =>
@@ -222,6 +239,17 @@ export const labsOf = (path: Path) =>
   );
 
 /** Everything a learner completes in a path: every lesson and every module lab. */
+/** Estimated effort for a module: its lessons plus its lab. */
+export const moduleMinutes = (module: Module) =>
+  module.lessons.reduce((total, lesson) => total + lesson.content.minutes, 0) + module.lab.minutes;
+
+/** Estimated effort for a milestone's lessons and labs (milestone projects are not included). */
+export const milestoneMinutes = (milestone: Milestone) =>
+  milestone.modules.reduce((total, module) => total + moduleMinutes(module), 0);
+
+export const pathMinutes = (path: Path) =>
+  path.milestones.reduce((total, milestone) => total + milestoneMinutes(milestone), 0);
+
 export const progressIdsOf = (path: Path) => [
   ...lessonsOf(path).map((item) => item.lesson.id),
   ...labsOf(path).map((item) => item.lab.id),

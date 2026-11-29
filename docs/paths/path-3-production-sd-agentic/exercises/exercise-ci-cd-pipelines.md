@@ -35,6 +35,10 @@ The lab is complete only when every criterion is met and you can show the eviden
 - Rollback restores the previous version without manual server changes.
 - Every production change traces back to a commit and an approval.
 
+## Estimated time
+
+About 4 h of focused work, not counting the stretch goal.
+
 ## Submit
 
 Code in your repository, shared with your mentor for review.

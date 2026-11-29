@@ -8,7 +8,7 @@ objectives:
   - 'The current directory and moving around with `cd`, `ls` and `pwd`'
   - 'Creating, copying, moving and deleting files and folders'
   - Running programs and reading their output and errors
-estimatedEffort: milestone-based
+estimatedEffort: about 40 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->
@@ -51,6 +51,22 @@ flowchart TB
   classDef queue fill:#f5f7fb,stroke:#68738b,color:#2b3550
   classDef agent fill:#fde7d9,stroke:#c2500f,color:#7a3410
   classDef external fill:#ffffff,stroke:#68738b,color:#2b3550,stroke-dasharray:6 4
+```
+
+## In the real world
+
+_Real products are simplified here to show the idea._
+
+### Everyday terminal commands
+
+These commands work in PowerShell, macOS and Linux terminals.
+
+```bash
+pwd                 # where am I?
+ls                  # what is here?
+mkdir workbench     # make a folder
+cd workbench        # go into it
+cd ..               # go back up
 ```
 
 ## Try it

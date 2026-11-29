@@ -8,7 +8,7 @@ objectives:
   - 'Basic types, interfaces and type aliases'
   - Union types and narrowing
   - Strict mode and avoiding `any`
-estimatedEffort: milestone-based
+estimatedEffort: about 20 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

@@ -8,7 +8,7 @@ objectives:
   - 'Small, reviewed changes through CI'
   - Releasing behind flags
   - Keeping environments in step
-estimatedEffort: milestone-based
+estimatedEffort: about 20 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

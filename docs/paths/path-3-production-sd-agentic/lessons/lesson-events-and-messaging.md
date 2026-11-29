@@ -8,7 +8,7 @@ objectives:
   - Queues versus publish-subscribe
   - At-least-once delivery and idempotent handlers
   - Dead-letter queues and retries
-estimatedEffort: milestone-based
+estimatedEffort: about 45 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

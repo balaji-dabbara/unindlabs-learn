@@ -8,7 +8,7 @@ objectives:
   - 'Timeline, impact, causes and contributing factors'
   - Actions with owners and dates
   - Sharing learning beyond the team
-estimatedEffort: milestone-based
+estimatedEffort: about 40 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

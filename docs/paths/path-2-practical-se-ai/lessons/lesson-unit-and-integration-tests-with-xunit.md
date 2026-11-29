@@ -8,7 +8,7 @@ objectives:
   - 'Arrange, act, assert, and one behaviour per test'
   - Integration tests with `WebApplicationFactory` and a real test database
   - Test names that describe behaviour
-estimatedEffort: milestone-based
+estimatedEffort: about 35 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

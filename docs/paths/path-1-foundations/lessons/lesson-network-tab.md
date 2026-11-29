@@ -8,7 +8,7 @@ objectives:
   - 'Each request’s method, URL, status and time'
   - Inspecting request and response headers and bodies
   - Filtering to see only API calls
-estimatedEffort: milestone-based
+estimatedEffort: about 30 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->
@@ -41,6 +41,14 @@ sequenceDiagram
   API-->>Page: 500 error
   Network-->>Network: shows the failed request in red
 ```
+
+## In the real world
+
+_Real products are simplified here to show the idea._
+
+### What happens when a page loads
+
+Open the Network tab on a site like Flipkart and reload: you will see dozens of requests for HTML, images, scripts and API calls, each with its status and time. Slow or red requests are the first place to look when something breaks.
 
 ## Try it
 

@@ -8,7 +8,7 @@ objectives:
   - 'Normal, edge and error cases'
   - Each case has steps and an expected result
   - Test cases come from acceptance criteria
-estimatedEffort: milestone-based
+estimatedEffort: about 25 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->
@@ -50,6 +50,22 @@ flowchart LR
   classDef queue fill:#f5f7fb,stroke:#68738b,color:#2b3550
   classDef agent fill:#fde7d9,stroke:#c2500f,color:#7a3410
   classDef external fill:#ffffff,stroke:#68738b,color:#2b3550,stroke-dasharray:6 4
+```
+
+## In the real world
+
+_Real products are simplified here to show the idea._
+
+### Test cases as a table
+
+Each case has input, steps and an expected result.
+
+```
+Case            Input                       Expected
+Normal          title "Revise SQL"          201 Created
+Edge            title of 100 characters     201 Created
+Error           empty title                 400 Bad Request
+Error           due date not a date         400 Bad Request
 ```
 
 ## Try it

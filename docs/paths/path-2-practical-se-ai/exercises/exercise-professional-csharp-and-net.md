@@ -35,6 +35,10 @@ The lab is complete only when every criterion is met and you can show the eviden
 - No duplicated logic, and no method longer than about 30 lines.
 - The code passes `dotnet format` and builds with no warnings.
 
+## Estimated time
+
+About 2 h 45 min of focused work, not counting the stretch goal.
+
 ## Submit
 
 Code in your repository, shared with your mentor for review.

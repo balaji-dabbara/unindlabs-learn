@@ -35,6 +35,10 @@ The lab is complete only when every criterion is met and you can show the eviden
 - Each arrow is labelled with what travels along it, such as a request or data.
 - You can explain the diagram to your mentor without notes.
 
+## Estimated time
+
+About 1 h of focused work, not counting the stretch goal.
+
 ## Submit
 
 Written notes, shared with your mentor for review.

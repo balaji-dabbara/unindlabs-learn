@@ -8,7 +8,7 @@ objectives:
   - 'Stating the goal, constraints and expected output'
   - Breaking work into small steps and checking each one
   - Giving examples of the style or format you want
-estimatedEffort: milestone-based
+estimatedEffort: about 40 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

@@ -8,7 +8,7 @@ objectives:
   - Naming that reveals intent
   - 'Small methods with one job, and early returns instead of deep nesting'
   - 'Consistent formatting enforced by tools, not by argument'
-estimatedEffort: milestone-based
+estimatedEffort: about 30 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

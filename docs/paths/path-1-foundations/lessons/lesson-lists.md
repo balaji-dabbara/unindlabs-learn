@@ -8,7 +8,7 @@ objectives:
   - 'Adding, removing and finding items'
   - Counting with `Count`
   - Sorting and looping over a list
-estimatedEffort: milestone-based
+estimatedEffort: about 25 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->
@@ -47,6 +47,22 @@ flowchart LR
   classDef queue fill:#f5f7fb,stroke:#68738b,color:#2b3550
   classDef agent fill:#fde7d9,stroke:#c2500f,color:#7a3410
   classDef external fill:#ffffff,stroke:#68738b,color:#2b3550,stroke-dasharray:6 4
+```
+
+## In the real world
+
+_Real products are simplified here to show the idea._
+
+### A shopping basket
+
+Baskets grow and shrink as you add and remove items, so lists suit them.
+
+```csharp
+var basket = new List<string> { "Rice", "Dal" };
+basket.Add("Curd");
+basket.Remove("Dal");
+Console.WriteLine(string.Join(", ", basket)); // Rice, Curd
+Console.WriteLine(basket.Count);              // 2
 ```
 
 ## Try it

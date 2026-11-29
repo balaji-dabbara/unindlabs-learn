@@ -8,7 +8,7 @@ objectives:
   - 'Write steps in short, clear lines using words like IF, WHILE and REPEAT'
   - Keep one action per line
   - Turn each line into code afterwards
-estimatedEffort: milestone-based
+estimatedEffort: about 25 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->
@@ -48,6 +48,35 @@ flowchart LR
   classDef queue fill:#f5f7fb,stroke:#68738b,color:#2b3550
   classDef agent fill:#fde7d9,stroke:#c2500f,color:#7a3410
   classDef external fill:#ffffff,stroke:#68738b,color:#2b3550,stroke-dasharray:6 4
+```
+
+## In the real world
+
+_Real products are simplified here to show the idea._
+
+### Find the highest mark
+
+Pseudocode first, then the same logic in C#.
+
+```
+SET highest TO the first mark
+FOR EACH mark IN marks
+    IF mark > highest THEN SET highest TO mark
+PRINT highest
+```
+
+### The same logic in C#
+
+Each pseudocode line becomes a line of code.
+
+```csharp
+int[] marks = { 72, 88, 65, 91, 54 };
+int highest = marks[0];
+foreach (int mark in marks)
+{
+    if (mark > highest) highest = mark;
+}
+Console.WriteLine(highest); // 91
 ```
 
 ## Try it

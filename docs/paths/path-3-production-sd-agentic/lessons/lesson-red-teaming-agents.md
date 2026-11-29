@@ -8,7 +8,7 @@ objectives:
   - Building an attack library
   - Automating attacks as part of evaluations
   - Tracking results across versions
-estimatedEffort: milestone-based
+estimatedEffort: about 40 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

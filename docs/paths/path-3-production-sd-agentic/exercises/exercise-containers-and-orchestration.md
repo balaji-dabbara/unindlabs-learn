@@ -35,6 +35,10 @@ The lab is complete only when every criterion is met and you can show the eviden
 - Unhealthy containers are restarted automatically.
 - Scaling out and back in is shown with evidence.
 
+## Estimated time
+
+About 4 h 45 min of focused work, not counting the stretch goal.
+
 ## Submit
 
 Code in your repository, shared with your mentor for review.

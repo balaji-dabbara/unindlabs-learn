@@ -8,7 +8,7 @@ objectives:
   - The OWASP Top 10 as a checklist
   - 'HTTPS, security headers and safe error responses'
   - Threat modelling with STRIDE
-estimatedEffort: milestone-based
+estimatedEffort: about 45 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

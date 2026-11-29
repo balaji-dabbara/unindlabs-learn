@@ -8,7 +8,7 @@ objectives:
   - 'Transports: local stdio and remote HTTP'
   - 'Tools, resources, prompts and capabilities'
   - Authorisation for remote servers
-estimatedEffort: milestone-based
+estimatedEffort: about 20 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

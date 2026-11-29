@@ -8,7 +8,7 @@ objectives:
   - 'Log levels: information, warning and error'
   - Structured logs with named values
   - 'What not to log: passwords and personal data'
-estimatedEffort: milestone-based
+estimatedEffort: about 30 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->
@@ -40,6 +40,22 @@ sequenceDiagram
   API->>Log: Information: task 12 created in 18 ms
   Client->>API: GET /tasks/99
   API->>Log: Warning: task 99 not found
+```
+
+## In the real world
+
+_Real products are simplified here to show the idea._
+
+### Structured logging in .NET
+
+Named values make logs searchable.
+
+```csharp
+app.MapPost("/api/tasks", (TaskInput input, ILogger<Program> logger) =>
+{
+    logger.LogInformation("Creating task {Title}", input.Title);
+    // ...
+});
 ```
 
 ## Try it

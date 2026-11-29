@@ -8,7 +8,7 @@ objectives:
   - 'Release, experiment and operational flags'
   - Targeting users and gradual rollout
   - Cleaning up old flags
-estimatedEffort: milestone-based
+estimatedEffort: about 20 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

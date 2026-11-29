@@ -35,6 +35,10 @@ The lab is complete only when every criterion is met and you can show the eviden
 - The pull request names at least one defect you caught in the AI output.
 - You can explain all merged code without the assistant.
 
+## Estimated time
+
+About 3 h 15 min of focused work, not counting the stretch goal.
+
 ## Submit
 
 Code in your repository, shared with your mentor for review.

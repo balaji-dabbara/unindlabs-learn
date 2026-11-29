@@ -8,7 +8,7 @@ objectives:
   - Writing issues with context and acceptance criteria
   - 'Labels, milestones and project boards'
   - Linking pull requests to issues
-estimatedEffort: milestone-based
+estimatedEffort: about 30 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

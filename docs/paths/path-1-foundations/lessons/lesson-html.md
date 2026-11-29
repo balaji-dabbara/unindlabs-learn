@@ -8,7 +8,7 @@ objectives:
   - 'Elements and attributes, such as `<a href>`'
   - 'Semantic elements: `header`, `main`, `nav`, `form`, `button`'
   - Headings in order from `h1` downwards
-estimatedEffort: milestone-based
+estimatedEffort: about 30 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->
@@ -57,6 +57,28 @@ flowchart TB
   classDef queue fill:#f5f7fb,stroke:#68738b,color:#2b3550
   classDef agent fill:#fde7d9,stroke:#c2500f,color:#7a3410
   classDef external fill:#ffffff,stroke:#68738b,color:#2b3550,stroke-dasharray:6 4
+```
+
+## In the real world
+
+_Real products are simplified here to show the idea._
+
+### A semantic page
+
+Semantic elements say what each part is, which helps screen readers and search engines.
+
+```html
+<header>
+  <h1>My notes</h1>
+</header>
+<main>
+  <ul id="notes"></ul>
+  <form id="note-form">
+    <label for="note">New note</label>
+    <input id="note" name="note" required>
+    <button type="submit">Add</button>
+  </form>
+</main>
 ```
 
 ## Try it

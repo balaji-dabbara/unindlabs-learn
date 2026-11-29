@@ -35,6 +35,10 @@ The lab is complete only when every criterion is met and you can show the eviden
 - No secrets are in the code or the repository.
 - Your notes explain authentication and authorisation with an example from your app.
 
+## Estimated time
+
+About 2 h of focused work, not counting the stretch goal.
+
 ## Submit
 
 Code in your repository, shared with your mentor for review.

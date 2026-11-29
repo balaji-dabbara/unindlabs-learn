@@ -8,7 +8,7 @@ objectives:
   - Parameters are inputs; the return value is the output
   - Each function does one clear job
   - Names are verbs that say what the function does
-estimatedEffort: milestone-based
+estimatedEffort: about 25 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->
@@ -48,6 +48,22 @@ flowchart LR
   classDef queue fill:#f5f7fb,stroke:#68738b,color:#2b3550
   classDef agent fill:#fde7d9,stroke:#c2500f,color:#7a3410
   classDef external fill:#ffffff,stroke:#68738b,color:#2b3550,stroke-dasharray:6 4
+```
+
+## In the real world
+
+_Real products are simplified here to show the idea._
+
+### A reusable function
+
+One function, called from many places, with one clear job.
+
+```csharp
+static decimal DeliveryFee(decimal basket) =>
+    basket >= 199m ? 0m : 30m;
+
+Console.WriteLine(DeliveryFee(240m)); // 0
+Console.WriteLine(DeliveryFee(150m)); // 30
 ```
 
 ## Try it

@@ -8,7 +8,7 @@ objectives:
   - Timelines built from evidence
   - 'Asking why repeatedly, and looking for several contributing factors'
   - Turning causes into actions
-estimatedEffort: milestone-based
+estimatedEffort: about 20 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

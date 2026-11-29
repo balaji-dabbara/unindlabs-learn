@@ -2,9 +2,9 @@ import { useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { Header } from '../components/Header';
 import { ProgressBar } from '../components/Progress';
-import { labsOf, lessonsOf, modulesOf, paths, type Path } from '../data/curriculum';
+import { labsOf, lessonsOf, modulesOf, pathMinutes, paths, type Path } from '../data/curriculum';
 import { readProgress, summarise, useProgress } from '../lib/progress';
-import { plural } from '../lib/text';
+import { formatMinutes, plural } from '../lib/text';
 
 function PathCard({ path }: { path: Path }) {
   const { done } = useProgress(path.id);
@@ -17,7 +17,7 @@ function PathCard({ path }: { path: Path }) {
       <div className="lp-card__main">
         <p className="lp-card__eyebrow">Learning path {path.number}</p>
         <p className="lp-card__meta">
-          {path.level} · {plural(path.milestones.length, 'milestone')} · {plural(modulesOf(path).length, 'module')} · {plural(lessonsOf(path).length, 'lesson')} · {plural(labsOf(path).length, 'lab')}
+          {path.level} · {plural(path.milestones.length, 'milestone')} · {plural(modulesOf(path).length, 'module')} · {plural(lessonsOf(path).length, 'lesson')} · {plural(labsOf(path).length, 'lab')} · about {formatMinutes(pathMinutes(path))}
         </p>
         <h2>
           <Link to={`/paths/${path.id}`}>{path.title}</Link>

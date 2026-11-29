@@ -8,7 +8,7 @@ objectives:
   - 'Continuous integration: build and test every change automatically'
   - 'Continuous delivery: every passing change is ready to deploy'
   - Pipelines run in services such as GitHub Actions
-estimatedEffort: milestone-based
+estimatedEffort: about 25 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->
@@ -52,6 +52,32 @@ flowchart LR
   classDef agent fill:#fde7d9,stroke:#c2500f,color:#7a3410
   classDef external fill:#ffffff,stroke:#68738b,color:#2b3550,stroke-dasharray:6 4
 ```
+
+## In the real world
+
+_Real products are simplified here to show the idea._
+
+### A GitHub Actions workflow
+
+Build and test on every push.
+
+```yaml
+name: CI
+on: [push, pull_request]
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 8.0.x
+      - run: dotnet test
+```
+
+### Pipelines on each cloud
+
+Besides GitHub Actions, Azure DevOps Pipelines, AWS CodePipeline and Google Cloud Build all run the same build, test and deploy steps.
 
 ## Try it
 

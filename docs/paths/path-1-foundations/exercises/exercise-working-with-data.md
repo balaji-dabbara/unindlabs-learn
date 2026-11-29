@@ -35,6 +35,10 @@ The lab is complete only when every criterion is met and you can show the eviden
 - Looking up a missing name prints a clear message instead of crashing.
 - Results are correct for the sample data in the README.
 
+## Estimated time
+
+About 1 h 30 min of focused work, not counting the stretch goal.
+
 ## Submit
 
 Code in your repository, shared with your mentor for review.

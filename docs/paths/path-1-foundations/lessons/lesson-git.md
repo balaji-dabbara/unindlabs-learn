@@ -8,7 +8,7 @@ objectives:
   - 'The working directory, the staging area and commits'
   - Small commits with messages that explain why
   - Reading history with `git log` and changes with `git diff`
-estimatedEffort: milestone-based
+estimatedEffort: about 35 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->
@@ -49,6 +49,25 @@ flowchart LR
   classDef agent fill:#fde7d9,stroke:#c2500f,color:#7a3410
   classDef external fill:#ffffff,stroke:#68738b,color:#2b3550,stroke-dasharray:6 4
 ```
+
+## In the real world
+
+_Real products are simplified here to show the idea._
+
+### Your first repository
+
+Every Git project starts like this.
+
+```bash
+git init
+git add Program.cs
+git commit -m "Add hello world program"
+git log --oneline
+```
+
+### Open-source at scale
+
+Large projects such as Linux, .NET and VS Code are developed in Git by thousands of contributors, each change recorded as a commit with an author and a message.
 
 ## Try it
 

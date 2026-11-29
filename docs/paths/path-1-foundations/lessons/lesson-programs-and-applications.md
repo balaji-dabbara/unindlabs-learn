@@ -8,7 +8,7 @@ objectives:
   - 'A program takes input, processes it and produces output'
   - 'An application combines programs, data and an interface for a user'
   - Most real applications are several programs working together
-estimatedEffort: milestone-based
+estimatedEffort: about 30 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->
@@ -55,6 +55,22 @@ flowchart LR
   classDef queue fill:#f5f7fb,stroke:#68738b,color:#2b3550
   classDef agent fill:#fde7d9,stroke:#c2500f,color:#7a3410
   classDef external fill:#ffffff,stroke:#68738b,color:#2b3550,stroke-dasharray:6 4
+```
+
+## In the real world
+
+_Real products are simplified here to show the idea._
+
+### Uber or Ola
+
+A ride-hailing app feels like one app, but it is several programs: the rider app on your phone, a driver app, a pricing program, a matching program that pairs riders with nearby drivers, and a payments program. Each can be changed and scaled on its own.
+
+### Your first program
+
+The smallest C# program is a single file with one instruction. A real application grows by adding many programs like this, plus data and an interface.
+
+```csharp
+Console.WriteLine("Hello from my first program!");
 ```
 
 ## Try it

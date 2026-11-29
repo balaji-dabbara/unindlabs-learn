@@ -51,6 +51,17 @@ marketing site and should not be merged into the Launchpad repository.
   `external`) via `class <ids> <style>`. Mermaid is lazy-loaded only on lessons with a diagram, and the
   generated lesson docs embed the same source as a `mermaid` code block so it renders on GitHub.
   Preview edits at https://mermaid.live before committing.
+- Every lesson and lab has a `minutes` estimate of focused effort (lessons 5 to 180, labs 15 to 600).
+  Module, milestone and path totals are calculated from them; milestone projects are not estimated.
+  These are effort estimates, not calendar promises. Edit the numbers directly when real batches
+  show they are off.
+- Lessons can have `examples`: real-world examples (title, text, optional `code` with a language
+  such as `csharp`, `sql`, `html`, `javascript`, `bash`, `yaml`). Relate concepts to products learners
+  know (Uber, Amazon, Swiggy, UPI apps) and to Azure, AWS and Google Cloud, but describe products in
+  general terms and never claim how a company built its systems. Code must be correct; standalone C#
+  snippets should compile as a top-level program.
+- Paths can set `diagramsRequired` and `examplesRequired` to make diagrams and examples mandatory
+  for every lesson (Path 1 sets both).
 - Every milestone project is a brief (`summary`, `title`, `problem`, `deliverables`, `evaluation`)
   and every path has a `capstoneBrief` (`title`, `scenario`, `phases`, `rubric`).
 - Every module ends with a **lab** (`modules[].lab`): a title, a brief, at least 3 tasks, at least 3

@@ -8,7 +8,7 @@ objectives:
   - 'What to put in AGENTS.md: commands, conventions and rules'
   - 'Keeping instructions short, specific and current'
   - Context limits and why focused context beats more context
-estimatedEffort: milestone-based
+estimatedEffort: about 40 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

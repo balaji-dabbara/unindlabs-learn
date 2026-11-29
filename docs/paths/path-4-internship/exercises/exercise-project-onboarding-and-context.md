@@ -35,6 +35,10 @@ The lab is complete only when every criterion is met and you can show the eviden
 - Local setup works, and any gaps you found are fixed in the docs.
 - The issue is agreed with your lead before you start coding.
 
+## Estimated time
+
+About 2 h of focused work, not counting the stretch goal.
+
 ## Submit
 
 Written notes, shared with your mentor for review.

@@ -8,7 +8,7 @@ objectives:
   - Following the product’s design system
   - Handling every API state in the interface
   - Accessibility and performance checks
-estimatedEffort: milestone-based
+estimatedEffort: about 50 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

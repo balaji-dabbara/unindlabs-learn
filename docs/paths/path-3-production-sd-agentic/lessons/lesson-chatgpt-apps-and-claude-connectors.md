@@ -8,7 +8,7 @@ objectives:
   - Exposing your service through MCP for chat platforms
   - Authentication and user consent
   - Designing tools for conversational use
-estimatedEffort: milestone-based
+estimatedEffort: about 25 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

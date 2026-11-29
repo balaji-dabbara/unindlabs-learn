@@ -8,7 +8,7 @@ objectives:
   - '`const` and `let`, functions and arrays'
   - Selecting elements and handling events such as `click` and `submit`
   - Updating the page by changing the DOM
-estimatedEffort: milestone-based
+estimatedEffort: about 25 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->
@@ -39,6 +39,27 @@ sequenceDiagram
   JS->>JS: read the input value
   JS->>Page: create a new list item
   Page-->>User: note appears without reloading
+```
+
+## In the real world
+
+_Real products are simplified here to show the idea._
+
+### Adding a note without reloading
+
+The event listener runs when the form is submitted and updates the page directly.
+
+```javascript
+const form = document.querySelector("#note-form");
+const list = document.querySelector("#notes");
+
+form.addEventListener("submit", (event) => {
+  event.preventDefault();
+  const item = document.createElement("li");
+  item.textContent = form.note.value; // textContent, never innerHTML
+  list.append(item);
+  form.reset();
+});
 ```
 
 ## Try it

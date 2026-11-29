@@ -8,7 +8,7 @@ objectives:
   - 'A request has a method, URL, headers and sometimes a body'
   - 'A response has a status code, headers and usually a body'
   - Clients must handle both success and failure responses
-estimatedEffort: milestone-based
+estimatedEffort: about 30 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->
@@ -54,6 +54,28 @@ flowchart LR
   classDef agent fill:#fde7d9,stroke:#c2500f,color:#7a3410
   classDef external fill:#ffffff,stroke:#68738b,color:#2b3550,stroke-dasharray:6 4
 ```
+
+## In the real world
+
+_Real products are simplified here to show the idea._
+
+### A POST in a .http file
+
+You can send requests from VS Code and read the response.
+
+```http
+POST https://localhost:5001/api/tasks
+Content-Type: application/json
+
+{
+  "title": "Submit lab report",
+  "dueOn": "2026-12-05"
+}
+```
+
+### What happens when you search
+
+When you search on Flipkart or Amazon, the app sends a request with your search words and gets back a response listing matching products, which it then displays.
 
 ## Try it
 

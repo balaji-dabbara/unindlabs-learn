@@ -35,6 +35,10 @@ The lab is complete only when every criterion is met and you can show the eviden
 - Every API state has a visible UI.
 - The Lighthouse accessibility score is 90 or above.
 
+## Estimated time
+
+About 3 h of focused work, not counting the stretch goal.
+
 ## Submit
 
 Code in your repository, shared with your mentor for review.

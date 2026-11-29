@@ -8,7 +8,7 @@ objectives:
   - 'Objects, arrays, strings, numbers, booleans and null'
   - Converting C# objects to and from JSON with `System.Text.Json`
   - Validating incoming JSON instead of trusting it
-estimatedEffort: milestone-based
+estimatedEffort: about 25 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->
@@ -56,6 +56,26 @@ flowchart TB
   classDef queue fill:#f5f7fb,stroke:#68738b,color:#2b3550
   classDef agent fill:#fde7d9,stroke:#c2500f,color:#7a3410
   classDef external fill:#ffffff,stroke:#68738b,color:#2b3550,stroke-dasharray:6 4
+```
+
+## In the real world
+
+_Real products are simplified here to show the idea._
+
+### Turning objects into JSON in C#
+
+`System.Text.Json` converts between C# objects and JSON.
+
+```csharp
+using System.Text.Json;
+
+var task = new TaskItem("Revise SQL", false);
+string json = JsonSerializer.Serialize(task);
+// {"Title":"Revise SQL","Done":false}
+TaskItem? back = JsonSerializer.Deserialize<TaskItem>(json);
+
+// In a top-level program, types go after the statements.
+record TaskItem(string Title, bool Done);
 ```
 
 ## Try it

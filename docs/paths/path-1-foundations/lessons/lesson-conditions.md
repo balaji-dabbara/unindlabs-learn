@@ -8,7 +8,7 @@ objectives:
   - '`if`, `else if` and `else`'
   - 'Comparison and logical operators: `==`, `<`, `&&`, `||`'
   - '`switch` for choosing between many cases'
-estimatedEffort: milestone-based
+estimatedEffort: about 25 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->
@@ -56,6 +56,27 @@ flowchart TB
   classDef queue fill:#f5f7fb,stroke:#68738b,color:#2b3550
   classDef agent fill:#fde7d9,stroke:#c2500f,color:#7a3410
   classDef external fill:#ffffff,stroke:#68738b,color:#2b3550,stroke-dasharray:6 4
+```
+
+## In the real world
+
+_Real products are simplified here to show the idea._
+
+### Free delivery over ₹199
+
+Food and shopping apps decide delivery fees with conditions like this.
+
+```csharp
+decimal basket = 240m;
+decimal delivery = basket >= 199m ? 0m : 30m;
+
+string band = 72 switch
+{
+    >= 80 => "A",
+    >= 60 => "B",
+    >= 40 => "C",
+    _ => "F"
+};
 ```
 
 ## Try it

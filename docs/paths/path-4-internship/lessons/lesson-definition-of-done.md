@@ -8,7 +8,7 @@ objectives:
   - 'Typical items: tests, review, documentation, deployment and monitoring'
   - 'Done means released and verified, not just merged'
   - Making the definition visible and checkable
-estimatedEffort: milestone-based
+estimatedEffort: about 20 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

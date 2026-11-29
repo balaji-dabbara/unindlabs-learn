@@ -8,7 +8,7 @@ objectives:
   - 'Commands, pipelines and objects in PowerShell'
   - Writing scripts with parameters and error checks
   - Exit codes and why scripts must fail loudly
-estimatedEffort: milestone-based
+estimatedEffort: about 40 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

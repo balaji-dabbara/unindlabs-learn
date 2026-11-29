@@ -8,7 +8,7 @@ objectives:
   - Creating and switching branches with `git switch -c`
   - Keeping branches small and short-lived
   - Naming branches after the issue they solve
-estimatedEffort: milestone-based
+estimatedEffort: about 30 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->
@@ -40,6 +40,21 @@ gitGraph
   checkout main
   commit id: "fix typo"
   merge feature/add-task id: "merge PR"
+```
+
+## In the real world
+
+_Real products are simplified here to show the idea._
+
+### A feature branch
+
+Work on a branch, then open a pull request.
+
+```bash
+git switch -c feature/add-due-dates
+# edit, then commit
+git commit -am "Add due dates to tasks"
+git push -u origin feature/add-due-dates
 ```
 
 ## Try it

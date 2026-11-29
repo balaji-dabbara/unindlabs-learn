@@ -8,7 +8,7 @@ objectives:
   - Injecting realistic failures
   - Running the incident with clear roles
   - Measuring time to detect and time to restore
-estimatedEffort: milestone-based
+estimatedEffort: about 50 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

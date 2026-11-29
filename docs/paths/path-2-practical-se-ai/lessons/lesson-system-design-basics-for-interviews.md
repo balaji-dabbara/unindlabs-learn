@@ -8,7 +8,7 @@ objectives:
   - Clarifying requirements and scale first
   - 'Sketching clients, APIs, databases and caches'
   - Discussing trade-offs and bottlenecks
-estimatedEffort: milestone-based
+estimatedEffort: about 20 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

@@ -8,7 +8,7 @@ objectives:
   - 'Browser extension manifests, permissions and content scripts'
   - VS Code extension commands and activation
   - Asking for the fewest permissions you need
-estimatedEffort: milestone-based
+estimatedEffort: about 35 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

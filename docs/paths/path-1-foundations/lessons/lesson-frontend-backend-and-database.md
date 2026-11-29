@@ -8,7 +8,7 @@ objectives:
   - The frontend runs on the user’s device and shows the interface
   - The backend runs on servers and enforces business rules
   - The database stores data so it survives restarts and is shared by many users
-estimatedEffort: milestone-based
+estimatedEffort: about 20 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->
@@ -52,6 +52,18 @@ flowchart LR
   classDef agent fill:#fde7d9,stroke:#c2500f,color:#7a3410
   classDef external fill:#ffffff,stroke:#68738b,color:#2b3550,stroke-dasharray:6 4
 ```
+
+## In the real world
+
+_Real products are simplified here to show the idea._
+
+### Ordering on Swiggy or Zomato
+
+The frontend is the app showing restaurants and your basket. When you tap Place order, the backend checks prices, the restaurant’s hours and your address, then the database saves the order so the restaurant, the delivery partner and you all see the same thing.
+
+### Amazon product page
+
+The product page you see is the frontend. Prices, stock and delivery dates come from backend services, which read them from databases. If the backend did not check the price, anyone could edit the page in their browser and pay less.
 
 ## Try it
 

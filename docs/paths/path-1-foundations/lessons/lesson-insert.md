@@ -8,7 +8,7 @@ objectives:
   - Listing the columns you are inserting into
   - Inserting several rows at once
   - Parameterised inserts to prevent SQL injection
-estimatedEffort: milestone-based
+estimatedEffort: about 15 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->
@@ -36,6 +36,22 @@ sequenceDiagram
   App->>DB: INSERT INTO book (title, author) VALUES (@title, @author)
   App->>DB: @title = Malgudi Days, @author = R. K. Narayan
   DB-->>App: 1 row inserted, new id 11
+```
+
+## In the real world
+
+_Real products are simplified here to show the idea._
+
+### Inserting safely from C#
+
+Parameters keep user input separate from the SQL, which prevents SQL injection.
+
+```csharp
+using var cmd = connection.CreateCommand();
+cmd.CommandText = "INSERT INTO book (title, author) VALUES ($title, $author)";
+cmd.Parameters.AddWithValue("$title", title);
+cmd.Parameters.AddWithValue("$author", author);
+cmd.ExecuteNonQuery();
 ```
 
 ## Try it

@@ -35,6 +35,10 @@ The lab is complete only when every criterion is met and you can show the eviden
 - Tests in CI cover the slice.
 - The success metric is visible on a dashboard.
 
+## Estimated time
+
+About 2 h 45 min of focused work, not counting the stretch goal.
+
 ## Submit
 
 Code in your repository, shared with your mentor for review.

@@ -1,226 +1,678 @@
 {
   "domain-understanding": {
     "overview": "You cannot build the right thing without understanding the business, its users and their problems. Domain knowledge is what turns a coder into a trusted engineer.",
-    "concepts": ["Who the users are and what they are trying to do", "The key terms the business uses, and a shared glossary", "How the product makes or saves money"],
+    "concepts": [
+      "Who the users are and what they are trying to do",
+      "The key terms the business uses, and a shared glossary",
+      "How the product makes or saves money"
+    ],
     "practice": "Interview your lead or a product owner and write a one-page domain summary with a glossary of ten terms. Ask them to correct it.",
-    "pitfalls": ["Jumping into code before understanding the problem", "Using technical terms where the business uses different words"],
-    "check": ["Who are the product’s main users?", "Why keep a shared glossary?"],
-    "references": [["Azure Architecture Center", "https://learn.microsoft.com/en-us/azure/architecture/"]]
+    "pitfalls": [
+      "Jumping into code before understanding the problem",
+      "Using technical terms where the business uses different words"
+    ],
+    "check": [
+      "Who are the product’s main users?",
+      "Why keep a shared glossary?"
+    ],
+    "references": [
+      [
+        "Azure Architecture Center",
+        "https://learn.microsoft.com/en-us/azure/architecture/"
+      ]
+    ],
+    "minutes": 40
   },
   "architecture-walkthroughs": {
     "overview": "Walking through an unfamiliar system’s architecture quickly builds the map you need to make safe changes.",
-    "concepts": ["Reading existing diagrams and code entry points", "Following one request through the system", "Asking good questions about why things are the way they are"],
+    "concepts": [
+      "Reading existing diagrams and code entry points",
+      "Following one request through the system",
+      "Asking good questions about why things are the way they are"
+    ],
     "practice": "Trace one user action through the live codebase from the interface to the database, and draw what you found as a C4 container diagram.",
-    "pitfalls": ["Assuming the diagrams match the code", "Being afraid to ask why"],
-    "check": ["What is a good first request to trace?", "How do you check a diagram is accurate?"],
-    "references": [["The C4 model", "https://c4model.com/"]]
+    "pitfalls": [
+      "Assuming the diagrams match the code",
+      "Being afraid to ask why"
+    ],
+    "check": [
+      "What is a good first request to trace?",
+      "How do you check a diagram is accurate?"
+    ],
+    "references": [
+      [
+        "The C4 model",
+        "https://c4model.com/"
+      ]
+    ],
+    "minutes": 20
   },
   "issue-triage-and-sprint-planning": {
     "overview": "In a live team, work arrives constantly. Triage decides what matters most, and sprint planning commits to what the team will deliver.",
-    "concepts": ["Assessing impact, urgency and effort", "Clarifying issues before they enter a sprint", "Committing realistically as a team"],
+    "concepts": [
+      "Assessing impact, urgency and effort",
+      "Clarifying issues before they enter a sprint",
+      "Committing realistically as a team"
+    ],
     "practice": "Join a triage session, then pick an issue with your lead and rewrite its acceptance criteria in your own words before planning.",
-    "pitfalls": ["Accepting unclear work into a sprint", "Committing to more than the squad can finish"],
-    "check": ["What factors decide an issue’s priority?", "When is an issue ready for a sprint?"],
-    "references": [["The Scrum Guide", "https://scrumguides.org/scrum-guide.html"]]
+    "pitfalls": [
+      "Accepting unclear work into a sprint",
+      "Committing to more than the squad can finish"
+    ],
+    "check": [
+      "What factors decide an issue’s priority?",
+      "When is an issue ready for a sprint?"
+    ],
+    "references": [
+      [
+        "The Scrum Guide",
+        "https://scrumguides.org/scrum-guide.html"
+      ]
+    ],
+    "minutes": 20
   },
   "definition-of-done": {
     "overview": "The definition of done is the squad’s shared standard for finished work. Meeting it every time is what makes you dependable.",
-    "concepts": ["Typical items: tests, review, documentation, deployment and monitoring", "Done means released and verified, not just merged", "Making the definition visible and checkable"],
+    "concepts": [
+      "Typical items: tests, review, documentation, deployment and monitoring",
+      "Done means released and verified, not just merged",
+      "Making the definition visible and checkable"
+    ],
     "practice": "Find your squad’s definition of done and turn it into a checklist you attach to every pull request you open.",
-    "pitfalls": ["Calling work done when it is only merged", "Skipping items under time pressure"],
-    "check": ["Why is merged not the same as done?", "What does your squad’s definition of done include?"],
-    "references": [["The Scrum Guide", "https://scrumguides.org/scrum-guide.html"]]
+    "pitfalls": [
+      "Calling work done when it is only merged",
+      "Skipping items under time pressure"
+    ],
+    "check": [
+      "Why is merged not the same as done?",
+      "What does your squad’s definition of done include?"
+    ],
+    "references": [
+      [
+        "The Scrum Guide",
+        "https://scrumguides.org/scrum-guide.html"
+      ]
+    ],
+    "minutes": 20
   },
   "branch-strategy": {
     "overview": "Every squad has its own branching rules. Following them exactly keeps releases predictable for everyone.",
-    "concepts": ["The squad’s branch naming and flow", "Keeping branches up to date with `main`", "Hotfix branches and when they are used"],
+    "concepts": [
+      "The squad’s branch naming and flow",
+      "Keeping branches up to date with `main`",
+      "Hotfix branches and when they are used"
+    ],
     "practice": "Read the squad’s contributing guide and deliver your first change following its branch rules exactly. Note anything unclear and suggest a fix to the guide.",
-    "pitfalls": ["Bringing your own habits instead of the team’s", "Long-running branches"],
-    "check": ["How does your squad name branches?", "When is a hotfix branch used?"],
-    "references": [["Pro Git book", "https://git-scm.com/book/en/v2"]]
+    "pitfalls": [
+      "Bringing your own habits instead of the team’s",
+      "Long-running branches"
+    ],
+    "check": [
+      "How does your squad name branches?",
+      "When is a hotfix branch used?"
+    ],
+    "references": [
+      [
+        "Pro Git book",
+        "https://git-scm.com/book/en/v2"
+      ]
+    ],
+    "minutes": 25
   },
   "review-expectations": {
     "overview": "Live projects have high review standards. Knowing what reviewers expect gets your work merged faster and builds trust.",
-    "concepts": ["What reviewers look for in this codebase", "Preparing pull requests that are easy to review", "Responding to every comment"],
+    "concepts": [
+      "What reviewers look for in this codebase",
+      "Preparing pull requests that are easy to review",
+      "Responding to every comment"
+    ],
     "practice": "Before opening your next pull request, self-review it against the squad’s checklist and note what you changed as a result.",
-    "pitfalls": ["Opening pull requests without self-review", "Leaving comments unresolved"],
-    "check": ["What does a self-review catch?", "How should you close a review comment?"],
-    "references": [["Pull requests (GitHub Docs)", "https://docs.github.com/en/pull-requests"]]
+    "pitfalls": [
+      "Opening pull requests without self-review",
+      "Leaving comments unresolved"
+    ],
+    "check": [
+      "What does a self-review catch?",
+      "How should you close a review comment?"
+    ],
+    "references": [
+      [
+        "Pull requests (GitHub Docs)",
+        "https://docs.github.com/en/pull-requests"
+      ]
+    ],
+    "minutes": 20
   },
   "release-workflow": {
     "overview": "A release is how your work reaches users. Learning the squad’s release workflow, including its safety checks, is part of owning your changes.",
-    "concepts": ["The release pipeline and its stages", "Approvals and release windows", "Verifying a change after it is live"],
+    "concepts": [
+      "The release pipeline and its stages",
+      "Approvals and release windows",
+      "Verifying a change after it is live"
+    ],
     "practice": "Follow your first change through the full release process and verify it in production with your lead.",
-    "pitfalls": ["Assuming someone else will check your change after release", "Releasing without knowing how to roll back"],
-    "check": ["What stages does your squad’s release go through?", "How do you verify a change is working in production?"],
-    "references": [["GitHub Actions documentation", "https://docs.github.com/en/actions"]]
+    "pitfalls": [
+      "Assuming someone else will check your change after release",
+      "Releasing without knowing how to roll back"
+    ],
+    "check": [
+      "What stages does your squad’s release go through?",
+      "How do you verify a change is working in production?"
+    ],
+    "references": [
+      [
+        "GitHub Actions documentation",
+        "https://docs.github.com/en/actions"
+      ]
+    ],
+    "minutes": 20
   },
   "runbook-usage": {
     "overview": "Runbooks hold the squad’s operational knowledge. Using them, and improving them, makes you useful when things go wrong.",
-    "concepts": ["Finding the runbook for an alert", "Following steps exactly and recording what happened", "Updating runbooks when they are wrong"],
+    "concepts": [
+      "Finding the runbook for an alert",
+      "Following steps exactly and recording what happened",
+      "Updating runbooks when they are wrong"
+    ],
     "practice": "Walk through one runbook in a safe environment with an on-call engineer, and submit an improvement where a step was unclear.",
-    "pitfalls": ["Improvising instead of following the runbook", "Leaving a wrong runbook unfixed"],
-    "check": ["Where are your squad’s runbooks?", "What should you do when a runbook step is wrong?"],
-    "references": [["The Site Reliability Workbook", "https://sre.google/workbook/table-of-contents/"]]
+    "pitfalls": [
+      "Improvising instead of following the runbook",
+      "Leaving a wrong runbook unfixed"
+    ],
+    "check": [
+      "Where are your squad’s runbooks?",
+      "What should you do when a runbook step is wrong?"
+    ],
+    "references": [
+      [
+        "The Site Reliability Workbook",
+        "https://sre.google/workbook/table-of-contents/"
+      ]
+    ],
+    "minutes": 20
   },
   "backend-and-api-delivery": {
     "overview": "Delivering back-end changes in a live product means respecting existing contracts, data and users while adding something new.",
-    "concepts": ["Backwards-compatible API changes", "Safe database changes on live data", "Validating behaviour with tests and logs"],
+    "concepts": [
+      "Backwards-compatible API changes",
+      "Safe database changes on live data",
+      "Validating behaviour with tests and logs"
+    ],
     "practice": "Deliver a back-end slice of a customer feature that adds to an API without breaking existing clients, with tests covering old and new behaviour.",
-    "pitfalls": ["Renaming fields that clients depend on", "Migrations that lock busy tables"],
-    "check": ["What makes an API change backwards compatible?", "How do you change a busy table safely?"],
-    "references": [["Create web APIs with ASP.NET Core (Microsoft Learn)", "https://learn.microsoft.com/en-us/aspnet/core/web-api/"]]
+    "pitfalls": [
+      "Renaming fields that clients depend on",
+      "Migrations that lock busy tables"
+    ],
+    "check": [
+      "What makes an API change backwards compatible?",
+      "How do you change a busy table safely?"
+    ],
+    "references": [
+      [
+        "Create web APIs with ASP.NET Core (Microsoft Learn)",
+        "https://learn.microsoft.com/en-us/aspnet/core/web-api/"
+      ]
+    ],
+    "minutes": 20
   },
   "front-end-integration": {
     "overview": "Integrating front end and back end in a real product means matching design, accessibility and performance standards, not just making it work.",
-    "concepts": ["Following the product’s design system", "Handling every API state in the interface", "Accessibility and performance checks"],
+    "concepts": [
+      "Following the product’s design system",
+      "Handling every API state in the interface",
+      "Accessibility and performance checks"
+    ],
     "practice": "Build the front-end slice of your feature using the design system, with loading, empty and error states and an accessibility check.",
-    "pitfalls": ["Inventing new styles instead of using the design system", "Testing only on a fast connection"],
-    "check": ["Why use the design system?", "Which states must every data view handle?"],
-    "references": [["Learn React (react.dev)", "https://react.dev/learn"], ["Core Web Vitals (web.dev)", "https://web.dev/articles/vitals"]]
+    "pitfalls": [
+      "Inventing new styles instead of using the design system",
+      "Testing only on a fast connection"
+    ],
+    "check": [
+      "Why use the design system?",
+      "Which states must every data view handle?"
+    ],
+    "references": [
+      [
+        "Learn React (react.dev)",
+        "https://react.dev/learn"
+      ],
+      [
+        "Core Web Vitals (web.dev)",
+        "https://web.dev/articles/vitals"
+      ]
+    ],
+    "minutes": 50
   },
   "test-automation-in-ci": {
     "overview": "In a live project, automated tests in CI are what let many people change code safely every day.",
-    "concepts": ["Where your change needs unit, integration and end-to-end tests", "Keeping tests fast and reliable", "Fixing flaky tests rather than retrying them"],
+    "concepts": [
+      "Where your change needs unit, integration and end-to-end tests",
+      "Keeping tests fast and reliable",
+      "Fixing flaky tests rather than retrying them"
+    ],
     "practice": "Add the right level of tests for your feature slice and make sure they run in CI. Fix or report any flaky test you meet.",
-    "pitfalls": ["Relying on manual testing", "Re-running flaky tests until they pass"],
-    "check": ["How do you choose the level of a test?", "Why fix flaky tests instead of retrying?"],
-    "references": [["Testing in .NET (Microsoft Learn)", "https://learn.microsoft.com/en-us/dotnet/core/testing/"]]
+    "pitfalls": [
+      "Relying on manual testing",
+      "Re-running flaky tests until they pass"
+    ],
+    "check": [
+      "How do you choose the level of a test?",
+      "Why fix flaky tests instead of retrying?"
+    ],
+    "references": [
+      [
+        "Testing in .NET (Microsoft Learn)",
+        "https://learn.microsoft.com/en-us/dotnet/core/testing/"
+      ]
+    ],
+    "minutes": 40
   },
   "instrumentation-and-logging": {
     "overview": "A feature is not finished until you can see whether it works for users. Instrumentation turns usage and errors into data.",
-    "concepts": ["Success metrics for a feature", "Logs and traces for its key paths", "Dashboards the squad will actually use"],
+    "concepts": [
+      "Success metrics for a feature",
+      "Logs and traces for its key paths",
+      "Dashboards the squad will actually use"
+    ],
     "practice": "Instrument your feature with a success metric and error logging, and add it to the squad’s dashboard.",
-    "pitfalls": ["Shipping features nobody can measure", "Logging personal data"],
-    "check": ["What is your feature’s success metric?", "What should never be logged?"],
-    "references": [["Application Insights overview (Microsoft Learn)", "https://learn.microsoft.com/en-us/azure/azure-monitor/app/app-insights-overview"]]
+    "pitfalls": [
+      "Shipping features nobody can measure",
+      "Logging personal data"
+    ],
+    "check": [
+      "What is your feature’s success metric?",
+      "What should never be logged?"
+    ],
+    "references": [
+      [
+        "Application Insights overview (Microsoft Learn)",
+        "https://learn.microsoft.com/en-us/azure/azure-monitor/app/app-insights-overview"
+      ]
+    ],
+    "minutes": 40
   },
   "regression-strategy": {
     "overview": "Every change risks breaking something that already worked. A regression strategy decides how you will catch that before users do.",
-    "concepts": ["Identifying what a change could break", "Automated regression tests versus targeted manual checks", "Risk-based testing"],
+    "concepts": [
+      "Identifying what a change could break",
+      "Automated regression tests versus targeted manual checks",
+      "Risk-based testing"
+    ],
     "practice": "List the areas your feature could affect, decide how each is covered, and add an automated test for the riskiest one.",
-    "pitfalls": ["Testing only the new feature", "Manual checklists that grow forever"],
-    "check": ["How do you decide where regressions are likely?", "When is a manual check acceptable?"],
-    "references": [["Testing in .NET (Microsoft Learn)", "https://learn.microsoft.com/en-us/dotnet/core/testing/"]]
+    "pitfalls": [
+      "Testing only the new feature",
+      "Manual checklists that grow forever"
+    ],
+    "check": [
+      "How do you decide where regressions are likely?",
+      "When is a manual check acceptable?"
+    ],
+    "references": [
+      [
+        "Testing in .NET (Microsoft Learn)",
+        "https://learn.microsoft.com/en-us/dotnet/core/testing/"
+      ]
+    ],
+    "minutes": 40
   },
   "rollout-checklists": {
     "overview": "Rollout checklists make releases boring, which is exactly what you want. They cover flags, monitoring, communication and rollback.",
-    "concepts": ["Pre-release, release and post-release steps", "Who needs to know about the release", "A tested rollback plan"],
+    "concepts": [
+      "Pre-release, release and post-release steps",
+      "Who needs to know about the release",
+      "A tested rollback plan"
+    ],
     "practice": "Write the rollout checklist for your feature, including the flag plan, who to tell and how to roll back, and review it with your lead.",
-    "pitfalls": ["No rollback plan", "Releasing without telling support or stakeholders"],
-    "check": ["What belongs in a rollout checklist?", "Who should know about a release?"],
-    "references": [["Feature toggles (Martin Fowler)", "https://martinfowler.com/articles/feature-toggles.html"]]
+    "pitfalls": [
+      "No rollback plan",
+      "Releasing without telling support or stakeholders"
+    ],
+    "check": [
+      "What belongs in a rollout checklist?",
+      "Who should know about a release?"
+    ],
+    "references": [
+      [
+        "Feature toggles (Martin Fowler)",
+        "https://martinfowler.com/articles/feature-toggles.html"
+      ]
+    ],
+    "minutes": 50
   },
   "release-notes": {
     "overview": "Release notes tell users and colleagues what changed and why it matters to them. Clear notes reduce support questions and build trust.",
-    "concepts": ["Writing for the reader, not for engineers", "What changed, who is affected and what they need to do", "Linking to issues and documentation"],
+    "concepts": [
+      "Writing for the reader, not for engineers",
+      "What changed, who is affected and what they need to do",
+      "Linking to issues and documentation"
+    ],
     "practice": "Write release notes for your feature for two audiences: users and the support team. Ask someone non-technical to read the user version.",
-    "pitfalls": ["Notes full of internal jargon", "Leaving out actions users must take"],
-    "check": ["What should release notes tell a user?", "How do notes for support differ from notes for users?"],
-    "references": [["Markdown basic syntax", "https://www.markdownguide.org/basic-syntax/"]]
+    "pitfalls": [
+      "Notes full of internal jargon",
+      "Leaving out actions users must take"
+    ],
+    "check": [
+      "What should release notes tell a user?",
+      "How do notes for support differ from notes for users?"
+    ],
+    "references": [
+      [
+        "Markdown basic syntax",
+        "https://www.markdownguide.org/basic-syntax/"
+      ]
+    ],
+    "minutes": 40
   },
   "post-release-verification": {
     "overview": "After a release, you check that the feature works for real users and that nothing else broke. This is where ownership really shows.",
-    "concepts": ["Checking metrics, errors and logs after release", "Comparing before and after", "Deciding to expand, hold or roll back"],
+    "concepts": [
+      "Checking metrics, errors and logs after release",
+      "Comparing before and after",
+      "Deciding to expand, hold or roll back"
+    ],
     "practice": "After your release, compare error rates and your success metric with the previous period and record your decision to expand, hold or roll back.",
-    "pitfalls": ["Moving on straight after deployment", "Ignoring small increases in errors"],
-    "check": ["What signals do you check after a release?", "When should you roll back?"],
-    "references": [["Application Insights overview (Microsoft Learn)", "https://learn.microsoft.com/en-us/azure/azure-monitor/app/app-insights-overview"]]
+    "pitfalls": [
+      "Moving on straight after deployment",
+      "Ignoring small increases in errors"
+    ],
+    "check": [
+      "What signals do you check after a release?",
+      "When should you roll back?"
+    ],
+    "references": [
+      [
+        "Application Insights overview (Microsoft Learn)",
+        "https://learn.microsoft.com/en-us/azure/azure-monitor/app/app-insights-overview"
+      ]
+    ],
+    "minutes": 30
   },
   "on-call-shadowing": {
     "overview": "Shadowing an on-call engineer shows you how a live system really behaves and how experienced people respond to it.",
-    "concepts": ["What alerts fire and what they mean", "How the on-call engineer decides what to do", "Recording observations and questions"],
+    "concepts": [
+      "What alerts fire and what they mean",
+      "How the on-call engineer decides what to do",
+      "Recording observations and questions"
+    ],
     "practice": "Shadow an on-call shift, log every alert with its cause and response, and review the log with the engineer afterwards.",
-    "pitfalls": ["Watching passively without asking questions", "Taking actions on production without approval"],
-    "check": ["What did the most common alert mean?", "How did the engineer decide on each response?"],
-    "references": [["Site Reliability Engineering book", "https://sre.google/sre-book/table-of-contents/"]]
+    "pitfalls": [
+      "Watching passively without asking questions",
+      "Taking actions on production without approval"
+    ],
+    "check": [
+      "What did the most common alert mean?",
+      "How did the engineer decide on each response?"
+    ],
+    "references": [
+      [
+        "Site Reliability Engineering book",
+        "https://sre.google/sre-book/table-of-contents/"
+      ]
+    ],
+    "minutes": 20
   },
   "incident-response-playbooks": {
     "overview": "Playbooks describe how the squad handles incidents: roles, communication and escalation. Knowing them lets you help instead of getting in the way.",
-    "concepts": ["Incident severity levels", "Roles: commander, communicator and responders", "Status updates and escalation paths"],
+    "concepts": [
+      "Incident severity levels",
+      "Roles: commander, communicator and responders",
+      "Status updates and escalation paths"
+    ],
     "practice": "Read the squad’s incident playbook and take a defined role in the next drill or real incident, following the playbook.",
-    "pitfalls": ["Jumping in without a role", "Silence while investigating"],
-    "check": ["What severity levels does your squad use?", "What does the incident communicator do?"],
-    "references": [["The Site Reliability Workbook", "https://sre.google/workbook/table-of-contents/"]]
+    "pitfalls": [
+      "Jumping in without a role",
+      "Silence while investigating"
+    ],
+    "check": [
+      "What severity levels does your squad use?",
+      "What does the incident communicator do?"
+    ],
+    "references": [
+      [
+        "The Site Reliability Workbook",
+        "https://sre.google/workbook/table-of-contents/"
+      ]
+    ],
+    "minutes": 20
   },
   "slo-focused-improvements": {
     "overview": "The most valuable reliability work protects the SLOs users care about. Choosing improvements by their effect on SLOs keeps effort focused.",
-    "concepts": ["Finding what consumes the error budget", "Ranking improvements by user impact", "Measuring the effect after the change"],
+    "concepts": [
+      "Finding what consumes the error budget",
+      "Ranking improvements by user impact",
+      "Measuring the effect after the change"
+    ],
     "practice": "Find the biggest consumer of one SLO’s error budget, propose a fix, ship it and measure the effect.",
-    "pitfalls": ["Fixing what is interesting rather than what matters", "Not measuring the result"],
-    "check": ["How do you find what is eating the error budget?", "How do you know an improvement worked?"],
-    "references": [["The Site Reliability Workbook", "https://sre.google/workbook/table-of-contents/"]]
+    "pitfalls": [
+      "Fixing what is interesting rather than what matters",
+      "Not measuring the result"
+    ],
+    "check": [
+      "How do you find what is eating the error budget?",
+      "How do you know an improvement worked?"
+    ],
+    "references": [
+      [
+        "The Site Reliability Workbook",
+        "https://sre.google/workbook/table-of-contents/"
+      ]
+    ],
+    "minutes": 20
   },
   "root-cause-analysis": {
     "overview": "Root-cause analysis finds why an incident happened, including the conditions that let it happen, so that it does not happen again.",
-    "concepts": ["Timelines built from evidence", "Asking why repeatedly, and looking for several contributing factors", "Turning causes into actions"],
+    "concepts": [
+      "Timelines built from evidence",
+      "Asking why repeatedly, and looking for several contributing factors",
+      "Turning causes into actions"
+    ],
     "practice": "Investigate one alert or incident to its root cause using logs and traces, and have the on-call engineer review your analysis.",
-    "pitfalls": ["Stopping at the first cause", "Blaming a person instead of the system"],
-    "check": ["Why look for several contributing factors?", "What evidence should a timeline use?"],
-    "references": [["Site Reliability Engineering book", "https://sre.google/sre-book/table-of-contents/"]]
+    "pitfalls": [
+      "Stopping at the first cause",
+      "Blaming a person instead of the system"
+    ],
+    "check": [
+      "Why look for several contributing factors?",
+      "What evidence should a timeline use?"
+    ],
+    "references": [
+      [
+        "Site Reliability Engineering book",
+        "https://sre.google/sre-book/table-of-contents/"
+      ]
+    ],
+    "minutes": 20
   },
   "prompt-and-retrieval-quality-checks": {
     "overview": "Live AI features drift as data, users and models change. Regular quality checks catch problems before users lose trust.",
-    "concepts": ["Sampling real interactions safely", "Checking retrieval relevance and answer correctness", "Following privacy rules when reviewing data"],
+    "concepts": [
+      "Sampling real interactions safely",
+      "Checking retrieval relevance and answer correctness",
+      "Following privacy rules when reviewing data"
+    ],
     "practice": "Review a sample of real interactions under the project’s privacy rules, label each as good, partly good or bad, and find the most common failure.",
-    "pitfalls": ["Reviewing data without permission", "Judging quality from a handful of examples"],
-    "check": ["How do you sample interactions fairly?", "What privacy rules apply to reviewing AI conversations?"],
-    "references": [["Evaluation of generative AI (Microsoft Learn)", "https://learn.microsoft.com/en-us/azure/ai-foundry/concepts/evaluation-approach-gen-ai"]]
+    "pitfalls": [
+      "Reviewing data without permission",
+      "Judging quality from a handful of examples"
+    ],
+    "check": [
+      "How do you sample interactions fairly?",
+      "What privacy rules apply to reviewing AI conversations?"
+    ],
+    "references": [
+      [
+        "Evaluation of generative AI (Microsoft Learn)",
+        "https://learn.microsoft.com/en-us/azure/ai-foundry/concepts/evaluation-approach-gen-ai"
+      ]
+    ],
+    "minutes": 25
   },
   "guardrail-validation": {
     "overview": "Guardrails must be tested against real attacks and edge cases. Validation shows whether they hold up in production.",
-    "concepts": ["Testing with adversarial and edge-case inputs", "Checking content filters and refusals", "Logging guardrail gaps as issues"],
+    "concepts": [
+      "Testing with adversarial and edge-case inputs",
+      "Checking content filters and refusals",
+      "Logging guardrail gaps as issues"
+    ],
     "practice": "Test the live AI feature’s guardrails with a set of adversarial inputs in a safe environment and log every gap as an issue.",
-    "pitfalls": ["Testing attacks against production without permission", "Assuming filters catch everything"],
-    "check": ["What kinds of input test guardrails?", "Where should you run adversarial tests?"],
-    "references": [["OWASP Top 10 for LLM applications", "https://genai.owasp.org/llm-top-10/"]]
+    "pitfalls": [
+      "Testing attacks against production without permission",
+      "Assuming filters catch everything"
+    ],
+    "check": [
+      "What kinds of input test guardrails?",
+      "Where should you run adversarial tests?"
+    ],
+    "references": [
+      [
+        "OWASP Top 10 for LLM applications",
+        "https://genai.owasp.org/llm-top-10/"
+      ]
+    ],
+    "minutes": 20
   },
   "evaluation-reports": {
     "overview": "Evaluation reports turn quality data into decisions. A good report shows what is working, what is not and what to do next.",
-    "concepts": ["Metrics over time, not single snapshots", "Examples that illustrate failures", "Clear recommendations with expected impact"],
+    "concepts": [
+      "Metrics over time, not single snapshots",
+      "Examples that illustrate failures",
+      "Clear recommendations with expected impact"
+    ],
     "practice": "Write an evaluation report for the AI feature with metrics, three failure examples and two recommendations, and present it to the squad.",
-    "pitfalls": ["Reports full of numbers with no recommendation", "Cherry-picked examples"],
-    "check": ["What should an evaluation report recommend?", "Why show metrics over time?"],
-    "references": [["Evaluation of generative AI (Microsoft Learn)", "https://learn.microsoft.com/en-us/azure/ai-foundry/concepts/evaluation-approach-gen-ai"]]
+    "pitfalls": [
+      "Reports full of numbers with no recommendation",
+      "Cherry-picked examples"
+    ],
+    "check": [
+      "What should an evaluation report recommend?",
+      "Why show metrics over time?"
+    ],
+    "references": [
+      [
+        "Evaluation of generative AI (Microsoft Learn)",
+        "https://learn.microsoft.com/en-us/azure/ai-foundry/concepts/evaluation-approach-gen-ai"
+      ]
+    ],
+    "minutes": 45
   },
   "cost-and-latency-improvements": {
     "overview": "In production, AI cost and latency affect both the business and the user experience. Improving them without losing quality is valuable work.",
-    "concepts": ["Measuring cost and latency per request", "Caching, smaller models and prompt trimming", "Checking quality after every change"],
+    "concepts": [
+      "Measuring cost and latency per request",
+      "Caching, smaller models and prompt trimming",
+      "Checking quality after every change"
+    ],
     "practice": "Ship one change that reduces cost or latency of the AI feature, and show before and after numbers alongside the evaluation score.",
-    "pitfalls": ["Saving cost and quietly losing quality", "Optimising before measuring"],
-    "check": ["Name two ways to cut AI latency.", "How do you prove quality did not drop?"],
-    "references": [["Azure OpenAI documentation (Microsoft Learn)", "https://learn.microsoft.com/en-us/azure/ai-services/openai/"]]
+    "pitfalls": [
+      "Saving cost and quietly losing quality",
+      "Optimising before measuring"
+    ],
+    "check": [
+      "Name two ways to cut AI latency.",
+      "How do you prove quality did not drop?"
+    ],
+    "references": [
+      [
+        "Azure OpenAI documentation (Microsoft Learn)",
+        "https://learn.microsoft.com/en-us/azure/ai-services/openai/"
+      ]
+    ],
+    "minutes": 20
   },
   "delivery-case-study": {
     "overview": "A case study tells the story of real work you delivered, with evidence. It is the strongest thing you can show an employer.",
-    "concepts": ["Problem, your contribution, decisions and results", "Evidence: pull requests, dashboards and reviews", "Respecting client confidentiality"],
+    "concepts": [
+      "Problem, your contribution, decisions and results",
+      "Evidence: pull requests, dashboards and reviews",
+      "Respecting client confidentiality"
+    ],
     "practice": "Draft a case study for your main internship contribution, linking evidence for every claim, and check confidentiality with your lead.",
-    "pitfalls": ["Claims with no evidence", "Sharing confidential client details"],
-    "check": ["What should a case study include?", "How do you handle confidential information?"],
-    "references": [["Markdown basic syntax", "https://www.markdownguide.org/basic-syntax/"]]
+    "pitfalls": [
+      "Claims with no evidence",
+      "Sharing confidential client details"
+    ],
+    "check": [
+      "What should a case study include?",
+      "How do you handle confidential information?"
+    ],
+    "references": [
+      [
+        "Markdown basic syntax",
+        "https://www.markdownguide.org/basic-syntax/"
+      ]
+    ],
+    "minutes": 20
   },
   "architecture-and-trade-off-notes": {
     "overview": "Writing down the architecture decisions you were part of shows you understand not just what was built, but why.",
-    "concepts": ["Summarising the system’s architecture", "Recording decisions and trade-offs you took part in", "What you would do differently"],
+    "concepts": [
+      "Summarising the system’s architecture",
+      "Recording decisions and trade-offs you took part in",
+      "What you would do differently"
+    ],
     "practice": "Write architecture notes for your work, including one decision record with its trade-offs and what you would change now.",
-    "pitfalls": ["Describing only technologies", "Taking credit for decisions others made"],
-    "check": ["What makes a trade-off note useful?", "How do you show your own part in a team decision?"],
-    "references": [["Architecture decision records", "https://adr.github.io/"]]
+    "pitfalls": [
+      "Describing only technologies",
+      "Taking credit for decisions others made"
+    ],
+    "check": [
+      "What makes a trade-off note useful?",
+      "How do you show your own part in a team decision?"
+    ],
+    "references": [
+      [
+        "Architecture decision records",
+        "https://adr.github.io/"
+      ]
+    ],
+    "minutes": 40
   },
   "operational-outcomes": {
     "overview": "Operational outcomes show the effect of your work on the live system: fewer errors, faster responses, better reliability.",
-    "concepts": ["Choosing metrics that show impact", "Before and after comparisons", "Attributing results honestly"],
+    "concepts": [
+      "Choosing metrics that show impact",
+      "Before and after comparisons",
+      "Attributing results honestly"
+    ],
     "practice": "Gather before and after data for one reliability or quality improvement you made, and present it with an honest note on other factors.",
-    "pitfalls": ["Claiming results you cannot measure", "Ignoring other changes that affected the numbers"],
-    "check": ["What metric best shows your impact?", "How do you attribute results honestly?"],
-    "references": [["The Site Reliability Workbook", "https://sre.google/workbook/table-of-contents/"]]
+    "pitfalls": [
+      "Claiming results you cannot measure",
+      "Ignoring other changes that affected the numbers"
+    ],
+    "check": [
+      "What metric best shows your impact?",
+      "How do you attribute results honestly?"
+    ],
+    "references": [
+      [
+        "The Site Reliability Workbook",
+        "https://sre.google/workbook/table-of-contents/"
+      ]
+    ],
+    "minutes": 20
   },
   "career-readiness-review": {
     "overview": "The career readiness review brings together your portfolio, feedback and goals, so that you leave the internship with a clear next step.",
-    "concepts": ["Reviewing feedback from mentors and leads", "Matching your evidence to the roles you want", "A plan for continued growth"],
+    "concepts": [
+      "Reviewing feedback from mentors and leads",
+      "Matching your evidence to the roles you want",
+      "A plan for continued growth"
+    ],
     "practice": "Prepare for your readiness review: collect feedback, map your evidence to two target roles and write a growth plan to discuss with your mentor.",
-    "pitfalls": ["Listing skills without evidence", "No plan after the internship"],
-    "check": ["How does your evidence match your target roles?", "What is your next growth goal?"],
-    "references": [["Markdown basic syntax", "https://www.markdownguide.org/basic-syntax/"]]
+    "pitfalls": [
+      "Listing skills without evidence",
+      "No plan after the internship"
+    ],
+    "check": [
+      "How does your evidence match your target roles?",
+      "What is your next growth goal?"
+    ],
+    "references": [
+      [
+        "Markdown basic syntax",
+        "https://www.markdownguide.org/basic-syntax/"
+      ]
+    ],
+    "minutes": 40
   }
 }

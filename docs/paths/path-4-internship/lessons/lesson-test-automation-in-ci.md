@@ -8,7 +8,7 @@ objectives:
   - 'Where your change needs unit, integration and end-to-end tests'
   - Keeping tests fast and reliable
   - Fixing flaky tests rather than retrying them
-estimatedEffort: milestone-based
+estimatedEffort: about 40 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

@@ -8,7 +8,7 @@ objectives:
   - 'Remotes: connecting a local repository with `git remote add origin`'
   - Pushing and pulling with `git push` and `git pull`
   - A README that explains the project and how to run it
-estimatedEffort: milestone-based
+estimatedEffort: about 30 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->
@@ -49,6 +49,24 @@ flowchart LR
   classDef agent fill:#fde7d9,stroke:#c2500f,color:#7a3410
   classDef external fill:#ffffff,stroke:#68738b,color:#2b3550,stroke-dasharray:6 4
 ```
+
+## In the real world
+
+_Real products are simplified here to show the idea._
+
+### Push to GitHub
+
+Connect your local repository to GitHub and share it.
+
+```bash
+git remote add origin https://github.com/your-name/hello-app.git
+git branch -M main
+git push -u origin main
+```
+
+### Your public portfolio
+
+Recruiters often look at GitHub profiles. A clean repository with a clear README is evidence of real work that a certificate cannot show.
 
 ## Try it
 

@@ -8,7 +8,7 @@ objectives:
   - Create → INSERT → POST
   - Read → SELECT → GET; Update → UPDATE → PUT or PATCH
   - Delete → DELETE → DELETE
-estimatedEffort: milestone-based
+estimatedEffort: about 25 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->
@@ -46,6 +46,21 @@ flowchart LR
   classDef queue fill:#f5f7fb,stroke:#68738b,color:#2b3550
   classDef agent fill:#fde7d9,stroke:#c2500f,color:#7a3410
   classDef external fill:#ffffff,stroke:#68738b,color:#2b3550,stroke-dasharray:6 4
+```
+
+## In the real world
+
+_Real products are simplified here to show the idea._
+
+### CRUD in a notes app
+
+Writing a note, opening it, editing it and deleting it in Google Keep or Apple Notes are create, read, update and delete.
+
+```
+Create  POST   /notes      INSERT INTO note ...
+Read    GET    /notes/7    SELECT ... WHERE id = 7
+Update  PUT    /notes/7    UPDATE note ... WHERE id = 7
+Delete  DELETE /notes/7    DELETE FROM note WHERE id = 7
 ```
 
 ## Try it

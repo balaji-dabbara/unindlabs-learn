@@ -8,7 +8,7 @@ objectives:
   - 'Situation, task, action and result'
   - Naming your own contribution in a team project
   - Discussing a trade-off and what you would change
-estimatedEffort: milestone-based
+estimatedEffort: about 30 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

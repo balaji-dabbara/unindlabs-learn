@@ -8,7 +8,7 @@ objectives:
   - What reviewers look for in this codebase
   - Preparing pull requests that are easy to review
   - Responding to every comment
-estimatedEffort: milestone-based
+estimatedEffort: about 20 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

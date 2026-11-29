@@ -8,7 +8,7 @@ objectives:
   - Compiler errors stop the code building; runtime errors happen while it runs
   - Stack traces show the file and line where an exception was thrown
   - Read from the top and look for your own code first
-estimatedEffort: milestone-based
+estimatedEffort: about 35 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->
@@ -53,6 +53,20 @@ flowchart LR
   classDef queue fill:#f5f7fb,stroke:#68738b,color:#2b3550
   classDef agent fill:#fde7d9,stroke:#c2500f,color:#7a3410
   classDef external fill:#ffffff,stroke:#68738b,color:#2b3550,stroke-dasharray:6 4
+```
+
+## In the real world
+
+_Real products are simplified here to show the idea._
+
+### Reading a runtime error
+
+The first line says what went wrong; the stack trace says where. Look for your own file and line first.
+
+```
+Unhandled exception. System.DivideByZeroException:
+  Attempted to divide by zero.
+   at Program.<Main>$(String[] args) in C:\apps\Splitter\Program.cs:line 6
 ```
 
 ## Try it

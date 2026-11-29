@@ -35,6 +35,10 @@ The lab is complete only when every criterion is met and you can show the eviden
 - At least one claim is confirmed and one is corrected or qualified, with a source link.
 - Your own explanation is accurate and in your own words.
 
+## Estimated time
+
+About 1 h of focused work, not counting the stretch goal.
+
 ## Submit
 
 Written notes, shared with your mentor for review.

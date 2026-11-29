@@ -8,7 +8,7 @@ objectives:
   - A table has named columns with data types
   - Each table describes one kind of thing
   - Tables are created with `CREATE TABLE`
-estimatedEffort: milestone-based
+estimatedEffort: about 25 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->
@@ -38,6 +38,27 @@ erDiagram
     date joined_on
   }
 ```
+
+## In the real world
+
+_Real products are simplified here to show the idea._
+
+### A table in SQL
+
+Every table has columns with names and types.
+
+```sql
+CREATE TABLE student (
+    id        INTEGER PRIMARY KEY,
+    name      TEXT NOT NULL,
+    email     TEXT UNIQUE,
+    joined_on TEXT
+);
+```
+
+### Tables everywhere
+
+An online shop keeps tables for customers, products and orders. A bank keeps tables for accounts and transactions.
 
 ## Try it
 

@@ -8,7 +8,7 @@ objectives:
   - 'Keep secrets in configuration, environment variables or user secrets'
   - Use `.gitignore` for local secret files
   - Rotate a secret immediately if it leaks
-estimatedEffort: milestone-based
+estimatedEffort: about 25 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->
@@ -50,6 +50,23 @@ flowchart LR
   classDef queue fill:#f5f7fb,stroke:#68738b,color:#2b3550
   classDef agent fill:#fde7d9,stroke:#c2500f,color:#7a3410
   classDef external fill:#ffffff,stroke:#68738b,color:#2b3550,stroke-dasharray:6 4
+```
+
+## In the real world
+
+_Real products are simplified here to show the idea._
+
+### Leaked keys on GitHub
+
+Automated bots scan public repositories for cloud keys and misuse them within minutes, which is why GitHub now scans pushes for secrets and blocks many of them.
+
+### User secrets in .NET
+
+Keep the connection string out of the repository.
+
+```bash
+dotnet user-secrets init
+dotnet user-secrets set "ConnectionStrings:Tasks" "Data Source=tasks.db"
 ```
 
 ## Try it

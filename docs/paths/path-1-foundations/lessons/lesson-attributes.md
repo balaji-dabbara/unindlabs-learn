@@ -8,7 +8,7 @@ objectives:
   - Choosing a data type for each attribute
   - 'Storing each fact once, in the right entity'
   - 'Separating values, such as first and last name, when you will search by them'
-estimatedEffort: milestone-based
+estimatedEffort: about 15 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->
@@ -50,6 +50,24 @@ erDiagram
     date due_on
     date returned_on
   }
+```
+
+## In the real world
+
+_Real products are simplified here to show the idea._
+
+### Attributes of a book
+
+Each attribute becomes a column with a type.
+
+```sql
+CREATE TABLE book (
+    id             INTEGER PRIMARY KEY,
+    title          TEXT NOT NULL,
+    author         TEXT NOT NULL,
+    isbn           TEXT UNIQUE,
+    published_year INTEGER
+);
 ```
 
 ## Try it

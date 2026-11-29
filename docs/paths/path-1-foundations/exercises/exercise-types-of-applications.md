@@ -35,6 +35,10 @@ The lab is complete only when every criterion is met and you can show the eviden
 - At least one item combines two or more types, and you explain how.
 - The three explanations name a real strength of the type, such as offline use or reach.
 
+## Estimated time
+
+About 1 h of focused work, not counting the stretch goal.
+
 ## Submit
 
 Written notes, shared with your mentor for review.

@@ -8,7 +8,7 @@ objectives:
   - 'Share the exact error, the code and what you expected'
   - Treat each suggestion as a hypothesis to test
   - Confirm the fix by reproducing the bug and seeing it gone
-estimatedEffort: milestone-based
+estimatedEffort: about 25 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->
@@ -41,6 +41,20 @@ sequenceDiagram
     Debugger-->>You: confirmed or ruled out
   end
   You->>You: fix the real cause and re-run
+```
+
+## In the real world
+
+_Real products are simplified here to show the idea._
+
+### A good debugging prompt
+
+Give the assistant everything it needs, and ask for causes, not just a fix.
+
+```
+This C# method should return the average mark, but returns 3 for
+marks 3 and 4. Here is the code: [code]. I expected 3.5.
+What are the likely causes, and how can I confirm each one?
 ```
 
 ## Try it

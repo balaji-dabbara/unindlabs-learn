@@ -8,7 +8,7 @@ objectives:
   - 'Common types: `int`, `double`, `decimal`, `bool`, `string`'
   - Converting text input to numbers safely with `TryParse`
   - Choosing `decimal` for money
-estimatedEffort: milestone-based
+estimatedEffort: about 20 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->
@@ -51,6 +51,24 @@ flowchart TB
   classDef queue fill:#f5f7fb,stroke:#68738b,color:#2b3550
   classDef agent fill:#fde7d9,stroke:#c2500f,color:#7a3410
   classDef external fill:#ffffff,stroke:#68738b,color:#2b3550,stroke-dasharray:6 4
+```
+
+## In the real world
+
+_Real products are simplified here to show the idea._
+
+### Money needs decimal
+
+Banking and shopping apps never use `double` for money, because it cannot store values like 0.1 exactly.
+
+```csharp
+double d = 0.1 + 0.2;   // 0.30000000000000004
+decimal m = 0.1m + 0.2m; // 0.3
+
+if (int.TryParse(Console.ReadLine(), out int quantity))
+    Console.WriteLine($"You ordered {quantity}");
+else
+    Console.WriteLine("Please enter a whole number");
 ```
 
 ## Try it

@@ -8,7 +8,7 @@ objectives:
   - 'Multi-stage pipelines: build, test, scan, deploy'
   - Reusable workflows and templates
   - Secure authentication to the cloud
-estimatedEffort: milestone-based
+estimatedEffort: about 45 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

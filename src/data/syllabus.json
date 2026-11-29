@@ -63,7 +63,8 @@
                   "You can explain the diagram to your mentor without notes."
                 ],
                 "submission": "notes",
-                "stretch": "Compare your diagram with a classmate’s for a different app and list three differences."
+                "stretch": "Compare your diagram with a classmate’s for a different app and list three differences.",
+                "minutes": 60
               }
             },
             {
@@ -91,7 +92,8 @@
                   "The three explanations name a real strength of the type, such as offline use or reach."
                 ],
                 "submission": "notes",
-                "stretch": "Find one product that started as one type and later added another, and explain why."
+                "stretch": "Find one product that started as one type and later added another, and explain why.",
+                "minutes": 60
               }
             },
             {
@@ -118,7 +120,8 @@
                   "The write-up fits on one page."
                 ],
                 "submission": "notes",
-                "stretch": "Turn your write-up into a Mermaid flowchart with the artefacts on the arrows."
+                "stretch": "Turn your write-up into a Mermaid flowchart with the artefacts on the arrows.",
+                "minutes": 60
               }
             },
             {
@@ -145,7 +148,8 @@
                   "No build output (`bin/`, `obj/`) is committed."
                 ],
                 "submission": "code",
-                "stretch": "Add a GitHub profile README that links to the repository."
+                "stretch": "Add a GitHub profile README that links to the repository.",
+                "minutes": 120
               }
             },
             {
@@ -171,7 +175,8 @@
                   "Your own explanation is accurate and in your own words."
                 ],
                 "submission": "notes",
-                "stretch": "Write an AI usage note for your repository: tools you use, what you never share and how you check output."
+                "stretch": "Write an AI usage note for your repository: tools you use, what you never share and how you check output.",
+                "minutes": 60
               }
             }
           ],
@@ -222,7 +227,8 @@
                   "Both test examples give the expected result when traced through the flowchart."
                 ],
                 "submission": "notes",
-                "stretch": "Ask a classmate to follow your pseudocode by hand and fix any step they misread."
+                "stretch": "Ask a classmate to follow your pseudocode by hand and fix any step they misread.",
+                "minutes": 75
               }
             },
             {
@@ -249,7 +255,8 @@
                   "No function is longer than about 25 lines."
                 ],
                 "submission": "code",
-                "stretch": "Add an option to show the average of all marks entered."
+                "stretch": "Add an option to show the average of all marks entered.",
+                "minutes": 90
               }
             },
             {
@@ -274,7 +281,8 @@
                   "Results are correct for the sample data in the README."
                 ],
                 "submission": "code",
-                "stretch": "Load the students from a text file instead of hard-coding them."
+                "stretch": "Load the students from a text file instead of hard-coding them.",
+                "minutes": 90
               }
             },
             {
@@ -299,7 +307,8 @@
                   "You can explain every changed line without the assistant."
                 ],
                 "submission": "code",
-                "stretch": "Write a short guide for classmates: your steps for debugging any program."
+                "stretch": "Write a short guide for classmates: your steps for debugging any program.",
+                "minutes": 120
               }
             }
           ],
@@ -350,7 +359,8 @@
                   "The script runs on an empty database without errors."
                 ],
                 "submission": "code",
-                "stretch": "Draw your tables as a Mermaid ER diagram."
+                "stretch": "Draw your tables as a Mermaid ER diagram.",
+                "minutes": 120
               }
             },
             {
@@ -375,7 +385,8 @@
                   "The ER diagram matches the attribute list."
                 ],
                 "submission": "report",
-                "stretch": "Add a reservations entity and explain how it changes the model."
+                "stretch": "Add a reservations entity and explain how it changes the model.",
+                "minutes": 75
               }
             },
             {
@@ -402,7 +413,8 @@
                   "The CRUD mapping is complete and correct."
                 ],
                 "submission": "code",
-                "stretch": "Add an index and explain which query it speeds up."
+                "stretch": "Add an index and explain which query it speeds up.",
+                "minutes": 120
               }
             },
             {
@@ -427,7 +439,8 @@
                   "The failed request is explained in plain language."
                 ],
                 "submission": "notes",
-                "stretch": "Draw the request and response as a Mermaid sequence diagram."
+                "stretch": "Draw the request and response as a Mermaid sequence diagram.",
+                "minutes": 60
               }
             }
           ],
@@ -493,7 +506,8 @@
                   "Adding notes works without a page reload."
                 ],
                 "submission": "code",
-                "stretch": "Let users delete a note, with a confirmation step."
+                "stretch": "Let users delete a note, with a confirmation step.",
+                "minutes": 120
               }
             },
             {
@@ -518,7 +532,8 @@
                   "You can explain what the Network tab shows for a failed request."
                 ],
                 "submission": "notes",
-                "stretch": "Throttle the network to a slow 3G profile and note what changes."
+                "stretch": "Throttle the network to a slow 3G profile and note what changes.",
+                "minutes": 75
               }
             },
             {
@@ -543,7 +558,8 @@
                   "Loading, empty and error states are all visible when they happen."
                 ],
                 "submission": "code",
-                "stretch": "Retry a failed request once before showing the error."
+                "stretch": "Retry a failed request once before showing the error.",
+                "minutes": 105
               }
             },
             {
@@ -568,7 +584,8 @@
                   "The Lighthouse accessibility score is 90 or above, with before and after screenshots."
                 ],
                 "submission": "report",
-                "stretch": "Try the page with a screen reader and fix one thing that sounded confusing."
+                "stretch": "Try the page with a screen reader and fix one thing that sounded confusing.",
+                "minutes": 90
               }
             }
           ],
@@ -634,7 +651,8 @@
                   "Both changes still work after the conflict is resolved."
                 ],
                 "submission": "code",
-                "stretch": "Add a pull request template to the repository."
+                "stretch": "Add a pull request template to the repository.",
+                "minutes": 105
               }
             },
             {
@@ -659,7 +677,8 @@
                   "Every issue has acceptance criteria and a label."
                 ],
                 "submission": "report",
-                "stretch": "Add a CONTRIBUTING.md describing your branch and review rules."
+                "stretch": "Add a CONTRIBUTING.md describing your branch and review rules.",
+                "minutes": 90
               }
             },
             {
@@ -684,7 +703,8 @@
                   "The refactored code passes the same tests as before."
                 ],
                 "submission": "code",
-                "stretch": "Compare two assistants on the same refactoring and note the differences."
+                "stretch": "Compare two assistants on the same refactoring and note the differences.",
+                "minutes": 105
               }
             },
             {
@@ -709,7 +729,8 @@
                   "Every bug found has a matching test."
                 ],
                 "submission": "code",
-                "stretch": "Run your unit tests automatically on every push with a simple GitHub Actions workflow."
+                "stretch": "Run your unit tests automatically on every push with a simple GitHub Actions workflow.",
+                "minutes": 135
               }
             }
           ],
@@ -775,7 +796,8 @@
                   "Your notes explain authentication and authorisation with an example from your app."
                 ],
                 "submission": "code",
-                "stretch": "Add a simple sign-in so that only signed-in users can delete tasks."
+                "stretch": "Add a simple sign-in so that only signed-in users can delete tasks.",
+                "minutes": 120
               }
             },
             {
@@ -799,7 +821,8 @@
                   "The deployment diagram includes build, test and deploy steps."
                 ],
                 "submission": "report",
-                "stretch": "Deploy the app to a free hosting tier and share the link."
+                "stretch": "Deploy the app to a free hosting tier and share the link.",
+                "minutes": 90
               }
             },
             {
@@ -824,7 +847,8 @@
                   "The health check fails when the database is unavailable."
                 ],
                 "submission": "code",
-                "stretch": "Count errors per endpoint and print a summary when the app stops."
+                "stretch": "Count errors per endpoint and print a summary when the app stops.",
+                "minutes": 120
               }
             },
             {
@@ -849,7 +873,8 @@
                   "The improvement is merged and shown working."
                 ],
                 "submission": "presentation",
-                "stretch": "Record the demo so that absent teammates can watch it."
+                "stretch": "Record the demo so that absent teammates can watch it.",
+                "minutes": 75
               }
             }
           ],
@@ -889,7 +914,8 @@
           "A demo of working software and an improvement made from feedback"
         ]
       },
-      "diagramsRequired": true
+      "diagramsRequired": true,
+      "examplesRequired": true
     },
     {
       "id": "practical-ai",
@@ -958,7 +984,8 @@
                   "The code passes `dotnet format` and builds with no warnings."
                 ],
                 "submission": "code",
-                "stretch": "Load the data asynchronously from a JSON file."
+                "stretch": "Load the data asynchronously from a JSON file.",
+                "minutes": 165
               }
             },
             {
@@ -984,7 +1011,8 @@
                   "The root-cause note explains the bug in two or three sentences."
                 ],
                 "submission": "code",
-                "stretch": "Add a dev container definition so the project opens ready to run."
+                "stretch": "Add a dev container definition so the project opens ready to run.",
+                "minutes": 195
               }
             },
             {
@@ -1010,7 +1038,8 @@
                   "The history tells the story of each change."
                 ],
                 "submission": "code",
-                "stretch": "Add a CODEOWNERS file."
+                "stretch": "Add a CODEOWNERS file.",
+                "minutes": 165
               }
             },
             {
@@ -1036,7 +1065,8 @@
                   "You can explain all merged code without the assistant."
                 ],
                 "submission": "code",
-                "stretch": "Compare two assistants on the same task and record the differences."
+                "stretch": "Compare two assistants on the same task and record the differences.",
+                "minutes": 195
               }
             }
           ],
@@ -1088,7 +1118,8 @@
                   "An event cannot be overbooked, even when two clients book at the same moment."
                 ],
                 "submission": "code",
-                "stretch": "Add rate limiting to the booking endpoint."
+                "stretch": "Add rate limiting to the booking endpoint.",
+                "minutes": 180
               }
             },
             {
@@ -1114,7 +1145,8 @@
                   "The main list endpoint has no N+1 queries, shown in the logs."
                 ],
                 "submission": "code",
-                "stretch": "Write a migration that changes a column without losing data."
+                "stretch": "Write a migration that changes a column without losing data.",
+                "minutes": 180
               }
             },
             {
@@ -1139,7 +1171,8 @@
                   "Zero analyser warnings."
                 ],
                 "submission": "code",
-                "stretch": "Measure coverage and add tests for the weakest area."
+                "stretch": "Measure coverage and add tests for the weakest area.",
+                "minutes": 210
               }
             },
             {
@@ -1164,7 +1197,8 @@
                   "The workflow file is readable and commented."
                 ],
                 "submission": "code",
-                "stretch": "Publish test results as a summary on the pull request."
+                "stretch": "Publish test results as a summary on the pull request.",
+                "minutes": 180
               }
             }
           ],
@@ -1215,7 +1249,8 @@
                   "The Lighthouse accessibility score is 90 or above."
                 ],
                 "submission": "code",
-                "stretch": "Add component tests for the booking form."
+                "stretch": "Add component tests for the booking form.",
+                "minutes": 180
               }
             },
             {
@@ -1241,7 +1276,8 @@
                   "You can show a request trace in Application Insights."
                 ],
                 "submission": "demo",
-                "stretch": "Add a health-check endpoint and an alert when it fails."
+                "stretch": "Add a health-check endpoint and an alert when it fails.",
+                "minutes": 180
               }
             }
           ],
@@ -1292,7 +1328,8 @@
                   "The comparison is backed by evidence from the pull requests, not opinion."
                 ],
                 "submission": "report",
-                "stretch": "Give the same issue to a second agent and compare the results."
+                "stretch": "Give the same issue to a second agent and compare the results.",
+                "minutes": 120
               }
             },
             {
@@ -1318,7 +1355,8 @@
                   "No prompts with secrets and no keys are in source code."
                 ],
                 "submission": "code",
-                "stretch": "Compare two chunking strategies on your test set."
+                "stretch": "Compare two chunking strategies on your test set.",
+                "minutes": 195
               }
             },
             {
@@ -1343,7 +1381,8 @@
                   "At least two risks are listed, each with a mitigation."
                 ],
                 "submission": "notes",
-                "stretch": "Write a small MCP server with one read-only tool."
+                "stretch": "Write a small MCP server with one read-only tool.",
+                "minutes": 105
               }
             }
           ],
@@ -1394,7 +1433,8 @@
                   "The README explains how the platform differs from the web app you built."
                 ],
                 "submission": "demo",
-                "stretch": "Publish to a test channel, such as internal testing, TestFlight or an unlisted store listing."
+                "stretch": "Publish to a test channel, such as internal testing, TestFlight or an unlisted store listing.",
+                "minutes": 165
               }
             }
           ],
@@ -1445,7 +1485,8 @@
                   "Your mentor approves the sprint plan."
                 ],
                 "submission": "report",
-                "stretch": "Set up a project board with automation for issue status."
+                "stretch": "Set up a project board with automation for issue status.",
+                "minutes": 135
               }
             },
             {
@@ -1472,7 +1513,8 @@
                   "Your walkthrough is short, clear and names your own contribution."
                 ],
                 "submission": "presentation",
-                "stretch": "Do a second mock interview with a different mentor."
+                "stretch": "Do a second mock interview with a different mentor.",
+                "minutes": 120
               }
             }
           ],
@@ -1574,7 +1616,8 @@
                   "Every reviewer question is answered in the document."
                 ],
                 "submission": "report",
-                "stretch": "Estimate the monthly Azure cost of the design."
+                "stretch": "Estimate the monthly Azure cost of the design.",
+                "minutes": 150
               }
             },
             {
@@ -1600,7 +1643,8 @@
                   "The threat model lists a mitigation for each of the top five threats."
                 ],
                 "submission": "code",
-                "stretch": "Add secret scanning to CI."
+                "stretch": "Add secret scanning to CI.",
+                "minutes": 285
               }
             }
           ],
@@ -1651,7 +1695,8 @@
                   "A cost estimate and a budget alert are in place."
                 ],
                 "submission": "code",
-                "stretch": "Show what-if previews of infrastructure changes on pull requests."
+                "stretch": "Show what-if previews of infrastructure changes on pull requests.",
+                "minutes": 225
               }
             },
             {
@@ -1677,7 +1722,8 @@
                   "Scaling out and back in is shown with evidence."
                 ],
                 "submission": "code",
-                "stretch": "Deploy the same image to AKS."
+                "stretch": "Deploy the same image to AKS.",
+                "minutes": 285
               }
             },
             {
@@ -1703,7 +1749,8 @@
                   "Every production change traces back to a commit and an approval."
                 ],
                 "submission": "code",
-                "stretch": "Roll back automatically when health checks fail after a release."
+                "stretch": "Roll back automatically when health checks fail after a release.",
+                "minutes": 240
               }
             }
           ],
@@ -1754,7 +1801,8 @@
                   "Every alert links to a runbook."
                 ],
                 "submission": "code",
-                "stretch": "Add synthetic availability tests."
+                "stretch": "Add synthetic availability tests.",
+                "minutes": 285
               }
             },
             {
@@ -1781,7 +1829,8 @@
                   "The capacity plan states the limits and what to do when you reach them."
                 ],
                 "submission": "report",
-                "stretch": "Test what happens when a dependency fails, with a chaos experiment."
+                "stretch": "Test what happens when a dependency fails, with a chaos experiment.",
+                "minutes": 180
               }
             },
             {
@@ -1807,7 +1856,8 @@
                   "Every postmortem action has an owner."
                 ],
                 "submission": "report",
-                "stretch": "Run the next drill as incident commander."
+                "stretch": "Run the next drill as incident commander.",
+                "minutes": 180
               }
             }
           ],
@@ -1875,7 +1925,8 @@
                   "The logs explain every decision the agent made."
                 ],
                 "submission": "code",
-                "stretch": "Split the work across two cooperating agents."
+                "stretch": "Split the work across two cooperating agents.",
+                "minutes": 240
               }
             },
             {
@@ -1901,7 +1952,8 @@
                   "The tests run in CI."
                 ],
                 "submission": "code",
-                "stretch": "Add OAuth so each user only reaches their own data."
+                "stretch": "Add OAuth so each user only reaches their own data.",
+                "minutes": 285
               }
             },
             {
@@ -1927,7 +1979,8 @@
                   "The attacks run automatically with your evaluations."
                 ],
                 "submission": "report",
-                "stretch": "Swap attack sets with another team and test each other’s agents."
+                "stretch": "Swap attack sets with another team and test each other’s agents.",
+                "minutes": 210
               }
             },
             {
@@ -1953,7 +2006,8 @@
                   "The cost per request is known."
                 ],
                 "submission": "code",
-                "stretch": "A/B test two retrieval settings."
+                "stretch": "A/B test two retrieval settings.",
+                "minutes": 240
               }
             }
           ],
@@ -2020,7 +2074,8 @@
                   "User feedback and your fixes are documented."
                 ],
                 "submission": "demo",
-                "stretch": "Ship the agent to a second platform."
+                "stretch": "Ship the agent to a second platform.",
+                "minutes": 225
               }
             }
           ],
@@ -2072,7 +2127,8 @@
                   "Mentors sign off the review."
                 ],
                 "submission": "presentation",
-                "stretch": "Invite a reviewer from outside your team."
+                "stretch": "Invite a reviewer from outside your team.",
+                "minutes": 210
               }
             }
           ],
@@ -2169,7 +2225,8 @@
                   "The issue is agreed with your lead before you start coding."
                 ],
                 "submission": "notes",
-                "stretch": "Improve the project’s onboarding docs with a pull request."
+                "stretch": "Improve the project’s onboarding docs with a pull request.",
+                "minutes": 120
               }
             },
             {
@@ -2195,7 +2252,8 @@
                   "The release followed the runbook."
                 ],
                 "submission": "code",
-                "stretch": "Pair with a reviewer on someone else’s pull request."
+                "stretch": "Pair with a reviewer on someone else’s pull request.",
+                "minutes": 210
               }
             }
           ],
@@ -2246,7 +2304,8 @@
                   "The success metric is visible on a dashboard."
                 ],
                 "submission": "code",
-                "stretch": "Write the user documentation for the feature."
+                "stretch": "Write the user documentation for the feature.",
+                "minutes": 165
               }
             },
             {
@@ -2272,7 +2331,8 @@
                   "The post-release check is recorded with evidence."
                 ],
                 "submission": "report",
-                "stretch": "Automate one manual regression check."
+                "stretch": "Automate one manual regression check.",
+                "minutes": 135
               }
             }
           ],
@@ -2323,7 +2383,8 @@
                   "Your runbook change is merged."
                 ],
                 "submission": "report",
-                "stretch": "Lead the next shift handover."
+                "stretch": "Lead the next shift handover.",
+                "minutes": 120
               }
             },
             {
@@ -2349,7 +2410,8 @@
                   "The improvement is measured before and after."
                 ],
                 "submission": "report",
-                "stretch": "Add your new test cases to the evaluation suite."
+                "stretch": "Add your new test cases to the evaluation suite.",
+                "minutes": 120
               }
             }
           ],
@@ -2400,7 +2462,8 @@
                   "Mentor feedback is reflected in the final version."
                 ],
                 "submission": "presentation",
-                "stretch": "Publish a public version that respects client confidentiality."
+                "stretch": "Publish a public version that respects client confidentiality.",
+                "minutes": 165
               }
             }
           ],

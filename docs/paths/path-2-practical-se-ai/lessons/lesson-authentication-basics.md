@@ -8,7 +8,7 @@ objectives:
   - 'Cookies versus tokens, and when each fits'
   - Authorisation policies and roles
   - Using a proven identity provider instead of storing passwords yourself
-estimatedEffort: milestone-based
+estimatedEffort: about 35 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

@@ -8,7 +8,7 @@ objectives:
   - Disclose AI use in your notes and pull requests
   - 'Never paste secrets, passwords or personal data into AI tools'
   - You are responsible for every line you submit
-estimatedEffort: milestone-based
+estimatedEffort: about 25 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->
@@ -53,6 +53,23 @@ flowchart LR
   classDef queue fill:#f5f7fb,stroke:#68738b,color:#2b3550
   classDef agent fill:#fde7d9,stroke:#c2500f,color:#7a3410
   classDef external fill:#ffffff,stroke:#68738b,color:#2b3550,stroke-dasharray:6 4
+```
+
+## In the real world
+
+_Real products are simplified here to show the idea._
+
+### Leaked company code
+
+Several companies have restricted public AI tools after employees pasted confidential code into them. Many now provide approved AI tools with data protection for work.
+
+### An honest AI note in a pull request
+
+Disclosing AI use is simple and builds trust.
+
+```
+AI use: I used GitHub Copilot to suggest the date validation.
+I changed it to reject past dates and added two tests for it.
 ```
 
 ## Try it

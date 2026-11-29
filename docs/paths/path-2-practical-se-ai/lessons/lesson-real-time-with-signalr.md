@@ -8,7 +8,7 @@ objectives:
   - 'Hubs, clients and groups'
   - When real time is worth it versus polling
   - Handling reconnects and scaling out
-estimatedEffort: milestone-based
+estimatedEffort: about 35 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

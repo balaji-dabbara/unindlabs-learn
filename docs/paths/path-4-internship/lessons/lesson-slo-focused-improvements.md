@@ -8,7 +8,7 @@ objectives:
   - Finding what consumes the error budget
   - Ranking improvements by user impact
   - Measuring the effect after the change
-estimatedEffort: milestone-based
+estimatedEffort: about 20 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

@@ -8,7 +8,7 @@ objectives:
   - 'Resources, parameters, variables and modules in Bicep'
   - Idempotent deployments and what-if previews
   - No manual changes in the portal
-estimatedEffort: milestone-based
+estimatedEffort: about 45 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

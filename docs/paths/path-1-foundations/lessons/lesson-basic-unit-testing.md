@@ -8,7 +8,7 @@ objectives:
   - 'Arrange, act, assert'
   - 'One behaviour per test, with a descriptive name'
   - Running tests with `dotnet test`
-estimatedEffort: milestone-based
+estimatedEffort: about 30 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->
@@ -46,6 +46,28 @@ flowchart LR
   classDef queue fill:#f5f7fb,stroke:#68738b,color:#2b3550
   classDef agent fill:#fde7d9,stroke:#c2500f,color:#7a3410
   classDef external fill:#ffffff,stroke:#68738b,color:#2b3550,stroke-dasharray:6 4
+```
+
+## In the real world
+
+_Real products are simplified here to show the idea._
+
+### An xUnit test
+
+Arrange, act, assert, run with `dotnet test`.
+
+```csharp
+public class DeliveryFeeTests
+{
+    [Theory]
+    [InlineData(250, 0)]
+    [InlineData(199, 0)]
+    [InlineData(150, 30)]
+    public void Fee_depends_on_basket(decimal basket, decimal expected)
+    {
+        Assert.Equal(expected, Pricing.DeliveryFee(basket));
+    }
+}
 ```
 
 ## Try it

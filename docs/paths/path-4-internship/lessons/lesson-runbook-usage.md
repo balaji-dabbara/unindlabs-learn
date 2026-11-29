@@ -8,7 +8,7 @@ objectives:
   - Finding the runbook for an alert
   - Following steps exactly and recording what happened
   - Updating runbooks when they are wrong
-estimatedEffort: milestone-based
+estimatedEffort: about 20 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

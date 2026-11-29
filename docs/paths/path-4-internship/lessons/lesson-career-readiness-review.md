@@ -8,7 +8,7 @@ objectives:
   - Reviewing feedback from mentors and leads
   - Matching your evidence to the roles you want
   - A plan for continued growth
-estimatedEffort: milestone-based
+estimatedEffort: about 40 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

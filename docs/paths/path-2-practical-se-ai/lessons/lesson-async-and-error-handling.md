@@ -8,7 +8,7 @@ objectives:
   - '`async`/`await` and `Task`, and why you should not block with `.Result`'
   - 'Throwing and catching specific exceptions, and when to let them bubble up'
   - Cancellation with `CancellationToken`
-estimatedEffort: milestone-based
+estimatedEffort: about 40 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

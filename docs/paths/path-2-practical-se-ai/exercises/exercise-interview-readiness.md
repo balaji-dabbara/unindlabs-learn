@@ -35,6 +35,10 @@ The lab is complete only when every criterion is met and you can show the eviden
 - Mock interview feedback is recorded with an action for each point.
 - Your walkthrough is short, clear and names your own contribution.
 
+## Estimated time
+
+About 2 h of focused work, not counting the stretch goal.
+
 ## Submit
 
 Presentation, shared with your mentor for review.

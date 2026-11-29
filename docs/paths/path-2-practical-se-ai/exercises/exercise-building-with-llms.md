@@ -35,6 +35,10 @@ The lab is complete only when every criterion is met and you can show the eviden
 - The score on your test set is recorded, and each failure is analysed.
 - No prompts with secrets and no keys are in source code.
 
+## Estimated time
+
+About 3 h 15 min of focused work, not counting the stretch goal.
+
 ## Submit
 
 Code in your repository, shared with your mentor for review.

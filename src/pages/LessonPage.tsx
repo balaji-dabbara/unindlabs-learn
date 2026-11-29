@@ -1,10 +1,11 @@
 import { Link, Navigate, useParams } from 'react-router-dom';
 import { Header } from '../components/Header';
+import { Examples } from '../components/Examples';
 import { LessonDiagram } from '../components/LessonDiagram';
 import { ModuleNav, RouteBlock, Toc } from '../components/Route';
 import type { Path } from '../data/curriculum';
 import { stepsOf, useProgress } from '../lib/progress';
-import { lowerFirst, rich } from '../lib/text';
+import { formatMinutes, lowerFirst, rich } from '../lib/text';
 
 export function LessonPage({ path }: { path: Path }) {
   const { lessonId } = useParams();
@@ -21,6 +22,7 @@ export function LessonPage({ path }: { path: Path }) {
   const toc = [
     { id: 'learn', label: 'What you’ll learn' },
     ...(lesson.diagram ? [{ id: 'diagram', label: 'Diagram' }] : []),
+    ...(lesson.content.examples?.length ? [{ id: 'examples', label: 'In the real world' }] : []),
     { id: 'try', label: 'Try it' },
     { id: 'mistakes', label: 'Common mistakes' },
     { id: 'check', label: 'Check your understanding' },
@@ -42,7 +44,7 @@ export function LessonPage({ path }: { path: Path }) {
           <p className="eyebrow">{module.title} · Lesson {position + 1} of {module.lessons.length}</p>
           <h1>{lesson.title}</h1>
           <p className="lesson-meta">
-            {path.level} · {complete ? 'Completed ✓' : 'Not completed yet'} · Milestone {milestoneNumber}: {lowerFirst(milestone.goal)}
+            {formatMinutes(lesson.content.minutes)} · {path.level} · {complete ? 'Completed ✓' : 'Not completed yet'} · Milestone {milestoneNumber}: {lowerFirst(milestone.goal)}
           </p>
           <p className="lesson-summary">{rich(lesson.content.overview)}</p>
 
@@ -57,6 +59,13 @@ export function LessonPage({ path }: { path: Path }) {
               <LessonDiagram diagram={lesson.diagram} />
             </section>
           )}
+
+          {lesson.content.examples?.length ? (
+            <section className="lesson-section" id="examples">
+              <h2>In the real world</h2>
+              <Examples examples={lesson.content.examples} />
+            </section>
+          ) : null}
 
           <section className="lesson-section" id="try">
             <h2>Try it</h2>

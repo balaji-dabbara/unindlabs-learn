@@ -8,7 +8,7 @@ objectives:
   - Store and marketplace review requirements
   - Privacy policies and data handling statements
   - Versioning and support after release
-estimatedEffort: milestone-based
+estimatedEffort: about 25 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

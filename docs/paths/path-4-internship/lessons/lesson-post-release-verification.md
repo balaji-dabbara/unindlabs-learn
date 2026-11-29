@@ -8,7 +8,7 @@ objectives:
   - 'Checking metrics, errors and logs after release'
   - Comparing before and after
   - 'Deciding to expand, hold or roll back'
-estimatedEffort: milestone-based
+estimatedEffort: about 30 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->

@@ -8,7 +8,7 @@ objectives:
   - Native apps use platform languages such as Kotlin for Android and Swift for iOS
   - Cross-platform tools such as .NET MAUI share code across devices
   - Mobile apps usually call the same backend APIs as web apps
-estimatedEffort: milestone-based
+estimatedEffort: about 15 min
 ---
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->
@@ -53,6 +53,18 @@ flowchart LR
   classDef agent fill:#fde7d9,stroke:#c2500f,color:#7a3410
   classDef external fill:#ffffff,stroke:#68738b,color:#2b3550,stroke-dasharray:6 4
 ```
+
+## In the real world
+
+_Real products are simplified here to show the idea._
+
+### PhonePe and Google Pay
+
+UPI apps use the camera to scan QR codes, send notifications when money arrives and can lock with your fingerprint. Those device features are why they are mobile apps first.
+
+### Instagram on Android and iOS
+
+The same account works on an Android phone, an iPhone and the website, because all three apps call the same backend APIs.
 
 ## Try it
 
