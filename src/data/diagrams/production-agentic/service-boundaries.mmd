@@ -1,0 +1,23 @@
+---
+title: Booking system service boundaries
+---
+%% caption: Each service owns its own data and talks to others through APIs or events, never through another service's database.
+flowchart LR
+  web["Web and mobile clients"]
+  gw["API gateway"]
+  events["Events service"]
+  booking["Booking service"]
+  payments["Payments service"]
+  edb[("Events DB")]
+  bdb[("Bookings DB")]
+  pdb[("Payments DB")]
+  web -->|"HTTPS"| gw
+  gw --> events
+  gw --> booking
+  gw --> payments
+  events --> edb
+  booking --> bdb
+  payments --> pdb
+  class web client
+  class gw,events,booking,payments service
+  class edb,bdb,pdb data

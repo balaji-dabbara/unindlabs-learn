@@ -1,0 +1,20 @@
+---
+title: The agent loop
+---
+%% caption: The model plans a step, calls a tool, observes the result and decides whether to continue. Stop conditions and step limits keep the loop bounded.
+flowchart LR
+  user(["User goal"])
+  agent{{"Agent<br/>plan next step"}}
+  tools["Tools<br/>APIs, search, MCP"]
+  observe[["Observe result"]]
+  done[("Answer or stop<br/>step limit reached")]
+  user --> agent
+  agent -->|"call tool"| tools
+  tools --> observe
+  observe -.->|"continue"| agent
+  agent -->|"goal met"| done
+  class user user
+  class agent agent
+  class tools service
+  class observe queue
+  class done data

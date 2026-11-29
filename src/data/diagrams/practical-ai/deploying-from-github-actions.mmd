@@ -1,0 +1,21 @@
+---
+title: From merge to production
+---
+%% caption: A merge to main deploys to staging automatically. Production needs an approval. The pipeline signs in to Azure with OpenID Connect, not stored passwords.
+flowchart LR
+  merge["Merge to main"]
+  build["Build and test"]
+  staging[("Staging<br/>App Service")]
+  approve(["Approval"])
+  prod[("Production<br/>App Service")]
+  ai["Application Insights"]
+  merge --> build
+  build -->|"deploy"| staging
+  staging -->|"verified"| approve
+  approve -->|"deploy"| prod
+  prod -->|"telemetry"| ai
+  class merge client
+  class build service
+  class staging,prod data
+  class approve user
+  class ai external

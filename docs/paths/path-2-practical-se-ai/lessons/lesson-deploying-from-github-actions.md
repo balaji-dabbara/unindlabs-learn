@@ -25,6 +25,38 @@ Deploying from a pipeline makes every release repeatable and traceable. Nobody s
 - Environments with approvals for production
 - Authenticating to Azure without long-lived secrets (OpenID Connect)
 
+## Diagram
+
+**From merge to production.** A merge to main deploys to staging automatically. Production needs an approval. The pipeline signs in to Azure with OpenID Connect, not stored passwords.
+
+```mermaid
+flowchart LR
+  merge["Merge to main"]
+  build["Build and test"]
+  staging[("Staging<br/>App Service")]
+  approve(["Approval"])
+  prod[("Production<br/>App Service")]
+  ai["Application Insights"]
+  merge --> build
+  build -->|"deploy"| staging
+  staging -->|"verified"| approve
+  approve -->|"deploy"| prod
+  prod -->|"telemetry"| ai
+  class merge client
+  class build service
+  class staging,prod data
+  class approve user
+  class ai external
+%% Shared Unind styles, appended to every diagram. Use them with `class <node ids> <style>`.
+  classDef user fill:#fff4ec,stroke:#f26a21,color:#7a3410
+  classDef client fill:#eef2fa,stroke:#142b5c,color:#142b5c
+  classDef service fill:#142b5c,stroke:#142b5c,color:#ffffff
+  classDef data fill:#e8f5ee,stroke:#257f55,color:#174f35
+  classDef queue fill:#f5f7fb,stroke:#68738b,color:#2b3550
+  classDef agent fill:#fde7d9,stroke:#c2500f,color:#7a3410
+  classDef external fill:#ffffff,stroke:#68738b,color:#2b3550,stroke-dasharray:6 4
+```
+
 ## Try it
 
 Extend your workflow to deploy to staging on merge to `main` and to production after a manual approval.

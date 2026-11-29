@@ -25,6 +25,37 @@ ASP.NET Core is a fast, production-grade framework for web APIs. Its built-in de
 - Dependency injection and service lifetimes
 - Validation, problem details and OpenAPI documentation
 
+## Diagram
+
+**Inside an ASP.NET Core request.** A request passes through middleware, is routed to an endpoint, validated, handled by a service and stored through Entity Framework Core. Errors become problem details.
+
+```mermaid
+flowchart LR
+  client["Client"]
+  mw["Middleware<br/>auth, errors, logging"]
+  endpoint["Endpoint<br/>routing and validation"]
+  svc["Booking service<br/>business rules"]
+  ef["EF Core<br/>DbContext"]
+  db[("Azure SQL")]
+  client -->|"HTTP"| mw
+  mw --> endpoint
+  endpoint --> svc
+  svc --> ef
+  ef -->|"SQL"| db
+  mw -.->|"JSON or problem details"| client
+  class client client
+  class mw,endpoint,svc,ef service
+  class db data
+%% Shared Unind styles, appended to every diagram. Use them with `class <node ids> <style>`.
+  classDef user fill:#fff4ec,stroke:#f26a21,color:#7a3410
+  classDef client fill:#eef2fa,stroke:#142b5c,color:#142b5c
+  classDef service fill:#142b5c,stroke:#142b5c,color:#ffffff
+  classDef data fill:#e8f5ee,stroke:#257f55,color:#174f35
+  classDef queue fill:#f5f7fb,stroke:#68738b,color:#2b3550
+  classDef agent fill:#fde7d9,stroke:#c2500f,color:#7a3410
+  classDef external fill:#ffffff,stroke:#68738b,color:#2b3550,stroke-dasharray:6 4
+```
+
 ## Try it
 
 Build the events API you designed with validation, problem details for every error and an OpenAPI document. Check it in the generated API explorer.

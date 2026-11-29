@@ -1,0 +1,17 @@
+---
+title: Cache-aside reads
+---
+%% caption: The service checks the cache first. On a miss it reads the database and fills the cache with an expiry. Writes update the database and invalidate the cached copy.
+flowchart LR
+  client["Client"]
+  svc["Events service"]
+  cache[["Redis cache<br/>with expiry"]]
+  db[("Azure SQL")]
+  client -->|"GET event"| svc
+  svc -->|"1. check"| cache
+  svc -->|"2. on miss, read"| db
+  db -.->|"3. fill cache"| cache
+  class client client
+  class svc service
+  class cache queue
+  class db data

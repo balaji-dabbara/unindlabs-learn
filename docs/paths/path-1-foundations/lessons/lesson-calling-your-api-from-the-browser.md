@@ -25,6 +25,36 @@ The browser calls your API with `fetch` and shows the result. Handling loading a
 - Showing loading, empty and error states
 - Cross-origin requests (CORS) and why the browser blocks some calls
 
+## Diagram
+
+**A fetch call and its states.** The page shows a loading state while it waits, then either renders the data or shows a clear error. Each state needs its own UI.
+
+```mermaid
+flowchart LR
+  page["Notes page"]
+  loading[["Loading state"]]
+  api["Notes API"]
+  ok[("Show notes<br/>response.ok")]
+  error["Show error<br/>network or 4xx/5xx"]
+  page -->|"fetch()"| loading
+  loading -->|"GET /notes"| api
+  api -->|"200"| ok
+  api -->|"failure"| error
+  class page client
+  class loading queue
+  class api service
+  class ok data
+  class error external
+%% Shared Unind styles, appended to every diagram. Use them with `class <node ids> <style>`.
+  classDef user fill:#fff4ec,stroke:#f26a21,color:#7a3410
+  classDef client fill:#eef2fa,stroke:#142b5c,color:#142b5c
+  classDef service fill:#142b5c,stroke:#142b5c,color:#ffffff
+  classDef data fill:#e8f5ee,stroke:#257f55,color:#174f35
+  classDef queue fill:#f5f7fb,stroke:#68738b,color:#2b3550
+  classDef agent fill:#fde7d9,stroke:#c2500f,color:#7a3410
+  classDef external fill:#ffffff,stroke:#68738b,color:#2b3550,stroke-dasharray:6 4
+```
+
 ## Try it
 
 Connect your page to your Notes API: load notes on start, add a note with a form, and show a clear message if the API is down. Stop the API and check the message appears.

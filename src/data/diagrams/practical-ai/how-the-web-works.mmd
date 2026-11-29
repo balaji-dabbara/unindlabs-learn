@@ -1,0 +1,20 @@
+---
+title: The journey of one web request
+---
+%% caption: Before your API code runs, the browser resolves the name, opens a secure connection and may be answered by a cache on the way.
+flowchart LR
+  browser["Browser"]
+  dns["DNS<br/>name to IP address"]
+  cdn[["CDN or cache"]]
+  server["Web server<br/>ASP.NET Core"]
+  db[("Database")]
+  browser -->|"look up"| dns
+  dns -->|"TLS connection"| cdn
+  cdn -->|"cache miss"| server
+  server -->|"query"| db
+  server -.->|"HTTP response"| browser
+  class browser client
+  class dns external
+  class cdn queue
+  class server service
+  class db data

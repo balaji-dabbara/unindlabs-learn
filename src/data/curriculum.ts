@@ -3,6 +3,17 @@ import foundationsLessons from './lessons/foundations.json';
 import internshipLessons from './lessons/internship.json';
 import practicalAiLessons from './lessons/practical-ai.json';
 import productionAgenticLessons from './lessons/production-agentic.json';
+import diagramClasses from './diagrams/_classes.mmd?raw';
+
+/**
+ * Diagrams, one file per lesson: `diagrams/<path id>/<lesson id>.mmd` (Mermaid) or `.svg` (for
+ * example an Excalidraw export, with an optional `<lesson id>.caption.txt`: first line title, the
+ * rest caption). Mermaid files take their title from front matter and their caption from a
+ * `%% caption:` comment.
+ */
+const mermaidFiles = import.meta.glob('./diagrams/*/*.mmd', { query: '?raw', import: 'default', eager: true }) as Record<string, string>;
+const svgFiles = import.meta.glob('./diagrams/*/*.svg', { query: '?url', import: 'default', eager: true }) as Record<string, string>;
+const captionFiles = import.meta.glob('./diagrams/*/*.caption.txt', { query: '?raw', import: 'default', eager: true }) as Record<string, string>;
 
 /**
  * The canonical, detailed UNIND syllabus. `syllabus.json` is the single source: the LMS renders
@@ -38,11 +49,39 @@ export type LessonContent = {
   references: [string, string][];
 };
 
+export type LessonDiagram =
+  | { kind: 'mermaid'; title: string; caption: string; source: string }
+  | { kind: 'image'; title: string; caption: string; url: string };
+
 export type Lesson = {
   id: string;
   title: string;
   content: LessonContent;
+  diagram?: LessonDiagram;
 };
+
+/** Splits a Mermaid file into its title, caption and the diagram body (with shared styles). */
+export function parseMermaid(text: string, fallbackTitle: string) {
+  const normalised = text.replace(/\r\n/g, '\n');
+  const front = normalised.match(/^---\n([\s\S]*?)\n---\n/);
+  const title = front?.[1].match(/^title:\s*(.+)$/m)?.[1].trim() ?? fallbackTitle;
+  const body = front ? normalised.slice(front[0].length) : normalised;
+  const caption = body.match(/^%%\s*caption:\s*(.+)$/m)?.[1].trim() ?? '';
+  const source = `${body.replace(/^%%\s*caption:.*$/m, '').trim()}\n${diagramClasses}`;
+  return { title, caption, source };
+}
+
+function diagramFor(pathId: string, lessonId: string, lessonTitle: string): LessonDiagram | undefined {
+  const base = `./diagrams/${pathId}/${lessonId}`;
+  const mermaid = mermaidFiles[`${base}.mmd`];
+  if (mermaid) return { kind: 'mermaid', ...parseMermaid(mermaid, lessonTitle) };
+  const url = svgFiles[`${base}.svg`];
+  if (url) {
+    const [title, ...rest] = (captionFiles[`${base}.caption.txt`] ?? lessonTitle).trim().split('\n');
+    return { kind: 'image', url, title: title.trim(), caption: rest.join(' ').trim() };
+  }
+  return undefined;
+}
 
 /** A milestone project, reviewed by a mentor before the learner moves on. */
 export type ProjectBrief = {
@@ -150,6 +189,7 @@ const buildPath = (raw: RawPath): Path => ({
         id: slugify(topic),
         title: topic,
         content: contentFor(raw.id, slugify(topic)),
+        diagram: diagramFor(raw.id, slugify(topic), topic),
       })),
       lab: { id: `lab-${slugify(module.title)}`, ...module.lab },
     })),

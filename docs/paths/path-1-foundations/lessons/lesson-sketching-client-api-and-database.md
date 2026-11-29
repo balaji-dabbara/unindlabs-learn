@@ -25,6 +25,34 @@ A quick diagram of the browser, API and database shows how your app fits togethe
 - Drawing a request flowing from a click to the database and back
 - Labelling data and endpoints on the diagram
 
+## Diagram
+
+**The three tiers of a simple web app.** The browser shows the interface, the API holds the rules, and the database stores the data. Every user action travels through all three and back.
+
+```mermaid
+flowchart LR
+  user(["Student"])
+  browser["Browser<br/>HTML, CSS, JavaScript"]
+  api["ASP.NET Core API<br/>validation and rules"]
+  db[("SQLite database<br/>tasks table")]
+  user -->|"click Add"| browser
+  browser -->|"POST /tasks"| api
+  api -->|"INSERT"| db
+  api -.->|"201 Created + JSON"| browser
+  class user user
+  class browser client
+  class api service
+  class db data
+%% Shared Unind styles, appended to every diagram. Use them with `class <node ids> <style>`.
+  classDef user fill:#fff4ec,stroke:#f26a21,color:#7a3410
+  classDef client fill:#eef2fa,stroke:#142b5c,color:#142b5c
+  classDef service fill:#142b5c,stroke:#142b5c,color:#ffffff
+  classDef data fill:#e8f5ee,stroke:#257f55,color:#174f35
+  classDef queue fill:#f5f7fb,stroke:#68738b,color:#2b3550
+  classDef agent fill:#fde7d9,stroke:#c2500f,color:#7a3410
+  classDef external fill:#ffffff,stroke:#68738b,color:#2b3550,stroke-dasharray:6 4
+```
+
 ## Try it
 
 Draw the architecture of your milestone project and trace one user action, such as adding a task, through every part. Note which endpoint and which table it touches.

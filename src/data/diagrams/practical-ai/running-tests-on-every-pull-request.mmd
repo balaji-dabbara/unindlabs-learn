@@ -1,0 +1,19 @@
+---
+title: Continuous integration on a pull request
+---
+%% caption: Every pull request triggers the workflow. Only a green check and an approval let the change into main.
+flowchart LR
+  dev(["Developer"])
+  pr["Pull request"]
+  ci["GitHub Actions<br/>build, format, test"]
+  review(["Code review<br/>required approval"])
+  main[("main branch<br/>protected")]
+  dev -->|"push branch"| pr
+  pr -->|"trigger"| ci
+  pr --> review
+  ci -->|"check passes"| main
+  review -->|"approved"| main
+  class dev,review user
+  class pr client
+  class ci service
+  class main data

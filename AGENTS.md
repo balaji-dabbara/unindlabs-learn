@@ -31,8 +31,11 @@ marketing site and should not be merged into the Launchpad repository.
 ## Architecture
 
 - `src/main.tsx` creates the React application and BrowserRouter.
-- `src/App.tsx` owns the route table and top-level page compositions.
-- `src/components/` contains reusable navigation and catalogue components.
+- `src/App.tsx` owns the route table. Pages are in `src/pages/` (home, path, lesson, lab, resources).
+- `src/lib/progress.ts` owns learner progress: each path is an ordered route of steps (each
+  module's lessons, then its lab) stored in localStorage; `summarise` gives the next step to resume.
+- `src/components/` contains the header (official Unind Labs logo from `public/brand/`, shared with
+  unindlabs.com), progress bar, lesson route blocks and the diagram renderer.
 - `src/data/syllabus.json` is the single source for paths, milestones, modules, topics (lessons),
   module labs, milestone projects, capstones, outcomes and the skills matrix. Launchpad keeps only
   path, milestone and module names; see `docs/integration/academy-mapping.md`.
@@ -40,6 +43,14 @@ marketing site and should not be merged into the Launchpad repository.
   overview, at least 3 key concepts, a practice step, at least 2 common mistakes, at least 2
   check-your-understanding questions and official references as `[title, https URL]`. Summarise
   and link to official sources; never copy them. Check that every reference URL resolves.
+- Lessons can have an architecture **diagram**: one file per lesson in
+  `src/data/diagrams/<path id>/<lesson id>.mmd` (Mermaid) or `.svg` (for example an Excalidraw export
+  with the scene embedded, plus an optional `<lesson id>.caption.txt`: first line title, then the
+  caption). Mermaid files start with front matter (`title:`) and a `%% caption:` line. Style nodes
+  with the shared classes in `_classes.mmd` (`user`, `client`, `service`, `data`, `queue`, `agent`,
+  `external`) via `class <ids> <style>`. Mermaid is lazy-loaded only on lessons with a diagram, and the
+  generated lesson docs embed the same source as a `mermaid` code block so it renders on GitHub.
+  Preview edits at https://mermaid.live before committing.
 - Every milestone project is a brief (`summary`, `title`, `problem`, `deliverables`, `evaluation`)
   and every path has a `capstoneBrief` (`title`, `scenario`, `phases`, `rubric`).
 - Every module ends with a **lab** (`modules[].lab`): a title, a brief, at least 3 tasks, at least 3
@@ -52,7 +63,8 @@ marketing site and should not be merged into the Launchpad repository.
   and criterion is ticked (`/paths/<id>/labs/<module id>`).
 - `docs/paths/<path>/` is fully generated: `index.md`, `syllabus.md`, `milestones/`, `modules/`,
   `lessons/`, `exercises/` (one lab page per module), `projects/` and `capstone/`. Edit the
-  JSON, then run `npm run generate:syllabus`; `npm run test` fails if any of it is out of date.
+  JSON, then run `npm run generate:syllabus`; `npm run test` fails if any of it is out of date,
+  or if a Mermaid diagram does not parse (`npm run check:diagrams`).
 - `/academy/<launchpadId>` redirects to the matching `/paths/<id>` for links from Launchpad.
 - `src/styles.css` contains the complete design system and responsive rules.
 - `public/` contains Launchpad-shared favicon and app icon assets.

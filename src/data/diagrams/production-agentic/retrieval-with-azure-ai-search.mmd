@@ -1,0 +1,24 @@
+---
+title: Production retrieval pipeline
+---
+%% caption: Hybrid search combines keyword and vector results, semantic ranking reorders them, and a security filter removes anything the user may not see before the model answers.
+flowchart LR
+  q(["User question"])
+  kw["Keyword search"]
+  vec["Vector search"]
+  rank["Semantic ranker"]
+  filter[["Security filter<br/>user permissions"]]
+  llm{{"Model answers<br/>with citations"}}
+  eval["Evaluations<br/>quality gate in CI"]
+  q --> kw
+  q --> vec
+  kw --> rank
+  vec --> rank
+  rank --> filter
+  filter -->|"allowed chunks"| llm
+  llm -->|"scored"| eval
+  class q user
+  class kw,vec,rank service
+  class filter queue
+  class llm agent
+  class eval external

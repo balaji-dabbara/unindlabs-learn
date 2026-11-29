@@ -25,6 +25,36 @@ SignalR pushes updates from the server to clients instantly, for features such a
 - When real time is worth it versus polling
 - Handling reconnects and scaling out
 
+## Diagram
+
+**Live seat counts with SignalR.** When one client books a seat, the API saves it and the SignalR hub pushes the new count to every client watching that event.
+
+```mermaid
+flowchart LR
+  a["Client A<br/>books a seat"]
+  api["Booking API"]
+  db[("Database")]
+  hub["SignalR hub<br/>event group"]
+  b["Client B"]
+  c["Client C"]
+  a -->|"POST booking"| api
+  api -->|"save"| db
+  api -->|"seats changed"| hub
+  hub -->|"push"| b
+  hub -->|"push"| c
+  class a,b,c client
+  class api,hub service
+  class db data
+%% Shared Unind styles, appended to every diagram. Use them with `class <node ids> <style>`.
+  classDef user fill:#fff4ec,stroke:#f26a21,color:#7a3410
+  classDef client fill:#eef2fa,stroke:#142b5c,color:#142b5c
+  classDef service fill:#142b5c,stroke:#142b5c,color:#ffffff
+  classDef data fill:#e8f5ee,stroke:#257f55,color:#174f35
+  classDef queue fill:#f5f7fb,stroke:#68738b,color:#2b3550
+  classDef agent fill:#fde7d9,stroke:#c2500f,color:#7a3410
+  classDef external fill:#ffffff,stroke:#68738b,color:#2b3550,stroke-dasharray:6 4
+```
+
 ## Try it
 
 Add a SignalR hub that pushes the remaining seat count to every client viewing an event whenever a booking is made.

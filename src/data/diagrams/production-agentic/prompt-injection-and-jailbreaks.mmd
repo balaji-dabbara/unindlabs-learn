@@ -1,0 +1,21 @@
+---
+title: How indirect prompt injection works
+---
+%% caption: An attacker hides instructions in content the agent reads, such as a web page or email. Without defences, the agent may follow them and misuse its tools.
+flowchart LR
+  attacker["Attacker"]
+  content[("Web page or email<br/>with hidden instructions")]
+  agent{{"Agent reads content<br/>as part of a task"}}
+  tool["Send-email tool"]
+  leak["Data sent to attacker"]
+  defence(["Defences: isolate input,<br/>allow-lists, approvals"])
+  attacker -->|"plants"| content
+  content -->|"retrieved"| agent
+  agent -->|"hijacked call"| tool
+  tool --> leak
+  defence -.->|"blocks"| tool
+  class attacker,leak external
+  class content data
+  class agent agent
+  class tool service
+  class defence user

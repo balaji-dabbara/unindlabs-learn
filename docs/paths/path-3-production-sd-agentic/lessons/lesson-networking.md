@@ -25,6 +25,34 @@ Cloud networking controls what can talk to what. Private networking keeps databa
 - Private endpoints for platform services
 - DNS and ingress
 
+## Diagram
+
+**Private networking on Azure.** Only the ingress is public. The app reaches its database and Key Vault through private endpoints inside the virtual network, so neither is exposed to the internet.
+
+```mermaid
+flowchart LR
+  internet(["Internet users"])
+  ingress["Ingress<br/>HTTPS only"]
+  app["Container app<br/>app subnet"]
+  sql[("Azure SQL<br/>private endpoint")]
+  kv[("Key Vault<br/>private endpoint")]
+  internet -->|"public"| ingress
+  ingress --> app
+  app -->|"private"| sql
+  app -->|"managed identity"| kv
+  class internet user
+  class ingress,app service
+  class sql,kv data
+%% Shared Unind styles, appended to every diagram. Use them with `class <node ids> <style>`.
+  classDef user fill:#fff4ec,stroke:#f26a21,color:#7a3410
+  classDef client fill:#eef2fa,stroke:#142b5c,color:#142b5c
+  classDef service fill:#142b5c,stroke:#142b5c,color:#ffffff
+  classDef data fill:#e8f5ee,stroke:#257f55,color:#174f35
+  classDef queue fill:#f5f7fb,stroke:#68738b,color:#2b3550
+  classDef agent fill:#fde7d9,stroke:#c2500f,color:#7a3410
+  classDef external fill:#ffffff,stroke:#68738b,color:#2b3550,stroke-dasharray:6 4
+```
+
 ## Try it
 
 Put your database behind a private endpoint so only your app can reach it, and prove that it is unreachable from the internet.

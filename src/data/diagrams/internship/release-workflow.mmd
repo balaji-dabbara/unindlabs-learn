@@ -1,0 +1,19 @@
+---
+title: A squad release workflow
+---
+%% caption: Work flows from a ticket through review and CI to staging, then a flagged production release that the author verifies with metrics.
+flowchart LR
+  ticket["Ticket<br/>acceptance criteria"]
+  pr["Pull request<br/>review + CI"]
+  staging[("Staging")]
+  flag[("Production<br/>behind a flag")]
+  verify(["Verify metrics<br/>and logs"])
+  ticket --> pr
+  pr -->|"merge"| staging
+  staging -->|"approved release"| flag
+  flag --> verify
+  verify -.->|"expand or roll back"| flag
+  class ticket client
+  class pr service
+  class staging,flag data
+  class verify user

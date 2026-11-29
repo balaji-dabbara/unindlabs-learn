@@ -8,6 +8,9 @@ The following extension points are intentionally deferred beyond Phase 1.
 - [x] Replace the starter milestone, module, lesson and exercise pages with pages generated from the canonical syllabus, including a lab for every module.
 - [x] Replace the starter project briefs and capstone blueprints with generated briefs for every milestone project and capstone.
 - [x] Write teaching content for every lesson: overview, key concepts, practice, common mistakes, check questions and verified official references.
+- [x] Add architecture diagrams (Mermaid, or Excalidraw SVG exports) to the lessons where structure matters most: 22 so far.
+- [ ] Review and extend lesson diagrams one lesson at a time.
+- [x] Check Mermaid diagram syntax in `npm run test` (`tools/check-diagrams.mjs`).
 - [ ] Add worked code examples and short videos to lessons, starting with Path 1.
 - [ ] Check lesson reference links automatically on a schedule, since external pages move.
 

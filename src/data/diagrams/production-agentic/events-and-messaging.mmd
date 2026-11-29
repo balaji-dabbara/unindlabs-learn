@@ -1,0 +1,17 @@
+---
+title: Booking confirmations through a queue
+---
+%% caption: The booking service publishes an event and returns straight away. An idempotent worker sends the email; messages that keep failing move to a dead-letter queue for investigation.
+flowchart LR
+  booking["Booking service"]
+  queue[["Service Bus queue"]]
+  worker["Email worker<br/>idempotent"]
+  email["Email provider"]
+  dlq[["Dead-letter queue"]]
+  booking -->|"BookingConfirmed"| queue
+  queue -->|"deliver (at least once)"| worker
+  worker -->|"send"| email
+  queue -->|"after max retries"| dlq
+  class booking,worker service
+  class queue,dlq queue
+  class email external

@@ -1,0 +1,21 @@
+---
+title: Retrieval-augmented generation
+---
+%% caption: Documents are chunked and indexed ahead of time. At question time the app retrieves the most relevant chunks and asks the model to answer only from them, with citations.
+flowchart LR
+  docs[("Your documents")]
+  embed["Chunk and embed"]
+  index[("Azure AI Search<br/>vector index")]
+  user(["User question"])
+  app["Your API<br/>retrieve then prompt"]
+  llm["Azure OpenAI<br/>chat model"]
+  docs --> embed
+  embed -->|"index"| index
+  user --> app
+  index -->|"top chunks"| app
+  app -->|"question + chunks"| llm
+  llm -.->|"answer with citations"| app
+  class docs,index data
+  class embed,app service
+  class user user
+  class llm external

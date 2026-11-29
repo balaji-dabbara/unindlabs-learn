@@ -1,0 +1,17 @@
+---
+title: Private networking on Azure
+---
+%% caption: Only the ingress is public. The app reaches its database and Key Vault through private endpoints inside the virtual network, so neither is exposed to the internet.
+flowchart LR
+  internet(["Internet users"])
+  ingress["Ingress<br/>HTTPS only"]
+  app["Container app<br/>app subnet"]
+  sql[("Azure SQL<br/>private endpoint")]
+  kv[("Key Vault<br/>private endpoint")]
+  internet -->|"public"| ingress
+  ingress --> app
+  app -->|"private"| sql
+  app -->|"managed identity"| kv
+  class internet user
+  class ingress,app service
+  class sql,kv data

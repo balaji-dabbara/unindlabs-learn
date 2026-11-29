@@ -1,0 +1,17 @@
+---
+title: The three tiers of a simple web app
+---
+%% caption: The browser shows the interface, the API holds the rules, and the database stores the data. Every user action travels through all three and back.
+flowchart LR
+  user(["Student"])
+  browser["Browser<br/>HTML, CSS, JavaScript"]
+  api["ASP.NET Core API<br/>validation and rules"]
+  db[("SQLite database<br/>tasks table")]
+  user -->|"click Add"| browser
+  browser -->|"POST /tasks"| api
+  api -->|"INSERT"| db
+  api -.->|"201 Created + JSON"| browser
+  class user user
+  class browser client
+  class api service
+  class db data

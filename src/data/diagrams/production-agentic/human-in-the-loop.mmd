@@ -1,0 +1,19 @@
+---
+title: Approval before an agent acts
+---
+%% caption: Read actions run straight away. Any action that changes data or costs money waits for a person to approve it, with the agent's reason shown.
+flowchart LR
+  agent{{"Agent proposes<br/>refund £ amount"}}
+  policy["Policy check<br/>read or write?"]
+  read[("Read tool<br/>runs now")]
+  approval(["Human approval<br/>with reason"])
+  write[("Write tool<br/>runs after approval")]
+  agent --> policy
+  policy -->|"read"| read
+  policy -->|"write"| approval
+  approval -->|"approved"| write
+  approval -.->|"rejected"| agent
+  class agent agent
+  class policy service
+  class read,write data
+  class approval user

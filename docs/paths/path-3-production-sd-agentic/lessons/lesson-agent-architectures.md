@@ -25,6 +25,37 @@ An AI agent is a model in a loop: it reasons, chooses tools, acts and observes t
 - The plan, act, observe loop
 - When a fixed workflow beats an autonomous agent
 
+## Diagram
+
+**The agent loop.** The model plans a step, calls a tool, observes the result and decides whether to continue. Stop conditions and step limits keep the loop bounded.
+
+```mermaid
+flowchart LR
+  user(["User goal"])
+  agent{{"Agent<br/>plan next step"}}
+  tools["Tools<br/>APIs, search, MCP"]
+  observe[["Observe result"]]
+  done[("Answer or stop<br/>step limit reached")]
+  user --> agent
+  agent -->|"call tool"| tools
+  tools --> observe
+  observe -.->|"continue"| agent
+  agent -->|"goal met"| done
+  class user user
+  class agent agent
+  class tools service
+  class observe queue
+  class done data
+%% Shared Unind styles, appended to every diagram. Use them with `class <node ids> <style>`.
+  classDef user fill:#fff4ec,stroke:#f26a21,color:#7a3410
+  classDef client fill:#eef2fa,stroke:#142b5c,color:#142b5c
+  classDef service fill:#142b5c,stroke:#142b5c,color:#ffffff
+  classDef data fill:#e8f5ee,stroke:#257f55,color:#174f35
+  classDef queue fill:#f5f7fb,stroke:#68738b,color:#2b3550
+  classDef agent fill:#fde7d9,stroke:#c2500f,color:#7a3410
+  classDef external fill:#ffffff,stroke:#68738b,color:#2b3550,stroke-dasharray:6 4
+```
+
 ## Try it
 
 For a support-triage task, design both a fixed workflow and an autonomous agent. Compare their reliability, cost and risk in a short table.

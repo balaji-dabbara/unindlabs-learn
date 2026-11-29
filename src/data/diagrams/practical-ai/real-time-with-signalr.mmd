@@ -1,0 +1,19 @@
+---
+title: Live seat counts with SignalR
+---
+%% caption: When one client books a seat, the API saves it and the SignalR hub pushes the new count to every client watching that event.
+flowchart LR
+  a["Client A<br/>books a seat"]
+  api["Booking API"]
+  db[("Database")]
+  hub["SignalR hub<br/>event group"]
+  b["Client B"]
+  c["Client C"]
+  a -->|"POST booking"| api
+  api -->|"save"| db
+  api -->|"seats changed"| hub
+  hub -->|"push"| b
+  hub -->|"push"| c
+  class a,b,c client
+  class api,hub service
+  class db data

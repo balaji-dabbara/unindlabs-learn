@@ -168,6 +168,28 @@ for (const p of syllabus.paths) {
   for (const id of Object.keys(lessons)) {
     if (!lessonIds.includes(id)) fail(`${p.id} lesson content "${id}" does not match any syllabus topic`);
   }
+
+  // Diagrams: one file per lesson in src/data/diagrams/<path id>/, named after the lesson id.
+  const diagramDir = path.join(rootDir, "src", "data", "diagrams", p.id);
+  const diagramFiles = await readdir(diagramDir).catch(() => []);
+  for (const name of diagramFiles) {
+    const where = `diagram ${p.id}/${name}`;
+    const lesson = name.replace(/\.caption\.txt$|\.mmd$|\.svg$/, "");
+    if (!/\.(mmd|svg)$|\.caption\.txt$/.test(name)) {
+      fail(`${where}: use .mmd (Mermaid), .svg (for example an Excalidraw export) or .caption.txt`);
+      continue;
+    }
+    if (!lessonIds.includes(lesson)) fail(`${where} does not match any lesson id in ${p.id}`);
+    if (name.endsWith(".mmd")) {
+      const text = (await readFile(path.join(diagramDir, name), "utf8")).replace(/\r\n/g, "\n");
+      if (!/^---\ntitle:\s*\S.+\n---\n/.test(text)) fail(`${where} needs front matter with a title`);
+      if (!/^%%\s*caption:\s*\S.{20,}$/m.test(text)) fail(`${where} needs a "%% caption:" line explaining the diagram`);
+      if (!/^\s*(flowchart|graph|sequenceDiagram|classDiagram|stateDiagram|erDiagram|journey|gantt|mindmap|timeline|architecture)/m.test(text)) {
+        fail(`${where} has no recognised Mermaid diagram type`);
+      }
+    }
+    if (name.endsWith(".svg") && diagramFiles.includes(`${lesson}.mmd`)) fail(`${where}: a lesson can have a Mermaid or an SVG diagram, not both`);
+  }
 }
 const milestoneText = JSON.stringify(syllabus.paths.map((p) => p.milestones));
 if (/\b\d+\s*(hours?|hrs?|days?|weeks?|months?)\b/i.test(milestoneText)) fail("milestones and modules must not state durations");

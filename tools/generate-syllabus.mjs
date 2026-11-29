@@ -19,6 +19,39 @@ for (const p of syllabus.paths) {
 }
 const dirs = (await readdir(pathsDir, { withFileTypes: true })).filter((d) => d.isDirectory()).map((d) => d.name);
 
+// Lesson diagrams: src/data/diagrams/<path id>/<lesson id>.mmd (Mermaid) or .svg (e.g. Excalidraw).
+const diagramsDir = path.join(rootDir, "src", "data", "diagrams");
+const diagramClasses = (await readFile(path.join(diagramsDir, "_classes.mmd"), "utf8")).replace(/\r\n/g, "\n").trim();
+async function diagramFor(pathId, lessonSlug, lessonTitle) {
+  const base = path.join(diagramsDir, pathId, lessonSlug);
+  const mermaid = await readFile(`${base}.mmd`, "utf8").catch(() => null);
+  if (mermaid !== null) {
+    const text = mermaid.replace(/\r\n/g, "\n");
+    const front = text.match(/^---\n([\s\S]*?)\n---\n/);
+    const title = front?.[1].match(/^title:\s*(.+)$/m)?.[1].trim() ?? lessonTitle;
+    const body = front ? text.slice(front[0].length) : text;
+    const caption = body.match(/^%%\s*caption:\s*(.+)$/m)?.[1].trim() ?? "";
+    return { kind: "mermaid", title, caption, source: `${body.replace(/^%%\s*caption:.*$/m, "").trim()}\n${diagramClasses}` };
+  }
+  const svg = await readFile(`${base}.svg`, "utf8").catch(() => null);
+  if (svg !== null) {
+    const [title, ...rest] = ((await readFile(`${base}.caption.txt`, "utf8").catch(() => null)) ?? lessonTitle).trim().split(/\r?\n/);
+    return { kind: "image", title: title.trim(), caption: rest.join(" ").trim(), file: path.relative(rootDir, `${base}.svg`).replace(/\\/g, "/") };
+  }
+  return null;
+}
+/** Filled before rendering, once `slugify` below is defined. */
+const lessonDiagrams = {};
+
+function renderDiagram(diagram) {
+  if (!diagram) return [];
+  const figure =
+    diagram.kind === "mermaid"
+      ? ["```mermaid", diagram.source, "```"]
+      : [`![${diagram.title}](../../../../${diagram.file})`];
+  return ["## Diagram", "", `**${diagram.title}.** ${diagram.caption}`, "", ...figure, ""];
+}
+
 /** Folders whose contents are fully generated; anything else in them is stale. */
 const generatedFolders = ["milestones", "modules", "lessons", "exercises", "projects", "capstone"];
 const banner = "<!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->";
@@ -277,6 +310,7 @@ function renderLesson(p, m, mod, topic) {
     "",
     list(content.concepts),
     "",
+    ...renderDiagram(lessonDiagrams[`${p.id}/${slugify(topic)}`]),
     "## Try it",
     "",
     content.practice,
@@ -362,6 +396,13 @@ function renderCapstone(p) {
     list(cap.rubric),
   ].join("\n");
   return page(data, body);
+}
+
+for (const p of syllabus.paths) {
+  for (const m of p.milestones) for (const mod of m.modules) for (const topic of mod.topics) {
+    const diagram = await diagramFor(p.id, slugify(topic), topic);
+    if (diagram) lessonDiagrams[`${p.id}/${slugify(topic)}`] = diagram;
+  }
 }
 
 /** Every file this generator owns, keyed by absolute path. */

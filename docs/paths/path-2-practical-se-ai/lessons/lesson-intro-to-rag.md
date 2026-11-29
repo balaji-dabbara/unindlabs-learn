@@ -25,6 +25,38 @@ Retrieval-augmented generation (RAG) gives the model relevant passages from your
 - Citing sources and refusing when there is no good evidence
 - Measuring quality with a test set
 
+## Diagram
+
+**Retrieval-augmented generation.** Documents are chunked and indexed ahead of time. At question time the app retrieves the most relevant chunks and asks the model to answer only from them, with citations.
+
+```mermaid
+flowchart LR
+  docs[("Your documents")]
+  embed["Chunk and embed"]
+  index[("Azure AI Search<br/>vector index")]
+  user(["User question"])
+  app["Your API<br/>retrieve then prompt"]
+  llm["Azure OpenAI<br/>chat model"]
+  docs --> embed
+  embed -->|"index"| index
+  user --> app
+  index -->|"top chunks"| app
+  app -->|"question + chunks"| llm
+  llm -.->|"answer with citations"| app
+  class docs,index data
+  class embed,app service
+  class user user
+  class llm external
+%% Shared Unind styles, appended to every diagram. Use them with `class <node ids> <style>`.
+  classDef user fill:#fff4ec,stroke:#f26a21,color:#7a3410
+  classDef client fill:#eef2fa,stroke:#142b5c,color:#142b5c
+  classDef service fill:#142b5c,stroke:#142b5c,color:#ffffff
+  classDef data fill:#e8f5ee,stroke:#257f55,color:#174f35
+  classDef queue fill:#f5f7fb,stroke:#68738b,color:#2b3550
+  classDef agent fill:#fde7d9,stroke:#c2500f,color:#7a3410
+  classDef external fill:#ffffff,stroke:#68738b,color:#2b3550,stroke-dasharray:6 4
+```
+
 ## Try it
 
 Build a RAG endpoint that cites its sources. Create 20 test questions with expected answers, score the system and analyse every failure.

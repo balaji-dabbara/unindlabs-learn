@@ -1,0 +1,25 @@
+---
+title: How MCP connects agents to tools
+---
+%% caption: An AI host such as a coding agent runs MCP clients. Each client connects to one MCP server, which exposes tools, resources and prompts over a system you control.
+flowchart LR
+  user(["Developer"])
+  host{{"AI host<br/>coding agent"}}
+  c1["MCP client"]
+  c2["MCP client"]
+  s1["GitHub MCP server"]
+  s2["Database MCP server"]
+  gh[("GitHub API")]
+  db[("Database")]
+  user -->|"task"| host
+  host --> c1
+  host --> c2
+  c1 -->|"tools"| s1
+  c2 -->|"tools"| s2
+  s1 --> gh
+  s2 --> db
+  class user user
+  class host agent
+  class c1,c2 service
+  class s1,s2 external
+  class gh,db data

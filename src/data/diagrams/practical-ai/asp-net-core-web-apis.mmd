@@ -1,0 +1,20 @@
+---
+title: Inside an ASP.NET Core request
+---
+%% caption: A request passes through middleware, is routed to an endpoint, validated, handled by a service and stored through Entity Framework Core. Errors become problem details.
+flowchart LR
+  client["Client"]
+  mw["Middleware<br/>auth, errors, logging"]
+  endpoint["Endpoint<br/>routing and validation"]
+  svc["Booking service<br/>business rules"]
+  ef["EF Core<br/>DbContext"]
+  db[("Azure SQL")]
+  client -->|"HTTP"| mw
+  mw --> endpoint
+  endpoint --> svc
+  svc --> ef
+  ef -->|"SQL"| db
+  mw -.->|"JSON or problem details"| client
+  class client client
+  class mw,endpoint,svc,ef service
+  class db data

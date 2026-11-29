@@ -25,6 +25,34 @@ Git records the history of your project as a series of commits. Every profession
 - Writing small commits with clear messages that say why, not just what
 - Reading history with `git log` and comparing changes with `git diff`
 
+## Diagram
+
+**Where your changes live in Git.** Edits start in the working directory. git add stages them, git commit records them in local history, and git push shares them on GitHub.
+
+```mermaid
+flowchart LR
+  work["Working directory<br/>your edits"]
+  stage[["Staging area"]]
+  local[("Local repository<br/>commit history")]
+  remote["GitHub<br/>remote repository"]
+  work -->|"git add"| stage
+  stage -->|"git commit"| local
+  local -->|"git push"| remote
+  remote -.->|"git pull"| work
+  class work client
+  class stage queue
+  class local data
+  class remote external
+%% Shared Unind styles, appended to every diagram. Use them with `class <node ids> <style>`.
+  classDef user fill:#fff4ec,stroke:#f26a21,color:#7a3410
+  classDef client fill:#eef2fa,stroke:#142b5c,color:#142b5c
+  classDef service fill:#142b5c,stroke:#142b5c,color:#ffffff
+  classDef data fill:#e8f5ee,stroke:#257f55,color:#174f35
+  classDef queue fill:#f5f7fb,stroke:#68738b,color:#2b3550
+  classDef agent fill:#fde7d9,stroke:#c2500f,color:#7a3410
+  classDef external fill:#ffffff,stroke:#68738b,color:#2b3550,stroke-dasharray:6 4
+```
+
 ## Try it
 
 Initialise a repository, make three separate small changes and commit each one with a clear message. Then use `git log --oneline` and `git diff HEAD~1` to explain what each commit changed.

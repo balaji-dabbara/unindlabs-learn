@@ -1,0 +1,20 @@
+---
+title: A canary release
+---
+%% caption: Most traffic stays on the current version while a small share goes to the new one. If health signals stay good, traffic shifts; if not, the canary is removed.
+flowchart LR
+  users(["Users"])
+  router["Traffic split"]
+  stable[("Version 1<br/>90% of traffic")]
+  canary{{"Version 2 canary<br/>10% of traffic"}}
+  monitor["Health signals<br/>errors, latency"]
+  users --> router
+  router --> stable
+  router --> canary
+  canary -->|"watch"| monitor
+  monitor -.->|"promote or abort"| router
+  class users user
+  class router service
+  class stable data
+  class canary agent
+  class monitor external

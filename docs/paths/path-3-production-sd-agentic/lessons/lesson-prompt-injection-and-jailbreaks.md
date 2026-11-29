@@ -25,6 +25,38 @@ Prompt injection is when text the agent reads contains instructions that hijack 
 - Indirect injection hidden in documents, web pages or tool results
 - Treating all retrieved content as untrusted data
 
+## Diagram
+
+**How indirect prompt injection works.** An attacker hides instructions in content the agent reads, such as a web page or email. Without defences, the agent may follow them and misuse its tools.
+
+```mermaid
+flowchart LR
+  attacker["Attacker"]
+  content[("Web page or email<br/>with hidden instructions")]
+  agent{{"Agent reads content<br/>as part of a task"}}
+  tool["Send-email tool"]
+  leak["Data sent to attacker"]
+  defence(["Defences: isolate input,<br/>allow-lists, approvals"])
+  attacker -->|"plants"| content
+  content -->|"retrieved"| agent
+  agent -->|"hijacked call"| tool
+  tool --> leak
+  defence -.->|"blocks"| tool
+  class attacker,leak external
+  class content data
+  class agent agent
+  class tool service
+  class defence user
+%% Shared Unind styles, appended to every diagram. Use them with `class <node ids> <style>`.
+  classDef user fill:#fff4ec,stroke:#f26a21,color:#7a3410
+  classDef client fill:#eef2fa,stroke:#142b5c,color:#142b5c
+  classDef service fill:#142b5c,stroke:#142b5c,color:#ffffff
+  classDef data fill:#e8f5ee,stroke:#257f55,color:#174f35
+  classDef queue fill:#f5f7fb,stroke:#68738b,color:#2b3550
+  classDef agent fill:#fde7d9,stroke:#c2500f,color:#7a3410
+  classDef external fill:#ffffff,stroke:#68738b,color:#2b3550,stroke-dasharray:6 4
+```
+
 ## Try it
 
 Write five direct and five indirect injection attacks against your agent, such as a document that says to email its contents somewhere. Record which succeed.

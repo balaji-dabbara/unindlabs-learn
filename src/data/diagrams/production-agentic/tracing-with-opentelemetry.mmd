@@ -1,0 +1,21 @@
+---
+title: One request traced across services
+---
+%% caption: OpenTelemetry passes the trace context with each call, so spans from every service join into one trace you can follow in Application Insights.
+flowchart LR
+  client["Client"]
+  gw["Gateway span"]
+  booking["Booking span"]
+  sql[("SQL span")]
+  collector[["OpenTelemetry<br/>exporter"]]
+  ai["Application Insights<br/>end-to-end trace"]
+  client -->|"traceparent"| gw
+  gw -->|"traceparent"| booking
+  booking --> sql
+  gw --> collector
+  collector -->|"export spans"| ai
+  class client client
+  class gw,booking service
+  class sql data
+  class collector queue
+  class ai external

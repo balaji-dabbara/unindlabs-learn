@@ -25,6 +25,42 @@ The Model Context Protocol (MCP) is an open standard for connecting AI applicati
 - Tools, resources and prompts
 - Why a standard protocol beats one-off integrations
 
+## Diagram
+
+**How MCP connects agents to tools.** An AI host such as a coding agent runs MCP clients. Each client connects to one MCP server, which exposes tools, resources and prompts over a system you control.
+
+```mermaid
+flowchart LR
+  user(["Developer"])
+  host{{"AI host<br/>coding agent"}}
+  c1["MCP client"]
+  c2["MCP client"]
+  s1["GitHub MCP server"]
+  s2["Database MCP server"]
+  gh[("GitHub API")]
+  db[("Database")]
+  user -->|"task"| host
+  host --> c1
+  host --> c2
+  c1 -->|"tools"| s1
+  c2 -->|"tools"| s2
+  s1 --> gh
+  s2 --> db
+  class user user
+  class host agent
+  class c1,c2 service
+  class s1,s2 external
+  class gh,db data
+%% Shared Unind styles, appended to every diagram. Use them with `class <node ids> <style>`.
+  classDef user fill:#fff4ec,stroke:#f26a21,color:#7a3410
+  classDef client fill:#eef2fa,stroke:#142b5c,color:#142b5c
+  classDef service fill:#142b5c,stroke:#142b5c,color:#ffffff
+  classDef data fill:#e8f5ee,stroke:#257f55,color:#174f35
+  classDef queue fill:#f5f7fb,stroke:#68738b,color:#2b3550
+  classDef agent fill:#fde7d9,stroke:#c2500f,color:#7a3410
+  classDef external fill:#ffffff,stroke:#68738b,color:#2b3550,stroke-dasharray:6 4
+```
+
 ## Try it
 
 Read the MCP introduction and draw how a coding agent, an MCP client and two MCP servers connect. Label what each server exposes.

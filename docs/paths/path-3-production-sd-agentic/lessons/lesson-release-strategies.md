@@ -25,6 +25,37 @@ Release strategies limit the damage a bad change can do. Blue-green and canary r
 - Deployment slots and traffic splitting
 - Watching health signals during a release
 
+## Diagram
+
+**A canary release.** Most traffic stays on the current version while a small share goes to the new one. If health signals stay good, traffic shifts; if not, the canary is removed.
+
+```mermaid
+flowchart LR
+  users(["Users"])
+  router["Traffic split"]
+  stable[("Version 1<br/>90% of traffic")]
+  canary{{"Version 2 canary<br/>10% of traffic"}}
+  monitor["Health signals<br/>errors, latency"]
+  users --> router
+  router --> stable
+  router --> canary
+  canary -->|"watch"| monitor
+  monitor -.->|"promote or abort"| router
+  class users user
+  class router service
+  class stable data
+  class canary agent
+  class monitor external
+%% Shared Unind styles, appended to every diagram. Use them with `class <node ids> <style>`.
+  classDef user fill:#fff4ec,stroke:#f26a21,color:#7a3410
+  classDef client fill:#eef2fa,stroke:#142b5c,color:#142b5c
+  classDef service fill:#142b5c,stroke:#142b5c,color:#ffffff
+  classDef data fill:#e8f5ee,stroke:#257f55,color:#174f35
+  classDef queue fill:#f5f7fb,stroke:#68738b,color:#2b3550
+  classDef agent fill:#fde7d9,stroke:#c2500f,color:#7a3410
+  classDef external fill:#ffffff,stroke:#68738b,color:#2b3550,stroke-dasharray:6 4
+```
+
 ## Try it
 
 Run a canary release that sends a small share of traffic to a new version, watch error rates and then complete or abort it.
