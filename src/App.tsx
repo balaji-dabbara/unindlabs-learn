@@ -2,7 +2,7 @@ import { useEffect, useMemo, useState } from 'react';
 import { Link, Navigate, Route, Routes, useLocation, useParams } from 'react-router-dom';
 import { Header } from './components/Header';
 import { PathCard } from './components/PathCard';
-import { lessonsOf, modulesOf, paths, type Path } from './data/curriculum';
+import { labsOf, lessonsOf, modulesOf, paths, progressIdsOf, submissionLabels, type Milestone, type Module, type Path } from './data/curriculum';
 
 function readProgress(pathId: string) {
   try {
@@ -111,6 +111,13 @@ const plural = (count: number, word: string) => `${count} ${word}${count === 1 ?
 const lowerFirst = (text: string) =>
   /^[A-Z][a-z]/.test(text) ? text.charAt(0).toLowerCase() + text.slice(1) : text;
 
+function saveProgress(pathId: string, ids: string[]) {
+  localStorage.setItem(`lms-progress-${pathId}`, JSON.stringify(ids));
+}
+
+const isModuleDone = (module: Module, progress: string[]) =>
+  module.lessons.every((lesson) => progress.includes(lesson.id)) && progress.includes(module.lab.id);
+
 function PathPage({ path }: { path: Path }) {
   const [progress, setProgress] = useState(() => readProgress(path.id));
   const { hash } = useLocation();
@@ -126,14 +133,15 @@ function PathPage({ path }: { path: Path }) {
       const next = current.includes(lessonId)
         ? current.filter((item) => item !== lessonId)
         : [...current, lessonId];
-      localStorage.setItem(`lms-progress-${path.id}`, JSON.stringify(next));
+      saveProgress(path.id, next);
       return next;
     });
   };
 
-  const lessonIds = lessonsOf(path).map((item) => item.lesson.id);
-  const done = progress.filter((id) => lessonIds.includes(id)).length;
-  const percentage = lessonIds.length ? Math.round((done / lessonIds.length) * 100) : 0;
+  const allIds = progressIdsOf(path);
+  const done = progress.filter((id) => allIds.includes(id)).length;
+  const percentage = allIds.length ? Math.round((done / allIds.length) * 100) : 0;
+  const labCount = labsOf(path).length;
 
   return (
     <>
@@ -157,7 +165,7 @@ function PathPage({ path }: { path: Path }) {
                   {milestone.modules.map((module) => (
                     <li key={module.id}>
                       <a href={`#${milestone.id}`}>
-                        <span className={module.lessons.every((lesson) => progress.includes(lesson.id)) ? 'status status--done' : 'status'} aria-hidden="true" />
+                        <span className={isModuleDone(module, progress) ? 'status status--done' : 'status'} aria-hidden="true" />
                         <span>{module.title}</span>
                       </a>
                     </li>
@@ -188,7 +196,8 @@ function PathPage({ path }: { path: Path }) {
                 <div><dt>Level</dt><dd>{path.level}</dd></div>
                 <div><dt>Milestones</dt><dd>{path.milestones.length}</dd></div>
                 <div><dt>Modules</dt><dd>{modulesOf(path).length}</dd></div>
-                <div><dt>Lessons</dt><dd>{lessonIds.length}</dd></div>
+                <div><dt>Lessons</dt><dd>{lessonsOf(path).length}</dd></div>
+                <div><dt>Hands-on labs</dt><dd>{labCount}</dd></div>
               </dl>
               <h3 className="info-card__subhead">Who it’s for</h3>
               <p className="info-card__text">{path.audience}</p>
@@ -203,10 +212,10 @@ function PathPage({ path }: { path: Path }) {
             <div className="section-head">
               <div>
                 <p className="eyebrow">Syllabus</p>
-                <h2>Milestones, modules and lessons</h2>
+                <h2>Milestones, modules and labs</h2>
               </div>
             </div>
-            <p className="curriculum__lead">{path.pace} Each milestone ends with a project that a mentor reviews before you move on.</p>
+            <p className="curriculum__lead">{path.pace} Every module ends with a hands-on lab that you finish only when every acceptance criterion is met. Each milestone ends with a project that a mentor reviews before you move on.</p>
             <ol className="milestone-list">
               {path.milestones.map((milestone, index) => (
                 <li className="milestone" id={milestone.id} key={milestone.id}>
@@ -218,7 +227,7 @@ function PathPage({ path }: { path: Path }) {
                   <div className="module-grid">
                     {milestone.modules.map((module) => (
                       <article className="module-card" key={module.id}>
-                        <div className="module-card__number">{plural(module.lessons.length, 'lesson')}</div>
+                        <div className="module-card__number">{plural(module.lessons.length, 'lesson')} + lab</div>
                         <div>
                           <h4>{module.title}</h4>
                           <ul>
@@ -231,6 +240,10 @@ function PathPage({ path }: { path: Path }) {
                               </li>
                             ))}
                           </ul>
+                          <Link className={progress.includes(module.lab.id) ? 'lab-link lab-link--done' : 'lab-link'} to={`/paths/${path.id}/labs/${module.id}`}>
+                            <span className="lab-link__label">{progress.includes(module.lab.id) ? 'Lab complete ✓' : 'Module lab'}</span>
+                            <span>{module.lab.title}</span>
+                          </Link>
                         </div>
                       </article>
                     ))}
@@ -259,21 +272,52 @@ function PathPage({ path }: { path: Path }) {
   );
 }
 
+function ModuleNav({ path, milestone, activeId }: { path: Path; milestone: Milestone; activeId: string }) {
+  const milestoneNumber = path.milestones.indexOf(milestone) + 1;
+  return (
+    <aside className="lesson-nav">
+      <Link className="back-link" to={`/paths/${path.id}#${milestone.id}`}>← Milestone {milestoneNumber}: {milestone.title}</Link>
+      {milestone.modules.map((item) => (
+        <section key={item.id}>
+          <h2>{item.title}</h2>
+          <ul>
+            {item.lessons.map((entry) => (
+              <li key={entry.id}>
+                <Link className={entry.id === activeId ? 'active' : ''} to={`/paths/${path.id}/lessons/${entry.id}`}>
+                  {entry.title}
+                </Link>
+              </li>
+            ))}
+            <li>
+              <Link className={item.lab.id === activeId ? 'active lesson-nav__lab' : 'lesson-nav__lab'} to={`/paths/${path.id}/labs/${item.id}`}>
+                Lab: {item.lab.title}
+              </Link>
+            </li>
+          </ul>
+        </section>
+      ))}
+    </aside>
+  );
+}
+
 function LessonPage({ path }: { path: Path }) {
   const { lessonId } = useParams();
   const match = lessonsOf(path).find((item) => item.lesson.id === lessonId);
   const [complete, setComplete] = useState(() => readProgress(path.id).includes(lessonId || ''));
 
+  useEffect(() => setComplete(readProgress(path.id).includes(lessonId || '')), [path.id, lessonId]);
+
   if (!match) return <Navigate to={`/paths/${path.id}`} replace />;
 
   const { lesson, module, milestone } = match;
   const milestoneNumber = path.milestones.indexOf(milestone) + 1;
-  const project = milestone.projects[0];
+  const position = module.lessons.indexOf(lesson);
+  const nextLesson = module.lessons[position + 1];
 
   const toggleComplete = () => {
     const current = readProgress(path.id);
     const next = complete ? current.filter((id) => id !== lessonId) : [...new Set([...current, lessonId || ''])];
-    localStorage.setItem(`lms-progress-${path.id}`, JSON.stringify(next));
+    saveProgress(path.id, next);
     setComplete(!complete);
   };
 
@@ -281,27 +325,11 @@ function LessonPage({ path }: { path: Path }) {
     <>
       <Header search="" onSearch={() => undefined} />
       <main className="lesson-layout">
-        <aside className="lesson-nav">
-          <Link className="back-link" to={`/paths/${path.id}#${milestone.id}`}>← Milestone {milestoneNumber}: {milestone.title}</Link>
-          {milestone.modules.map((item) => (
-            <section key={item.id}>
-              <h2>{item.title}</h2>
-              <ul>
-                {item.lessons.map((entry) => (
-                  <li key={entry.id}>
-                    <Link className={entry.id === lessonId ? 'active' : ''} to={`/paths/${path.id}/lessons/${entry.id}`}>
-                      {entry.title}
-                    </Link>
-                  </li>
-                ))}
-              </ul>
-            </section>
-          ))}
-        </aside>
+        <ModuleNav path={path} milestone={milestone} activeId={lesson.id} />
 
         <article className="lesson-content">
           <div className="breadcrumb"><Link to="/">Learning</Link><span>/</span><Link to={`/paths/${path.id}`}>{path.shortTitle}</Link><span>/</span><Link to={`/paths/${path.id}#${milestone.id}`}>Milestone {milestoneNumber}</Link><span>/</span><span>{module.title}</span></div>
-          <p className="eyebrow">{module.title}</p>
+          <p className="eyebrow">{module.title} · Lesson {position + 1} of {module.lessons.length}</p>
           <h1>{lesson.title}</h1>
           <p className="lesson-summary">Milestone {milestoneNumber}, {milestone.title}: {lowerFirst(milestone.goal)}</p>
 
@@ -315,16 +343,12 @@ function LessonPage({ path }: { path: Path }) {
           </section>
 
           <section className="lesson-section">
-            <h2>Hands-on activity</h2>
+            <h2>Apply it in the module lab</h2>
             <div className="activity-card">
-              <span>Practice</span>
-              <h3>{project ? 'Build towards your milestone project' : 'Build towards your capstone'}</h3>
-              <p>{project ? `${project}.` : path.capstone}</p>
-              <ul>
-                <li>Define one clear acceptance criterion.</li>
-                <li>Implement the smallest useful example.</li>
-                <li>Run at least one verification or review check.</li>
-              </ul>
+              <span>Module lab</span>
+              <h3>{module.lab.title}</h3>
+              <p>{module.lab.brief}</p>
+              <Link className="text-link" to={`/paths/${path.id}/labs/${module.id}`}>Open the lab →</Link>
             </div>
           </section>
 
@@ -335,6 +359,138 @@ function LessonPage({ path }: { path: Path }) {
               <p>Mark this lesson complete when you can explain the concept and show a small implementation.</p>
             </div>
             <button type="button" className={complete ? 'button button--done' : 'button'} onClick={toggleComplete}>{complete ? 'Completed ✓' : 'Mark complete'}</button>
+          </section>
+
+          <nav className="next-step" aria-label="Next step">
+            {nextLesson ? (
+              <Link to={`/paths/${path.id}/lessons/${nextLesson.id}`}>Next lesson: {nextLesson.title} →</Link>
+            ) : (
+              <Link to={`/paths/${path.id}/labs/${module.id}`}>Next: module lab, {module.lab.title} →</Link>
+            )}
+          </nav>
+        </article>
+      </main>
+    </>
+  );
+}
+
+function readChecks(key: string) {
+  try {
+    return JSON.parse(localStorage.getItem(key) || '[]') as string[];
+  } catch {
+    return [];
+  }
+}
+
+function LabPage({ path }: { path: Path }) {
+  const { moduleId } = useParams();
+  const match = labsOf(path).find((item) => item.module.id === moduleId);
+  const checksKey = `lms-lab-${path.id}-${moduleId}`;
+  const [checks, setChecks] = useState(() => readChecks(checksKey));
+  const [progress, setProgress] = useState(() => readProgress(path.id));
+
+  useEffect(() => {
+    setChecks(readChecks(checksKey));
+    setProgress(readProgress(path.id));
+  }, [checksKey, path.id]);
+
+  if (!match) return <Navigate to={`/paths/${path.id}`} replace />;
+
+  const { lab, module, milestone } = match;
+  const milestoneNumber = path.milestones.indexOf(milestone) + 1;
+  const complete = progress.includes(lab.id);
+  const lessonsLeft = module.lessons.filter((lesson) => !progress.includes(lesson.id));
+  const itemKeys = [...lab.tasks.map((_, i) => `task-${i}`), ...lab.acceptance.map((_, i) => `check-${i}`)];
+  const ticked = itemKeys.filter((key) => checks.includes(key)).length;
+  const ready = ticked === itemKeys.length && lessonsLeft.length === 0;
+
+  const toggleCheck = (key: string) => {
+    const next = checks.includes(key) ? checks.filter((item) => item !== key) : [...checks, key];
+    localStorage.setItem(checksKey, JSON.stringify(next));
+    setChecks(next);
+    // Unticking anything re-opens a completed lab: completion always matches the evidence.
+    if (complete && checks.includes(key)) {
+      const nextProgress = progress.filter((id) => id !== lab.id);
+      saveProgress(path.id, nextProgress);
+      setProgress(nextProgress);
+    }
+  };
+
+  const toggleComplete = () => {
+    const nextProgress = complete ? progress.filter((id) => id !== lab.id) : [...new Set([...progress, lab.id])];
+    saveProgress(path.id, nextProgress);
+    setProgress(nextProgress);
+  };
+
+  const checklist = (items: string[], prefix: string) => (
+    <ul className="lab-checklist">
+      {items.map((item, i) => {
+        const key = `${prefix}-${i}`;
+        return (
+          <li key={key}>
+            <label>
+              <input type="checkbox" checked={checks.includes(key)} onChange={() => toggleCheck(key)} />
+              <span>{item}</span>
+            </label>
+          </li>
+        );
+      })}
+    </ul>
+  );
+
+  return (
+    <>
+      <Header search="" onSearch={() => undefined} />
+      <main className="lesson-layout">
+        <ModuleNav path={path} milestone={milestone} activeId={lab.id} />
+
+        <article className="lesson-content">
+          <div className="breadcrumb"><Link to="/">Learning</Link><span>/</span><Link to={`/paths/${path.id}`}>{path.shortTitle}</Link><span>/</span><Link to={`/paths/${path.id}#${milestone.id}`}>Milestone {milestoneNumber}</Link><span>/</span><span>{module.title}</span></div>
+          <p className="eyebrow">{module.title} · Module lab</p>
+          <h1>{lab.title}</h1>
+          <p className="lesson-summary">{lab.brief}</p>
+
+          <dl className="lab-facts">
+            <div><dt>Submit</dt><dd>{submissionLabels[lab.submission]}</dd></div>
+            <div><dt>Reviewed by</dt><dd>Your mentor</dd></div>
+            <div><dt>Checklist</dt><dd>{ticked} of {itemKeys.length} done</dd></div>
+          </dl>
+
+          <section className="lesson-section">
+            <h2>Tasks</h2>
+            <p className="lab-hint">Tick each task when it is done and committed.</p>
+            {checklist(lab.tasks, 'task')}
+          </section>
+
+          <section className="lesson-section">
+            <h2>Acceptance criteria</h2>
+            <p className="lab-hint">Tick a criterion only when you can show the evidence to your mentor.</p>
+            {checklist(lab.acceptance, 'check')}
+          </section>
+
+          <section className="lesson-section">
+            <h2>Stretch goal</h2>
+            <div className="activity-card">
+              <span>Optional</span>
+              <p>{lab.stretch}</p>
+            </div>
+          </section>
+
+          <section className="checkpoint">
+            <div>
+              <span>Checkpoint</span>
+              <h2>{complete ? 'Lab complete' : 'Finish the lab'}</h2>
+              {complete ? (
+                <p>Share your submission with your mentor for review.</p>
+              ) : lessonsLeft.length > 0 ? (
+                <p>Complete the module’s lessons first: {lessonsLeft.map((lesson) => lesson.title).join(', ')}.</p>
+              ) : (
+                <p>Every task and every acceptance criterion must be ticked before the lab counts as complete.</p>
+              )}
+            </div>
+            <button type="button" className={complete ? 'button button--done' : 'button'} onClick={toggleComplete} disabled={!complete && !ready}>
+              {complete ? 'Completed ✓' : 'Mark lab complete'}
+            </button>
           </section>
         </article>
       </main>
@@ -360,6 +516,7 @@ export default function App() {
         <Route key={path.id}>
           <Route path={`/paths/${path.id}`} element={<PathPage path={path} />} />
           <Route path={`/paths/${path.id}/lessons/:lessonId`} element={<LessonPage path={path} />} />
+          <Route path={`/paths/${path.id}/labs/:moduleId`} element={<LabPage path={path} />} />
         </Route>
       ))}
       <Route path="*" element={<Navigate to="/" replace />} />

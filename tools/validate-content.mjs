@@ -79,7 +79,8 @@ for (const absPath of markdownFiles) {
 
 // The canonical syllabus: structure rules carried over from the Launchpad academy tests.
 const syllabus = JSON.parse(await readFile(path.join(rootDir, "src", "data", "syllabus.json"), "utf8"));
-const slugify = (text) => text.toLowerCase().replace(/&/g, " and ").replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
+const slugify = (text) => text.toLowerCase().replace(/c#/gi, "csharp").replace(/&/g, " and ").replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
+const submissionTypes = ["code", "notes", "report", "demo", "presentation"];
 const fail = (message) => {
   console.error(`Syllabus: ${message}`);
   errors += 1;
@@ -95,14 +96,33 @@ for (const p of syllabus.paths) {
     fail(`${p.id} needs exactly one capstone milestone, and it must be last`);
   }
   const lessonIds = [];
+  const moduleIds = [];
   for (const m of p.milestones) {
     if (!m.goal || !m.modules.length) fail(`${p.id}/${m.id} needs a goal and modules`);
     if (!m.projects.length && !m.capstone) fail(`${p.id}/${m.id} needs a milestone project or the capstone`);
     for (const mod of m.modules) {
-      if (!mod.topics.length) fail(`${p.id}/${m.id}/${mod.title} has no topics`);
+      const where = `${p.id}/${m.id}/${mod.title}`;
+      if (!mod.topics.length) fail(`${where} has no topics`);
       lessonIds.push(...mod.topics.map(slugify));
+      moduleIds.push(slugify(mod.title));
+      // Every module ends with a rigorous, checkable lab.
+      const lab = mod.lab;
+      if (!lab) {
+        fail(`${where} has no lab: every module must end with a practical exercise`);
+        continue;
+      }
+      if (!lab.title || !lab.brief || lab.brief.length < 30) fail(`${where} lab needs a title and a brief of at least 30 characters`);
+      if (!Array.isArray(lab.tasks) || lab.tasks.length < 3) fail(`${where} lab needs at least 3 tasks`);
+      if (!Array.isArray(lab.acceptance) || lab.acceptance.length < 3) fail(`${where} lab needs at least 3 acceptance criteria`);
+      if (![...(lab.tasks || []), ...(lab.acceptance || [])].every((item) => typeof item === "string" && item.length >= 15)) {
+        fail(`${where} lab tasks and criteria must be specific (15+ characters each)`);
+      }
+      if (!submissionTypes.includes(lab.submission)) fail(`${where} lab submission must be one of ${submissionTypes.join(", ")}`);
+      if (!lab.stretch) fail(`${where} lab needs a stretch goal`);
     }
   }
+  const moduleDupes = moduleIds.filter((id, i) => moduleIds.indexOf(id) !== i);
+  if (moduleDupes.length) fail(`${p.id} has duplicate module ids: ${[...new Set(moduleDupes)].join(", ")}`);
   const dupes = lessonIds.filter((id, i) => lessonIds.indexOf(id) !== i);
   if (dupes.length) fail(`${p.id} has duplicate lesson ids: ${[...new Set(dupes)].join(", ")}`);
 }

@@ -11,13 +11,26 @@ outcomes:
   - Handle incidents and reliability improvements with ownership
   - Build a portfolio based on real delivery impact and reviewed contributions
 milestoneRefs:
-  - milestone-industry-readiness
+  - milestone-internship-onboarding
+  - milestone-internship-feature-delivery
+  - milestone-internship-operations
+  - milestone-internship-showcase
 moduleRefs:
-  - module-internship-execution
+  - module-project-onboarding-and-context
+  - module-engineering-baseline-in-the-squad
+  - module-feature-engineering
+  - module-quality-and-release-readiness
+  - module-production-operations
+  - module-ai-production-quality
+  - module-professional-portfolio-and-handover
 tags:
-  - internship
-  - career-readiness
+  - real-project-delivery
+  - production-support
+  - client-style-workflow
+  - portfolio-impact
 ---
+
+<!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->
 
 # Path 4: Internship in Product Lab
 
@@ -41,28 +54,26 @@ By selection after Path 3, based on capstone quality, technical interviews and t
 - Handle incidents and reliability improvements with ownership
 - Build a portfolio based on real delivery impact and reviewed contributions
 
-## Milestone map
+## Syllabus
 
-1. [Demonstrate Internship Readiness](milestones/milestone-industry-readiness.md)
+- [Full syllabus](syllabus.md)
+- On the learning platform: <https://learn.unindlabs.com/paths/internship>
 
-## Target syllabus
+## Milestones, modules and labs
 
-1. [Path 4 Syllabus](syllabus.md): 4 milestones, from "Join a delivery squad" to "Portfolio showcase capstone".
+1. [Join a delivery squad](milestones/milestone-internship-onboarding.md)
+   - [Project onboarding and context](modules/module-project-onboarding-and-context.md), lab: [Onboarding brief](exercises/exercise-project-onboarding-and-context.md)
+   - [Engineering baseline in the squad](modules/module-engineering-baseline-in-the-squad.md), lab: [First change to production](exercises/exercise-engineering-baseline-in-the-squad.md)
+2. [Deliver customer-facing features](milestones/milestone-internship-feature-delivery.md)
+   - [Feature engineering](modules/module-feature-engineering.md), lab: [Feature slice](exercises/exercise-feature-engineering.md)
+   - [Quality and release readiness](modules/module-quality-and-release-readiness.md), lab: [Release with confidence](exercises/exercise-quality-and-release-readiness.md)
+3. [Operate and improve live systems](milestones/milestone-internship-operations.md)
+   - [Production operations](modules/module-production-operations.md), lab: [Shadow on-call](exercises/exercise-production-operations.md)
+   - [AI production quality](modules/module-ai-production-quality.md), lab: [AI quality report](exercises/exercise-ai-production-quality.md)
+4. [Portfolio showcase capstone](milestones/milestone-internship-showcase.md) (capstone)
+   - [Professional portfolio and handover](modules/module-professional-portfolio-and-handover.md), lab: [Case study and handover](exercises/exercise-professional-portfolio-and-handover.md)
 
-## Module list
-
-1. [Internship Execution and Professional Practice](modules/module-internship-execution.md)
-
-## Lesson pages
-
-1. [Worklogs and Status Updates](lessons/lesson-worklog-and-status-updates.md)
-2. [Turning Feedback into Improvement](lessons/lesson-feedback-to-improvement-cycle.md)
-
-## Hands-on exercise
-
-1. [Mock Sprint Delivery](exercises/exercise-mock-sprint-delivery.md)
-
-## Project brief
+## Project briefs
 
 1. [Internship Portfolio Dossier](projects/project-internship-portfolio-dossier.md)
 

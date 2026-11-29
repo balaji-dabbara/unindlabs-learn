@@ -8,7 +8,7 @@ This repository is the separate LMS web app for UNIND Learning Platform. It is n
 marketing site and should not be merged into the Launchpad repository.
 
 - React 19 + TypeScript single-page app built with Vite
-- React Router controls learning catalogue, resources, path, and lesson routes
+- React Router controls learning catalogue, resources, path, lesson and lab routes
 - Launchpad-inspired visual system using navy and orange brand colours
 - The canonical detailed syllabus is `src/data/syllabus.json`; `src/data/curriculum.ts` types it for the app
 - Reusable UI is in `src/components/`
@@ -34,12 +34,19 @@ marketing site and should not be merged into the Launchpad repository.
 - `src/App.tsx` owns the route table and top-level page compositions.
 - `src/components/` contains reusable navigation and catalogue components.
 - `src/data/syllabus.json` is the single source for paths, milestones, modules, topics (lessons),
-  milestone projects, capstones, outcomes and the skills matrix. Launchpad keeps only a high-level
-  summary; see `docs/integration/academy-mapping.md`.
-- `src/data/curriculum.ts` builds typed paths from it: each syllabus topic becomes a lesson with a
-  slug id. Renaming a topic changes its lesson id and resets that lesson's stored progress.
-- `docs/paths/<path>/syllabus.md` is generated: edit the JSON, then run `npm run generate:syllabus`.
-  `npm run test` fails if the generated pages are out of date.
+  module labs, milestone projects, capstones, outcomes and the skills matrix. Launchpad keeps only
+  path, milestone and module names; see `docs/integration/academy-mapping.md`.
+- Every module ends with a **lab** (`modules[].lab`): a title, a brief, at least 3 tasks, at least 3
+  acceptance criteria, a submission type (`code`, `notes`, `report`, `demo`, `presentation`) and
+  a stretch goal. `npm run validate:content` enforces this. Write tasks and criteria that a mentor
+  can check against evidence, not vague goals.
+- `src/data/curriculum.ts` builds typed paths from it: each topic becomes a lesson with a slug id,
+  and each lab gets the id `lab-<module slug>`. Renaming a topic or module changes its id and resets
+  stored progress. Learners can only mark a lab complete once its lessons are done and every task
+  and criterion is ticked (`/paths/<id>/labs/<module id>`).
+- `docs/paths/<path>/` is generated, apart from `projects/` and `capstone/`: `index.md`,
+  `syllabus.md`, `milestones/`, `modules/` and `exercises/` (one lab page per module). Edit the
+  JSON, then run `npm run generate:syllabus`; `npm run test` fails if any of it is out of date.
 - `/academy/<launchpadId>` redirects to the matching `/paths/<id>` for links from Launchpad.
 - `src/styles.css` contains the complete design system and responsive rules.
 - `public/` contains Launchpad-shared favicon and app icon assets.
@@ -60,7 +67,7 @@ marketing site and should not be merged into the Launchpad repository.
 - Do not add fees, prices, currency amounts, stipends, or fee tables.
 - External material must be attributed and linked to its official source.
 - Do not copy proprietary external content; summarise and link to the source.
-- Keep paths, modules, lessons, exercises, project briefs, and capstones structurally distinct.
+- Keep paths, modules, lessons, labs (exercises), project briefs, and capstones structurally distinct.
 
 ## Code style
 

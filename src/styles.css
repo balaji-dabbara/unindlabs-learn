@@ -208,3 +208,24 @@ ul, ol { margin: 0; }
 .module-card h4 { font-size: 18px; }
 .milestone .activity-card { margin-top: 12px; }
 .milestone .activity-card ul { margin-top: 8px; }
+
+.lab-link { display: flex; flex-direction: column; gap: 2px; margin-top: 14px; padding: 10px 12px; border: 1px dashed var(--accent); border-radius: 8px; color: var(--text); font-size: 14px; font-weight: 700; }
+.lab-link:hover { background: var(--surface); }
+.lab-link__label { color: var(--accent-strong); font-size: 11px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
+.lab-link--done { border-style: solid; border-color: var(--success); }
+.lab-link--done .lab-link__label { color: var(--success); }
+.lesson-nav__lab { font-weight: 800; color: var(--accent-strong) !important; }
+.next-step { margin-top: 24px; display: flex; justify-content: flex-end; }
+.next-step a { font-weight: 800; }
+.lab-facts { margin: 24px 0 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.lab-facts div { border: 1px solid var(--line); border-radius: 8px; padding: 12px 14px; }
+.lab-facts dt { color: var(--muted); font-size: 12px; }
+.lab-facts dd { margin: 4px 0 0; font-weight: 800; }
+.lab-hint { margin-top: 6px; color: var(--muted); }
+.lab-checklist { list-style: none; margin: 12px 0 0; padding: 0; display: grid; gap: 8px; }
+.lab-checklist label { display: flex; gap: 10px; align-items: flex-start; padding: 10px 12px; border: 1px solid var(--line); border-radius: 8px; cursor: pointer; }
+.lab-checklist input { width: 18px; height: 18px; margin-top: 2px; flex: 0 0 18px; accent-color: var(--success); }
+.lab-checklist input:focus-visible { outline: 2px solid var(--brand); outline-offset: 2px; }
+.button:disabled { background: #9aa6bd; cursor: not-allowed; }
+.text-link { display: inline-block; margin-top: 10px; font-weight: 800; }
+@media (max-width: 560px) { .lab-facts { grid-template-columns: 1fr; } }

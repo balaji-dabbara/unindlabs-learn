@@ -1,5 +1,5 @@
 {
-  "source": "Migrated from launchpad src/content/academy.ts (commit 5213a40). This file is now the canonical detailed syllabus.",
+  "source": "Canonical detailed syllabus for the UNIND learning paths. Originally migrated from Launchpad src/content/academy.ts (commit 5213a40); Launchpad keeps only path, milestone and module names.",
   "paths": [
     {
       "id": "foundations",
@@ -9,7 +9,7 @@
       "shortTitle": "Foundations",
       "tagline": "Start from zero and build your first real software projects.",
       "audience": "School students, first-year learners and complete beginners",
-      "summary": "Build strong software foundations before moving into advanced engineering and AI. You learn programming logic, clean coding habits, Git basics, data fundamentals, APIs and front-end essentials through guided projects and mentor reviews.",
+      "summary": "Build strong software foundations before moving into advanced engineering and AI. You learn to program in C#, use Git from the first day, model data, build APIs and web front ends, and learn with AI assistants. Every module ends with a hands-on lab, and every milestone with a project a mentor reviews.",
       "level": "Beginner",
       "pace": "Milestone-based. You move forward when your work is ready, not by calendar weeks.",
       "format": "Mentor-led beginner batches with hands-on labs and weekly reviews",
@@ -21,10 +21,11 @@
       ],
       "accent": "#2563eb",
       "highlights": [
-        "Programming basics",
-        "Git fundamentals",
+        "C# programming",
+        "Git from day one",
+        "SQL fundamentals",
         "API basics",
-        "SQL fundamentals"
+        "Web front end"
       ],
       "aiHighlights": [
         "AI-assisted debugging",
@@ -34,50 +35,149 @@
         {
           "id": "basic-thinking-and-code",
           "title": "Think like a developer",
-          "goal": "Break down problems and write clear programs that solve them.",
+          "goal": "Break down problems, write clear C# programs that solve them, and keep every change in Git.",
           "modules": [
             {
-              "title": "Programming foundations",
-              "topics": [
-                "How software works",
-                "Variables and control flow",
-                "Functions and reusable logic",
-                "Debugging basics"
-              ]
-            },
-            {
-              "title": "Developer setup",
+              "title": "Developer setup & Git",
               "topics": [
                 "Terminal basics",
-                "VS Code workflows",
-                "Running and testing code locally"
-              ]
+                "VS Code and the .NET SDK",
+                "Git basics: commits and history",
+                "Pushing your work to GitHub"
+              ],
+              "lab": {
+                "title": "Set up your workbench",
+                "brief": "Prepare the machine and repository you will use for the whole path, and prove the workflow works end to end.",
+                "tasks": [
+                  "Install the .NET SDK, VS Code and Git, and record each version from the terminal in SETUP.md.",
+                  "Create a GitHub repository with a README and a .gitignore for .NET.",
+                  "Create a console project with `dotnet new console`, run it, and commit it in small commits with clear messages.",
+                  "Push to GitHub and check in the browser that every file you expect is there."
+                ],
+                "acceptance": [
+                  "The repository is shared with your mentor and has at least three commits with descriptive messages.",
+                  "`dotnet run` works from a fresh clone by following only the README.",
+                  "No build output (`bin/`, `obj/`) is committed."
+                ],
+                "submission": "code",
+                "stretch": "Add a GitHub profile README that links to this repository."
+              }
+            },
+            {
+              "title": "Programming foundations with C#",
+              "topics": [
+                "How software works",
+                "Variables, types and control flow",
+                "Functions and reusable logic",
+                "Collections: arrays, lists and dictionaries",
+                "Debugging basics"
+              ],
+              "lab": {
+                "title": "Gradebook calculator",
+                "brief": "Write a console program that reads marks for a class and reports results, using functions and collections instead of one long block of code.",
+                "tasks": [
+                  "Read student names and marks from the console until the user enters a blank line.",
+                  "Store them in a list or dictionary and calculate the average, highest and lowest mark.",
+                  "Put each calculation in its own function with a clear name.",
+                  "Reject invalid input (not a number, or outside 0 to 100) with a helpful message instead of crashing.",
+                  "Step through one calculation in the debugger and write down what you observed in NOTES.md."
+                ],
+                "acceptance": [
+                  "The program handles empty input, invalid numbers and out-of-range marks without crashing.",
+                  "No function is longer than about 25 lines.",
+                  "Results are correct for the sample of five students listed in the README."
+                ],
+                "submission": "code",
+                "stretch": "Load marks from a CSV file as well as from the console."
+              }
+            },
+            {
+              "title": "Learning with AI assistants",
+              "topics": [
+                "Using AI to explain code",
+                "AI-assisted debugging",
+                "Checking AI answers",
+                "Responsible and honest AI use"
+              ],
+              "lab": {
+                "title": "Debug with AI, then verify",
+                "brief": "Use an AI assistant to understand and fix a broken program, and prove every fix yourself instead of trusting the answer.",
+                "tasks": [
+                  "Run the buggy program your mentor provides and reproduce each failure.",
+                  "Ask an AI assistant to explain the code and suggest causes; record each prompt and answer in AI-LOG.md.",
+                  "Fix each bug yourself, one commit per fix, and confirm the fix by running the program.",
+                  "Mark each AI suggestion as correct, partly correct or wrong, with your reason."
+                ],
+                "acceptance": [
+                  "Every bug is fixed and each fix is shown working with sample input.",
+                  "AI-LOG.md records at least one suggestion that was wrong or incomplete, and how you found out.",
+                  "You can explain every changed line to your mentor without the assistant."
+                ],
+                "submission": "notes",
+                "stretch": "Write a short guide for classmates: three prompts that help you learn rather than copy."
+              }
             }
           ],
           "projects": [
-            "A console app that solves a real student workflow problem"
+            "A console app in C# that solves a real student workflow problem, kept in Git from the first commit"
           ]
         },
         {
           "id": "basic-data-and-apis",
           "title": "Work with data",
-          "goal": "Store and retrieve data through a simple API.",
+          "goal": "Model data in a relational database and expose it through a simple, tested API.",
           "modules": [
             {
               "title": "Data fundamentals",
               "topics": [
                 "Tables and records",
+                "Data modelling basics",
                 "SQL basics",
                 "CRUD operations"
-              ]
+              ],
+              "lab": {
+                "title": "Model a college library",
+                "brief": "Design and query a small relational database for a college library.",
+                "tasks": [
+                  "Design tables for books, members and loans, with primary and foreign keys.",
+                  "Write the CREATE TABLE script for SQLite and commit it.",
+                  "Insert realistic sample data: at least 10 books, 5 members and 8 loans.",
+                  "Write queries for overdue loans, books never borrowed and loans per member."
+                ],
+                "acceptance": [
+                  "The script runs on an empty database without errors.",
+                  "Each query returns the expected rows for your sample data, shown in QUERIES.md.",
+                  "Foreign keys stop you creating a loan for a book that does not exist."
+                ],
+                "submission": "code",
+                "stretch": "Add an index and explain which query it speeds up and why."
+              }
             },
             {
               "title": "API basics",
               "topics": [
                 "HTTP methods",
                 "JSON",
-                "Building your first API endpoint"
-              ]
+                "Building your first endpoint with ASP.NET Core minimal APIs",
+                "Testing an API with an HTTP client"
+              ],
+              "lab": {
+                "title": "Notes API",
+                "brief": "Build a small HTTP API for personal notes, and test every endpoint before anyone else uses it.",
+                "tasks": [
+                  "Create a minimal API with endpoints to list, create, read, update and delete notes.",
+                  "Store notes in SQLite.",
+                  "Return the right status code (200, 201, 400, 404) for each case.",
+                  "Write a `.http` file that calls every endpoint, including the failure cases."
+                ],
+                "acceptance": [
+                  "Every endpoint behaves as the README describes.",
+                  "Invalid input returns 400 with a clear message, and missing notes return 404.",
+                  "Data survives an API restart."
+                ],
+                "submission": "code",
+                "stretch": "Add keyword search with a query string parameter."
+              }
             }
           ],
           "projects": [
@@ -87,23 +187,83 @@
         {
           "id": "basic-web-projects",
           "title": "Build complete web features",
-          "goal": "Connect UI and API into a working web application.",
+          "goal": "Design a small web application, then connect its UI and API into a working whole.",
           "modules": [
             {
               "title": "Front-end essentials",
               "topics": [
                 "HTML and CSS",
                 "JavaScript basics",
+                "Calling your API from the browser",
                 "Accessibility basics"
-              ]
+              ],
+              "lab": {
+                "title": "Notes web page",
+                "brief": "Build a web page for your Notes API that everyone can use, including keyboard and screen-reader users.",
+                "tasks": [
+                  "Build an HTML page that lists notes and has a form to add one.",
+                  "Call your API with `fetch` and show loading and error states.",
+                  "Style it with CSS so it works on a phone and on a laptop.",
+                  "Check it using only the keyboard, and with an accessibility checker such as Lighthouse."
+                ],
+                "acceptance": [
+                  "Creating, listing and deleting notes works end to end against your API.",
+                  "Every form field has a label and the page works without a mouse.",
+                  "The Lighthouse accessibility score is 90 or above, with a screenshot in the README."
+                ],
+                "submission": "demo",
+                "stretch": "Add edit-in-place for a note."
+              }
             },
             {
-              "title": "Version control and teamwork",
+              "title": "Teamwork on GitHub",
               "topics": [
-                "Git basics",
                 "Branches and pull requests",
-                "Code review etiquette"
-              ]
+                "Code review etiquette",
+                "Resolving simple merge conflicts"
+              ],
+              "lab": {
+                "title": "Review swap",
+                "brief": "Work with a partner through branches and pull requests, the way a real team does.",
+                "tasks": [
+                  "Each of you opens a pull request with a small feature on the other person’s repository.",
+                  "Review your partner’s pull request with at least three specific, kind comments.",
+                  "Answer the review on your own pull request with follow-up commits.",
+                  "Create a merge conflict on purpose, resolve it, and explain the resolution in the pull request."
+                ],
+                "acceptance": [
+                  "Two merged pull requests, each with review comments and follow-up commits.",
+                  "No direct commits to `main` after the exercise starts.",
+                  "Both changes still work after the conflict is resolved."
+                ],
+                "submission": "code",
+                "stretch": "Add a pull request template to the repository."
+              }
+            },
+            {
+              "title": "Designing a small app",
+              "topics": [
+                "Sketching client, API and database",
+                "Deciding what goes where",
+                "Writing a simple design note"
+              ],
+              "lab": {
+                "title": "One-page design note",
+                "brief": "Before you build the milestone project, write down how it will work.",
+                "tasks": [
+                  "Draw the browser, API and database and how a request flows between them.",
+                  "List each screen and the API calls it needs.",
+                  "Write the data model and one decision, with the alternative you rejected.",
+                  "Get feedback from your mentor and update the note."
+                ],
+                "acceptance": [
+                  "The note fits on one page and someone else could start building from it.",
+                  "Every screen maps to at least one API endpoint.",
+                  "It records at least one trade-off and why you chose it."
+                ],
+                "submission": "report",
+                "stretch": "Add a list of risks and how you would test each one."
+              }
             }
           ],
           "projects": [
@@ -121,7 +281,24 @@
                 "Planning",
                 "Build and testing",
                 "Demo and feedback"
-              ]
+              ],
+              "lab": {
+                "title": "Capstone kick-off",
+                "brief": "Turn your capstone idea into a plan your team can deliver.",
+                "tasks": [
+                  "Agree a problem statement and three must-have features as a team.",
+                  "Break the work into GitHub issues with acceptance criteria and an owner for each.",
+                  "Set up the shared repository with branch protection and a README.",
+                  "Plan the demo: what you will show and how you will prove it works."
+                ],
+                "acceptance": [
+                  "Every must-have feature has at least one issue with acceptance criteria.",
+                  "Each team member owns at least one issue.",
+                  "Your mentor approves the plan before the build starts."
+                ],
+                "submission": "report",
+                "stretch": "Write a test plan that says how each feature will be checked before the demo."
+              }
             }
           ],
           "projects": [],
@@ -130,11 +307,12 @@
       ],
       "capstone": "A complete beginner-to-builder capstone where your team ships a working software product with a front end, API, data model and version-controlled workflow.",
       "outcomes": [
-        "Write clear, readable programs and debug them confidently",
-        "Use Git, branches and pull requests in a team workflow",
-        "Build basic APIs and connect them to a database",
-        "Build front-end interfaces that work with real backend data",
-        "Plan and ship a complete beginner-level project as a team"
+        "Write clear, readable C# programs and debug them confidently",
+        "Use Git, branches and pull requests in a team workflow from the first day",
+        "Model data in a relational database and build basic APIs on it",
+        "Build accessible front-end pages that work with real backend data",
+        "Use AI assistants to learn and debug, and check their answers",
+        "Plan, design and ship a complete beginner-level project as a team"
       ]
     },
     {
@@ -145,7 +323,7 @@
       "shortTitle": "Practical AI",
       "tagline": "From core software skills to production-ready AI-powered applications.",
       "audience": "Learners who completed Foundations or have equivalent core coding skills",
-      "summary": "Learn to build software the way professional teams do, with AI in your toolkit from day one. You strengthen practical engineering depth across C# and .NET, Git, APIs, databases, tests, Azure, AI coding assistants and coding agents, and LLM-powered features, and finish as a confident contributor to a real codebase.",
+      "summary": "Learn to build software the way professional teams do, with AI in your toolkit from day one. You strengthen practical engineering depth across C# and .NET, Git, APIs, databases, tests and CI, React with TypeScript, Azure, AI coding assistants and coding agents, LLM features and MCP. Every module ends with a hands-on lab, and you finish as a confident contributor to a real codebase, ready for technical interviews.",
       "level": "Intermediate",
       "pace": "Milestone-based. You move forward when your work is ready, not when the calendar says so.",
       "format": "Mentor-led batches with weekly code reviews and team sprints",
@@ -160,50 +338,130 @@
         "C# & .NET",
         "Git & code review",
         "APIs & databases",
-        "Testing",
+        "Testing & CI",
+        "React & TypeScript",
         "Azure deployment",
         "Android & iOS intro",
-        "Extensions"
+        "Extensions",
+        "Interview readiness"
       ],
       "aiHighlights": [
         "Coding agents",
         "AI coding assistants",
         "Azure OpenAI",
-        "RAG"
+        "RAG",
+        "MCP basics"
       ],
       "milestones": [
         {
           "id": "code-foundations",
           "title": "Code like a professional",
-          "goal": "Write, debug and structure C# programs, and work in Git like a team engineer.",
+          "goal": "Write well-structured C#, work in Git like a team engineer, and use AI assistants critically from the first day.",
           "modules": [
             {
-              "title": "Programming fundamentals with C#",
+              "title": "Professional C# and .NET",
               "topics": [
-                "C# and .NET basics",
-                "Problem solving",
-                "Data structures",
-                "Debugging",
+                "Object-oriented design",
+                "Collections & LINQ",
+                "Async & error handling",
+                "Data structures & problem solving",
                 "Clean, readable code"
-              ]
+              ],
+              "lab": {
+                "title": "Library domain model",
+                "brief": "Model a small domain in idiomatic C# and prove its rules with tests.",
+                "tasks": [
+                  "Model books, members and loans as classes with clear responsibilities.",
+                  "Use LINQ to answer three questions, such as overdue loans, most borrowed books and members with fines.",
+                  "Handle errors consistently, with exceptions or result types.",
+                  "Write unit tests for the rules: loan limits, fines and returns."
+                ],
+                "acceptance": [
+                  "Every business rule is covered by a passing test.",
+                  "No duplicated logic, and no method longer than about 30 lines.",
+                  "The code passes `dotnet format` and builds with no warnings."
+                ],
+                "submission": "code",
+                "stretch": "Load the data asynchronously from a JSON file."
+              }
             },
             {
               "title": "Developer tooling",
               "topics": [
                 "Terminal & PowerShell",
-                "Visual Studio & VS Code",
+                "Visual Studio & VS Code debugging",
                 "NuGet & npm",
-                "Environment setup"
-              ]
+                "Environment setup & configuration"
+              ],
+              "lab": {
+                "title": "Script your setup",
+                "brief": "Make your project easy for a new teammate to run, and debug a real failure.",
+                "tasks": [
+                  "Write a PowerShell script that checks the required tools and versions.",
+                  "Add a NuGet package and use it in the code.",
+                  "Read configuration from `appsettings` and environment variables instead of hard-coded values.",
+                  "Debug a failing test with breakpoints and write down the root cause."
+                ],
+                "acceptance": [
+                  "A new teammate can run the script and build the solution using only the README.",
+                  "No secrets or machine-specific paths are in the repository.",
+                  "The root-cause note explains the bug in two or three sentences."
+                ],
+                "submission": "code",
+                "stretch": "Add a dev container definition so the project opens ready to run."
+              }
             },
             {
               "title": "Git & collaboration",
               "topics": [
-                "Branching",
+                "Branching strategies",
                 "Pull requests on GitHub",
                 "Code review",
                 "Resolving conflicts"
-              ]
+              ],
+              "lab": {
+                "title": "Team feature branches",
+                "brief": "Deliver three features in parallel as a team without breaking `main`.",
+                "tasks": [
+                  "In a team of three, each build one feature on a branch and open a pull request.",
+                  "Review two pull requests with actionable comments.",
+                  "Resolve conflicts by rebasing or merging, and keep the history readable.",
+                  "Protect `main` so every change needs a review."
+                ],
+                "acceptance": [
+                  "Each pull request has a description, a linked issue and at least one approval.",
+                  "`main` builds and passes tests after every merge.",
+                  "The history tells the story of each change."
+                ],
+                "submission": "code",
+                "stretch": "Add a CODEOWNERS file."
+              }
+            },
+            {
+              "title": "AI-assisted development",
+              "topics": [
+                "AI coding assistants in the editor",
+                "Prompting and planning tasks",
+                "Reviewing AI-generated code",
+                "Responsible AI use"
+              ],
+              "lab": {
+                "title": "Pair with an assistant",
+                "brief": "Build a feature with an AI assistant and take full responsibility for what you merge.",
+                "tasks": [
+                  "Write a short plan for a small feature from an issue before you prompt.",
+                  "Use an AI assistant in the editor to implement it from your plan.",
+                  "Review the generated code line by line, write tests for it, and fix what is wrong.",
+                  "Record in the pull request what the assistant got right, what it got wrong and what you changed."
+                ],
+                "acceptance": [
+                  "The feature is merged with tests that you wrote or checked.",
+                  "The pull request names at least one defect you caught in the AI output.",
+                  "You can explain all merged code without the assistant."
+                ],
+                "submission": "code",
+                "stretch": "Compare two assistants on the same task and record the differences."
+              }
             }
           ],
           "projects": [
@@ -213,7 +471,7 @@
         {
           "id": "apis-and-data",
           "title": "Build APIs and data",
-          "goal": "Design a database and expose it through a well-tested ASP.NET Core API.",
+          "goal": "Design a database and expose it through a well-tested ASP.NET Core API that CI checks on every change.",
           "modules": [
             {
               "title": "Web & APIs with ASP.NET Core",
@@ -223,7 +481,24 @@
                 "ASP.NET Core Web APIs",
                 "Real-time with SignalR",
                 "Authentication basics"
-              ]
+              ],
+              "lab": {
+                "title": "Event booking API",
+                "brief": "Build an API for events and bookings that stays correct when many users act at once.",
+                "tasks": [
+                  "Build REST endpoints for events and bookings, with input validation.",
+                  "Return problem details and the right status code for every error.",
+                  "Add authentication so that only signed-in users can book.",
+                  "Push live seat counts to clients with SignalR."
+                ],
+                "acceptance": [
+                  "The OpenAPI document describes every endpoint.",
+                  "Booking without signing in returns 401.",
+                  "An event cannot be overbooked, even when two clients book at the same moment."
+                ],
+                "submission": "code",
+                "stretch": "Add rate limiting to the booking endpoint."
+              }
             },
             {
               "title": "Databases",
@@ -232,7 +507,24 @@
                 "Data modelling",
                 "Entity Framework Core",
                 "Migrations"
-              ]
+              ],
+              "lab": {
+                "title": "Schema and migrations",
+                "brief": "Turn your data model into a database that builds itself and protects its own data.",
+                "tasks": [
+                  "Design the schema with keys, constraints and indexes.",
+                  "Implement it with Entity Framework Core and migrations.",
+                  "Seed realistic sample data.",
+                  "Write one query in raw SQL and compare it with the LINQ version."
+                ],
+                "acceptance": [
+                  "The database builds from migrations alone.",
+                  "Constraints reject invalid data.",
+                  "The main list endpoint has no N+1 queries, shown in the logs."
+                ],
+                "submission": "code",
+                "stretch": "Write a migration that changes a column without losing data."
+              }
             },
             {
               "title": "Testing & quality",
@@ -240,54 +532,147 @@
                 "Unit & integration tests with xUnit",
                 "Linting & formatting",
                 "Test-driven habits"
-              ]
+              ],
+              "lab": {
+                "title": "Test the API",
+                "brief": "Prove your API works, and keeps working, with automated tests.",
+                "tasks": [
+                  "Write unit tests for the business rules.",
+                  "Write integration tests that run against a real test database.",
+                  "Build one feature test-first and show the red and green commits.",
+                  "Turn on code analysers and fix every warning."
+                ],
+                "acceptance": [
+                  "Tests cover success and failure for every endpoint.",
+                  "All tests run with one command and need no manual setup.",
+                  "Zero analyser warnings."
+                ],
+                "submission": "code",
+                "stretch": "Measure coverage and add tests for the weakest area."
+              }
+            },
+            {
+              "title": "Continuous integration",
+              "topics": [
+                "GitHub Actions basics",
+                "Running tests on every pull request",
+                "Branch protection & required checks"
+              ],
+              "lab": {
+                "title": "CI pipeline",
+                "brief": "Make it impossible to merge code that breaks the build or the tests.",
+                "tasks": [
+                  "Add a GitHub Actions workflow that builds, checks formatting and runs tests on every pull request.",
+                  "Make the check required before merging.",
+                  "Break a test on purpose in a pull request and show CI blocking it.",
+                  "Cache dependencies to speed up the run."
+                ],
+                "acceptance": [
+                  "Every pull request shows a passing or failing check.",
+                  "A pull request with a failing test cannot be merged.",
+                  "The workflow file is readable and commented."
+                ],
+                "submission": "code",
+                "stretch": "Publish test results as a summary on the pull request."
+              }
             }
           ],
           "projects": [
-            "A REST API backed by a relational database, with automated tests"
+            "A REST API backed by a relational database, with automated tests that run in CI on every pull request"
           ]
         },
         {
           "id": "full-stack-cloud",
           "title": "Ship a full-stack app to Azure",
-          "goal": "Build a front end for your API and deploy the whole app to the cloud.",
+          "goal": "Build a React front end for your API and deploy the whole app to Azure through a pipeline.",
           "modules": [
             {
-              "title": "Web front end",
+              "title": "React with TypeScript",
               "topics": [
-                "HTML & CSS",
-                "Blazor",
-                "React with TypeScript",
-                "Accessibility basics"
-              ]
+                "TypeScript essentials",
+                "Components, props & state",
+                "Calling APIs & handling errors",
+                "Accessibility in practice"
+              ],
+              "lab": {
+                "title": "Booking front end",
+                "brief": "Build a typed, accessible React front end for your booking API.",
+                "tasks": [
+                  "Build typed components for the event list, event detail and booking form.",
+                  "Call your API and show loading, empty and error states.",
+                  "Validate the form in the browser and show errors returned by the server.",
+                  "Test the app with the keyboard only and check screen-reader labels."
+                ],
+                "acceptance": [
+                  "Strict TypeScript with no `any`.",
+                  "Every API state has a visible UI.",
+                  "The Lighthouse accessibility score is 90 or above."
+                ],
+                "submission": "code",
+                "stretch": "Add component tests for the booking form."
+              }
             },
             {
               "title": "Cloud basics on Azure",
               "topics": [
                 "Deploying to Azure App Service",
                 "Environments & configuration",
+                "Deploying from GitHub Actions",
                 "Logs & Application Insights"
-              ]
+              ],
+              "lab": {
+                "title": "Deploy through a pipeline",
+                "brief": "Ship your app to staging and production without any manual steps.",
+                "tasks": [
+                  "Create staging and production environments on Azure App Service.",
+                  "Extend your workflow to deploy to staging on merge and to production after approval.",
+                  "Keep connection strings in app settings, not in code.",
+                  "Send logs and requests to Application Insights and find one real request."
+                ],
+                "acceptance": [
+                  "A merge to `main` reaches staging with no manual steps.",
+                  "A production deploy needs an approval.",
+                  "You can show a request trace in Application Insights."
+                ],
+                "submission": "demo",
+                "stretch": "Add a health-check endpoint and an alert when it fails."
+              }
             }
           ],
           "projects": [
-            "A full-stack web application deployed to Azure"
+            "A full-stack web application deployed to Azure through a CI/CD pipeline"
           ]
         },
         {
           "id": "ai-engineering",
           "title": "Engineer with AI",
-          "goal": "Work productively with coding agents and add LLM and RAG features to an app.",
+          "goal": "Delegate work to coding agents safely, add LLM and RAG features to an app, and connect agents to tools with MCP.",
           "modules": [
             {
-              "title": "AI-assisted development & coding agents",
+              "title": "Coding agents",
               "topics": [
-                "AI coding assistants",
                 "Coding agents: GitHub Copilot, Claude Code, OpenAI Codex & Cursor",
-                "Prompting and planning tasks for agents",
-                "Reviewing AI-generated code",
-                "Responsible AI use"
-              ]
+                "Delegating a ticket to an agent",
+                "Agent instruction files & context",
+                "Reviewing agent pull requests"
+              ],
+              "lab": {
+                "title": "Agent sprint",
+                "brief": "Delegate real issues to a coding agent and hold its work to the same standard as a teammate’s.",
+                "tasks": [
+                  "Write an AGENTS.md for your repository with build, test and style rules.",
+                  "Delegate two well-scoped issues to a coding agent.",
+                  "Review its pull requests as strictly as a human’s and request changes where needed.",
+                  "Compare quality and defects against one issue you completed yourself."
+                ],
+                "acceptance": [
+                  "Agent pull requests are merged only after tests and review pass.",
+                  "Review comments show at least one real defect you caught.",
+                  "The comparison is backed by evidence from the pull requests, not opinion."
+                ],
+                "submission": "report",
+                "stretch": "Give the same issue to a second agent and compare the results."
+              }
             },
             {
               "title": "Building with LLMs",
@@ -296,7 +681,49 @@
                 "Azure OpenAI APIs & tool calling",
                 "Embeddings & Azure AI Search",
                 "Intro to RAG"
-              ]
+              ],
+              "lab": {
+                "title": "Ask your documents",
+                "brief": "Build a question-answering feature over your own documents, and measure how good it really is.",
+                "tasks": [
+                  "Index a set of documents with embeddings in Azure AI Search.",
+                  "Build an endpoint that answers questions and cites its sources.",
+                  "Add one tool call, such as looking up a record in your database.",
+                  "Build a test set of 20 questions with expected answers and score your system."
+                ],
+                "acceptance": [
+                  "Every answer cites its sources.",
+                  "The score on your test set is recorded, and each failure is analysed.",
+                  "No prompts with secrets and no keys are in source code."
+                ],
+                "submission": "code",
+                "stretch": "Compare two chunking strategies on your test set."
+              }
+            },
+            {
+              "title": "Intro to MCP",
+              "topics": [
+                "What MCP is",
+                "Connecting an agent to MCP servers",
+                "Using MCP tools safely"
+              ],
+              "lab": {
+                "title": "Connect an MCP server",
+                "brief": "Give an agent a real tool through MCP, with no more access than it needs.",
+                "tasks": [
+                  "Connect a coding agent to an existing MCP server, such as GitHub or a database.",
+                  "Use it to complete a real task and save the transcript.",
+                  "Review the permissions the server asks for and remove any it does not need.",
+                  "Write down what could go wrong if the agent misused the tool."
+                ],
+                "acceptance": [
+                  "The task is completed through MCP, with the transcript as evidence.",
+                  "Permissions are least-privilege and documented.",
+                  "At least two risks are listed, each with a mitigation."
+                ],
+                "submission": "notes",
+                "stretch": "Write a small MCP server with one read-only tool."
+              }
             }
           ],
           "projects": [
@@ -306,26 +733,43 @@
         {
           "id": "platforms-intro",
           "title": "Explore platforms",
-          "goal": "Understand how mobile apps, extensions and AI plugins are built, and ship a first one.",
+          "goal": "Understand how mobile apps, extensions and AI apps are built, and ship a first build on the platform track you choose.",
           "modules": [
             {
               "title": "Introduction to platforms",
               "topics": [
-                "Android with Kotlin & Jetpack Compose",
-                "iOS with Swift & SwiftUI",
-                "Browser & VS Code extensions",
+                "Track A: Android with Kotlin & Jetpack Compose",
+                "Track B: iOS with Swift & SwiftUI (needs a Mac)",
+                "Track C: Browser & VS Code extensions",
                 "A first look at ChatGPT, Claude & Teams apps"
-              ]
+              ],
+              "lab": {
+                "title": "First build on your track",
+                "brief": "Choose one platform track and ship a small build that uses your own API.",
+                "tasks": [
+                  "Choose one track and set up its tools.",
+                  "Build a small app or extension that calls your own API.",
+                  "Handle offline and error states.",
+                  "Package it so your mentor can install and try it."
+                ],
+                "acceptance": [
+                  "Your mentor installs and uses it from your instructions alone.",
+                  "Errors are handled with clear messages.",
+                  "The README explains how the platform differs from the web app you built."
+                ],
+                "submission": "demo",
+                "stretch": "Publish to a test channel, such as internal testing, TestFlight or an unlisted store listing."
+              }
             }
           ],
           "projects": [
-            "A first platform build: a browser or VS Code extension, or a simple Android or iOS app"
+            "A first build on your chosen track: a browser or VS Code extension, or a simple Android or iOS app"
           ]
         },
         {
           "id": "team-capstone",
           "title": "Deliver as a team: capstone",
-          "goal": "Plan, build and demo a real product with your team, the way client teams work.",
+          "goal": "Plan, build and demo a real product with your team, and get ready to explain your work in interviews.",
           "modules": [
             {
               "title": "Project execution",
@@ -334,25 +778,68 @@
                 "Issue tracking",
                 "Estimation",
                 "Demos & retrospectives"
-              ]
+              ],
+              "lab": {
+                "title": "Sprint zero",
+                "brief": "Set your team up to deliver the capstone in sprints, the way client teams work.",
+                "tasks": [
+                  "Write the product brief and a prioritised backlog with acceptance criteria.",
+                  "Estimate the first sprint and assign an owner to each item.",
+                  "Set up the repository, CI, environments and a definition of done.",
+                  "Run sprint planning and record the decisions."
+                ],
+                "acceptance": [
+                  "Every backlog item is small enough to finish in one sprint.",
+                  "The definition of done includes tests, review and deployment.",
+                  "Your mentor approves the sprint plan."
+                ],
+                "submission": "report",
+                "stretch": "Set up a project board with automation for issue status."
+              }
+            },
+            {
+              "title": "Interview readiness",
+              "topics": [
+                "Data structures & algorithms practice",
+                "Complexity analysis (Big O)",
+                "System design basics for interviews",
+                "Explaining your projects",
+                "Mock technical interviews"
+              ],
+              "lab": {
+                "title": "Mock interview loop",
+                "brief": "Practise the technical interview the way employers run it, and act on the feedback.",
+                "tasks": [
+                  "Solve five problems on arrays, hash maps, trees or graphs, stating the time and space complexity of each.",
+                  "Explain a design for a small system, such as a URL shortener, on a whiteboard.",
+                  "Prepare a short walkthrough of your capstone, including one trade-off you made.",
+                  "Take a mock interview with a mentor and act on the feedback."
+                ],
+                "acceptance": [
+                  "Solutions are correct, tested and state their complexity.",
+                  "Mock interview feedback is recorded with an action for each point.",
+                  "Your walkthrough is short, clear and names your own contribution."
+                ],
+                "submission": "presentation",
+                "stretch": "Do a second mock interview with a different mentor."
+              }
             }
           ],
-          "projects": [
-            "A team sprint project delivered through issues, pull requests and code review"
-          ],
+          "projects": [],
           "capstone": true
         }
       ],
       "capstone": "A deployed, tested full-stack application with an AI-powered feature, built by your team from a real brief: planned in sprints, reviewed through pull requests and demonstrated to mentors.",
       "outcomes": [
-        "Write, debug and structure programs with confidence",
+        "Write, debug and structure C# programs with confidence",
         "Use Git, pull requests and code review as part of a team",
         "Design a database and expose it through a well-tested API",
-        "Deploy a working application to the cloud",
+        "Run automated tests in CI on every change",
+        "Deploy a working application to the cloud through a pipeline",
         "Use AI coding assistants and coding agents such as GitHub Copilot, Claude Code, OpenAI Codex and Cursor productively, and review their output critically",
-        "Add LLM and RAG features to an application",
+        "Add LLM and RAG features to an application and connect agents to tools with MCP",
         "Explain how mobile apps, extensions and AI plugins are built, and ship a first one",
-        "Pick up a ticket in an unfamiliar codebase and deliver it"
+        "Solve technical interview problems and explain your own projects clearly"
       ]
     },
     {
@@ -384,6 +871,7 @@
       "aiHighlights": [
         "Agentic AI",
         "MCP",
+        "AI security",
         "Teams & chat agents",
         "Production RAG",
         "LLM evaluations"
@@ -392,7 +880,7 @@
         {
           "id": "system-design",
           "title": "Design systems",
-          "goal": "Turn requirements into an architecture and defend the trade-offs in a review.",
+          "goal": "Turn requirements into a secure architecture and defend the trade-offs in a review.",
           "modules": [
             {
               "title": "System design & architecture",
@@ -402,7 +890,24 @@
                 "Data & caching",
                 "Events & messaging",
                 "Design docs"
-              ]
+              ],
+              "lab": {
+                "title": "Architecture review",
+                "brief": "Design a multi-service system from requirements and defend it in front of reviewers.",
+                "tasks": [
+                  "Write requirements, including load, latency and availability targets.",
+                  "Propose an architecture with service boundaries, data stores, caching and messaging.",
+                  "Record two decisions as architecture decision records (ADRs) with the alternatives.",
+                  "Present to a peer reviewer and update the design after the review."
+                ],
+                "acceptance": [
+                  "Every requirement maps to a part of the design.",
+                  "Each ADR states the context, the decision and its consequences.",
+                  "Every reviewer question is answered in the document."
+                ],
+                "submission": "report",
+                "stretch": "Estimate the monthly Azure cost of the design."
+              }
             },
             {
               "title": "Security in production",
@@ -411,7 +916,24 @@
                 "Secrets with Azure Key Vault",
                 "Dependency hygiene",
                 "Secure defaults"
-              ]
+              ],
+              "lab": {
+                "title": "Threat model and secrets",
+                "brief": "Find the main threats to your system and close them before go-live.",
+                "tasks": [
+                  "Draw a data-flow diagram and run a STRIDE threat model.",
+                  "Move every secret to Azure Key Vault and use managed identity.",
+                  "Add Microsoft Entra ID sign-in with role-based access.",
+                  "Scan dependencies and fix every high-severity issue."
+                ],
+                "acceptance": [
+                  "No secrets in code, configuration files or pipeline logs.",
+                  "A user without the right role gets 403.",
+                  "The threat model lists a mitigation for each of the top five threats."
+                ],
+                "submission": "code",
+                "stretch": "Add secret scanning to CI."
+              }
             }
           ],
           "projects": [
@@ -430,7 +952,24 @@
                 "Compute & storage",
                 "Infrastructure as code with Bicep",
                 "Cost awareness"
-              ]
+              ],
+              "lab": {
+                "title": "Infrastructure as code",
+                "brief": "Describe your whole environment in code so it can be rebuilt at any time.",
+                "tasks": [
+                  "Describe the network, compute and storage for your service in Bicep.",
+                  "Deploy a development environment from scratch.",
+                  "Parameterise it for development and production.",
+                  "Tag every resource and set a budget alert."
+                ],
+                "acceptance": [
+                  "The environment can be deleted and recreated with one command.",
+                  "No manual changes are made in the Azure portal.",
+                  "A cost estimate and a budget alert are in place."
+                ],
+                "submission": "code",
+                "stretch": "Show what-if previews of infrastructure changes on pull requests."
+              }
             },
             {
               "title": "Containers & orchestration",
@@ -439,7 +978,24 @@
                 "Azure Container Apps",
                 "AKS basics",
                 "Environments"
-              ]
+              ],
+              "lab": {
+                "title": "Containerise and run",
+                "brief": "Package your service as a container and run it so that it heals and scales itself.",
+                "tasks": [
+                  "Write a multi-stage Dockerfile that produces a small image running as a non-root user.",
+                  "Run the service and its dependencies locally with Docker Compose.",
+                  "Deploy to Azure Container Apps with health probes.",
+                  "Scale on HTTP load and capture the evidence."
+                ],
+                "acceptance": [
+                  "The image builds reproducibly and runs as non-root.",
+                  "Unhealthy containers are restarted automatically.",
+                  "Scaling out and back in is shown with evidence."
+                ],
+                "submission": "code",
+                "stretch": "Deploy the same image to AKS."
+              }
             },
             {
               "title": "CI/CD pipelines",
@@ -448,7 +1004,24 @@
                 "Release strategies",
                 "Rollbacks",
                 "Feature flags"
-              ]
+              ],
+              "lab": {
+                "title": "Safe release pipeline",
+                "brief": "Build a pipeline that ships safely and can undo a bad release.",
+                "tasks": [
+                  "Build a pipeline: build, test, scan, deploy to staging, approve, deploy to production.",
+                  "Release a change behind a feature flag.",
+                  "Run a blue-green or canary release.",
+                  "Roll back a bad release on purpose."
+                ],
+                "acceptance": [
+                  "A failing test or security scan stops the pipeline.",
+                  "Rollback restores the previous version without manual server changes.",
+                  "Every production change traces back to a commit and an approval."
+                ],
+                "submission": "code",
+                "stretch": "Roll back automatically when health checks fail after a release."
+              }
             }
           ],
           "projects": [
@@ -458,7 +1031,7 @@
         {
           "id": "operate",
           "title": "Operate in production",
-          "goal": "Keep a live service healthy, and respond calmly when something breaks.",
+          "goal": "Keep a live service healthy under load, and respond calmly when something breaks.",
           "modules": [
             {
               "title": "Observability",
@@ -467,16 +1040,51 @@
                 "Structured logging & KQL",
                 "Tracing with OpenTelemetry",
                 "Alerting"
-              ]
+              ],
+              "lab": {
+                "title": "Instrument the service",
+                "brief": "Make your service explain itself when something goes wrong.",
+                "tasks": [
+                  "Add structured logs, metrics and OpenTelemetry traces.",
+                  "Build a dashboard for the four golden signals: latency, traffic, errors and saturation.",
+                  "Write KQL queries that find the slowest endpoints and the most common errors.",
+                  "Create alerts on user-facing symptoms, not internal causes."
+                ],
+                "acceptance": [
+                  "One request can be followed across services by its trace id.",
+                  "The dashboard shows at a glance whether the service is healthy.",
+                  "Every alert links to a runbook."
+                ],
+                "submission": "code",
+                "stretch": "Add synthetic availability tests."
+              }
             },
             {
               "title": "Reliability engineering",
               "topics": [
                 "SLIs & SLOs",
                 "Error budgets",
+                "Load testing with Azure Load Testing",
                 "Capacity planning",
                 "Scalability"
-              ]
+              ],
+              "lab": {
+                "title": "SLOs and load testing",
+                "brief": "Define what reliable means for your users, then find out where your service breaks.",
+                "tasks": [
+                  "Define SLIs and SLOs for two user journeys.",
+                  "Run a load test with Azure Load Testing to find the breaking point.",
+                  "Fix one bottleneck and test again.",
+                  "Calculate the error budget and agree a release policy for when it runs out."
+                ],
+                "acceptance": [
+                  "SLOs are measured from your own telemetry.",
+                  "Load test results before and after the fix are recorded.",
+                  "The capacity plan states the limits and what to do when you reach them."
+                ],
+                "submission": "report",
+                "stretch": "Test what happens when a dependency fails, with a chaos experiment."
+              }
             },
             {
               "title": "Incident management",
@@ -485,7 +1093,24 @@
                 "Runbooks",
                 "Troubleshooting",
                 "Blameless postmortems"
-              ]
+              ],
+              "lab": {
+                "title": "Incident drill",
+                "brief": "Restore a broken service under pressure, then learn from it without blame.",
+                "tasks": [
+                  "Write runbooks for your top three alerts.",
+                  "Take part in a drill where a mentor breaks the system without warning.",
+                  "Post regular status updates while you troubleshoot.",
+                  "Write a blameless postmortem with follow-up actions."
+                ],
+                "acceptance": [
+                  "The service is restored using your runbooks.",
+                  "The timeline and impact are recorded accurately.",
+                  "Every postmortem action has an owner."
+                ],
+                "submission": "report",
+                "stretch": "Run the next drill as incident commander."
+              }
             }
           ],
           "projects": [
@@ -496,7 +1121,7 @@
         {
           "id": "agentic-ai",
           "title": "Build agentic AI",
-          "goal": "Build, evaluate and operate AI agents and RAG systems that are safe to run.",
+          "goal": "Build, secure, evaluate and operate AI agents and RAG systems that are safe to run.",
           "modules": [
             {
               "title": "Agentic AI systems",
@@ -506,7 +1131,24 @@
                 "Tool use & planning",
                 "Multi-agent workflows",
                 "Human-in-the-loop"
-              ]
+              ],
+              "lab": {
+                "title": "Build a bounded agent",
+                "brief": "Build an agent that gets real work done but cannot act beyond its limits.",
+                "tasks": [
+                  "Build an agent with Microsoft Agent Framework that plans and uses at least two tools.",
+                  "Add a human approval step before any action that changes data.",
+                  "Log every step, tool call and decision.",
+                  "Define stop conditions so it cannot loop forever."
+                ],
+                "acceptance": [
+                  "The agent completes the scenario end to end.",
+                  "No write action happens without approval.",
+                  "The logs explain every decision the agent made."
+                ],
+                "submission": "code",
+                "stretch": "Split the work across two cooperating agents."
+              }
             },
             {
               "title": "MCP & AI integrations",
@@ -515,7 +1157,50 @@
                 "Building MCP servers",
                 "Connecting agents to tools & data",
                 "Permissions & guardrails"
-              ]
+              ],
+              "lab": {
+                "title": "Ship an MCP server",
+                "brief": "Expose your own API to agents through MCP, safely.",
+                "tasks": [
+                  "Build an MCP server that exposes tools over your own API.",
+                  "Scope permissions per tool and validate every input.",
+                  "Connect it to your agent and to a coding assistant.",
+                  "Write contract tests for each tool."
+                ],
+                "acceptance": [
+                  "Tools reject invalid or out-of-scope input.",
+                  "Read and write tools have separate permissions.",
+                  "The tests run in CI."
+                ],
+                "submission": "code",
+                "stretch": "Add OAuth so each user only reaches their own data."
+              }
+            },
+            {
+              "title": "AI security",
+              "topics": [
+                "Prompt injection & jailbreaks",
+                "Tool permissions & least privilege",
+                "Data leakage & exfiltration",
+                "Red-teaming agents"
+              ],
+              "lab": {
+                "title": "Red-team your agent",
+                "brief": "Attack your own agent the way an adversary would, then close the gaps.",
+                "tasks": [
+                  "Write at least ten attacks: direct and indirect prompt injection, jailbreaks and data-exfiltration attempts.",
+                  "Run them against your agent and record the results.",
+                  "Add defences: isolate untrusted input, allow-list tools, filter output and require approvals.",
+                  "Run the attacks again and add them to your evaluation suite."
+                ],
+                "acceptance": [
+                  "Every attack and its result is documented.",
+                  "After the fixes, no attack triggers an unapproved write or leaks a secret.",
+                  "The attacks run automatically with your evaluations."
+                ],
+                "submission": "report",
+                "stretch": "Swap attack sets with another team and test each other’s agents."
+              }
             },
             {
               "title": "Production RAG & LLMOps",
@@ -524,11 +1209,28 @@
                 "Evaluations",
                 "LLM observability",
                 "Cost, latency & safety"
-              ]
+              ],
+              "lab": {
+                "title": "Evaluate and monitor RAG",
+                "brief": "Measure the quality of a RAG system continuously and stop regressions reaching users.",
+                "tasks": [
+                  "Build an evaluation set with expected answers and sources.",
+                  "Measure retrieval quality, groundedness and answer quality.",
+                  "Track cost and latency for every request.",
+                  "Add a quality gate to CI that fails on a regression."
+                ],
+                "acceptance": [
+                  "Metrics are tracked over time, not measured once.",
+                  "A prompt or model change that lowers quality is blocked.",
+                  "The cost per request is known."
+                ],
+                "submission": "code",
+                "stretch": "A/B test two retrieval settings."
+              }
             }
           ],
           "projects": [
-            "An AI agent that uses tools through MCP servers, with guardrails and evaluations",
+            "An AI agent that uses tools through MCP servers, with guardrails, red-team tests and evaluations",
             "A production RAG service with retrieval-quality, cost and latency monitoring"
           ]
         },
@@ -544,7 +1246,24 @@
                 "ChatGPT apps & Claude connectors",
                 "GitHub Apps & Actions",
                 "Publishing, store review & distribution"
-              ]
+              ],
+              "lab": {
+                "title": "Publish an agent",
+                "brief": "Take your agent to real users on a platform they already use.",
+                "tasks": [
+                  "Package your agent for one platform: Microsoft Teams, ChatGPT, Claude or GitHub.",
+                  "Follow the platform’s review guidelines for permissions, privacy and content.",
+                  "Test with real users and fix the top issues.",
+                  "Submit for review or publish to a test audience."
+                ],
+                "acceptance": [
+                  "Your mentor can install it from your instructions.",
+                  "A privacy note states what data is used and stored.",
+                  "User feedback and your fixes are documented."
+                ],
+                "submission": "demo",
+                "stretch": "Ship the agent to a second platform."
+              }
             }
           ],
           "projects": [
@@ -564,7 +1283,24 @@
                 "Go-live checklist",
                 "Incident drill",
                 "Postmortem & demo"
-              ]
+              ],
+              "lab": {
+                "title": "Go-live readiness review",
+                "brief": "Prove your capstone is ready for real users before it goes live.",
+                "tasks": [
+                  "Complete a go-live checklist: SLOs, alerts, runbooks, rollback, security and evaluations.",
+                  "Run a load test and an incident drill on the capstone.",
+                  "Fix every blocking finding.",
+                  "Present the readiness review to your mentors."
+                ],
+                "acceptance": [
+                  "Every checklist item has evidence.",
+                  "No blocking findings are open at go-live.",
+                  "Mentors sign off the review."
+                ],
+                "submission": "presentation",
+                "stretch": "Invite a reviewer from outside your team."
+              }
             }
           ],
           "projects": [],
@@ -575,9 +1311,10 @@
       "outcomes": [
         "Design systems and defend the architecture trade-offs",
         "Build pipelines that test, release and roll back safely",
-        "Run services in the cloud with monitoring, logging and alerting",
+        "Run services in the cloud with monitoring, logging, alerting and load testing",
         "Respond to incidents calmly and lead a blameless postmortem",
         "Build, evaluate and operate AI agents and RAG systems safely",
+        "Defend AI agents against prompt injection, data leakage and tool misuse",
         "Connect agents to real tools and data with MCP",
         "Ship agents and plugins on platforms like Microsoft Teams, ChatGPT, Claude and GitHub",
         "Join a client project and support a live system from day one"
@@ -626,7 +1363,24 @@
                 "Architecture walkthroughs",
                 "Issue triage and sprint planning",
                 "Definition of done"
-              ]
+              ],
+              "lab": {
+                "title": "Onboarding brief",
+                "brief": "Show that you understand the product and codebase before you change them.",
+                "tasks": [
+                  "Write a one-page summary of the product, its users and its architecture.",
+                  "Set up the project locally and run its tests.",
+                  "Pick a first issue with your lead and restate its acceptance criteria in your own words.",
+                  "List your open questions and get them answered."
+                ],
+                "acceptance": [
+                  "Your lead confirms the summary is accurate.",
+                  "Local setup works, and any gaps you found are fixed in the docs.",
+                  "The issue is agreed with your lead before you start coding."
+                ],
+                "submission": "notes",
+                "stretch": "Improve the project’s onboarding docs with a pull request."
+              }
             },
             {
               "title": "Engineering baseline in the squad",
@@ -635,7 +1389,24 @@
                 "Review expectations",
                 "Release workflow",
                 "Runbook usage"
-              ]
+              ],
+              "lab": {
+                "title": "First change to production",
+                "brief": "Take one small change all the way through the squad’s real process.",
+                "tasks": [
+                  "Deliver a small fix following the squad’s branch, review and release process.",
+                  "Respond to every review comment.",
+                  "Follow the release and verify the change in production.",
+                  "Write a short note on what you learned about the process."
+                ],
+                "acceptance": [
+                  "The change is merged, released and verified in production.",
+                  "Every review comment is resolved, not ignored.",
+                  "The release followed the runbook."
+                ],
+                "submission": "code",
+                "stretch": "Pair with a reviewer on someone else’s pull request."
+              }
             }
           ],
           "projects": [
@@ -654,7 +1425,24 @@
                 "Front-end integration",
                 "Test automation in CI",
                 "Instrumentation and logging"
-              ]
+              ],
+              "lab": {
+                "title": "Feature slice",
+                "brief": "Deliver a customer feature in thin, releasable slices.",
+                "tasks": [
+                  "Break a customer feature into thin slices with your lead.",
+                  "Deliver the first slice with backend, front end and tests.",
+                  "Instrument the feature’s success metric.",
+                  "Demo the slice to the squad."
+                ],
+                "acceptance": [
+                  "Each slice can be released on its own.",
+                  "Tests in CI cover the slice.",
+                  "The success metric is visible on a dashboard."
+                ],
+                "submission": "code",
+                "stretch": "Write the user documentation for the feature."
+              }
             },
             {
               "title": "Quality and release readiness",
@@ -663,7 +1451,24 @@
                 "Rollout checklists",
                 "Release notes",
                 "Post-release verification"
-              ]
+              ],
+              "lab": {
+                "title": "Release with confidence",
+                "brief": "Release your feature safely and prove it works for real users.",
+                "tasks": [
+                  "Write a regression plan for the feature.",
+                  "Prepare the rollout checklist and release notes.",
+                  "Release behind a flag to a small group of users first.",
+                  "Verify the release with metrics and logs afterwards."
+                ],
+                "acceptance": [
+                  "Release notes make sense to people who are not engineers.",
+                  "The rollback plan has been tested.",
+                  "The post-release check is recorded with evidence."
+                ],
+                "submission": "report",
+                "stretch": "Automate one manual regression check."
+              }
             }
           ],
           "projects": [
@@ -682,7 +1487,24 @@
                 "Incident response playbooks",
                 "SLO-focused improvements",
                 "Root-cause analysis"
-              ]
+              ],
+              "lab": {
+                "title": "Shadow on-call",
+                "brief": "Learn how a live system really behaves by working alongside on-call engineers.",
+                "tasks": [
+                  "Shadow an on-call shift and log every alert.",
+                  "Investigate one alert or incident to its root cause.",
+                  "Propose an improvement that protects an SLO.",
+                  "Update a runbook with what you learned."
+                ],
+                "acceptance": [
+                  "The alert log is complete.",
+                  "The on-call engineer reviews and agrees your root-cause analysis.",
+                  "Your runbook change is merged."
+                ],
+                "submission": "report",
+                "stretch": "Lead the next shift handover."
+              }
             },
             {
               "title": "AI production quality",
@@ -691,7 +1513,24 @@
                 "Guardrail validation",
                 "Evaluation reports",
                 "Cost and latency improvements"
-              ]
+              ],
+              "lab": {
+                "title": "AI quality report",
+                "brief": "Measure how a live AI feature performs and ship one improvement.",
+                "tasks": [
+                  "Review a sample of real AI interactions, following the project’s privacy rules.",
+                  "Measure retrieval and answer quality against the evaluation set.",
+                  "Test the guardrails with adversarial inputs.",
+                  "Propose and ship one improvement."
+                ],
+                "acceptance": [
+                  "The report is based on data, not anecdotes.",
+                  "Every guardrail gap is logged as an issue.",
+                  "The improvement is measured before and after."
+                ],
+                "submission": "report",
+                "stretch": "Add your new test cases to the evaluation suite."
+              }
             }
           ],
           "projects": [
@@ -710,7 +1549,24 @@
                 "Architecture and trade-off notes",
                 "Operational outcomes",
                 "Career readiness review"
-              ]
+              ],
+              "lab": {
+                "title": "Case study and handover",
+                "brief": "Turn your internship work into evidence an employer can check, and hand it over cleanly.",
+                "tasks": [
+                  "Write a case study: the problem, your contribution, your decisions and the results.",
+                  "Link merged pull requests, dashboards and reviews as evidence.",
+                  "Hand over your open work with notes.",
+                  "Rehearse your showcase presentation with a mentor."
+                ],
+                "acceptance": [
+                  "Every claim in the case study is backed by a link.",
+                  "Someone can continue your open work without asking you.",
+                  "Mentor feedback is reflected in the final version."
+                ],
+                "submission": "presentation",
+                "stretch": "Publish a public version that respects client confidentiality."
+              }
             }
           ],
           "projects": [],
@@ -729,7 +1585,7 @@
   ],
   "skillsMatrix": [
     {
-      "skill": "Programming fundamentals (Python/C#/TypeScript)",
+      "skill": "Programming fundamentals (C#, with JavaScript and TypeScript for the web)",
       "stages": {
         "foundations": "Introduced",
         "practical-ai": "Practised",
@@ -765,6 +1621,15 @@
       }
     },
     {
+      "skill": "Testing, CI and quality engineering",
+      "stages": {
+        "foundations": "Introduced",
+        "practical-ai": "Practised",
+        "production-agentic": "Production-ready",
+        "internship": "Production-ready"
+      }
+    },
+    {
       "skill": "Cloud deployment and operations",
       "stages": {
         "foundations": "—",
@@ -774,7 +1639,7 @@
       }
     },
     {
-      "skill": "Testing and quality engineering",
+      "skill": "AI-assisted development and coding agents",
       "stages": {
         "foundations": "Introduced",
         "practical-ai": "Practised",
@@ -795,7 +1660,16 @@
       "skill": "Agent workflows and MCP integrations",
       "stages": {
         "foundations": "—",
-        "practical-ai": "Practised",
+        "practical-ai": "Introduced",
+        "production-agentic": "Production-ready",
+        "internship": "Production-ready"
+      }
+    },
+    {
+      "skill": "AI security and evaluations",
+      "stages": {
+        "foundations": "—",
+        "practical-ai": "Introduced",
         "production-agentic": "Production-ready",
         "internship": "Production-ready"
       }
@@ -815,6 +1689,15 @@
         "foundations": "—",
         "practical-ai": "Introduced",
         "production-agentic": "Production-ready",
+        "internship": "Production-ready"
+      }
+    },
+    {
+      "skill": "Technical interviews and data structures",
+      "stages": {
+        "foundations": "—",
+        "practical-ai": "Practised",
+        "production-agentic": "Practised",
         "internship": "Production-ready"
       }
     }

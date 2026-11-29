@@ -19,9 +19,11 @@ Move from simulations to live delivery. In this internship path, you join Produc
 - Consistent quality in production simulations and incident handling
 - Readiness for delivery accountability in a real team
 
-## Milestones
+## How each module works
 
-Work through the milestones in order. Each one groups related modules around a single goal and ends with a project that a mentor reviews before you move on.
+Work through the lessons, then finish the module lab. A lab is complete only when every task is done and every acceptance criterion is met, with evidence you can show your mentor. Each milestone ends with a project that a mentor reviews before you move on.
+
+## Milestones
 
 ### Milestone 1: Join a delivery squad
 
@@ -29,17 +31,59 @@ Work through the milestones in order. Each one groups related modules around a s
 
 #### Project onboarding and context
 
+Lessons:
+
 - Domain understanding
 - Architecture walkthroughs
 - Issue triage and sprint planning
 - Definition of done
 
+**Module lab: Onboarding brief**
+
+Show that you understand the product and codebase before you change them.
+
+Tasks:
+
+1. Write a one-page summary of the product, its users and its architecture.
+2. Set up the project locally and run its tests.
+3. Pick a first issue with your lead and restate its acceptance criteria in your own words.
+4. List your open questions and get them answered.
+
+Done when:
+
+- Your lead confirms the summary is accurate.
+- Local setup works, and any gaps you found are fixed in the docs.
+- The issue is agreed with your lead before you start coding.
+
+Submit: Written notes. Stretch: Improve the project’s onboarding docs with a pull request.
+
 #### Engineering baseline in the squad
+
+Lessons:
 
 - Branch strategy
 - Review expectations
 - Release workflow
 - Runbook usage
+
+**Module lab: First change to production**
+
+Take one small change all the way through the squad’s real process.
+
+Tasks:
+
+1. Deliver a small fix following the squad’s branch, review and release process.
+2. Respond to every review comment.
+3. Follow the release and verify the change in production.
+4. Write a short note on what you learned about the process.
+
+Done when:
+
+- The change is merged, released and verified in production.
+- Every review comment is resolved, not ignored.
+- The release followed the runbook.
+
+Submit: Code in your repository. Stretch: Pair with a reviewer on someone else’s pull request.
 
 **Milestone project:**
 
@@ -51,17 +95,59 @@ Work through the milestones in order. Each one groups related modules around a s
 
 #### Feature engineering
 
+Lessons:
+
 - Backend and API delivery
 - Front-end integration
 - Test automation in CI
 - Instrumentation and logging
 
+**Module lab: Feature slice**
+
+Deliver a customer feature in thin, releasable slices.
+
+Tasks:
+
+1. Break a customer feature into thin slices with your lead.
+2. Deliver the first slice with backend, front end and tests.
+3. Instrument the feature’s success metric.
+4. Demo the slice to the squad.
+
+Done when:
+
+- Each slice can be released on its own.
+- Tests in CI cover the slice.
+- The success metric is visible on a dashboard.
+
+Submit: Code in your repository. Stretch: Write the user documentation for the feature.
+
 #### Quality and release readiness
+
+Lessons:
 
 - Regression strategy
 - Rollout checklists
 - Release notes
 - Post-release verification
+
+**Module lab: Release with confidence**
+
+Release your feature safely and prove it works for real users.
+
+Tasks:
+
+1. Write a regression plan for the feature.
+2. Prepare the rollout checklist and release notes.
+3. Release behind a flag to a small group of users first.
+4. Verify the release with metrics and logs afterwards.
+
+Done when:
+
+- Release notes make sense to people who are not engineers.
+- The rollback plan has been tested.
+- The post-release check is recorded with evidence.
+
+Submit: Written report. Stretch: Automate one manual regression check.
 
 **Milestone project:**
 
@@ -73,17 +159,59 @@ Work through the milestones in order. Each one groups related modules around a s
 
 #### Production operations
 
+Lessons:
+
 - On-call shadowing
 - Incident response playbooks
 - SLO-focused improvements
 - Root-cause analysis
 
+**Module lab: Shadow on-call**
+
+Learn how a live system really behaves by working alongside on-call engineers.
+
+Tasks:
+
+1. Shadow an on-call shift and log every alert.
+2. Investigate one alert or incident to its root cause.
+3. Propose an improvement that protects an SLO.
+4. Update a runbook with what you learned.
+
+Done when:
+
+- The alert log is complete.
+- The on-call engineer reviews and agrees your root-cause analysis.
+- Your runbook change is merged.
+
+Submit: Written report. Stretch: Lead the next shift handover.
+
 #### AI production quality
+
+Lessons:
 
 - Prompt and retrieval quality checks
 - Guardrail validation
 - Evaluation reports
 - Cost and latency improvements
+
+**Module lab: AI quality report**
+
+Measure how a live AI feature performs and ship one improvement.
+
+Tasks:
+
+1. Review a sample of real AI interactions, following the project’s privacy rules.
+2. Measure retrieval and answer quality against the evaluation set.
+3. Test the guardrails with adversarial inputs.
+4. Propose and ship one improvement.
+
+Done when:
+
+- The report is based on data, not anecdotes.
+- Every guardrail gap is logged as an issue.
+- The improvement is measured before and after.
+
+Submit: Written report. Stretch: Add your new test cases to the evaluation suite.
 
 **Milestone project:**
 
@@ -95,10 +223,31 @@ Work through the milestones in order. Each one groups related modules around a s
 
 #### Professional portfolio and handover
 
+Lessons:
+
 - Delivery case study
 - Architecture and trade-off notes
 - Operational outcomes
 - Career readiness review
+
+**Module lab: Case study and handover**
+
+Turn your internship work into evidence an employer can check, and hand it over cleanly.
+
+Tasks:
+
+1. Write a case study: the problem, your contribution, your decisions and the results.
+2. Link merged pull requests, dashboards and reviews as evidence.
+3. Hand over your open work with notes.
+4. Rehearse your showcase presentation with a mentor.
+
+Done when:
+
+- Every claim in the case study is backed by a link.
+- Someone can continue your open work without asking you.
+- Mentor feedback is reflected in the final version.
+
+Submit: Presentation. Stretch: Publish a public version that respects client confidentiality.
 
 **Capstone project:**
 

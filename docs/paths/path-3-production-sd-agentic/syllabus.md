@@ -19,15 +19,19 @@ Learn what happens after the code is written. You design systems, build AI agent
 - Comfortable building and testing a web API with a database
 - Working knowledge of Git, pull requests and code review
 
-## Milestones
+## How each module works
 
-Work through the milestones in order. Each one groups related modules around a single goal and ends with a project that a mentor reviews before you move on.
+Work through the lessons, then finish the module lab. A lab is complete only when every task is done and every acceptance criterion is met, with evidence you can show your mentor. Each milestone ends with a project that a mentor reviews before you move on.
+
+## Milestones
 
 ### Milestone 1: Design systems
 
-**Goal:** Turn requirements into an architecture and defend the trade-offs in a review.
+**Goal:** Turn requirements into a secure architecture and defend the trade-offs in a review.
 
 #### System design & architecture
+
+Lessons:
 
 - Requirements & trade-offs
 - Service boundaries
@@ -35,12 +39,52 @@ Work through the milestones in order. Each one groups related modules around a s
 - Events & messaging
 - Design docs
 
+**Module lab: Architecture review**
+
+Design a multi-service system from requirements and defend it in front of reviewers.
+
+Tasks:
+
+1. Write requirements, including load, latency and availability targets.
+2. Propose an architecture with service boundaries, data stores, caching and messaging.
+3. Record two decisions as architecture decision records (ADRs) with the alternatives.
+4. Present to a peer reviewer and update the design after the review.
+
+Done when:
+
+- Every requirement maps to a part of the design.
+- Each ADR states the context, the decision and its consequences.
+- Every reviewer question is answered in the document.
+
+Submit: Written report. Stretch: Estimate the monthly Azure cost of the design.
+
 #### Security in production
+
+Lessons:
 
 - Microsoft Entra ID & access control
 - Secrets with Azure Key Vault
 - Dependency hygiene
 - Secure defaults
+
+**Module lab: Threat model and secrets**
+
+Find the main threats to your system and close them before go-live.
+
+Tasks:
+
+1. Draw a data-flow diagram and run a STRIDE threat model.
+2. Move every secret to Azure Key Vault and use managed identity.
+3. Add Microsoft Entra ID sign-in with role-based access.
+4. Scan dependencies and fix every high-severity issue.
+
+Done when:
+
+- No secrets in code, configuration files or pipeline logs.
+- A user without the right role gets 403.
+- The threat model lists a mitigation for each of the top five threats.
+
+Submit: Code in your repository. Stretch: Add secret scanning to CI.
 
 **Milestone project:**
 
@@ -52,24 +96,87 @@ Work through the milestones in order. Each one groups related modules around a s
 
 #### Cloud infrastructure on Azure
 
+Lessons:
+
 - Networking
 - Compute & storage
 - Infrastructure as code with Bicep
 - Cost awareness
 
+**Module lab: Infrastructure as code**
+
+Describe your whole environment in code so it can be rebuilt at any time.
+
+Tasks:
+
+1. Describe the network, compute and storage for your service in Bicep.
+2. Deploy a development environment from scratch.
+3. Parameterise it for development and production.
+4. Tag every resource and set a budget alert.
+
+Done when:
+
+- The environment can be deleted and recreated with one command.
+- No manual changes are made in the Azure portal.
+- A cost estimate and a budget alert are in place.
+
+Submit: Code in your repository. Stretch: Show what-if previews of infrastructure changes on pull requests.
+
 #### Containers & orchestration
+
+Lessons:
 
 - Docker
 - Azure Container Apps
 - AKS basics
 - Environments
 
+**Module lab: Containerise and run**
+
+Package your service as a container and run it so that it heals and scales itself.
+
+Tasks:
+
+1. Write a multi-stage Dockerfile that produces a small image running as a non-root user.
+2. Run the service and its dependencies locally with Docker Compose.
+3. Deploy to Azure Container Apps with health probes.
+4. Scale on HTTP load and capture the evidence.
+
+Done when:
+
+- The image builds reproducibly and runs as non-root.
+- Unhealthy containers are restarted automatically.
+- Scaling out and back in is shown with evidence.
+
+Submit: Code in your repository. Stretch: Deploy the same image to AKS.
+
 #### CI/CD pipelines
+
+Lessons:
 
 - GitHub Actions & Azure DevOps Pipelines
 - Release strategies
 - Rollbacks
 - Feature flags
+
+**Module lab: Safe release pipeline**
+
+Build a pipeline that ships safely and can undo a bad release.
+
+Tasks:
+
+1. Build a pipeline: build, test, scan, deploy to staging, approve, deploy to production.
+2. Release a change behind a feature flag.
+3. Run a blue-green or canary release.
+4. Roll back a bad release on purpose.
+
+Done when:
+
+- A failing test or security scan stops the pipeline.
+- Rollback restores the previous version without manual server changes.
+- Every production change traces back to a commit and an approval.
+
+Submit: Code in your repository. Stretch: Roll back automatically when health checks fail after a release.
 
 **Milestone project:**
 
@@ -77,28 +184,92 @@ Work through the milestones in order. Each one groups related modules around a s
 
 ### Milestone 3: Operate in production
 
-**Goal:** Keep a live service healthy, and respond calmly when something breaks.
+**Goal:** Keep a live service healthy under load, and respond calmly when something breaks.
 
 #### Observability
+
+Lessons:
 
 - Azure Monitor & Application Insights
 - Structured logging & KQL
 - Tracing with OpenTelemetry
 - Alerting
 
+**Module lab: Instrument the service**
+
+Make your service explain itself when something goes wrong.
+
+Tasks:
+
+1. Add structured logs, metrics and OpenTelemetry traces.
+2. Build a dashboard for the four golden signals: latency, traffic, errors and saturation.
+3. Write KQL queries that find the slowest endpoints and the most common errors.
+4. Create alerts on user-facing symptoms, not internal causes.
+
+Done when:
+
+- One request can be followed across services by its trace id.
+- The dashboard shows at a glance whether the service is healthy.
+- Every alert links to a runbook.
+
+Submit: Code in your repository. Stretch: Add synthetic availability tests.
+
 #### Reliability engineering
+
+Lessons:
 
 - SLIs & SLOs
 - Error budgets
+- Load testing with Azure Load Testing
 - Capacity planning
 - Scalability
 
+**Module lab: SLOs and load testing**
+
+Define what reliable means for your users, then find out where your service breaks.
+
+Tasks:
+
+1. Define SLIs and SLOs for two user journeys.
+2. Run a load test with Azure Load Testing to find the breaking point.
+3. Fix one bottleneck and test again.
+4. Calculate the error budget and agree a release policy for when it runs out.
+
+Done when:
+
+- SLOs are measured from your own telemetry.
+- Load test results before and after the fix are recorded.
+- The capacity plan states the limits and what to do when you reach them.
+
+Submit: Written report. Stretch: Test what happens when a dependency fails, with a chaos experiment.
+
 #### Incident management
+
+Lessons:
 
 - On-call practice
 - Runbooks
 - Troubleshooting
 - Blameless postmortems
+
+**Module lab: Incident drill**
+
+Restore a broken service under pressure, then learn from it without blame.
+
+Tasks:
+
+1. Write runbooks for your top three alerts.
+2. Take part in a drill where a mentor breaks the system without warning.
+3. Post regular status updates while you troubleshoot.
+4. Write a blameless postmortem with follow-up actions.
+
+Done when:
+
+- The service is restored using your runbooks.
+- The timeline and impact are recorded accurately.
+- Every postmortem action has an owner.
+
+Submit: Written report. Stretch: Run the next drill as incident commander.
 
 **Milestone projects:**
 
@@ -107,9 +278,11 @@ Work through the milestones in order. Each one groups related modules around a s
 
 ### Milestone 4: Build agentic AI
 
-**Goal:** Build, evaluate and operate AI agents and RAG systems that are safe to run.
+**Goal:** Build, secure, evaluate and operate AI agents and RAG systems that are safe to run.
 
 #### Agentic AI systems
+
+Lessons:
 
 - Agent architectures
 - Microsoft Agent Framework
@@ -117,23 +290,112 @@ Work through the milestones in order. Each one groups related modules around a s
 - Multi-agent workflows
 - Human-in-the-loop
 
+**Module lab: Build a bounded agent**
+
+Build an agent that gets real work done but cannot act beyond its limits.
+
+Tasks:
+
+1. Build an agent with Microsoft Agent Framework that plans and uses at least two tools.
+2. Add a human approval step before any action that changes data.
+3. Log every step, tool call and decision.
+4. Define stop conditions so it cannot loop forever.
+
+Done when:
+
+- The agent completes the scenario end to end.
+- No write action happens without approval.
+- The logs explain every decision the agent made.
+
+Submit: Code in your repository. Stretch: Split the work across two cooperating agents.
+
 #### MCP & AI integrations
+
+Lessons:
 
 - Model Context Protocol (MCP)
 - Building MCP servers
 - Connecting agents to tools & data
 - Permissions & guardrails
 
+**Module lab: Ship an MCP server**
+
+Expose your own API to agents through MCP, safely.
+
+Tasks:
+
+1. Build an MCP server that exposes tools over your own API.
+2. Scope permissions per tool and validate every input.
+3. Connect it to your agent and to a coding assistant.
+4. Write contract tests for each tool.
+
+Done when:
+
+- Tools reject invalid or out-of-scope input.
+- Read and write tools have separate permissions.
+- The tests run in CI.
+
+Submit: Code in your repository. Stretch: Add OAuth so each user only reaches their own data.
+
+#### AI security
+
+Lessons:
+
+- Prompt injection & jailbreaks
+- Tool permissions & least privilege
+- Data leakage & exfiltration
+- Red-teaming agents
+
+**Module lab: Red-team your agent**
+
+Attack your own agent the way an adversary would, then close the gaps.
+
+Tasks:
+
+1. Write at least ten attacks: direct and indirect prompt injection, jailbreaks and data-exfiltration attempts.
+2. Run them against your agent and record the results.
+3. Add defences: isolate untrusted input, allow-list tools, filter output and require approvals.
+4. Run the attacks again and add them to your evaluation suite.
+
+Done when:
+
+- Every attack and its result is documented.
+- After the fixes, no attack triggers an unapproved write or leaks a secret.
+- The attacks run automatically with your evaluations.
+
+Submit: Written report. Stretch: Swap attack sets with another team and test each other’s agents.
+
 #### Production RAG & LLMOps
+
+Lessons:
 
 - Retrieval with Azure AI Search
 - Evaluations
 - LLM observability
 - Cost, latency & safety
 
+**Module lab: Evaluate and monitor RAG**
+
+Measure the quality of a RAG system continuously and stop regressions reaching users.
+
+Tasks:
+
+1. Build an evaluation set with expected answers and sources.
+2. Measure retrieval quality, groundedness and answer quality.
+3. Track cost and latency for every request.
+4. Add a quality gate to CI that fails on a regression.
+
+Done when:
+
+- Metrics are tracked over time, not measured once.
+- A prompt or model change that lowers quality is blocked.
+- The cost per request is known.
+
+Submit: Code in your repository. Stretch: A/B test two retrieval settings.
+
 **Milestone projects:**
 
-- An AI agent that uses tools through MCP servers, with guardrails and evaluations
+- An AI agent that uses tools through MCP servers, with guardrails, red-team tests and evaluations
 - A production RAG service with retrieval-quality, cost and latency monitoring
 
 ### Milestone 5: Ship agents on platforms
@@ -142,10 +404,31 @@ Work through the milestones in order. Each one groups related modules around a s
 
 #### Agents & apps on platforms
 
+Lessons:
+
 - Microsoft Teams agents
 - ChatGPT apps & Claude connectors
 - GitHub Apps & Actions
 - Publishing, store review & distribution
+
+**Module lab: Publish an agent**
+
+Take your agent to real users on a platform they already use.
+
+Tasks:
+
+1. Package your agent for one platform: Microsoft Teams, ChatGPT, Claude or GitHub.
+2. Follow the platform’s review guidelines for permissions, privacy and content.
+3. Test with real users and fix the top issues.
+4. Submit for review or publish to a test audience.
+
+Done when:
+
+- Your mentor can install it from your instructions.
+- A privacy note states what data is used and stored.
+- User feedback and your fixes are documented.
+
+Submit: Live demo. Stretch: Ship the agent to a second platform.
 
 **Milestone project:**
 
@@ -157,11 +440,32 @@ Work through the milestones in order. Each one groups related modules around a s
 
 #### Capstone delivery
 
+Lessons:
+
 - Design review
 - Build & release
 - Go-live checklist
 - Incident drill
 - Postmortem & demo
+
+**Module lab: Go-live readiness review**
+
+Prove your capstone is ready for real users before it goes live.
+
+Tasks:
+
+1. Complete a go-live checklist: SLOs, alerts, runbooks, rollback, security and evaluations.
+2. Run a load test and an incident drill on the capstone.
+3. Fix every blocking finding.
+4. Present the readiness review to your mentors.
+
+Done when:
+
+- Every checklist item has evidence.
+- No blocking findings are open at go-live.
+- Mentors sign off the review.
+
+Submit: Presentation. Stretch: Invite a reviewer from outside your team.
 
 **Capstone project:**
 
@@ -173,9 +477,10 @@ When you finish, you will be able to:
 
 - Design systems and defend the architecture trade-offs
 - Build pipelines that test, release and roll back safely
-- Run services in the cloud with monitoring, logging and alerting
+- Run services in the cloud with monitoring, logging, alerting and load testing
 - Respond to incidents calmly and lead a blameless postmortem
 - Build, evaluate and operate AI agents and RAG systems safely
+- Defend AI agents against prompt injection, data leakage and tool misuse
 - Connect agents to real tools and data with MCP
 - Ship agents and plugins on platforms like Microsoft Teams, ChatGPT, Claude and GitHub
 - Join a client project and support a live system from day one
@@ -189,6 +494,7 @@ When you finish, you will be able to:
 - Incident response
 - Agentic AI
 - MCP
+- AI security
 - Teams & chat agents
 - Production RAG
 - LLM evaluations

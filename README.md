@@ -43,7 +43,7 @@ npm run test
 
 - App shell: Vite and React (`src/main.tsx`, `src/App.tsx`)
 - Components: reusable navigation and path cards (`src/components`)
-- Syllabus: canonical detailed syllabus (`src/data/syllabus.json`), typed for the app in `src/data/curriculum.ts`; per-path `syllabus.md` pages are generated with `npm run generate:syllabus`
+- Syllabus: canonical detailed syllabus (`src/data/syllabus.json`), typed for the app in `src/data/curriculum.ts`; per-path index, syllabus, milestone, module and lab pages in `docs/paths/` are generated with `npm run generate:syllabus`
 - Styles: Launchpad-inspired design system (`src/styles.css`)
 - Brand assets: shared Launchpad icons (`public`, `assets/icons`)
 - Source content: Doc-style curriculum and policy pages (`docs/paths`, `docs/resources`, `schemas`)
@@ -51,7 +51,7 @@ npm run test
 
 ## Dependency rationale
 
-- React and React Router: learner navigation, path pages, and lesson routes.
+- React and React Router: learner navigation, path pages, lesson and lab routes.
 - Vite: fast local development and static production builds.
 - TypeScript: typed curriculum and component contracts.
 - AJV: validate structured content metadata against JSON schemas.
