@@ -1,0 +1,19 @@
+---
+title: Checking an AI answer
+---
+%% caption: Run the code, test edge cases and compare with official documentation before you trust an AI answer.
+flowchart TB
+  answer{{"AI answer"}}
+  run["Run the code"]
+  edge["Try edge cases"]
+  docs["Check official docs"]
+  ok{"All good?"}
+  use["Use it, and note<br/>what you checked"]
+  fix["Correct it or<br/>ask again"]
+  answer --> run --> edge --> docs --> ok
+  ok -->|"yes"| use
+  ok -->|"no"| fix
+  class answer agent
+  class run,edge,docs service
+  class use data
+  class fix external

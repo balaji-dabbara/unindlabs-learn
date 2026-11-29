@@ -1,0 +1,14 @@
+---
+title: Learning with AI, the right way round
+---
+%% caption: Try first, then use AI to explain and review, then prove your understanding without it.
+flowchart LR
+  try["Try it yourself"]
+  ask{{"Ask AI to explain<br/>or review"}}
+  check["Check against<br/>official docs"]
+  own["Explain it in<br/>your own words"]
+  try --> ask --> check --> own
+  own -.->|"still unsure"| try
+  class try,own client
+  class ask agent
+  class check service

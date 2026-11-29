@@ -1,0 +1,14 @@
+---
+title: How a console application works
+---
+%% caption: A console app reads text from the keyboard, processes it and writes text back to the terminal.
+sequenceDiagram
+  actor User
+  participant Terminal
+  participant App as Console app
+  User->>Terminal: types dotnet run
+  Terminal->>App: starts the program
+  App->>Terminal: What is your name?
+  User->>Terminal: Asha
+  Terminal->>App: Asha
+  App->>Terminal: Hello, Asha!

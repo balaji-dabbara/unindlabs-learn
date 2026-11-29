@@ -1,0 +1,76 @@
+---
+contentType: lesson
+lessonId: lesson-generating-tests-with-ai
+pathId: path-1
+moduleId: module-ai-assisted-development
+title: Generating tests with AI
+objectives:
+  - 'Ask for tests of normal, edge and error cases'
+  - Check each generated test asserts real behaviour
+  - Delete or fix tests that are wrong or meaningless
+estimatedEffort: milestone-based
+---
+
+<!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->
+
+# Lesson: Generating tests with AI
+
+Module: [AI-assisted development](../modules/module-ai-assisted-development.md)
+
+AI assistants can suggest test cases quickly, including edge cases you might miss. You still decide which tests are correct and useful.
+
+## Key concepts
+
+- Ask for tests of normal, edge and error cases
+- Check each generated test asserts real behaviour
+- Delete or fix tests that are wrong or meaningless
+
+## Diagram
+
+**Generating tests with AI.** The assistant proposes tests; you run them and keep only the ones that check real, correct behaviour.
+
+```mermaid
+flowchart LR
+  fn["Function to test"]
+  ai{{"AI suggests tests"}}
+  run["Run the tests"]
+  review{"Correct and<br/>meaningful?"}
+  keep[("Keep the test")]
+  drop["Fix or delete it"]
+  fn --> ai --> run --> review
+  review -->|"yes"| keep
+  review -->|"no"| drop
+  class fn client
+  class ai agent
+  class run service
+  class keep data
+  class drop external
+%% Shared Unind styles, appended to every diagram. Use them with `class <node ids> <style>`.
+  classDef user fill:#fff4ec,stroke:#f26a21,color:#7a3410
+  classDef client fill:#eef2fa,stroke:#142b5c,color:#142b5c
+  classDef service fill:#142b5c,stroke:#142b5c,color:#ffffff
+  classDef data fill:#e8f5ee,stroke:#257f55,color:#174f35
+  classDef queue fill:#f5f7fb,stroke:#68738b,color:#2b3550
+  classDef agent fill:#fde7d9,stroke:#c2500f,color:#7a3410
+  classDef external fill:#ffffff,stroke:#68738b,color:#2b3550,stroke-dasharray:6 4
+```
+
+## Try it
+
+Ask an assistant for unit tests for one function, run them, and keep only the ones that are correct and useful.
+
+## Common mistakes
+
+- Tests that pass because they test nothing
+- Accepting tests that encode a bug as expected behaviour
+
+## Check your understanding
+
+1. How can a test pass but prove nothing?
+2. Who decides what the correct behaviour is?
+
+## Learn more from official sources
+
+- [Unit testing with dotnet test (Microsoft Learn)](https://learn.microsoft.com/en-us/dotnet/core/testing/unit-testing-with-dotnet-test)
+
+Next: the module lab, [Improve code with an AI assistant](../exercises/exercise-ai-assisted-development.md). On the learning platform: <https://learn.unindlabs.com/paths/foundations/lessons/generating-tests-with-ai>

@@ -1,0 +1,17 @@
+---
+title: Where a hosted app runs
+---
+%% caption: A host runs your app on a server with a public address and gives it its configuration and secrets.
+flowchart LR
+  users(["Users"])
+  dns["yourapp.example.com"]
+  host["Host<br/>App Service or container"]
+  config[("Configuration<br/>and secrets")]
+  db[("Database")]
+  users --> dns --> host
+  config --> host
+  host --> db
+  class users user
+  class dns external
+  class host service
+  class config,db data

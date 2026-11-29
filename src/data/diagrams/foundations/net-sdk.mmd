@@ -1,0 +1,16 @@
+---
+title: What the .NET SDK does
+---
+%% caption: The dotnet command creates a project from a template, builds it into a program and runs it.
+flowchart LR
+  new["dotnet new console"]
+  project["Project files<br/>Program.cs, .csproj"]
+  build["dotnet build"]
+  output[("Compiled program<br/>bin/")]
+  run["dotnet run"]
+  result(["Output in the terminal"])
+  new --> project --> build --> output --> run --> result
+  class new,build,run service
+  class project client
+  class output data
+  class result user

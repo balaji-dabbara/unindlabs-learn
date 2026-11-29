@@ -1,0 +1,19 @@
+---
+title: Two kinds of error
+---
+%% caption: Compiler errors stop the code from building. Runtime errors happen while the program runs and come with a stack trace.
+flowchart LR
+  code["Your code"]
+  compile{"Builds?"}
+  compileErr["Compiler error<br/>file, line, message"]
+  run{"Runs without<br/>an exception?"}
+  runtimeErr["Runtime error<br/>stack trace"]
+  ok(["Program works"])
+  code --> compile
+  compile -->|"no"| compileErr
+  compile -->|"yes"| run
+  run -->|"no"| runtimeErr
+  run -->|"yes"| ok
+  class code client
+  class compileErr,runtimeErr external
+  class ok user

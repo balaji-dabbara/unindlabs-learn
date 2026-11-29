@@ -1,0 +1,18 @@
+---
+title: What goes in a design note
+---
+%% caption: A one-page design note covers the goal, the design, the data and at least one decision with the alternative you rejected.
+flowchart LR
+  note["Design note"]
+  goal["Goal"]
+  diagram["Diagram of<br/>the main parts"]
+  data["Data model"]
+  decision["Decision"]
+  alt["Rejected alternative<br/>and why"]
+  note --> goal
+  note --> diagram
+  note --> data
+  note --> decision --> alt
+  class note service
+  class goal,diagram,data,decision client
+  class alt external

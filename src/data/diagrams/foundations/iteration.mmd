@@ -1,0 +1,13 @@
+---
+title: The iteration cycle
+---
+%% caption: Products improve in small cycles: build, release, learn from users, and improve again.
+flowchart LR
+  build["Build"]
+  release["Release"]
+  learn["Learn<br/>feedback and data"]
+  improve["Improve"]
+  build --> release --> learn --> improve --> build
+  class build,improve client
+  class release service
+  class learn queue

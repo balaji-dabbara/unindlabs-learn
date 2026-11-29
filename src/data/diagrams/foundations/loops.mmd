@@ -1,0 +1,16 @@
+---
+title: A loop that runs until the user stops
+---
+%% caption: The loop repeats its body while the condition is true, then the program carries on after it.
+flowchart TB
+  start["count = 0"]
+  read["Read input"]
+  quit{"Input is q?"}
+  add["Add mark,<br/>count = count + 1"]
+  done(["Print count and average"])
+  start --> read --> quit
+  quit -->|"no"| add --> read
+  quit -->|"yes"| done
+  class start,add service
+  class read client
+  class done user

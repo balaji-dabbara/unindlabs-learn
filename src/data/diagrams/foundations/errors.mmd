@@ -1,0 +1,16 @@
+---
+title: Two audiences for an error
+---
+%% caption: When something fails, the user sees a friendly message and engineers get the full details in the logs.
+flowchart LR
+  fail["Database call fails"]
+  handler["Error handler"]
+  user(["User sees:<br/>Something went wrong,<br/>please try again"])
+  logs[("Logs get:<br/>exception, stack trace,<br/>request id")]
+  fail --> handler
+  handler --> user
+  handler --> logs
+  class fail external
+  class handler service
+  class user user
+  class logs data

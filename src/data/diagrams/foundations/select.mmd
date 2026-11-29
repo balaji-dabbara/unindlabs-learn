@@ -1,0 +1,14 @@
+---
+title: How a SELECT query works
+---
+%% caption: The database finds the rows that match, keeps the columns you asked for and sorts them.
+flowchart LR
+  table[("BOOK table<br/>all rows")]
+  where["WHERE author = 'Narayan'"]
+  cols["SELECT title, year"]
+  order["ORDER BY year"]
+  result["Result rows"]
+  table --> where --> cols --> order --> result
+  class table data
+  class where,cols,order service
+  class result client

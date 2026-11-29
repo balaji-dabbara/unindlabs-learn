@@ -1,0 +1,16 @@
+---
+title: What to test
+---
+%% caption: Good testing covers the normal case, the edge cases and the error cases, before users find the bugs.
+flowchart TB
+  feature["Divide two numbers"]
+  normal["Normal case<br/>10 ÷ 2 = 5"]
+  edge["Edge case<br/>0 ÷ 5 = 0"]
+  error["Error case<br/>5 ÷ 0 shows an error"]
+  feature --> normal
+  feature --> edge
+  feature --> error
+  class feature service
+  class normal data
+  class edge queue
+  class error external

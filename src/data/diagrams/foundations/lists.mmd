@@ -1,0 +1,13 @@
+---
+title: A list grows and shrinks
+---
+%% caption: Unlike an array, a list can add and remove items. Items after a removed one move up.
+flowchart LR
+  l1["List<br/>Maths, Physics"]
+  add["Add Chemistry"]
+  l2["List<br/>Maths, Physics, Chemistry"]
+  remove["Remove Physics"]
+  l3["List<br/>Maths, Chemistry"]
+  l1 --> add --> l2 --> remove --> l3
+  class l1,l2,l3 data
+  class add,remove service

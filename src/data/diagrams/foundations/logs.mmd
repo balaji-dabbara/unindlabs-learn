@@ -1,0 +1,14 @@
+---
+title: Logging requests
+---
+%% caption: Each request writes structured log entries with a level, so you can search what happened later.
+sequenceDiagram
+  participant Client
+  participant API
+  participant Log as Log output
+  Client->>API: POST /tasks
+  API->>Log: Information: create task requested
+  API->>API: validate and save
+  API->>Log: Information: task 12 created in 18 ms
+  Client->>API: GET /tasks/99
+  API->>Log: Warning: task 99 not found

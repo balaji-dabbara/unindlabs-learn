@@ -31,7 +31,10 @@ async function diagramFor(pathId, lessonSlug, lessonTitle) {
     const title = front?.[1].match(/^title:\s*(.+)$/m)?.[1].trim() ?? lessonTitle;
     const body = front ? text.slice(front[0].length) : text;
     const caption = body.match(/^%%\s*caption:\s*(.+)$/m)?.[1].trim() ?? "";
-    return { kind: "mermaid", title, caption, source: `${body.replace(/^%%\s*caption:.*$/m, "").trim()}\n${diagramClasses}` };
+    const diagram = body.replace(/^%%\s*caption:.*$/m, "").trim();
+    // Shared styles (classDef) only apply to flowcharts.
+    const source = /^(flowchart|graph)\b/.test(diagram) ? `${diagram}\n${diagramClasses}` : diagram;
+    return { kind: "mermaid", title, caption, source };
   }
   const svg = await readFile(`${base}.svg`, "utf8").catch(() => null);
   if (svg !== null) {

@@ -1,0 +1,70 @@
+---
+contentType: lesson
+lessonId: lesson-iteration
+pathId: path-1
+moduleId: module-product-delivery
+title: Iteration
+objectives:
+  - Prioritise the improvements that matter most to users
+  - Deliver one small improvement at a time
+  - Measure whether the change helped
+estimatedEffort: milestone-based
+---
+
+<!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->
+
+# Lesson: Iteration
+
+Module: [Product delivery](../modules/module-product-delivery.md)
+
+Iteration means improving a product in small cycles: build, release, learn, improve. Real products are never finished; they get better step by step.
+
+## Key concepts
+
+- Prioritise the improvements that matter most to users
+- Deliver one small improvement at a time
+- Measure whether the change helped
+
+## Diagram
+
+**The iteration cycle.** Products improve in small cycles: build, release, learn from users, and improve again.
+
+```mermaid
+flowchart LR
+  build["Build"]
+  release["Release"]
+  learn["Learn<br/>feedback and data"]
+  improve["Improve"]
+  build --> release --> learn --> improve --> build
+  class build,improve client
+  class release service
+  class learn queue
+%% Shared Unind styles, appended to every diagram. Use them with `class <node ids> <style>`.
+  classDef user fill:#fff4ec,stroke:#f26a21,color:#7a3410
+  classDef client fill:#eef2fa,stroke:#142b5c,color:#142b5c
+  classDef service fill:#142b5c,stroke:#142b5c,color:#ffffff
+  classDef data fill:#e8f5ee,stroke:#257f55,color:#174f35
+  classDef queue fill:#f5f7fb,stroke:#68738b,color:#2b3550
+  classDef agent fill:#fde7d9,stroke:#c2500f,color:#7a3410
+  classDef external fill:#ffffff,stroke:#68738b,color:#2b3550,stroke-dasharray:6 4
+```
+
+## Try it
+
+Choose the most important feedback issue, deliver it through a pull request and show the change in a short second demo.
+
+## Common mistakes
+
+- Trying to fix everything at once
+- Changing things without checking if they helped
+
+## Check your understanding
+
+1. What is an iteration?
+2. How do you choose what to improve first?
+
+## Learn more from official sources
+
+- [What is DevOps? (Microsoft Learn)](https://learn.microsoft.com/en-us/devops/what-is-devops)
+
+Next: the module lab, [Rehearse, gather feedback, improve](../exercises/exercise-product-delivery.md). On the learning platform: <https://learn.unindlabs.com/paths/foundations/lessons/iteration>

@@ -1,0 +1,74 @@
+---
+contentType: lesson
+lessonId: lesson-delete
+pathId: path-1
+moduleId: module-sql-fundamentals
+title: DELETE
+objectives:
+  - Removing rows with `DELETE ... WHERE`
+  - Foreign keys can block or cascade deletes
+  - 'Soft deletes: marking rows inactive instead of removing them'
+estimatedEffort: milestone-based
+---
+
+<!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->
+
+# Lesson: DELETE
+
+Module: [SQL fundamentals](../modules/module-sql-fundamentals.md)
+
+`DELETE` removes rows. Because deleted data is hard to get back, professionals delete carefully, or mark rows as inactive instead.
+
+## Key concepts
+
+- Removing rows with `DELETE ... WHERE`
+- Foreign keys can block or cascade deletes
+- Soft deletes: marking rows inactive instead of removing them
+
+## Diagram
+
+**Deleting safely.** A foreign key can block deleting a member who still has loans. A soft delete marks the row inactive instead.
+
+```mermaid
+flowchart TB
+  req["Delete member 3"]
+  loans{"Member has loans?"}
+  blocked["Blocked by<br/>foreign key"]
+  soft["Soft delete:<br/>SET active = 0"]
+  hard[("DELETE row")]
+  req --> loans
+  loans -->|"yes"| blocked --> soft
+  loans -->|"no"| hard
+  class req client
+  class blocked external
+  class soft service
+  class hard data
+%% Shared Unind styles, appended to every diagram. Use them with `class <node ids> <style>`.
+  classDef user fill:#fff4ec,stroke:#f26a21,color:#7a3410
+  classDef client fill:#eef2fa,stroke:#142b5c,color:#142b5c
+  classDef service fill:#142b5c,stroke:#142b5c,color:#ffffff
+  classDef data fill:#e8f5ee,stroke:#257f55,color:#174f35
+  classDef queue fill:#f5f7fb,stroke:#68738b,color:#2b3550
+  classDef agent fill:#fde7d9,stroke:#c2500f,color:#7a3410
+  classDef external fill:#ffffff,stroke:#68738b,color:#2b3550,stroke-dasharray:6 4
+```
+
+## Try it
+
+Try to delete a member who still has loans, record what happens, then design a soft delete instead.
+
+## Common mistakes
+
+- `DELETE` without `WHERE`
+- Deleting rows that other tables still point to
+
+## Check your understanding
+
+1. What is a soft delete?
+2. How can a foreign key affect a delete?
+
+## Learn more from official sources
+
+- [DELETE (SQLite)](https://www.sqlite.org/lang_delete.html)
+
+Next: the module lab, [Query the library](../exercises/exercise-sql-fundamentals.md). On the learning platform: <https://learn.unindlabs.com/paths/foundations/lessons/delete>

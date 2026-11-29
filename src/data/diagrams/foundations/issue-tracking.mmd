@@ -1,0 +1,11 @@
+---
+title: The life of an issue
+---
+%% caption: An issue moves from the backlog to done, and is closed automatically by the pull request that delivers it.
+stateDiagram-v2
+  [*] --> Backlog: created with acceptance criteria
+  Backlog --> Ready: prioritised and assigned
+  Ready --> InProgress: work starts on a branch
+  InProgress --> InReview: pull request opened
+  InReview --> Done: PR merged, issue closed
+  Done --> [*]

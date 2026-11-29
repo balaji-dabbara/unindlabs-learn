@@ -1,0 +1,19 @@
+---
+title: The parts of a request and a response
+---
+%% caption: A request carries a method, URL, headers and an optional body. A response carries a status code, headers and a body.
+flowchart LR
+  subgraph req["Request"]
+    m["Method: POST"]
+    u["URL: /api/tasks"]
+    h["Header: Content-Type"]
+    b["Body: JSON task"]
+  end
+  subgraph res["Response"]
+    s["Status: 201 Created"]
+    rh["Header: Location"]
+    rb["Body: saved task"]
+  end
+  req -->|"sent to the server"| res
+  class m,u,h,b client
+  class s,rh,rb data

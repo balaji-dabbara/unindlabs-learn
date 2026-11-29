@@ -1,0 +1,17 @@
+---
+title: Running a manual test
+---
+%% caption: Follow each test case step by step, record what actually happened and report any failure with steps to reproduce.
+flowchart LR
+  cases["Written test cases"]
+  run["Follow the steps"]
+  compare{"Actual = expected?"}
+  pass[("Record pass<br/>with evidence")]
+  bug["Report a bug<br/>with steps to reproduce"]
+  cases --> run --> compare
+  compare -->|"yes"| pass
+  compare -->|"no"| bug
+  class cases client
+  class run service
+  class pass data
+  class bug external

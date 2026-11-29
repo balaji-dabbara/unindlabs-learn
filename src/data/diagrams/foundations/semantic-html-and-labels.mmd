@@ -1,0 +1,17 @@
+---
+title: What a screen reader hears
+---
+%% caption: Labels and semantic elements give each part of the page a name and role that assistive tools can announce.
+flowchart LR
+  field["input with a label"]
+  button["button: Add note"]
+  image["img with alt text"]
+  reader{{"Screen reader"}}
+  hears(["Note title, edit text.<br/>Add note, button.<br/>Logo, Unind Labs"])
+  field --> reader
+  button --> reader
+  image --> reader
+  reader --> hears
+  class field,button,image client
+  class reader agent
+  class hears user

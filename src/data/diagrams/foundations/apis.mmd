@@ -1,0 +1,18 @@
+---
+title: An API application
+---
+%% caption: An API has no screen. Other apps and developers call its endpoints and get data back, usually as JSON.
+flowchart LR
+  web["Web app"]
+  mobile["Mobile app"]
+  partner["Partner company"]
+  api["Weather API<br/>GET /forecast"]
+  db[("Weather data")]
+  web -->|"request"| api
+  mobile -->|"request"| api
+  partner -->|"request"| api
+  api --> db
+  class web,mobile client
+  class partner external
+  class api service
+  class db data

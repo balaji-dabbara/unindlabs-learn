@@ -1,0 +1,71 @@
+---
+contentType: lesson
+lessonId: lesson-deploy
+pathId: path-1
+moduleId: module-software-engineering-workflow
+title: Deploy
+objectives:
+  - 'Environments such as development, staging and production'
+  - Automated pipelines deploy the same way every time
+  - Every release needs a way to roll back
+estimatedEffort: milestone-based
+---
+
+<!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->
+
+# Lesson: Deploy
+
+Module: [Software engineering workflow](../modules/module-software-engineering-workflow.md)
+
+Deploying puts a new version of software where users can reach it. Good teams make deployment automatic, repeatable and easy to undo.
+
+## Key concepts
+
+- Environments such as development, staging and production
+- Automated pipelines deploy the same way every time
+- Every release needs a way to roll back
+
+## Diagram
+
+**Deploying through environments.** A new version moves through development and staging before production, and can always be rolled back.
+
+```mermaid
+flowchart LR
+  dev["Development<br/>your laptop"]
+  staging["Staging<br/>test like production"]
+  prod["Production<br/>real users"]
+  dev -->|"push"| staging
+  staging -->|"approved"| prod
+  prod -.->|"roll back if broken"| staging
+  class dev client
+  class staging queue
+  class prod data
+%% Shared Unind styles, appended to every diagram. Use them with `class <node ids> <style>`.
+  classDef user fill:#fff4ec,stroke:#f26a21,color:#7a3410
+  classDef client fill:#eef2fa,stroke:#142b5c,color:#142b5c
+  classDef service fill:#142b5c,stroke:#142b5c,color:#ffffff
+  classDef data fill:#e8f5ee,stroke:#257f55,color:#174f35
+  classDef queue fill:#f5f7fb,stroke:#68738b,color:#2b3550
+  classDef agent fill:#fde7d9,stroke:#c2500f,color:#7a3410
+  classDef external fill:#ffffff,stroke:#68738b,color:#2b3550,stroke-dasharray:6 4
+```
+
+## Try it
+
+Write the steps you would follow to release a new version of an app, and mark which ones could be automated.
+
+## Common mistakes
+
+- Deploying by hand from your own laptop
+- No plan for undoing a bad release
+
+## Check your understanding
+
+1. What is a staging environment for?
+2. Why automate deployment?
+
+## Learn more from official sources
+
+- [GitHub Actions documentation](https://docs.github.com/en/actions)
+
+Next: the module lab, [Trace the lifecycle of a feature](../exercises/exercise-software-engineering-workflow.md). On the learning platform: <https://learn.unindlabs.com/paths/foundations/lessons/deploy>

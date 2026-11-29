@@ -1,0 +1,60 @@
+---
+contentType: lesson
+lessonId: lesson-tables
+pathId: path-1
+moduleId: module-relational-databases
+title: Tables
+objectives:
+  - A table has named columns with data types
+  - Each table describes one kind of thing
+  - Tables are created with `CREATE TABLE`
+estimatedEffort: milestone-based
+---
+
+<!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->
+
+# Lesson: Tables
+
+Module: [Relational databases](../modules/module-relational-databases.md)
+
+A relational database stores data in tables, each about one kind of thing, such as students or books. Tables are the foundation of almost every business application.
+
+## Key concepts
+
+- A table has named columns with data types
+- Each table describes one kind of thing
+- Tables are created with `CREATE TABLE`
+
+## Diagram
+
+**A table.** A table describes one kind of thing. Its columns have names and data types.
+
+```mermaid
+erDiagram
+  STUDENT {
+    int id PK
+    string name
+    string email
+    date joined_on
+  }
+```
+
+## Try it
+
+Create a SQLite table for students with an id, name and email, and list its structure.
+
+## Common mistakes
+
+- One huge table for everything
+- Choosing text for every column
+
+## Check your understanding
+
+1. What does a table describe?
+2. Why give each column a data type?
+
+## Learn more from official sources
+
+- [CREATE TABLE (SQLite)](https://www.sqlite.org/lang_createtable.html)
+
+Next: the module lab, [First database](../exercises/exercise-relational-databases.md). On the learning platform: <https://learn.unindlabs.com/paths/foundations/lessons/tables>

@@ -1,0 +1,14 @@
+---
+title: Inside a function
+---
+%% caption: A function takes inputs as parameters, does one job and returns a result to the code that called it.
+flowchart LR
+  caller["Main program"]
+  fn["CalculateAverage(marks)"]
+  body["Add the marks,<br/>divide by the count"]
+  result["returns 72.5"]
+  caller -->|"marks"| fn --> body --> result
+  result -.->|"average"| caller
+  class caller client
+  class fn,body service
+  class result data

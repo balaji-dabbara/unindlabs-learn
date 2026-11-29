@@ -1,0 +1,19 @@
+---
+title: Handling every outcome of a request
+---
+%% caption: A request can succeed, fail with an error status or fail completely. The page must show something sensible for each.
+flowchart TB
+  req["fetch the API"]
+  network{"Network OK?"}
+  status{"response.ok?"}
+  success(["Show the data"])
+  apiError(["Show the server’s<br/>error message"])
+  offline(["Show: cannot reach<br/>the server, try again"])
+  req --> network
+  network -->|"no"| offline
+  network -->|"yes"| status
+  status -->|"yes"| success
+  status -->|"no"| apiError
+  class req client
+  class success user
+  class apiError,offline external

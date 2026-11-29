@@ -1,0 +1,19 @@
+---
+title: Generating tests with AI
+---
+%% caption: The assistant proposes tests; you run them and keep only the ones that check real, correct behaviour.
+flowchart LR
+  fn["Function to test"]
+  ai{{"AI suggests tests"}}
+  run["Run the tests"]
+  review{"Correct and<br/>meaningful?"}
+  keep[("Keep the test")]
+  drop["Fix or delete it"]
+  fn --> ai --> run --> review
+  review -->|"yes"| keep
+  review -->|"no"| drop
+  class fn client
+  class ai agent
+  class run service
+  class keep data
+  class drop external

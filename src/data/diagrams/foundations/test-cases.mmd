@@ -1,0 +1,16 @@
+---
+title: From acceptance criteria to test cases
+---
+%% caption: Each acceptance criterion produces normal, edge and error test cases, each with steps and an expected result.
+flowchart LR
+  criterion["Acceptance criterion<br/>a task needs a title"]
+  normal["Normal: title Revise SQL<br/>expect 201 Created"]
+  edge["Edge: 100-character title<br/>expect 201 Created"]
+  error["Error: empty title<br/>expect 400 Bad Request"]
+  criterion --> normal
+  criterion --> edge
+  criterion --> error
+  class criterion service
+  class normal data
+  class edge queue
+  class error external

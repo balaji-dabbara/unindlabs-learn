@@ -1,0 +1,18 @@
+---
+title: From a problem to planned work
+---
+%% caption: Planning turns a user problem into a story with acceptance criteria, then into small issues the team can deliver one at a time.
+flowchart LR
+  problem(["User problem"])
+  story["User story"]
+  criteria["Acceptance criteria"]
+  i1["Issue 1"]
+  i2["Issue 2"]
+  i3["Issue 3"]
+  problem --> story --> criteria
+  criteria --> i1
+  criteria --> i2
+  criteria --> i3
+  class problem user
+  class story,criteria client
+  class i1,i2,i3 queue

@@ -2,12 +2,12 @@
 contentType: lesson
 lessonId: lesson-ai-assisted-debugging
 pathId: path-1
-moduleId: module-learning-with-ai-assistants
+moduleId: module-debugging-fundamentals
 title: AI-assisted debugging
 objectives:
-  - 'Sharing the exact error, the code and what you expected to happen'
-  - 'Treating AI suggestions as hypotheses to test, one at a time'
-  - Confirming a fix by reproducing the bug and seeing it disappear
+  - 'Share the exact error, the code and what you expected'
+  - Treat each suggestion as a hypothesis to test
+  - Confirm the fix by reproducing the bug and seeing it gone
 estimatedEffort: milestone-based
 ---
 
@@ -15,24 +15,42 @@ estimatedEffort: milestone-based
 
 # Lesson: AI-assisted debugging
 
-Module: [Learning with AI assistants](../modules/module-learning-with-ai-assistants.md)
+Module: [Debugging fundamentals](../modules/module-debugging-fundamentals.md)
 
-AI assistants can suggest likely causes of a bug from an error message and code. They are good at spotting common mistakes, but you still have to confirm the cause yourself.
+AI assistants can suggest likely causes of a bug from the error and the code. They are good at common mistakes, but you must confirm the cause yourself.
 
 ## Key concepts
 
-- Sharing the exact error, the code and what you expected to happen
-- Treating AI suggestions as hypotheses to test, one at a time
-- Confirming a fix by reproducing the bug and seeing it disappear
+- Share the exact error, the code and what you expected
+- Treat each suggestion as a hypothesis to test
+- Confirm the fix by reproducing the bug and seeing it gone
+
+## Diagram
+
+**Debugging with an AI assistant.** Give the AI the error and the code, then test each suggested cause yourself, one at a time.
+
+```mermaid
+sequenceDiagram
+  actor You
+  participant AI as AI assistant
+  participant Debugger
+  You->>AI: error message, code, what you expected
+  AI-->>You: three possible causes
+  loop for each cause
+    You->>Debugger: test the hypothesis
+    Debugger-->>You: confirmed or ruled out
+  end
+  You->>You: fix the real cause and re-run
+```
 
 ## Try it
 
-Take a program with a bug, give an AI assistant the error and the code, and list its suggested causes. Test each suggestion with the debugger and record which one was right.
+Give an AI assistant a bug and its error, list its suggested causes, and test each with the debugger. Record which one was right.
 
 ## Common mistakes
 
-- Applying several AI suggestions at once, so you do not know which one fixed it
-- Accepting a fix that hides the error, such as an empty `catch` block
+- Applying several suggestions at once
+- Accepting a fix that hides the error, such as an empty `catch`
 
 ## Check your understanding
 
@@ -43,4 +61,4 @@ Take a program with a bug, give an AI assistant the error and the code, and list
 
 - [GitHub Copilot documentation](https://docs.github.com/en/copilot)
 
-Next: the module lab, [Debug with AI, then verify](../exercises/exercise-learning-with-ai-assistants.md). On the learning platform: <https://learn.unindlabs.com/paths/foundations/lessons/ai-assisted-debugging>
+Next: the module lab, [Fix a broken program](../exercises/exercise-debugging-fundamentals.md). On the learning platform: <https://learn.unindlabs.com/paths/foundations/lessons/ai-assisted-debugging>

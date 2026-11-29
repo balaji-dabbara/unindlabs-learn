@@ -1,0 +1,69 @@
+---
+contentType: lesson
+lessonId: lesson-input-process-output
+pathId: path-1
+moduleId: module-problem-solving
+title: 'Input, process, output'
+objectives:
+  - 'Inputs: what the program receives and from where'
+  - 'Processing: the rules and calculations'
+  - 'Outputs: what the program shows, saves or sends'
+estimatedEffort: milestone-based
+---
+
+<!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->
+
+# Lesson: Input, process, output
+
+Module: [Problem solving](../modules/module-problem-solving.md)
+
+Almost every program follows the same shape: take input, process it, produce output. Naming each part makes any problem easier to solve.
+
+## Key concepts
+
+- Inputs: what the program receives and from where
+- Processing: the rules and calculations
+- Outputs: what the program shows, saves or sends
+
+## Diagram
+
+**Input, process, output.** Almost every program takes input, processes it with rules and produces output.
+
+```mermaid
+flowchart LR
+  input["Input<br/>bill total, number of friends"]
+  process["Process<br/>check input, divide, round"]
+  output["Output<br/>each person pays"]
+  input --> process --> output
+  class input client
+  class process service
+  class output data
+%% Shared Unind styles, appended to every diagram. Use them with `class <node ids> <style>`.
+  classDef user fill:#fff4ec,stroke:#f26a21,color:#7a3410
+  classDef client fill:#eef2fa,stroke:#142b5c,color:#142b5c
+  classDef service fill:#142b5c,stroke:#142b5c,color:#ffffff
+  classDef data fill:#e8f5ee,stroke:#257f55,color:#174f35
+  classDef queue fill:#f5f7fb,stroke:#68738b,color:#2b3550
+  classDef agent fill:#fde7d9,stroke:#c2500f,color:#7a3410
+  classDef external fill:#ffffff,stroke:#68738b,color:#2b3550,stroke-dasharray:6 4
+```
+
+## Try it
+
+For a bill-splitting app, write the inputs, the processing steps and the outputs in a three-column table.
+
+## Common mistakes
+
+- Forgetting invalid inputs
+- Mixing input handling with calculations
+
+## Check your understanding
+
+1. What are the inputs and outputs of a calculator?
+2. Where should validation happen in input, process, output?
+
+## Learn more from official sources
+
+- [Introduction to .NET (Microsoft Learn)](https://learn.microsoft.com/en-us/dotnet/core/introduction)
+
+Next: the module lab, [Plan before you code](../exercises/exercise-problem-solving.md). On the learning platform: <https://learn.unindlabs.com/paths/foundations/lessons/input-process-output>

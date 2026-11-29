@@ -7,11 +7,11 @@
       "number": 1,
       "title": "Foundations of Software Engineering",
       "shortTitle": "Foundations",
-      "tagline": "Start from zero and build your first real software projects.",
+      "tagline": "Start from zero and deliver a complete software application.",
       "audience": "School students, first-year learners and complete beginners",
-      "summary": "Build strong software foundations before moving into advanced engineering and AI. You learn to program in C#, use Git from the first day, model data, build APIs and web front ends, and learn with AI assistants. Every module ends with a hands-on lab, and every milestone with a project a mentor reviews.",
+      "summary": "Build software engineering fundamentals, learn modern development workflows, understand how software systems work, and deliver a complete end-to-end application using professional tools and AI assistance. Every module ends with a hands-on lab and every milestone with a mentor-reviewed project.",
       "level": "Beginner",
-      "pace": "Milestone-based. You move forward when your work is ready, not by calendar weeks.",
+      "pace": "Six milestones, designed for a six-week target cadence in a full-time batch. You still move forward when your work is ready, not by the calendar.",
       "format": "Mentor-led beginner batches with hands-on labs and weekly reviews",
       "entry": "Open to beginners. No prior coding required.",
       "prerequisites": [
@@ -21,245 +21,612 @@
       ],
       "accent": "#2563eb",
       "highlights": [
+        "How software works",
         "C# programming",
-        "Git from day one",
-        "SQL fundamentals",
-        "API basics",
-        "Web front end"
+        "Git & GitHub",
+        "SQL & databases",
+        "REST APIs",
+        "Web front end",
+        "Testing & code review"
       ],
       "aiHighlights": [
+        "Learning with AI",
         "AI-assisted debugging",
-        "AI for learning and code explanations"
+        "AI-generated tests & docs"
       ],
       "milestones": [
         {
-          "id": "basic-thinking-and-code",
-          "title": "Think like a developer",
-          "goal": "Break down problems, write clear C# programs that solve them, and keep every change in Git.",
+          "id": "basic-engineering-foundations",
+          "title": "Software engineering foundations",
+          "goal": "Explain how software is built, deployed and maintained, and set up a professional developer workstation.",
           "modules": [
             {
-              "title": "Developer setup & Git",
+              "title": "How software works",
+              "topics": [
+                "Programs and applications",
+                "Frontend, backend and database",
+                "APIs and services",
+                "Cloud overview"
+              ],
+              "lab": {
+                "title": "Map an app you use",
+                "brief": "Take an app you use every day and explain how it works as a system of parts.",
+                "tasks": [
+                  "Choose an app you use daily, such as a food delivery or messaging app.",
+                  "Draw its frontend, backend, database and the APIs between them, as a Mermaid flowchart.",
+                  "List three things that happen on the server when you tap one button.",
+                  "Mark which parts you think run in the cloud, and why."
+                ],
+                "acceptance": [
+                  "The diagram shows at least a frontend, a backend, a database and one external service.",
+                  "Each arrow is labelled with what travels along it, such as a request or data.",
+                  "You can explain the diagram to your mentor without notes."
+                ],
+                "submission": "notes",
+                "stretch": "Compare your diagram with a classmate’s for a different app and list three differences."
+              }
+            },
+            {
+              "title": "Types of applications",
+              "topics": [
+                "Console applications",
+                "Web applications",
+                "Mobile applications",
+                "APIs",
+                "Background services",
+                "AI applications"
+              ],
+              "lab": {
+                "title": "Classify real software",
+                "brief": "Sort real products into application types and explain what each type is good at.",
+                "tasks": [
+                  "List ten pieces of software you have used, from apps to websites to tools.",
+                  "Classify each as console, web, mobile, API, background service or AI application; some may be more than one.",
+                  "For three of them, explain why that type suits the problem.",
+                  "Pick one type you would like to build first and say why."
+                ],
+                "acceptance": [
+                  "All ten items are classified with a one-line reason each.",
+                  "At least one item combines two or more types, and you explain how.",
+                  "The three explanations name a real strength of the type, such as offline use or reach."
+                ],
+                "submission": "notes",
+                "stretch": "Find one product that started as one type and later added another, and explain why."
+              }
+            },
+            {
+              "title": "Software engineering workflow",
+              "topics": [
+                "Plan",
+                "Build",
+                "Test",
+                "Deploy",
+                "Operate"
+              ],
+              "lab": {
+                "title": "Trace the lifecycle of a feature",
+                "brief": "Follow one small feature through every stage of the software engineering workflow.",
+                "tasks": [
+                  "Pick a small feature, such as ‘reset my password’.",
+                  "Write what happens to it at each stage: plan, build, test, deploy and operate.",
+                  "Name one artefact produced at each stage, such as an issue, a commit or a log.",
+                  "Note what goes wrong if a stage is skipped."
+                ],
+                "acceptance": [
+                  "All five stages are covered with a concrete artefact each.",
+                  "The ‘skipped stage’ notes describe a realistic failure.",
+                  "The write-up fits on one page."
+                ],
+                "submission": "notes",
+                "stretch": "Turn your write-up into a Mermaid flowchart with the artefacts on the arrows."
+              }
+            },
+            {
+              "title": "Developer setup",
               "topics": [
                 "Terminal basics",
-                "VS Code and the .NET SDK",
-                "Git basics: commits and history",
-                "Pushing your work to GitHub"
+                "VS Code",
+                ".NET SDK",
+                "Git",
+                "GitHub"
               ],
               "lab": {
                 "title": "Set up your workbench",
-                "brief": "Prepare the machine and repository you will use for the whole path, and prove the workflow works end to end.",
+                "brief": "Prepare the machine and accounts you will use for the whole path, and prove they work together.",
                 "tasks": [
-                  "Install the .NET SDK, VS Code and Git, and record each version from the terminal in SETUP.md.",
-                  "Create a GitHub repository with a README and a .gitignore for .NET.",
-                  "Create a console project with `dotnet new console`, run it, and commit it in small commits with clear messages.",
-                  "Push to GitHub and check in the browser that every file you expect is there."
+                  "Install VS Code, the .NET SDK and Git, and record each version from the terminal in SETUP.md.",
+                  "Create a GitHub account if you do not have one, and set your Git name and email.",
+                  "Create a console project with `dotnet new console`, run it and commit it.",
+                  "Push it to a new GitHub repository and check every file is there in the browser."
                 ],
                 "acceptance": [
-                  "The repository is shared with your mentor and has at least three commits with descriptive messages.",
+                  "SETUP.md lists the tool versions and the commands you ran.",
                   "`dotnet run` works from a fresh clone by following only the README.",
                   "No build output (`bin/`, `obj/`) is committed."
                 ],
                 "submission": "code",
-                "stretch": "Add a GitHub profile README that links to this repository."
+                "stretch": "Add a GitHub profile README that links to the repository."
               }
             },
             {
-              "title": "Programming foundations with C#",
+              "title": "Learning with AI",
               "topics": [
-                "How software works",
-                "Variables, types and control flow",
-                "Functions and reusable logic",
-                "Collections: arrays, lists and dictionaries",
-                "Debugging basics"
+                "Using AI effectively",
+                "Prompting basics",
+                "Verifying AI output",
+                "Responsible AI usage"
               ],
               "lab": {
-                "title": "Gradebook calculator",
-                "brief": "Write a console program that reads marks for a class and reports results, using functions and collections instead of one long block of code.",
+                "title": "Learn a concept with AI, then prove it",
+                "brief": "Use an AI assistant to learn something new, and check every claim it makes.",
                 "tasks": [
-                  "Read student names and marks from the console until the user enters a blank line.",
-                  "Store them in a list or dictionary and calculate the average, highest and lowest mark.",
-                  "Put each calculation in its own function with a clear name.",
-                  "Reject invalid input (not a number, or outside 0 to 100) with a helpful message instead of crashing.",
-                  "Step through one calculation in the debugger and write down what you observed in NOTES.md."
+                  "Ask an AI assistant to explain one concept from this milestone, such as what an API is.",
+                  "Improve your prompt twice by adding context and an example, and record all three answers in AI-LOG.md.",
+                  "Check two claims from the answers against official documentation.",
+                  "Write your own explanation in five sentences without the assistant."
                 ],
                 "acceptance": [
-                  "The program handles empty input, invalid numbers and out-of-range marks without crashing.",
-                  "No function is longer than about 25 lines.",
-                  "Results are correct for the sample of five students listed in the README."
-                ],
-                "submission": "code",
-                "stretch": "Load marks from a CSV file as well as from the console."
-              }
-            },
-            {
-              "title": "Learning with AI assistants",
-              "topics": [
-                "Using AI to explain code",
-                "AI-assisted debugging",
-                "Checking AI answers",
-                "Responsible and honest AI use"
-              ],
-              "lab": {
-                "title": "Debug with AI, then verify",
-                "brief": "Use an AI assistant to understand and fix a broken program, and prove every fix yourself instead of trusting the answer.",
-                "tasks": [
-                  "Run the buggy program your mentor provides and reproduce each failure.",
-                  "Ask an AI assistant to explain the code and suggest causes; record each prompt and answer in AI-LOG.md.",
-                  "Fix each bug yourself, one commit per fix, and confirm the fix by running the program.",
-                  "Mark each AI suggestion as correct, partly correct or wrong, with your reason."
-                ],
-                "acceptance": [
-                  "Every bug is fixed and each fix is shown working with sample input.",
-                  "AI-LOG.md records at least one suggestion that was wrong or incomplete, and how you found out.",
-                  "You can explain every changed line to your mentor without the assistant."
+                  "AI-LOG.md shows three prompts and how the answers improved.",
+                  "At least one claim is confirmed and one is corrected or qualified, with a source link.",
+                  "Your own explanation is accurate and in your own words."
                 ],
                 "submission": "notes",
-                "stretch": "Write a short guide for classmates: three prompts that help you learn rather than copy."
+                "stretch": "Write an AI usage note for your repository: tools you use, what you never share and how you check output."
               }
             }
           ],
           "projects": [
             {
-              "summary": "A console app in C# that solves a real student workflow problem, kept in Git from the first commit",
-              "title": "Student workflow console app",
-              "problem": "Students juggle deadlines, timetables and study tasks across scraps of paper and chat messages. Build a C# console app that solves one real student workflow problem you or your classmates actually have.",
+              "summary": "A complete developer workstation and your first published GitHub repository",
+              "title": "Developer workstation and first repository",
+              "problem": "Every engineer needs a reliable setup before they can build anything. Set up a complete developer workstation and publish your first GitHub repository, documented well enough that a classmate could repeat your setup.",
               "deliverables": [
-                "A C# console app in a GitHub repository with a README that explains the problem and how to run it",
-                "Input validation and clear error messages for every user input",
-                "A NOTES.md describing one bug you found with the debugger and how you fixed it"
+                "A GitHub repository with a README, a .gitignore and a running console app",
+                "SETUP.md recording your tools, versions and setup steps",
+                "A diagram of how software you use works, from the first module lab"
               ],
               "evaluation": [
-                "Solves the stated problem for a real user, shown in a short demo",
-                "Code is split into small, well-named methods and uses collections appropriately",
-                "Git history shows small commits with clear messages from the first commit",
-                "Handles invalid input without crashing"
+                "A classmate can clone and run the project from the README alone",
+                "Git history shows several small commits with clear messages",
+                "No secrets or build output are committed",
+                "The diagram and notes show you understand frontend, backend, database and APIs"
               ]
             }
           ]
         },
         {
-          "id": "basic-data-and-apis",
-          "title": "Work with data",
-          "goal": "Model data in a relational database and expose it through a simple, tested API.",
+          "id": "basic-think-like-a-developer",
+          "title": "Think like a developer",
+          "goal": "Break problems into steps and write, structure and debug C# programs that solve them.",
           "modules": [
             {
-              "title": "Data fundamentals",
+              "title": "Problem solving",
               "topics": [
-                "Tables and records",
-                "Data modelling basics",
-                "SQL basics",
-                "CRUD operations"
+                "Breaking problems into steps",
+                "Input, process, output",
+                "Pseudocode",
+                "Flowcharts"
               ],
               "lab": {
-                "title": "Model a college library",
-                "brief": "Design and query a small relational database for a college library.",
+                "title": "Plan before you code",
+                "brief": "Solve a real problem on paper first, so that the code becomes the easy part.",
                 "tasks": [
-                  "Design tables for books, members and loans, with primary and foreign keys.",
-                  "Write the CREATE TABLE script for SQLite and commit it.",
-                  "Insert realistic sample data: at least 10 books, 5 members and 8 loans.",
-                  "Write queries for overdue loans, books never borrowed and loans per member."
+                  "Choose a problem, such as splitting a restaurant bill between friends.",
+                  "Write its inputs, processing steps and outputs.",
+                  "Write pseudocode for the solution, including what happens with bad input.",
+                  "Draw a Mermaid flowchart of the same logic and walk through it with two test examples."
                 ],
                 "acceptance": [
-                  "The script runs on an empty database without errors.",
-                  "Each query returns the expected rows for your sample data, shown in QUERIES.md.",
-                  "Foreign keys stop you creating a loan for a book that does not exist."
+                  "Inputs, processing and outputs are all listed.",
+                  "The pseudocode handles at least one invalid input.",
+                  "Both test examples give the expected result when traced through the flowchart."
                 ],
-                "submission": "code",
-                "stretch": "Add an index and explain which query it speeds up and why."
+                "submission": "notes",
+                "stretch": "Ask a classmate to follow your pseudocode by hand and fix any step they misread."
               }
             },
             {
-              "title": "API basics",
+              "title": "Programming fundamentals",
               "topics": [
-                "HTTP methods",
-                "JSON",
-                "Building your first endpoint with ASP.NET Core minimal APIs",
-                "Testing an API with an HTTP client"
+                "Variables",
+                "Data types",
+                "Conditions",
+                "Loops",
+                "Functions"
               ],
               "lab": {
-                "title": "Notes API",
-                "brief": "Build a small HTTP API for personal notes, and test every endpoint before anyone else uses it.",
+                "title": "Grade band calculator",
+                "brief": "Turn your planning skills into a working C# program built from small functions.",
                 "tasks": [
-                  "Create a minimal API with endpoints to list, create, read, update and delete notes.",
-                  "Store notes in SQLite.",
-                  "Return the right status code (200, 201, 400, 404) for each case.",
-                  "Write a `.http` file that calls every endpoint, including the failure cases."
+                  "Read a mark from 0 to 100 and print a grade band from A to F.",
+                  "Reject invalid input with `int.TryParse` and a helpful message.",
+                  "Repeat until the user types `q`, then print how many marks were entered.",
+                  "Put the grade logic in its own function and call it from the loop."
                 ],
                 "acceptance": [
-                  "Every endpoint behaves as the README describes.",
-                  "Invalid input returns 400 with a clear message, and missing notes return 404.",
-                  "Data survives an API restart."
+                  "The program never crashes on bad input.",
+                  "Boundary marks (0, 39, 40, 100) give the right bands.",
+                  "No function is longer than about 25 lines."
                 ],
                 "submission": "code",
-                "stretch": "Add keyword search with a query string parameter."
+                "stretch": "Add an option to show the average of all marks entered."
+              }
+            },
+            {
+              "title": "Working with data",
+              "topics": [
+                "Arrays",
+                "Lists",
+                "Dictionaries"
+              ],
+              "lab": {
+                "title": "Class marks register",
+                "brief": "Store and query many values at once using the right collection for each job.",
+                "tasks": [
+                  "Store five students and their marks in a `Dictionary<string, int>`.",
+                  "Keep a `List<string>` of students who need extra help (mark below 40).",
+                  "Print every student sorted by mark, highest first.",
+                  "Look up one student by name, handling a name that does not exist."
+                ],
+                "acceptance": [
+                  "Each collection is used for a job it suits, explained in a comment.",
+                  "Looking up a missing name prints a clear message instead of crashing.",
+                  "Results are correct for the sample data in the README."
+                ],
+                "submission": "code",
+                "stretch": "Load the students from a text file instead of hard-coding them."
+              }
+            },
+            {
+              "title": "Debugging fundamentals",
+              "topics": [
+                "Reading errors",
+                "Debugger basics",
+                "AI-assisted debugging"
+              ],
+              "lab": {
+                "title": "Fix a broken program",
+                "brief": "Find and fix bugs methodically, with the debugger and an AI assistant, and prove each fix.",
+                "tasks": [
+                  "Run the buggy program your mentor provides and reproduce each failure.",
+                  "Read each error message and write down the file, line and what it means.",
+                  "Use breakpoints to find the cause of each bug, then fix it in its own commit.",
+                  "Ask an AI assistant for causes of the hardest bug and record whether it was right."
+                ],
+                "acceptance": [
+                  "Every bug is fixed, with one commit per fix.",
+                  "NOTES.md explains the root cause of each bug, not just the fix.",
+                  "You can explain every changed line without the assistant."
+                ],
+                "submission": "code",
+                "stretch": "Write a short guide for classmates: your steps for debugging any program."
               }
             }
           ],
           "projects": [
             {
-              "summary": "A basic task-tracker API with data saved in a relational database",
-              "title": "Task-tracker API",
-              "problem": "A study group needs a shared list of tasks with owners and due dates. Build an HTTP API that stores tasks in a relational database so that other apps can create, read, update and delete them.",
+              "summary": "A student utilities console application, such as a grade calculator, expense tracker or study planner",
+              "title": "Student utilities console application",
+              "problem": "Students juggle marks, money and study time. Build a C# console application with at least two utilities, such as a grade calculator, an expense tracker or a study planner, that solves a real problem for you or your classmates.",
               "deliverables": [
-                "An ASP.NET Core minimal API with CRUD endpoints for tasks, backed by SQLite",
-                "The database schema script and sample data",
-                "A `.http` file that exercises every endpoint, including failure cases"
+                "A C# console application with a menu and at least two utilities",
+                "Pseudocode or a flowchart for each utility, written before the code",
+                "A README explaining the problem, how to run it and sample input and output"
+              ],
+              "evaluation": [
+                "Each utility works correctly for normal and boundary input",
+                "Invalid input is handled without crashing",
+                "Code is split into small, well-named functions and uses collections appropriately",
+                "Git history shows small commits from the first day"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "basic-building-with-data",
+          "title": "Building software with data",
+          "goal": "Design a relational database, query it with SQL and expose it through a simple API.",
+          "modules": [
+            {
+              "title": "Relational databases",
+              "topics": [
+                "Tables",
+                "Rows",
+                "Keys",
+                "Relationships"
+              ],
+              "lab": {
+                "title": "First database",
+                "brief": "Create a small relational database and see how keys and relationships protect your data.",
+                "tasks": [
+                  "Create SQLite tables for students and courses, each with a primary key.",
+                  "Add an enrolments table that links them with foreign keys.",
+                  "Insert five students, three courses and eight enrolments.",
+                  "Try to enrol a student in a course that does not exist and record what happens."
+                ],
+                "acceptance": [
+                  "Every table has a primary key.",
+                  "The foreign keys reject the invalid enrolment.",
+                  "The script runs on an empty database without errors."
+                ],
+                "submission": "code",
+                "stretch": "Draw your tables as a Mermaid ER diagram."
+              }
+            },
+            {
+              "title": "Data modelling",
+              "topics": [
+                "Entities",
+                "Attributes",
+                "Constraints"
+              ],
+              "lab": {
+                "title": "Model a college library",
+                "brief": "Design the data model for a college library before you build it.",
+                "tasks": [
+                  "Identify the entities: books, members and loans, plus any others you need.",
+                  "List the attributes of each entity with a data type.",
+                  "Add constraints: required fields, unique values and sensible checks.",
+                  "Draw the model as a Mermaid ER diagram and review it with a partner."
+                ],
+                "acceptance": [
+                  "Each fact is stored in exactly one place.",
+                  "Every constraint has a reason written next to it.",
+                  "The ER diagram matches the attribute list."
+                ],
+                "submission": "report",
+                "stretch": "Add a reservations entity and explain how it changes the model."
+              }
+            },
+            {
+              "title": "SQL fundamentals",
+              "topics": [
+                "SELECT",
+                "INSERT",
+                "UPDATE",
+                "DELETE",
+                "CRUD concepts"
+              ],
+              "lab": {
+                "title": "Query the library",
+                "brief": "Use SQL to answer real questions about the library and change its data safely.",
+                "tasks": [
+                  "Insert realistic sample data: at least 10 books, 5 members and 8 loans.",
+                  "Write SELECT queries for overdue loans, books never borrowed and loans per member.",
+                  "Write an UPDATE that returns a book and a DELETE that removes a cancelled member.",
+                  "Map each statement to the CRUD operation it performs."
+                ],
+                "acceptance": [
+                  "Each query returns the expected rows, shown in QUERIES.md.",
+                  "Every UPDATE and DELETE has a WHERE clause.",
+                  "The CRUD mapping is complete and correct."
+                ],
+                "submission": "code",
+                "stretch": "Add an index and explain which query it speeds up."
+              }
+            },
+            {
+              "title": "Introduction to APIs",
+              "topics": [
+                "HTTP",
+                "Requests and responses",
+                "JSON"
+              ],
+              "lab": {
+                "title": "Inspect a real API",
+                "brief": "See HTTP, requests, responses and JSON in action before you build your own API.",
+                "tasks": [
+                  "Call a public API, such as a public holidays API, from a `.http` file or the browser.",
+                  "Record the method, URL, status code and two headers of the response.",
+                  "Copy a JSON response and label each object, array and value type.",
+                  "Make a request that fails and record its status code and body."
+                ],
+                "acceptance": [
+                  "Every part of the request and response is labelled correctly.",
+                  "The JSON types are all identified.",
+                  "The failed request is explained in plain language."
+                ],
+                "submission": "notes",
+                "stretch": "Draw the request and response as a Mermaid sequence diagram."
+              }
+            }
+          ],
+          "projects": [
+            {
+              "summary": "A college library database with realistic data and queries",
+              "title": "College library database",
+              "problem": "A college library tracks books, members and loans in spreadsheets that keep going out of date. Design and build a relational database that keeps this data consistent and answers the librarian’s questions.",
+              "deliverables": [
+                "A SQLite schema script with keys, relationships and constraints",
+                "Sample data and a QUERIES.md with the librarian’s questions and answers",
+                "A Mermaid ER diagram of the model"
+              ],
+              "evaluation": [
+                "The schema prevents invalid data such as loans for missing books",
+                "Queries return correct results for the sample data",
+                "Each fact is stored once, with no duplicated data",
+                "The ER diagram matches the schema"
+              ]
+            },
+            {
+              "summary": "A task tracker API with data saved in SQLite",
+              "title": "Task tracker API with SQLite",
+              "problem": "A study group needs a shared list of tasks with owners and due dates. Build an HTTP API with ASP.NET Core minimal APIs that stores tasks in SQLite so that other apps can create, read, update and delete them.",
+              "deliverables": [
+                "A minimal API with CRUD endpoints for tasks, backed by SQLite",
+                "A `.http` file that calls every endpoint, including failure cases",
+                "A README with the endpoints, example requests and how to run the API"
               ],
               "evaluation": [
                 "Every endpoint returns the right status code for success and failure",
-                "Data is stored in a well-designed table with keys and constraints",
-                "All queries are parameterised",
+                "All database queries are parameterised",
+                "Data survives an API restart",
                 "Another learner can run the API from the README alone"
               ]
             }
           ]
         },
         {
-          "id": "basic-web-projects",
-          "title": "Build complete web features",
-          "goal": "Design a small web application, then connect its UI and API into a working whole.",
+          "id": "basic-web-features",
+          "title": "Build web features",
+          "goal": "Build accessible web pages that send and receive data from your API, and debug them with browser tools.",
           "modules": [
             {
-              "title": "Front-end essentials",
+              "title": "Front-end foundations",
               "topics": [
-                "HTML and CSS",
-                "JavaScript basics",
-                "Calling your API from the browser",
-                "Accessibility basics"
+                "HTML",
+                "CSS",
+                "JavaScript"
               ],
               "lab": {
-                "title": "Notes web page",
-                "brief": "Build a web page for your Notes API that everyone can use, including keyboard and screen-reader users.",
+                "title": "Notes page layout",
+                "brief": "Build the structure, style and behaviour of a notes page without any framework.",
                 "tasks": [
-                  "Build an HTML page that lists notes and has a form to add one.",
-                  "Call your API with `fetch` and show loading and error states.",
-                  "Style it with CSS so it works on a phone and on a laptop.",
-                  "Check it using only the keyboard, and with an accessibility checker such as Lighthouse."
+                  "Build a page with a header, a list of notes and a form, using semantic HTML.",
+                  "Style it with CSS so it works on a phone and a laptop.",
+                  "Use JavaScript to add a note to the list without reloading the page.",
+                  "Show how many notes there are, updating as notes are added."
                 ],
                 "acceptance": [
-                  "Creating, listing and deleting notes works end to end against your API.",
-                  "Every form field has a label and the page works without a mouse.",
-                  "The Lighthouse accessibility score is 90 or above, with a screenshot in the README."
+                  "The HTML uses semantic elements and headings in order.",
+                  "The layout works at phone and laptop widths.",
+                  "Adding notes works without a page reload."
                 ],
-                "submission": "demo",
-                "stretch": "Add edit-in-place for a note."
+                "submission": "code",
+                "stretch": "Let users delete a note, with a confirmation step."
               }
             },
             {
-              "title": "Teamwork on GitHub",
+              "title": "Browser developer tools",
               "topics": [
-                "Branches and pull requests",
-                "Code review etiquette",
-                "Resolving simple merge conflicts"
+                "Developer tools",
+                "Network tab",
+                "Console"
+              ],
+              "lab": {
+                "title": "Debug a web page with developer tools",
+                "brief": "Use the browser’s own tools to find out why a page is slow or broken.",
+                "tasks": [
+                  "Open developer tools on your notes page and inspect an element’s CSS.",
+                  "Use the Network tab to record every request the page makes, with status and time.",
+                  "Use the Console to run a line of JavaScript against the page.",
+                  "Find and fix one bug your mentor adds to the page, using only developer tools."
+                ],
+                "acceptance": [
+                  "Your notes list each request with method, status and time.",
+                  "The bug is found with developer tools and fixed in a commit.",
+                  "You can explain what the Network tab shows for a failed request."
+                ],
+                "submission": "notes",
+                "stretch": "Throttle the network to a slow 3G profile and note what changes."
+              }
+            },
+            {
+              "title": "API integration",
+              "topics": [
+                "Fetching data",
+                "Sending data",
+                "Error handling"
+              ],
+              "lab": {
+                "title": "Connect the page to an API",
+                "brief": "Make your page load and save data through a real API, and behave well when it fails.",
+                "tasks": [
+                  "Load notes from your API with `fetch` when the page opens.",
+                  "Send new notes to the API with a POST request from the form.",
+                  "Show a loading state, an empty state and a clear error message.",
+                  "Stop the API and check the page shows the error instead of breaking."
+                ],
+                "acceptance": [
+                  "Notes load from and save to the API end to end.",
+                  "Every response is checked with `response.ok`.",
+                  "Loading, empty and error states are all visible when they happen."
+                ],
+                "submission": "code",
+                "stretch": "Retry a failed request once before showing the error."
+              }
+            },
+            {
+              "title": "Accessibility fundamentals",
+              "topics": [
+                "Semantic HTML and labels",
+                "Keyboard access",
+                "Colour contrast and testing"
+              ],
+              "lab": {
+                "title": "Make the notes page accessible",
+                "brief": "Check that everyone can use your page, including keyboard and screen-reader users.",
+                "tasks": [
+                  "Give every form field a label and every button meaningful text.",
+                  "Use the page with only the keyboard and fix anything you cannot reach.",
+                  "Check colour contrast and fix any text that fails.",
+                  "Run Lighthouse’s accessibility check and fix every issue it reports."
+                ],
+                "acceptance": [
+                  "The whole page works without a mouse, with visible focus.",
+                  "All text meets contrast requirements.",
+                  "The Lighthouse accessibility score is 90 or above, with before and after screenshots."
+                ],
+                "submission": "report",
+                "stretch": "Try the page with a screen reader and fix one thing that sounded confusing."
+              }
+            }
+          ],
+          "projects": [
+            {
+              "summary": "A notes application with a web front end and an API",
+              "title": "Notes application",
+              "problem": "Students want a quick place to keep notes that works on any device. Build a notes application with an accessible web front end that loads and saves notes through an API.",
+              "deliverables": [
+                "An HTML, CSS and JavaScript front end for notes",
+                "A notes API that the page calls with fetch",
+                "Before and after accessibility results"
+              ],
+              "evaluation": [
+                "Creating, listing and deleting notes works end to end",
+                "Loading, empty and error states are handled",
+                "The page works with the keyboard only and scores 90 or above for accessibility",
+                "The code is in Git with clear commits"
+              ]
+            },
+            {
+              "summary": "A web interface connected to your task tracker API",
+              "title": "Task tracker web interface",
+              "problem": "The study group wants to use the task tracker in a browser on phones and laptops. Build a web interface for your Task Tracker API so that users can create, update and complete tasks end to end.",
+              "deliverables": [
+                "A web interface that uses every Task Tracker API endpoint",
+                "Error handling for every API call",
+                "A short demo recording or live demo plan"
+              ],
+              "evaluation": [
+                "Create, update, complete and delete all work against the API",
+                "Errors from the API are shown clearly to the user",
+                "The interface works on a phone and a laptop",
+                "Network requests are visible and correct in developer tools"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "basic-team-development",
+          "title": "Team software development",
+          "goal": "Work on shared code through branches, pull requests and reviews, and test and document what you build.",
+          "modules": [
+            {
+              "title": "GitHub workflow",
+              "topics": [
+                "Branches",
+                "Pull requests",
+                "Reviews"
               ],
               "lab": {
                 "title": "Review swap",
                 "brief": "Work with a partner through branches and pull requests, the way a real team does.",
                 "tasks": [
-                  "Each of you opens a pull request with a small feature on the other person’s repository.",
+                  "Each of you opens a pull request with a small feature on the other’s repository.",
                   "Review your partner’s pull request with at least three specific, kind comments.",
                   "Answer the review on your own pull request with follow-up commits.",
-                  "Create a merge conflict on purpose, resolve it, and explain the resolution in the pull request."
+                  "Create a merge conflict on purpose, resolve it and explain the resolution in the pull request."
                 ],
                 "acceptance": [
                   "Two merged pull requests, each with review comments and follow-up commits.",
@@ -271,78 +638,218 @@
               }
             },
             {
-              "title": "Designing a small app",
+              "title": "Professional engineering",
               "topics": [
-                "Sketching client, API and database",
-                "Deciding what goes where",
-                "Writing a simple design note"
+                "Writing READMEs",
+                "Design notes",
+                "Issue tracking"
               ],
               "lab": {
-                "title": "One-page design note",
-                "brief": "Before you build the milestone project, write down how it will work.",
+                "title": "Make your project professional",
+                "brief": "Document and organise your Task Tracker so that a new teammate could join tomorrow.",
                 "tasks": [
-                  "Draw the browser, API and database and how a request flows between them.",
-                  "List each screen and the API calls it needs.",
-                  "Write the data model and one decision, with the alternative you rejected.",
-                  "Get feedback from your mentor and update the note."
+                  "Rewrite the README with purpose, setup, usage and how to contribute.",
+                  "Write a one-page design note with a diagram and one decision with its alternative.",
+                  "Create at least five GitHub issues with acceptance criteria for the next improvements.",
+                  "Ask a classmate to set up the project from your README and fix anything that confused them."
                 ],
                 "acceptance": [
-                  "The note fits on one page and someone else could start building from it.",
-                  "Every screen maps to at least one API endpoint.",
-                  "It records at least one trade-off and why you chose it."
+                  "A classmate sets up the project from the README alone.",
+                  "The design note includes a diagram and a recorded trade-off.",
+                  "Every issue has acceptance criteria and a label."
                 ],
                 "submission": "report",
-                "stretch": "Add a list of risks and how you would test each one."
+                "stretch": "Add a CONTRIBUTING.md describing your branch and review rules."
+              }
+            },
+            {
+              "title": "AI-assisted development",
+              "topics": [
+                "Generating tests with AI",
+                "Documentation with AI",
+                "Refactoring with AI"
+              ],
+              "lab": {
+                "title": "Improve code with an AI assistant",
+                "brief": "Use an AI assistant to test, document and refactor code, and stay responsible for the result.",
+                "tasks": [
+                  "Ask an assistant to suggest unit tests for one function, then fix or remove any that are wrong.",
+                  "Ask it to draft documentation for one module, then correct it against the real code.",
+                  "Ask it to refactor one long method, and check the tests still pass afterwards.",
+                  "Record in the pull request what the assistant got right, wrong and what you changed."
+                ],
+                "acceptance": [
+                  "Every generated test passes and checks real behaviour.",
+                  "The documentation matches the code exactly.",
+                  "The refactored code passes the same tests as before."
+                ],
+                "submission": "code",
+                "stretch": "Compare two assistants on the same refactoring and note the differences."
+              }
+            },
+            {
+              "title": "Testing fundamentals",
+              "topics": [
+                "Test cases",
+                "Manual testing",
+                "Basic unit testing"
+              ],
+              "lab": {
+                "title": "Test the task tracker",
+                "brief": "Prove your task tracker works, and keeps working, with planned tests.",
+                "tasks": [
+                  "Write test cases for creating, completing and deleting tasks, including invalid input.",
+                  "Run them manually against the API and record the results in a table.",
+                  "Write xUnit tests for at least three business rules.",
+                  "Fix any bug the tests reveal and add a test that would have caught it."
+                ],
+                "acceptance": [
+                  "Test cases cover success and failure for each feature.",
+                  "The unit tests pass with `dotnet test`.",
+                  "Every bug found has a matching test."
+                ],
+                "submission": "code",
+                "stretch": "Run your unit tests automatically on every push with a simple GitHub Actions workflow."
               }
             }
           ],
           "projects": [
             {
-              "summary": "A web app that creates, updates and tracks real tasks end to end",
-              "title": "Task tracker web app",
-              "problem": "The study group wants to use the task tracker in a browser on phones and laptops. Build a web front end for your API so that users can create, update and track tasks end to end.",
+              "summary": "A partner code review exercise on real pull requests",
+              "title": "Partner code review exercise",
+              "problem": "Code review is how teams catch bugs and share knowledge. Review a partner’s Task Tracker pull requests and have yours reviewed, giving and responding to feedback the way professional teams do.",
               "deliverables": [
-                "An HTML, CSS and JavaScript front end that uses your task API",
-                "A one-page design note written before the build",
-                "At least two merged pull requests reviewed by a partner"
+                "At least two reviewed and merged pull requests in each partner’s repository",
+                "Review comments that cover correctness, readability and tests",
+                "A short reflection on the most useful feedback you gave and received"
               ],
               "evaluation": [
-                "Create, update, complete and delete work end to end against the API",
-                "The page works on a phone and a laptop and scores 90 or above for accessibility in Lighthouse",
-                "Loading and error states are handled",
-                "The design note matches what was built, or explains what changed"
+                "Comments are specific, kind and actionable",
+                "Every comment is answered with a change or a clear reason",
+                "Merged changes still work",
+                "The reflection shows what you will do differently"
+              ]
+            },
+            {
+              "summary": "The task tracker enhanced with a team collaboration workflow",
+              "title": "Task tracker with a team workflow",
+              "problem": "The study group wants to build the task tracker together. Enhance it as a team using issues, branches, pull requests, reviews, tests and documentation.",
+              "deliverables": [
+                "New features delivered through issues and reviewed pull requests",
+                "A README, design note and CONTRIBUTING.md",
+                "Manual test results and passing unit tests"
+              ],
+              "evaluation": [
+                "Every change reached `main` through a reviewed pull request",
+                "Issues have acceptance criteria and owners",
+                "Tests cover the new features",
+                "Documentation lets a new teammate get started alone"
               ]
             }
           ]
         },
         {
-          "id": "basic-capstone",
-          "title": "Ship your first capstone",
-          "goal": "Plan and ship a complete beginner-friendly software product.",
+          "id": "basic-ship-software",
+          "title": "Ship software",
+          "goal": "Make your application secure, deployable and observable, then deliver and demo a complete product as a team.",
           "modules": [
             {
-              "title": "Capstone execution",
+              "title": "Security awareness",
               "topics": [
-                "Planning",
-                "Build and testing",
-                "Demo and feedback"
+                "Authentication vs authorisation",
+                "Input validation",
+                "Secrets"
               ],
               "lab": {
-                "title": "Capstone kick-off",
-                "brief": "Turn your capstone idea into a plan your team can deliver.",
+                "title": "Secure the task tracker",
+                "brief": "Find and fix the most common security mistakes in your own application.",
                 "tasks": [
-                  "Agree a problem statement and three must-have features as a team.",
-                  "Break the work into GitHub issues with acceptance criteria and an owner for each.",
-                  "Set up the shared repository with branch protection and a README.",
-                  "Plan the demo: what you will show and how you will prove it works."
+                  "Write down who should be able to do what in your app, separating authentication from authorisation.",
+                  "Validate every input on the server and return clear 400 errors.",
+                  "Move every secret, such as a connection string, out of the code into configuration or user secrets.",
+                  "Search your Git history for secrets and record what you found."
                 ],
                 "acceptance": [
-                  "Every must-have feature has at least one issue with acceptance criteria.",
-                  "Each team member owns at least one issue.",
-                  "Your mentor approves the plan before the build starts."
+                  "Invalid input is rejected on the server, not only in the browser.",
+                  "No secrets are in the code or the repository.",
+                  "Your notes explain authentication and authorisation with an example from your app."
+                ],
+                "submission": "code",
+                "stretch": "Add a simple sign-in so that only signed-in users can delete tasks."
+              }
+            },
+            {
+              "title": "Deployment concepts",
+              "topics": [
+                "Hosting basics",
+                "CI/CD overview"
+              ],
+              "lab": {
+                "title": "Plan a deployment",
+                "brief": "Understand where your app would run and how changes would reach it automatically.",
+                "tasks": [
+                  "Compare two ways to host your app, such as a cloud app service and a container, in a short table.",
+                  "Draw the path from a Git push to a running app as a Mermaid flowchart.",
+                  "Write a GitHub Actions workflow that builds and tests the app on every push.",
+                  "List what would need to change for the app to run in the cloud."
+                ],
+                "acceptance": [
+                  "The hosting comparison covers cost, effort and scaling.",
+                  "The workflow runs and shows a passing check.",
+                  "The deployment diagram includes build, test and deploy steps."
                 ],
                 "submission": "report",
-                "stretch": "Write a test plan that says how each feature will be checked before the demo."
+                "stretch": "Deploy the app to a free hosting tier and share the link."
+              }
+            },
+            {
+              "title": "Monitoring basics",
+              "topics": [
+                "Logs",
+                "Errors",
+                "Health checks"
+              ],
+              "lab": {
+                "title": "Make the app observable",
+                "brief": "Make your app tell you when something is wrong.",
+                "tasks": [
+                  "Add structured logging for each API request and every error.",
+                  "Return friendly error responses while logging the details.",
+                  "Add a `/health` endpoint that checks the database connection.",
+                  "Break the database connection on purpose and show what the logs and health check report."
+                ],
+                "acceptance": [
+                  "Every request and error appears in the logs with useful detail.",
+                  "No internal error details are returned to the user.",
+                  "The health check fails when the database is unavailable."
+                ],
+                "submission": "code",
+                "stretch": "Count errors per endpoint and print a summary when the app stops."
+              }
+            },
+            {
+              "title": "Product delivery",
+              "topics": [
+                "Demo preparation",
+                "Feedback",
+                "Iteration"
+              ],
+              "lab": {
+                "title": "Rehearse, gather feedback, improve",
+                "brief": "Practise delivering your product the way teams do: demo, listen and improve.",
+                "tasks": [
+                  "Plan a short demo around two user journeys, including one error case.",
+                  "Rehearse it with another team and collect their feedback.",
+                  "Turn each feedback point into a GitHub issue and prioritise them.",
+                  "Deliver the top improvement and show it in a second, shorter demo."
+                ],
+                "acceptance": [
+                  "The demo shows working software, not slides.",
+                  "Every feedback point has an issue.",
+                  "The improvement is merged and shown working."
+                ],
+                "submission": "presentation",
+                "stretch": "Record the demo so that absent teammates can watch it."
               }
             }
           ],
@@ -350,32 +857,39 @@
           "capstone": true
         }
       ],
-      "capstone": "A complete beginner-to-builder capstone where your team ships a working software product with a front end, API, data model and version-controlled workflow.",
+      "capstone": "A complete application built by your team, with a frontend, an API, a database, a GitHub repository, documentation, evidence of AI-assisted development and a team collaboration workflow.",
       "outcomes": [
-        "Write clear, readable C# programs and debug them confidently",
-        "Use Git, branches and pull requests in a team workflow from the first day",
-        "Model data in a relational database and build basic APIs on it",
-        "Build accessible front-end pages that work with real backend data",
-        "Use AI assistants to learn and debug, and check their answers",
-        "Plan, design and ship a complete beginner-level project as a team"
+        "Explain how modern software systems work",
+        "Use Git and GitHub in a professional workflow",
+        "Use AI responsibly to learn and develop software",
+        "Write and debug C# applications",
+        "Design simple relational databases",
+        "Build REST APIs",
+        "Create web interfaces using HTML, CSS and JavaScript",
+        "Work with pull requests and code reviews",
+        "Test, document and present software",
+        "Deliver a complete end-to-end application"
       ],
       "capstoneBrief": {
-        "title": "Beginner-to-builder product",
-        "scenario": "Your team picks a real problem from campus or community life and ships a working software product that solves it: a front end, an API, a data model and a version-controlled team workflow.",
+        "title": "End-to-end team application",
+        "scenario": "Your team builds and ships a complete application for a real campus or community need, such as a student project tracker, campus event manager, digital notice board, study group manager or expense tracker.",
         "phases": [
-          "Plan the product, the must-have features and the issues",
-          "Design the app on one page and get mentor approval",
-          "Build and test the features through reviewed pull requests",
-          "Demo the product and act on feedback"
+          "Plan the product, must-have features and issues as a team",
+          "Design the frontend, API and database on one page",
+          "Build and test through reviewed pull requests, with AI assistance recorded",
+          "Secure, document and prepare it for deployment",
+          "Demo, gather feedback and ship one improvement"
         ],
         "rubric": [
-          "The product solves the stated problem for real users",
-          "Front end, API and database work together end to end",
-          "Every feature reached `main` through a reviewed pull request",
-          "The demo shows working software, including an error case",
-          "Each team member can explain their own contribution"
+          "A working frontend, API and database, connected end to end",
+          "A GitHub repository where every change went through a reviewed pull request",
+          "A README, design note and setup instructions a newcomer can follow",
+          "Evidence of AI-assisted development, with what you checked and changed",
+          "Input validation, no committed secrets and basic logging",
+          "A demo of working software and an improvement made from feedback"
         ]
-      }
+      },
+      "diagramsRequired": true
     },
     {
       "id": "practical-ai",

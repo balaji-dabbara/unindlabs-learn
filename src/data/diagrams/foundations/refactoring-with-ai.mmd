@@ -1,0 +1,18 @@
+---
+title: Refactoring safely with AI
+---
+%% caption: Tests come first. Apply AI suggestions in small steps and run the tests after each one.
+flowchart LR
+  tests["Tests pass"]
+  ai{{"AI suggests a<br/>refactoring"}}
+  apply["Apply one small step"]
+  run{"Tests still pass?"}
+  commit[("Commit")]
+  undo["Undo the step"]
+  tests --> ai --> apply --> run
+  run -->|"yes"| commit --> ai
+  run -->|"no"| undo --> ai
+  class tests,commit data
+  class ai agent
+  class apply service
+  class undo external

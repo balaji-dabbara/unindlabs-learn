@@ -1,0 +1,74 @@
+---
+contentType: lesson
+lessonId: lesson-ci-cd-overview
+pathId: path-1
+moduleId: module-deployment-concepts
+title: CI/CD overview
+objectives:
+  - 'Continuous integration: build and test every change automatically'
+  - 'Continuous delivery: every passing change is ready to deploy'
+  - Pipelines run in services such as GitHub Actions
+estimatedEffort: milestone-based
+---
+
+<!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->
+
+# Lesson: CI/CD overview
+
+Module: [Deployment concepts](../modules/module-deployment-concepts.md)
+
+CI/CD automates building, testing and deploying every change, so releases are frequent, safe and boring.
+
+## Key concepts
+
+- Continuous integration: build and test every change automatically
+- Continuous delivery: every passing change is ready to deploy
+- Pipelines run in services such as GitHub Actions
+
+## Diagram
+
+**A CI/CD pipeline.** Every push builds and tests the code automatically. Only changes that pass can be deployed.
+
+```mermaid
+flowchart LR
+  push["git push"]
+  build["Build"]
+  test["Run tests"]
+  pass{"All pass?"}
+  deploy["Deploy"]
+  stop["Stop and report<br/>the failure"]
+  push --> build --> test --> pass
+  pass -->|"yes"| deploy
+  pass -->|"no"| stop
+  class push client
+  class build,test,deploy service
+  class stop external
+%% Shared Unind styles, appended to every diagram. Use them with `class <node ids> <style>`.
+  classDef user fill:#fff4ec,stroke:#f26a21,color:#7a3410
+  classDef client fill:#eef2fa,stroke:#142b5c,color:#142b5c
+  classDef service fill:#142b5c,stroke:#142b5c,color:#ffffff
+  classDef data fill:#e8f5ee,stroke:#257f55,color:#174f35
+  classDef queue fill:#f5f7fb,stroke:#68738b,color:#2b3550
+  classDef agent fill:#fde7d9,stroke:#c2500f,color:#7a3410
+  classDef external fill:#ffffff,stroke:#68738b,color:#2b3550,stroke-dasharray:6 4
+```
+
+## Try it
+
+Write a GitHub Actions workflow that builds and tests your project on every push, and break a test to see it fail.
+
+## Common mistakes
+
+- Pipelines nobody looks at when they fail
+- Deploying even when tests fail
+
+## Check your understanding
+
+1. What is continuous integration?
+2. Why should a failing test stop a deployment?
+
+## Learn more from official sources
+
+- [GitHub Actions documentation](https://docs.github.com/en/actions)
+
+Next: the module lab, [Plan a deployment](../exercises/exercise-deployment-concepts.md). On the learning platform: <https://learn.unindlabs.com/paths/foundations/lessons/ci-cd-overview>

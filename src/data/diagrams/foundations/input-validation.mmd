@@ -1,0 +1,19 @@
+---
+title: Validating input on the server
+---
+%% caption: Every request is checked on the server, even if the browser already checked it, because anyone can bypass the browser.
+flowchart LR
+  browser["Browser check<br/>helpful, not trusted"]
+  attacker(["Someone calling<br/>the API directly"])
+  api["API validation<br/>type, length, format, range"]
+  ok[("Saved")]
+  bad["400 Bad Request<br/>with what to fix"]
+  browser --> api
+  attacker --> api
+  api -->|"valid"| ok
+  api -->|"invalid"| bad
+  class browser client
+  class attacker external
+  class api service
+  class ok data
+  class bad external

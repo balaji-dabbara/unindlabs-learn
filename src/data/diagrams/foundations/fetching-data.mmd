@@ -1,0 +1,12 @@
+---
+title: Fetching data when the page loads
+---
+%% caption: The page shows a loading state, calls the API and then renders the data it gets back.
+sequenceDiagram
+  participant Page
+  participant API
+  Page->>Page: show Loading…
+  Page->>API: fetch GET /api/notes
+  API-->>Page: 200 and JSON list
+  Page->>Page: response.json()
+  Page->>Page: render the notes

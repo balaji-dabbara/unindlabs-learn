@@ -1,0 +1,15 @@
+---
+title: Primary and foreign keys
+---
+%% caption: The primary key makes each row unique. A foreign key in another table points at it.
+erDiagram
+  STUDENT ||--o{ ENROLMENT : "has"
+  STUDENT {
+    int id PK
+    string name
+  }
+  ENROLMENT {
+    int id PK
+    int student_id FK
+    string course_code
+  }

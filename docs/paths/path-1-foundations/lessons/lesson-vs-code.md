@@ -1,0 +1,73 @@
+---
+contentType: lesson
+lessonId: lesson-vs-code
+pathId: path-1
+moduleId: module-developer-setup
+title: VS Code
+objectives:
+  - 'Opening a project folder, not single files'
+  - 'IntelliSense, the integrated terminal and the Problems panel'
+  - 'Extensions, such as the C# Dev Kit'
+estimatedEffort: milestone-based
+---
+
+<!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->
+
+# Lesson: VS Code
+
+Module: [Developer setup](../modules/module-developer-setup.md)
+
+VS Code is a free code editor used by millions of developers. Learning its main features makes you faster from the first day.
+
+## Key concepts
+
+- Opening a project folder, not single files
+- IntelliSense, the integrated terminal and the Problems panel
+- Extensions, such as the C# Dev Kit
+
+## Diagram
+
+**Your workspace in VS Code.** VS Code brings the editor, the terminal, problems and source control together around one project folder.
+
+```mermaid
+flowchart LR
+  folder["Project folder<br/>opened in VS Code"]
+  editor["Editor<br/>IntelliSense"]
+  terminal["Integrated terminal<br/>dotnet run"]
+  problems["Problems panel<br/>errors and warnings"]
+  git["Source control<br/>commits"]
+  folder --> editor
+  folder --> terminal
+  folder --> problems
+  folder --> git
+  class folder service
+  class editor,terminal,problems,git client
+%% Shared Unind styles, appended to every diagram. Use them with `class <node ids> <style>`.
+  classDef user fill:#fff4ec,stroke:#f26a21,color:#7a3410
+  classDef client fill:#eef2fa,stroke:#142b5c,color:#142b5c
+  classDef service fill:#142b5c,stroke:#142b5c,color:#ffffff
+  classDef data fill:#e8f5ee,stroke:#257f55,color:#174f35
+  classDef queue fill:#f5f7fb,stroke:#68738b,color:#2b3550
+  classDef agent fill:#fde7d9,stroke:#c2500f,color:#7a3410
+  classDef external fill:#ffffff,stroke:#68738b,color:#2b3550,stroke-dasharray:6 4
+```
+
+## Try it
+
+Open a project folder in VS Code, install the C# extension, use the integrated terminal to run the project and find a deliberate error in the Problems panel.
+
+## Common mistakes
+
+- Opening a single file, so IntelliSense does not work
+- Installing many extensions you do not need
+
+## Check your understanding
+
+1. Why open a folder rather than a file?
+2. Where does VS Code show compiler errors?
+
+## Learn more from official sources
+
+- [VS Code documentation](https://code.visualstudio.com/docs)
+
+Next: the module lab, [Set up your workbench](../exercises/exercise-developer-setup.md). On the learning platform: <https://learn.unindlabs.com/paths/foundations/lessons/vs-code>

@@ -1,0 +1,12 @@
+---
+title: The life of a pull request
+---
+%% caption: A pull request moves from open to review to merged, going back for changes as often as needed.
+stateDiagram-v2
+  [*] --> Open: push branch, open PR
+  Open --> InReview: reviewer assigned
+  InReview --> ChangesRequested: comments
+  ChangesRequested --> InReview: follow-up commits
+  InReview --> Approved: looks good
+  Approved --> Merged: merge into main
+  Merged --> [*]

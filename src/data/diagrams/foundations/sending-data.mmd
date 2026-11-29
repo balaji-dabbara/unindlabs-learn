@@ -1,0 +1,13 @@
+---
+title: Sending a form to the API
+---
+%% caption: The page sends the form as JSON in a POST request and adds the saved item the server returns.
+sequenceDiagram
+  actor User
+  participant Page
+  participant API
+  User->>Page: submits the form
+  Page->>Page: disable the button
+  Page->>API: POST /api/notes with JSON body
+  API-->>Page: 201 Created and the saved note
+  Page->>Page: add the note, enable the button

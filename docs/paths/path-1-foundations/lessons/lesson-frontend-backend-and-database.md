@@ -1,0 +1,74 @@
+---
+contentType: lesson
+lessonId: lesson-frontend-backend-and-database
+pathId: path-1
+moduleId: module-how-software-works
+title: 'Frontend, backend and database'
+objectives:
+  - The frontend runs on the user’s device and shows the interface
+  - The backend runs on servers and enforces business rules
+  - The database stores data so it survives restarts and is shared by many users
+estimatedEffort: milestone-based
+---
+
+<!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->
+
+# Lesson: Frontend, backend and database
+
+Module: [How software works](../modules/module-how-software-works.md)
+
+Most applications have three layers: the frontend people see, the backend that holds the rules, and the database that stores data. Every feature you build touches at least one of them.
+
+## Key concepts
+
+- The frontend runs on the user’s device and shows the interface
+- The backend runs on servers and enforces business rules
+- The database stores data so it survives restarts and is shared by many users
+
+## Diagram
+
+**The three layers of an application.** The frontend shows the interface, the backend enforces the rules and the database keeps the data. A request passes through all three and back.
+
+```mermaid
+flowchart LR
+  user(["User"])
+  fe["Frontend<br/>browser or phone"]
+  be["Backend<br/>rules and logic"]
+  db[("Database<br/>stored data")]
+  user -->|"tap Order"| fe
+  fe -->|"request"| be
+  be -->|"save order"| db
+  be -.->|"response"| fe
+  class user user
+  class fe client
+  class be service
+  class db data
+%% Shared Unind styles, appended to every diagram. Use them with `class <node ids> <style>`.
+  classDef user fill:#fff4ec,stroke:#f26a21,color:#7a3410
+  classDef client fill:#eef2fa,stroke:#142b5c,color:#142b5c
+  classDef service fill:#142b5c,stroke:#142b5c,color:#ffffff
+  classDef data fill:#e8f5ee,stroke:#257f55,color:#174f35
+  classDef queue fill:#f5f7fb,stroke:#68738b,color:#2b3550
+  classDef agent fill:#fde7d9,stroke:#c2500f,color:#7a3410
+  classDef external fill:#ffffff,stroke:#68738b,color:#2b3550,stroke-dasharray:6 4
+```
+
+## Try it
+
+For a food delivery app, list what happens in the frontend, the backend and the database when you place an order.
+
+## Common mistakes
+
+- Putting important rules only in the frontend, where users can bypass them
+- Assuming the database is just a file
+
+## Check your understanding
+
+1. Which layer should check that an order total is correct?
+2. Why do apps need a database instead of keeping data in memory?
+
+## Learn more from official sources
+
+- [Architecture styles (Azure Architecture Center)](https://learn.microsoft.com/en-us/azure/architecture/guide/architecture-styles/)
+
+Next: the module lab, [Map an app you use](../exercises/exercise-how-software-works.md). On the learning platform: <https://learn.unindlabs.com/paths/foundations/lessons/frontend-backend-and-database>

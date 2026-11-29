@@ -1,0 +1,17 @@
+---
+title: Deleting safely
+---
+%% caption: A foreign key can block deleting a member who still has loans. A soft delete marks the row inactive instead.
+flowchart TB
+  req["Delete member 3"]
+  loans{"Member has loans?"}
+  blocked["Blocked by<br/>foreign key"]
+  soft["Soft delete:<br/>SET active = 0"]
+  hard[("DELETE row")]
+  req --> loans
+  loans -->|"yes"| blocked --> soft
+  loans -->|"no"| hard
+  class req client
+  class blocked external
+  class soft service
+  class hard data

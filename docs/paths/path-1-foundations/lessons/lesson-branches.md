@@ -1,0 +1,64 @@
+---
+contentType: lesson
+lessonId: lesson-branches
+pathId: path-1
+moduleId: module-github-workflow
+title: Branches
+objectives:
+  - Creating and switching branches with `git switch -c`
+  - Keeping branches small and short-lived
+  - Naming branches after the issue they solve
+estimatedEffort: milestone-based
+---
+
+<!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->
+
+# Lesson: Branches
+
+Module: [GitHub workflow](../modules/module-github-workflow.md)
+
+Branches let you work on a change without disturbing `main`, so several people can work at once safely.
+
+## Key concepts
+
+- Creating and switching branches with `git switch -c`
+- Keeping branches small and short-lived
+- Naming branches after the issue they solve
+
+## Diagram
+
+**Working on a branch.** A feature branch keeps your work separate until it is reviewed and merged back into main.
+
+```mermaid
+gitGraph
+  commit id: "start"
+  commit id: "readme"
+  branch feature/add-task
+  checkout feature/add-task
+  commit id: "add form"
+  commit id: "validate input"
+  checkout main
+  commit id: "fix typo"
+  merge feature/add-task id: "merge PR"
+```
+
+## Try it
+
+Create a branch for a small feature, commit to it, switch back to `main` and see that `main` is unchanged.
+
+## Common mistakes
+
+- Working directly on `main`
+- Branches that live for weeks and drift far from `main`
+
+## Check your understanding
+
+1. Why not commit straight to `main`?
+2. What makes a good branch name?
+
+## Learn more from official sources
+
+- [Source control in VS Code](https://code.visualstudio.com/docs/sourcecontrol/overview)
+- [Pro Git book](https://git-scm.com/book/en/v2)
+
+Next: the module lab, [Review swap](../exercises/exercise-github-workflow.md). On the learning platform: <https://learn.unindlabs.com/paths/foundations/lessons/branches>

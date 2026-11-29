@@ -1,0 +1,21 @@
+---
+title: How programs make an application
+---
+%% caption: An application packages several programs, its data and an interface so that people can solve a problem.
+flowchart LR
+  user(["Student"])
+  app["Food delivery app"]
+  ui["Interface program<br/>on the phone"]
+  orders["Orders program<br/>on a server"]
+  pay["Payments program<br/>on a server"]
+  data[("Order data")]
+  user --> app
+  app --- ui
+  app --- orders
+  app --- pay
+  orders --> data
+  class user user
+  class app client
+  class ui client
+  class orders,pay service
+  class data data

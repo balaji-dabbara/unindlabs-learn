@@ -1,0 +1,71 @@
+---
+contentType: lesson
+lessonId: lesson-prompting-basics
+pathId: path-1
+moduleId: module-learning-with-ai
+title: Prompting basics
+objectives:
+  - 'Give context: who you are, the language and what you already know'
+  - 'State the task, the format you want and any limits'
+  - 'Iterate: refine the prompt based on the answer'
+estimatedEffort: milestone-based
+---
+
+<!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->
+
+# Lesson: Prompting basics
+
+Module: [Learning with AI](../modules/module-learning-with-ai.md)
+
+A prompt is what you ask an AI model. Clear prompts with context and examples get far better answers than one-line questions.
+
+## Key concepts
+
+- Give context: who you are, the language and what you already know
+- State the task, the format you want and any limits
+- Iterate: refine the prompt based on the answer
+
+## Diagram
+
+**Improving a prompt.** Each round adds context, a clear task and an example, and the answers get more useful.
+
+```mermaid
+flowchart LR
+  p1["Explain loops"]
+  p2["+ context<br/>I am a C# beginner"]
+  p3["+ task and format<br/>three short examples"]
+  p4["+ example<br/>like my marks program"]
+  answer{{"Useful answer"}}
+  p1 --> p2 --> p3 --> p4 --> answer
+  class p1 external
+  class p2,p3,p4 client
+  class answer agent
+%% Shared Unind styles, appended to every diagram. Use them with `class <node ids> <style>`.
+  classDef user fill:#fff4ec,stroke:#f26a21,color:#7a3410
+  classDef client fill:#eef2fa,stroke:#142b5c,color:#142b5c
+  classDef service fill:#142b5c,stroke:#142b5c,color:#ffffff
+  classDef data fill:#e8f5ee,stroke:#257f55,color:#174f35
+  classDef queue fill:#f5f7fb,stroke:#68738b,color:#2b3550
+  classDef agent fill:#fde7d9,stroke:#c2500f,color:#7a3410
+  classDef external fill:#ffffff,stroke:#68738b,color:#2b3550,stroke-dasharray:6 4
+```
+
+## Try it
+
+Ask an AI to explain loops three times: a one-line prompt, then with context, then with an example. Compare the three answers.
+
+## Common mistakes
+
+- Vague prompts such as ‘explain coding’
+- Giving up after one poor answer instead of refining
+
+## Check your understanding
+
+1. What three things make a prompt clearer?
+2. Why iterate on a prompt?
+
+## Learn more from official sources
+
+- [Prompt engineering techniques (Microsoft Learn)](https://learn.microsoft.com/en-us/azure/ai-services/openai/concepts/prompt-engineering)
+
+Next: the module lab, [Learn a concept with AI, then prove it](../exercises/exercise-learning-with-ai.md). On the learning platform: <https://learn.unindlabs.com/paths/foundations/lessons/prompting-basics>

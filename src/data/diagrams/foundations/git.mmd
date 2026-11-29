@@ -1,0 +1,14 @@
+---
+title: Where your changes live in Git
+---
+%% caption: Edits start in the working directory. git add stages them and git commit records them in the project history.
+flowchart LR
+  work["Working directory<br/>your edits"]
+  stage[["Staging area"]]
+  history[("Commit history")]
+  work -->|"git add"| stage
+  stage -->|"git commit"| history
+  history -.->|"git checkout"| work
+  class work client
+  class stage queue
+  class history data

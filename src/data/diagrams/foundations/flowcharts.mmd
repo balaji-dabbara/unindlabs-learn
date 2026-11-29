@@ -1,0 +1,18 @@
+---
+title: A flowchart with a loop and a decision
+---
+%% caption: Decisions are diamonds and loops are arrows that go back. This one allows three password attempts.
+flowchart TB
+  start(["Start"])
+  ask["Ask for password"]
+  correct{"Correct?"}
+  tries{"Tries left?"}
+  inside(["Signed in"])
+  locked(["Locked out"])
+  start --> ask --> correct
+  correct -->|"yes"| inside
+  correct -->|"no"| tries
+  tries -->|"yes"| ask
+  tries -->|"no"| locked
+  class start,inside,locked user
+  class ask client

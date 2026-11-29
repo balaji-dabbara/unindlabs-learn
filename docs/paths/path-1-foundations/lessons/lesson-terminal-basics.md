@@ -2,12 +2,12 @@
 contentType: lesson
 lessonId: lesson-terminal-basics
 pathId: path-1
-moduleId: module-developer-setup-and-git
+moduleId: module-developer-setup
 title: Terminal basics
 objectives:
-  - 'The current directory and moving around with `cd`, `ls` (or `dir`) and `pwd`'
-  - 'Creating, copying, moving and deleting files and folders from the command line'
-  - 'Running programs with arguments, and reading their output and error messages'
+  - 'The current directory and moving around with `cd`, `ls` and `pwd`'
+  - 'Creating, copying, moving and deleting files and folders'
+  - Running programs and reading their output and errors
 estimatedEffort: milestone-based
 ---
 
@@ -15,33 +15,60 @@ estimatedEffort: milestone-based
 
 # Lesson: Terminal basics
 
-Module: [Developer setup & Git](../modules/module-developer-setup-and-git.md)
+Module: [Developer setup](../modules/module-developer-setup.md)
 
-The terminal lets you control your computer with typed commands. Developers use it every day to create projects, run code, use Git and automate repetitive work, so being comfortable here saves hours later.
+The terminal lets you control your computer with typed commands. Developers use it every day to create projects, run code and use Git.
 
 ## Key concepts
 
-- The current directory and moving around with `cd`, `ls` (or `dir`) and `pwd`
-- Creating, copying, moving and deleting files and folders from the command line
-- Running programs with arguments, and reading their output and error messages
+- The current directory and moving around with `cd`, `ls` and `pwd`
+- Creating, copying, moving and deleting files and folders
+- Running programs and reading their output and errors
+
+## Diagram
+
+**Moving around in the terminal.** The terminal always has a current folder. Commands such as cd, ls and mkdir move around and change the file system.
+
+```mermaid
+flowchart TB
+  home["home folder"]
+  projects["projects/"]
+  workbench["workbench/<br/>you are here: pwd"]
+  notes["notes.txt"]
+  src["src/"]
+  home -->|"cd projects"| projects
+  projects -->|"cd workbench"| workbench
+  workbench -->|"ls shows"| notes
+  workbench -->|"mkdir src"| src
+  class home,projects client
+  class workbench service
+  class notes,src data
+%% Shared Unind styles, appended to every diagram. Use them with `class <node ids> <style>`.
+  classDef user fill:#fff4ec,stroke:#f26a21,color:#7a3410
+  classDef client fill:#eef2fa,stroke:#142b5c,color:#142b5c
+  classDef service fill:#142b5c,stroke:#142b5c,color:#ffffff
+  classDef data fill:#e8f5ee,stroke:#257f55,color:#174f35
+  classDef queue fill:#f5f7fb,stroke:#68738b,color:#2b3550
+  classDef agent fill:#fde7d9,stroke:#c2500f,color:#7a3410
+  classDef external fill:#ffffff,stroke:#68738b,color:#2b3550,stroke-dasharray:6 4
+```
 
 ## Try it
 
-Without using the mouse, create a folder called `workbench`, add three empty files, rename one, move one into a subfolder and list the result. Save the commands you used in `commands.txt`.
+Without the mouse, create a folder called `workbench`, add three files, rename one, move one into a subfolder and list the result. Save your commands in `commands.txt`.
 
 ## Common mistakes
 
-- Running a command in the wrong folder: check where you are with `pwd` before you run anything that changes files
-- Deleting with wildcards like `rm *` without listing first to see what would be removed
+- Running a command in the wrong folder
+- Deleting with wildcards without listing first
 
 ## Check your understanding
 
 1. What is the difference between an absolute and a relative path?
-2. How would you find out which folder you are in right now?
+2. How do you find out which folder you are in?
 
 ## Learn more from official sources
 
-- [Command-line tools for .NET (Microsoft Learn)](https://learn.microsoft.com/en-us/dotnet/core/tools/)
 - [PowerShell documentation (Microsoft Learn)](https://learn.microsoft.com/en-us/powershell/)
 
-Next: the module lab, [Set up your workbench](../exercises/exercise-developer-setup-and-git.md). On the learning platform: <https://learn.unindlabs.com/paths/foundations/lessons/terminal-basics>
+Next: the module lab, [Set up your workbench](../exercises/exercise-developer-setup.md). On the learning platform: <https://learn.unindlabs.com/paths/foundations/lessons/terminal-basics>

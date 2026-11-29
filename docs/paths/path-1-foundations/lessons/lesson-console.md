@@ -1,0 +1,75 @@
+---
+contentType: lesson
+lessonId: lesson-console
+pathId: path-1
+moduleId: module-browser-developer-tools
+title: Console
+objectives:
+  - Reading JavaScript errors and their line numbers
+  - Logging values with `console.log`
+  - Running JavaScript directly against the page
+estimatedEffort: milestone-based
+---
+
+<!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->
+
+# Lesson: Console
+
+Module: [Browser developer tools](../modules/module-browser-developer-tools.md)
+
+The browser Console shows JavaScript errors and messages, and lets you run code against the live page.
+
+## Key concepts
+
+- Reading JavaScript errors and their line numbers
+- Logging values with `console.log`
+- Running JavaScript directly against the page
+
+## Diagram
+
+**Using the Console.** The Console shows JavaScript errors and logged values, and lets you run code against the live page.
+
+```mermaid
+flowchart LR
+  script["Page script"]
+  log["console.log(value)"]
+  error["Uncaught error<br/>with line number"]
+  consolePanel["Console panel"]
+  you(["You run code<br/>against the page"])
+  script --> log --> consolePanel
+  script --> error --> consolePanel
+  you --> consolePanel
+  class script client
+  class log service
+  class error external
+  class consolePanel queue
+  class you user
+%% Shared Unind styles, appended to every diagram. Use them with `class <node ids> <style>`.
+  classDef user fill:#fff4ec,stroke:#f26a21,color:#7a3410
+  classDef client fill:#eef2fa,stroke:#142b5c,color:#142b5c
+  classDef service fill:#142b5c,stroke:#142b5c,color:#ffffff
+  classDef data fill:#e8f5ee,stroke:#257f55,color:#174f35
+  classDef queue fill:#f5f7fb,stroke:#68738b,color:#2b3550
+  classDef agent fill:#fde7d9,stroke:#c2500f,color:#7a3410
+  classDef external fill:#ffffff,stroke:#68738b,color:#2b3550,stroke-dasharray:6 4
+```
+
+## Try it
+
+Add a deliberate JavaScript error to your page, find it in the Console, fix it, then use the Console to count the notes on the page.
+
+## Common mistakes
+
+- Leaving `console.log` calls everywhere in finished code
+- Ignoring red errors in the Console
+
+## Check your understanding
+
+1. What does the Console show?
+2. How can you run code against the live page?
+
+## Learn more from official sources
+
+- [Console overview (Chrome DevTools)](https://developer.chrome.com/docs/devtools/console)
+
+Next: the module lab, [Debug a web page with developer tools](../exercises/exercise-browser-developer-tools.md). On the learning platform: <https://learn.unindlabs.com/paths/foundations/lessons/console>

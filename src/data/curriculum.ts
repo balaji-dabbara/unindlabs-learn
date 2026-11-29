@@ -67,7 +67,9 @@ export function parseMermaid(text: string, fallbackTitle: string) {
   const title = front?.[1].match(/^title:\s*(.+)$/m)?.[1].trim() ?? fallbackTitle;
   const body = front ? normalised.slice(front[0].length) : normalised;
   const caption = body.match(/^%%\s*caption:\s*(.+)$/m)?.[1].trim() ?? '';
-  const source = `${body.replace(/^%%\s*caption:.*$/m, '').trim()}\n${diagramClasses}`;
+  const diagram = body.replace(/^%%\s*caption:.*$/m, '').trim();
+  // Shared styles (classDef) only apply to flowcharts; other diagram types would not parse with them.
+  const source = /^(flowchart|graph)\b/.test(diagram) ? `${diagram}\n${diagramClasses}` : diagram;
   return { title, caption, source };
 }
 
@@ -155,6 +157,8 @@ export type Path = {
   capstone: string;
   capstoneBrief: CapstoneBrief;
   outcomes: string[];
+  /** When true, the validator requires a diagram for every lesson in the path. */
+  diagramsRequired?: boolean;
 };
 
 export const slugify = (text: string) =>

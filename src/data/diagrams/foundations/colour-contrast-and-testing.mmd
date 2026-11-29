@@ -1,0 +1,19 @@
+---
+title: Testing accessibility
+---
+%% caption: Combine automated checks with hand testing: tools catch many issues, but not all of them.
+flowchart LR
+  page["Your page"]
+  auto["Automated check<br/>Lighthouse"]
+  manual["Manual check<br/>keyboard and screen reader"]
+  contrast["Contrast check"]
+  fix["Fix issues"]
+  report(["Before and after results"])
+  page --> auto --> fix
+  page --> manual --> fix
+  page --> contrast --> fix
+  fix --> report
+  class page client
+  class auto,manual,contrast service
+  class fix queue
+  class report user

@@ -1,0 +1,74 @@
+---
+contentType: lesson
+lessonId: lesson-manual-testing
+pathId: path-1
+moduleId: module-testing-fundamentals
+title: Manual testing
+objectives:
+  - Following test cases step by step
+  - Recording actual results and evidence
+  - Reporting bugs with steps to reproduce
+estimatedEffort: milestone-based
+---
+
+<!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->
+
+# Lesson: Manual testing
+
+Module: [Testing fundamentals](../modules/module-testing-fundamentals.md)
+
+Manual testing is a person following test cases and recording what really happens. It is quick to start and finds problems automated tests miss.
+
+## Key concepts
+
+- Following test cases step by step
+- Recording actual results and evidence
+- Reporting bugs with steps to reproduce
+
+## Diagram
+
+**Running a manual test.** Follow each test case step by step, record what actually happened and report any failure with steps to reproduce.
+
+```mermaid
+flowchart LR
+  cases["Written test cases"]
+  run["Follow the steps"]
+  compare{"Actual = expected?"}
+  pass[("Record pass<br/>with evidence")]
+  bug["Report a bug<br/>with steps to reproduce"]
+  cases --> run --> compare
+  compare -->|"yes"| pass
+  compare -->|"no"| bug
+  class cases client
+  class run service
+  class pass data
+  class bug external
+%% Shared Unind styles, appended to every diagram. Use them with `class <node ids> <style>`.
+  classDef user fill:#fff4ec,stroke:#f26a21,color:#7a3410
+  classDef client fill:#eef2fa,stroke:#142b5c,color:#142b5c
+  classDef service fill:#142b5c,stroke:#142b5c,color:#ffffff
+  classDef data fill:#e8f5ee,stroke:#257f55,color:#174f35
+  classDef queue fill:#f5f7fb,stroke:#68738b,color:#2b3550
+  classDef agent fill:#fde7d9,stroke:#c2500f,color:#7a3410
+  classDef external fill:#ffffff,stroke:#68738b,color:#2b3550,stroke-dasharray:6 4
+```
+
+## Try it
+
+Run your six test cases against the API and record pass or fail, with a screenshot or response for each.
+
+## Common mistakes
+
+- Testing from memory instead of from written cases
+- Bug reports with no steps to reproduce
+
+## Check your understanding
+
+1. What makes a bug report useful?
+2. When is manual testing the right choice?
+
+## Learn more from official sources
+
+- [Use .http files (Microsoft Learn)](https://learn.microsoft.com/en-us/aspnet/core/test/http-files)
+
+Next: the module lab, [Test the task tracker](../exercises/exercise-testing-fundamentals.md). On the learning platform: <https://learn.unindlabs.com/paths/foundations/lessons/manual-testing>

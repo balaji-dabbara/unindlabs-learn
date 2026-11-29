@@ -1,0 +1,15 @@
+---
+title: Building a demo
+---
+%% caption: Plan around user journeys, prepare realistic data and a backup, rehearse, and show one error case.
+flowchart LR
+  journeys["Pick two<br/>user journeys"]
+  data["Prepare realistic data"]
+  error["Include one<br/>error case"]
+  backup["Backup plan<br/>recording or screenshots"]
+  rehearse["Rehearse"]
+  demo(["Live demo"])
+  journeys --> data --> error --> backup --> rehearse --> demo
+  class journeys,data,error,backup client
+  class rehearse service
+  class demo user

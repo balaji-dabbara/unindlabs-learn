@@ -1,0 +1,63 @@
+---
+contentType: lesson
+lessonId: lesson-network-tab
+pathId: path-1
+moduleId: module-browser-developer-tools
+title: Network tab
+objectives:
+  - 'Each request’s method, URL, status and time'
+  - Inspecting request and response headers and bodies
+  - Filtering to see only API calls
+estimatedEffort: milestone-based
+---
+
+<!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->
+
+# Lesson: Network tab
+
+Module: [Browser developer tools](../modules/module-browser-developer-tools.md)
+
+The Network tab shows every request a page makes, with its status, size and timing. It is the first place to look when data does not appear.
+
+## Key concepts
+
+- Each request’s method, URL, status and time
+- Inspecting request and response headers and bodies
+- Filtering to see only API calls
+
+## Diagram
+
+**Following a request in the Network tab.** The Network tab records every request the page makes, with its status and timing, so failed calls are easy to spot.
+
+```mermaid
+sequenceDiagram
+  participant Page
+  participant Network as Network tab
+  participant API
+  Page->>API: GET /api/notes
+  API-->>Page: 200 in 120 ms
+  Network-->>Network: records method, status, time, body
+  Page->>API: POST /api/notes
+  API-->>Page: 500 error
+  Network-->>Network: shows the failed request in red
+```
+
+## Try it
+
+Load your notes page with the Network tab open, find the API call, and record its status, time and response body.
+
+## Common mistakes
+
+- Looking only at the page and not at the failed request
+- Missing requests because the tab was opened too late
+
+## Check your understanding
+
+1. What does the Network tab show for each request?
+2. How would you spot a failed API call?
+
+## Learn more from official sources
+
+- [Inspect network activity (Chrome DevTools)](https://developer.chrome.com/docs/devtools/network)
+
+Next: the module lab, [Debug a web page with developer tools](../exercises/exercise-browser-developer-tools.md). On the learning platform: <https://learn.unindlabs.com/paths/foundations/lessons/network-tab>

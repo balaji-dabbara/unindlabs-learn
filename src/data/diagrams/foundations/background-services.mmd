@@ -1,0 +1,20 @@
+---
+title: A background service
+---
+%% caption: The web app puts slow jobs on a queue and answers the user straight away. A background worker picks up the jobs and does the work.
+flowchart LR
+  user(["Student"])
+  web["Web app"]
+  queue[["Job queue"]]
+  worker["Background worker"]
+  email["Email service"]
+  user -->|"upload assignment"| web
+  web -->|"add job"| queue
+  web -.->|"Received!"| user
+  queue -->|"next job"| worker
+  worker -->|"send confirmation"| email
+  class user user
+  class web client
+  class queue queue
+  class worker service
+  class email external

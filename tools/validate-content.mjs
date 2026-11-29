@@ -184,11 +184,16 @@ for (const p of syllabus.paths) {
       const text = (await readFile(path.join(diagramDir, name), "utf8")).replace(/\r\n/g, "\n");
       if (!/^---\ntitle:\s*\S.+\n---\n/.test(text)) fail(`${where} needs front matter with a title`);
       if (!/^%%\s*caption:\s*\S.{20,}$/m.test(text)) fail(`${where} needs a "%% caption:" line explaining the diagram`);
-      if (!/^\s*(flowchart|graph|sequenceDiagram|classDiagram|stateDiagram|erDiagram|journey|gantt|mindmap|timeline|architecture)/m.test(text)) {
+      if (!/^\s*(flowchart|graph|sequenceDiagram|classDiagram|stateDiagram|erDiagram|gitGraph|journey|gantt|mindmap|timeline|architecture)/m.test(text)) {
         fail(`${where} has no recognised Mermaid diagram type`);
       }
     }
     if (name.endsWith(".svg") && diagramFiles.includes(`${lesson}.mmd`)) fail(`${where}: a lesson can have a Mermaid or an SVG diagram, not both`);
+  }
+  // Paths with `diagramsRequired: true` must have a diagram for every lesson.
+  if (p.diagramsRequired) {
+    const missing = lessonIds.filter((id) => !diagramFiles.includes(`${id}.mmd`) && !diagramFiles.includes(`${id}.svg`));
+    if (missing.length) fail(`${p.id} requires a diagram for every lesson; missing: ${missing.join(", ")}`);
   }
 }
 const milestoneText = JSON.stringify(syllabus.paths.map((p) => p.milestones));

@@ -1,0 +1,19 @@
+---
+title: Your app in the cloud
+---
+%% caption: Users reach your app over the internet. The cloud provider runs the servers, storage and database, and scales them when demand grows.
+flowchart LR
+  users(["Users"])
+  internet["Internet"]
+  subgraph cloud["Cloud provider data centre"]
+    app["App servers<br/>scale up or down"]
+    db[("Managed database<br/>automatic backups")]
+    files[("File storage")]
+  end
+  users --> internet --> app
+  app --> db
+  app --> files
+  class users user
+  class internet external
+  class app service
+  class db,files data

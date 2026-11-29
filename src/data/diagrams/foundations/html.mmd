@@ -1,0 +1,23 @@
+---
+title: The structure of a page
+---
+%% caption: Semantic HTML describes what each part of the page is, which helps browsers, screen readers and styles.
+flowchart TB
+  html["html"]
+  header["header<br/>site title"]
+  main["main"]
+  h1["h1: My notes"]
+  ul["ul: list of notes"]
+  form["form"]
+  label["label + input"]
+  button["button: Add"]
+  html --> header
+  html --> main
+  main --> h1
+  main --> ul
+  main --> form
+  form --> label
+  form --> button
+  class html service
+  class header,main,form client
+  class h1,ul,label,button data

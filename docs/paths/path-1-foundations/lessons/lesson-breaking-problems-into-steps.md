@@ -1,0 +1,75 @@
+---
+contentType: lesson
+lessonId: lesson-breaking-problems-into-steps
+pathId: path-1
+moduleId: module-problem-solving
+title: Breaking problems into steps
+objectives:
+  - Split a problem into smaller problems you can solve one at a time
+  - Order the steps so each one builds on the last
+  - Solve and test each step before moving on
+estimatedEffort: milestone-based
+---
+
+<!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->
+
+# Lesson: Breaking problems into steps
+
+Module: [Problem solving](../modules/module-problem-solving.md)
+
+Big problems feel impossible until you break them into small steps. Decomposition is the most important skill a developer has.
+
+## Key concepts
+
+- Split a problem into smaller problems you can solve one at a time
+- Order the steps so each one builds on the last
+- Solve and test each step before moving on
+
+## Diagram
+
+**Decomposing a problem.** A big problem becomes manageable when it is split into small steps you can solve and test one at a time.
+
+```mermaid
+flowchart TB
+  big["Make a revision timetable"]
+  s1["List the subjects"]
+  s2["Get the exam dates"]
+  s3["Count the days left"]
+  s4["Share the days<br/>between subjects"]
+  s5["Print the timetable"]
+  big --> s1
+  big --> s2
+  big --> s3
+  big --> s4
+  big --> s5
+  class big service
+  class s1,s2,s3,s4,s5 client
+%% Shared Unind styles, appended to every diagram. Use them with `class <node ids> <style>`.
+  classDef user fill:#fff4ec,stroke:#f26a21,color:#7a3410
+  classDef client fill:#eef2fa,stroke:#142b5c,color:#142b5c
+  classDef service fill:#142b5c,stroke:#142b5c,color:#ffffff
+  classDef data fill:#e8f5ee,stroke:#257f55,color:#174f35
+  classDef queue fill:#f5f7fb,stroke:#68738b,color:#2b3550
+  classDef agent fill:#fde7d9,stroke:#c2500f,color:#7a3410
+  classDef external fill:#ffffff,stroke:#68738b,color:#2b3550,stroke-dasharray:6 4
+```
+
+## Try it
+
+Break ‘make a timetable for exam revision’ into at least six steps, in order, small enough to code one at a time.
+
+## Common mistakes
+
+- Trying to solve everything at once
+- Steps so big they hide the hard parts
+
+## Check your understanding
+
+1. What is decomposition?
+2. How do you know a step is small enough?
+
+## Learn more from official sources
+
+- [Get started with C# (Microsoft Learn training)](https://learn.microsoft.com/en-us/training/paths/get-started-c-sharp-part-1/)
+
+Next: the module lab, [Plan before you code](../exercises/exercise-problem-solving.md). On the learning platform: <https://learn.unindlabs.com/paths/foundations/lessons/breaking-problems-into-steps>

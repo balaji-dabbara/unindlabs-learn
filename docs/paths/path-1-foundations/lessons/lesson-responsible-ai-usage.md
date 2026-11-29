@@ -1,0 +1,76 @@
+---
+contentType: lesson
+lessonId: lesson-responsible-ai-usage
+pathId: path-1
+moduleId: module-learning-with-ai
+title: Responsible AI usage
+objectives:
+  - Disclose AI use in your notes and pull requests
+  - 'Never paste secrets, passwords or personal data into AI tools'
+  - You are responsible for every line you submit
+estimatedEffort: milestone-based
+---
+
+<!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->
+
+# Lesson: Responsible AI usage
+
+Module: [Learning with AI](../modules/module-learning-with-ai.md)
+
+Responsible AI use means being honest about when you used it, protecting private data and owning the result.
+
+## Key concepts
+
+- Disclose AI use in your notes and pull requests
+- Never paste secrets, passwords or personal data into AI tools
+- You are responsible for every line you submit
+
+## Diagram
+
+**Rules for responsible AI use.** Decide what can go into a prompt, disclose your AI use and stay responsible for everything you submit.
+
+```mermaid
+flowchart LR
+  input["What you want<br/>to share"]
+  safe{"Secrets or<br/>personal data?"}
+  stop["Do not share"]
+  ai{{"AI assistant"}}
+  disclose["Disclose AI use<br/>in your notes"]
+  own["You own and can<br/>explain the result"]
+  input --> safe
+  safe -->|"yes"| stop
+  safe -->|"no"| ai --> disclose --> own
+  class input client
+  class stop external
+  class ai agent
+  class disclose service
+  class own data
+%% Shared Unind styles, appended to every diagram. Use them with `class <node ids> <style>`.
+  classDef user fill:#fff4ec,stroke:#f26a21,color:#7a3410
+  classDef client fill:#eef2fa,stroke:#142b5c,color:#142b5c
+  classDef service fill:#142b5c,stroke:#142b5c,color:#ffffff
+  classDef data fill:#e8f5ee,stroke:#257f55,color:#174f35
+  classDef queue fill:#f5f7fb,stroke:#68738b,color:#2b3550
+  classDef agent fill:#fde7d9,stroke:#c2500f,color:#7a3410
+  classDef external fill:#ffffff,stroke:#68738b,color:#2b3550,stroke-dasharray:6 4
+```
+
+## Try it
+
+Write an AI usage note for your repository: which tools you use, what for, what you never share and how you check output.
+
+## Common mistakes
+
+- Submitting AI work you cannot explain
+- Sharing personal or client data with public AI tools
+
+## Check your understanding
+
+1. Why disclose AI use?
+2. What should never go into an AI prompt?
+
+## Learn more from official sources
+
+- [Azure AI Content Safety (Microsoft Learn)](https://learn.microsoft.com/en-us/azure/ai-services/content-safety/)
+
+Next: the module lab, [Learn a concept with AI, then prove it](../exercises/exercise-learning-with-ai.md). On the learning platform: <https://learn.unindlabs.com/paths/foundations/lessons/responsible-ai-usage>

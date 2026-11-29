@@ -1,0 +1,76 @@
+---
+contentType: lesson
+lessonId: lesson-input-validation
+pathId: path-1
+moduleId: module-security-awareness
+title: Input validation
+objectives:
+  - 'Validate type, length, format and range'
+  - Validate on the server even if the browser also checks
+  - Return clear 400 errors that say what to fix
+estimatedEffort: milestone-based
+---
+
+<!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->
+
+# Lesson: Input validation
+
+Module: [Security awareness](../modules/module-security-awareness.md)
+
+Never trust input from users or other systems. Validating it on the server stops bugs, bad data and many attacks.
+
+## Key concepts
+
+- Validate type, length, format and range
+- Validate on the server even if the browser also checks
+- Return clear 400 errors that say what to fix
+
+## Diagram
+
+**Validating input on the server.** Every request is checked on the server, even if the browser already checked it, because anyone can bypass the browser.
+
+```mermaid
+flowchart LR
+  browser["Browser check<br/>helpful, not trusted"]
+  attacker(["Someone calling<br/>the API directly"])
+  api["API validation<br/>type, length, format, range"]
+  ok[("Saved")]
+  bad["400 Bad Request<br/>with what to fix"]
+  browser --> api
+  attacker --> api
+  api -->|"valid"| ok
+  api -->|"invalid"| bad
+  class browser client
+  class attacker external
+  class api service
+  class ok data
+  class bad external
+%% Shared Unind styles, appended to every diagram. Use them with `class <node ids> <style>`.
+  classDef user fill:#fff4ec,stroke:#f26a21,color:#7a3410
+  classDef client fill:#eef2fa,stroke:#142b5c,color:#142b5c
+  classDef service fill:#142b5c,stroke:#142b5c,color:#ffffff
+  classDef data fill:#e8f5ee,stroke:#257f55,color:#174f35
+  classDef queue fill:#f5f7fb,stroke:#68738b,color:#2b3550
+  classDef agent fill:#fde7d9,stroke:#c2500f,color:#7a3410
+  classDef external fill:#ffffff,stroke:#68738b,color:#2b3550,stroke-dasharray:6 4
+```
+
+## Try it
+
+Add server-side validation to your task API for title length and due date, and test it with invalid requests.
+
+## Common mistakes
+
+- Validating only in the browser
+- Error messages that reveal internal details
+
+## Check your understanding
+
+1. Why validate on the server?
+2. Name three things to validate about a field.
+
+## Learn more from official sources
+
+- [Input validation cheat sheet (OWASP)](https://cheatsheetseries.owasp.org/cheatsheets/Input_Validation_Cheat_Sheet.html)
+
+Next: the module lab, [Secure the task tracker](../exercises/exercise-security-awareness.md). On the learning platform: <https://learn.unindlabs.com/paths/foundations/lessons/input-validation>

@@ -1,0 +1,73 @@
+---
+contentType: lesson
+lessonId: lesson-build
+pathId: path-1
+moduleId: module-software-engineering-workflow
+title: Build
+objectives:
+  - 'Write a little, run it, commit it'
+  - Compiling turns source code into a program
+  - Version control keeps every step so you can go back
+estimatedEffort: milestone-based
+---
+
+<!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->
+
+# Lesson: Build
+
+Module: [Software engineering workflow](../modules/module-software-engineering-workflow.md)
+
+Building is writing the code and turning it into something that runs. Professionals build in small steps, saving each step in version control.
+
+## Key concepts
+
+- Write a little, run it, commit it
+- Compiling turns source code into a program
+- Version control keeps every step so you can go back
+
+## Diagram
+
+**Building in small steps.** Professionals write a little, run it and commit it, over and over, so every step is saved and working.
+
+```mermaid
+flowchart LR
+  write["Write a little code"]
+  run["Build and run"]
+  works{"Does it work?"}
+  fix["Fix it"]
+  commit["Commit"]
+  write --> run --> works
+  works -->|"no"| fix --> run
+  works -->|"yes"| commit --> write
+  class write,fix client
+  class run service
+  class commit data
+%% Shared Unind styles, appended to every diagram. Use them with `class <node ids> <style>`.
+  classDef user fill:#fff4ec,stroke:#f26a21,color:#7a3410
+  classDef client fill:#eef2fa,stroke:#142b5c,color:#142b5c
+  classDef service fill:#142b5c,stroke:#142b5c,color:#ffffff
+  classDef data fill:#e8f5ee,stroke:#257f55,color:#174f35
+  classDef queue fill:#f5f7fb,stroke:#68738b,color:#2b3550
+  classDef agent fill:#fde7d9,stroke:#c2500f,color:#7a3410
+  classDef external fill:#ffffff,stroke:#68738b,color:#2b3550,stroke-dasharray:6 4
+```
+
+## Try it
+
+Build a tiny console app in three commits: first print a message, then read input, then validate it.
+
+## Common mistakes
+
+- Writing hundreds of lines before running anything
+- Not committing until the very end
+
+## Check your understanding
+
+1. Why build in small steps?
+2. What does compiling do?
+
+## Learn more from official sources
+
+- [What is DevOps? (Microsoft Learn)](https://learn.microsoft.com/en-us/devops/what-is-devops)
+
+Next: the module lab, [Trace the lifecycle of a feature](../exercises/exercise-software-engineering-workflow.md). On the learning platform: <https://learn.unindlabs.com/paths/foundations/lessons/build>

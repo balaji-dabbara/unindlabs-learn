@@ -1,0 +1,16 @@
+---
+title: Your workspace in VS Code
+---
+%% caption: VS Code brings the editor, the terminal, problems and source control together around one project folder.
+flowchart LR
+  folder["Project folder<br/>opened in VS Code"]
+  editor["Editor<br/>IntelliSense"]
+  terminal["Integrated terminal<br/>dotnet run"]
+  problems["Problems panel<br/>errors and warnings"]
+  git["Source control<br/>commits"]
+  folder --> editor
+  folder --> terminal
+  folder --> problems
+  folder --> git
+  class folder service
+  class editor,terminal,problems,git client

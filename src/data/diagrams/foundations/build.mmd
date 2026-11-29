@@ -1,0 +1,16 @@
+---
+title: Building in small steps
+---
+%% caption: Professionals write a little, run it and commit it, over and over, so every step is saved and working.
+flowchart LR
+  write["Write a little code"]
+  run["Build and run"]
+  works{"Does it work?"}
+  fix["Fix it"]
+  commit["Commit"]
+  write --> run --> works
+  works -->|"no"| fix --> run
+  works -->|"yes"| commit --> write
+  class write,fix client
+  class run service
+  class commit data

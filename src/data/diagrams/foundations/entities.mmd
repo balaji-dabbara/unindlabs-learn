@@ -1,0 +1,8 @@
+---
+title: Entities in a college library
+---
+%% caption: Entities come from the nouns in the problem: books, members, and events such as loans.
+erDiagram
+  MEMBER ||--o{ LOAN : "borrows"
+  BOOK ||--o{ LOAN : "is lent in"
+  AUTHOR ||--o{ BOOK : "writes"

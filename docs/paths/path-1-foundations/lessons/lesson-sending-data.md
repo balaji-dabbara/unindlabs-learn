@@ -1,0 +1,62 @@
+---
+contentType: lesson
+lessonId: lesson-sending-data
+pathId: path-1
+moduleId: module-api-integration
+title: Sending data
+objectives:
+  - 'Sending JSON with `method`, `headers` and `body`'
+  - Disabling the button while the request is in progress
+  - Updating the page with the server’s response
+estimatedEffort: milestone-based
+---
+
+<!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->
+
+# Lesson: Sending data
+
+Module: [API integration](../modules/module-api-integration.md)
+
+To create or change data, the page sends it to the API, usually as JSON in a POST or PUT request.
+
+## Key concepts
+
+- Sending JSON with `method`, `headers` and `body`
+- Disabling the button while the request is in progress
+- Updating the page with the server’s response
+
+## Diagram
+
+**Sending a form to the API.** The page sends the form as JSON in a POST request and adds the saved item the server returns.
+
+```mermaid
+sequenceDiagram
+  actor User
+  participant Page
+  participant API
+  User->>Page: submits the form
+  Page->>Page: disable the button
+  Page->>API: POST /api/notes with JSON body
+  API-->>Page: 201 Created and the saved note
+  Page->>Page: add the note, enable the button
+```
+
+## Try it
+
+Make your form POST a new note to the API and add the note returned by the server to the list.
+
+## Common mistakes
+
+- Forgetting the `Content-Type: application/json` header
+- Letting users click submit many times
+
+## Check your understanding
+
+1. Which header tells the server the body is JSON?
+2. Why use the server’s response to update the page?
+
+## Learn more from official sources
+
+- [Using the Fetch API (MDN)](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch)
+
+Next: the module lab, [Connect the page to an API](../exercises/exercise-api-integration.md). On the learning platform: <https://learn.unindlabs.com/paths/foundations/lessons/sending-data>

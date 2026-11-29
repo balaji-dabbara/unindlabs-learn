@@ -1,0 +1,22 @@
+---
+title: The shape of a JSON document
+---
+%% caption: JSON is made of objects with named fields, arrays of values, and simple values such as text, numbers and true or false.
+flowchart TB
+  obj["Object { }"]
+  title["title: Revise SQL<br/>string"]
+  done["done: false<br/>boolean"]
+  priority["priority: 2<br/>number"]
+  tags["tags: [ ]<br/>array"]
+  t1["exam"]
+  t2["week 3"]
+  obj --> title
+  obj --> done
+  obj --> priority
+  obj --> tags
+  tags --> t1
+  tags --> t2
+  class obj service
+  class title,done,priority data
+  class tags queue
+  class t1,t2 client

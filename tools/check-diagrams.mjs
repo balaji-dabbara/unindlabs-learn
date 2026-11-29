@@ -25,7 +25,8 @@ for (const entry of await readdir(diagramsDir, { withFileTypes: true })) {
     const text = (await readFile(path.join(diagramsDir, entry.name, name), "utf8")).replace(/\r\n/g, "\n");
     const body = text.replace(/^---\n[\s\S]*?\n---\n/, "").replace(/^%%\s*caption:.*$/m, "");
     try {
-      await mermaid.parse(`${body}\n${classes}`);
+      const diagram = body.trim();
+      await mermaid.parse(/^(flowchart|graph)\b/.test(diagram) ? `${diagram}\n${classes}` : diagram);
     } catch (error) {
       failed += 1;
       console.error(`Diagram ${entry.name}/${name} is not valid Mermaid:\n  ${String(error.message || error).split("\n").slice(0, 4).join("\n  ")}`);

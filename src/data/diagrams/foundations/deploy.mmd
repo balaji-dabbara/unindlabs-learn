@@ -1,0 +1,14 @@
+---
+title: Deploying through environments
+---
+%% caption: A new version moves through development and staging before production, and can always be rolled back.
+flowchart LR
+  dev["Development<br/>your laptop"]
+  staging["Staging<br/>test like production"]
+  prod["Production<br/>real users"]
+  dev -->|"push"| staging
+  staging -->|"approved"| prod
+  prod -.->|"roll back if broken"| staging
+  class dev client
+  class staging queue
+  class prod data

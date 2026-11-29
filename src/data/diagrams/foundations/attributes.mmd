@@ -1,0 +1,24 @@
+---
+title: Attributes of each entity
+---
+%% caption: Each attribute is stored once, in the entity it describes, with a suitable data type.
+erDiagram
+  BOOK ||--o{ LOAN : "is lent in"
+  MEMBER ||--o{ LOAN : "borrows"
+  BOOK {
+    int id PK
+    string title
+    string author
+    int published_year
+  }
+  MEMBER {
+    int id PK
+    string name
+    string email
+  }
+  LOAN {
+    int id PK
+    date borrowed_on
+    date due_on
+    date returned_on
+  }

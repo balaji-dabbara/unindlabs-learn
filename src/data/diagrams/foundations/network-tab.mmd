@@ -1,0 +1,14 @@
+---
+title: Following a request in the Network tab
+---
+%% caption: The Network tab records every request the page makes, with its status and timing, so failed calls are easy to spot.
+sequenceDiagram
+  participant Page
+  participant Network as Network tab
+  participant API
+  Page->>API: GET /api/notes
+  API-->>Page: 200 in 120 ms
+  Network-->>Network: records method, status, time, body
+  Page->>API: POST /api/notes
+  API-->>Page: 500 error
+  Network-->>Network: shows the failed request in red

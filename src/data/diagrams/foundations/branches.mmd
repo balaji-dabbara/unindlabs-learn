@@ -1,0 +1,14 @@
+---
+title: Working on a branch
+---
+%% caption: A feature branch keeps your work separate until it is reviewed and merged back into main.
+gitGraph
+  commit id: "start"
+  commit id: "readme"
+  branch feature/add-task
+  checkout feature/add-task
+  commit id: "add form"
+  commit id: "validate input"
+  checkout main
+  commit id: "fix typo"
+  merge feature/add-task id: "merge PR"

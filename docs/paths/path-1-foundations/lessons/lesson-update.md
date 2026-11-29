@@ -1,0 +1,72 @@
+---
+contentType: lesson
+lessonId: lesson-update
+pathId: path-1
+moduleId: module-sql-fundamentals
+title: UPDATE
+objectives:
+  - Changing one or more columns with `SET`
+  - Limiting changes with `WHERE`
+  - Checking how many rows changed
+estimatedEffort: milestone-based
+---
+
+<!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->
+
+# Lesson: UPDATE
+
+Module: [SQL fundamentals](../modules/module-sql-fundamentals.md)
+
+`UPDATE` changes existing rows, such as marking a book as returned. Getting the `WHERE` clause right is critical.
+
+## Key concepts
+
+- Changing one or more columns with `SET`
+- Limiting changes with `WHERE`
+- Checking how many rows changed
+
+## Diagram
+
+**Updating exactly one row.** The WHERE clause decides which rows change. Leave it out and every row changes.
+
+```mermaid
+flowchart LR
+  stmt["UPDATE loan<br/>SET returned_on = today"]
+  where{"WHERE id = 7?"}
+  one[("1 row changed")]
+  all["No WHERE:<br/>every row changed!"]
+  stmt --> where
+  where -->|"with WHERE"| one
+  where -->|"forgot WHERE"| all
+  class stmt service
+  class one data
+  class all external
+%% Shared Unind styles, appended to every diagram. Use them with `class <node ids> <style>`.
+  classDef user fill:#fff4ec,stroke:#f26a21,color:#7a3410
+  classDef client fill:#eef2fa,stroke:#142b5c,color:#142b5c
+  classDef service fill:#142b5c,stroke:#142b5c,color:#ffffff
+  classDef data fill:#e8f5ee,stroke:#257f55,color:#174f35
+  classDef queue fill:#f5f7fb,stroke:#68738b,color:#2b3550
+  classDef agent fill:#fde7d9,stroke:#c2500f,color:#7a3410
+  classDef external fill:#ffffff,stroke:#68738b,color:#2b3550,stroke-dasharray:6 4
+```
+
+## Try it
+
+Mark one loan as returned with an UPDATE, then check that only that row changed.
+
+## Common mistakes
+
+- Forgetting `WHERE` and updating every row
+- Updating by name when names can repeat
+
+## Check your understanding
+
+1. What happens if you leave out `WHERE`?
+2. How do you check how many rows changed?
+
+## Learn more from official sources
+
+- [UPDATE (SQLite)](https://www.sqlite.org/lang_update.html)
+
+Next: the module lab, [Query the library](../exercises/exercise-sql-fundamentals.md). On the learning platform: <https://learn.unindlabs.com/paths/foundations/lessons/update>

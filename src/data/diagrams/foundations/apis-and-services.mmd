@@ -1,0 +1,17 @@
+---
+title: Services talking through APIs
+---
+%% caption: Each service offers an API. The backend calls other services, including external ones, through their APIs.
+flowchart LR
+  app["Ride-hailing app"]
+  api["Backend API"]
+  maps["Maps service"]
+  pay["Payments service"]
+  sms["SMS service"]
+  app -->|"book a ride"| api
+  api -->|"route and fare"| maps
+  api -->|"charge card"| pay
+  api -->|"send OTP"| sms
+  class app client
+  class api service
+  class maps,pay,sms external

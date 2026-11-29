@@ -1,0 +1,15 @@
+---
+title: From feedback to issues
+---
+%% caption: Listen, write feedback down exactly, then turn each point into an issue you can prioritise.
+flowchart LR
+  demo(["Demo"])
+  ask["Ask open questions"]
+  note["Write it down,<br/>no arguing"]
+  issues[["GitHub issues"]]
+  prioritise["Prioritise"]
+  demo --> ask --> note --> issues --> prioritise
+  class demo user
+  class ask,note client
+  class issues queue
+  class prioritise service

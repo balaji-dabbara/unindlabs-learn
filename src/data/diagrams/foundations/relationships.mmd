@@ -1,0 +1,20 @@
+---
+title: Students and courses
+---
+%% caption: A many-to-many relationship needs a linking table: one student takes many courses, and one course has many students.
+erDiagram
+  STUDENT ||--o{ ENROLMENT : "enrols in"
+  COURSE ||--o{ ENROLMENT : "has"
+  STUDENT {
+    int id PK
+    string name
+  }
+  COURSE {
+    string code PK
+    string title
+  }
+  ENROLMENT {
+    int student_id FK
+    string course_code FK
+    date enrolled_on
+  }

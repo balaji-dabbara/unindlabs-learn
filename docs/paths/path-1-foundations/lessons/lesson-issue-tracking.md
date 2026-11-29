@@ -1,0 +1,60 @@
+---
+contentType: lesson
+lessonId: lesson-issue-tracking
+pathId: path-1
+moduleId: module-professional-engineering
+title: Issue tracking
+objectives:
+  - Context and acceptance criteria in every issue
+  - 'Labels, owners and milestones'
+  - Linking pull requests to the issues they close
+estimatedEffort: milestone-based
+---
+
+<!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->
+
+# Lesson: Issue tracking
+
+Module: [Professional engineering](../modules/module-professional-engineering.md)
+
+Issues are how a team knows what to do, who is doing it and when it is done. Clear issues prevent wasted work.
+
+## Key concepts
+
+- Context and acceptance criteria in every issue
+- Labels, owners and milestones
+- Linking pull requests to the issues they close
+
+## Diagram
+
+**The life of an issue.** An issue moves from the backlog to done, and is closed automatically by the pull request that delivers it.
+
+```mermaid
+stateDiagram-v2
+  [*] --> Backlog: created with acceptance criteria
+  Backlog --> Ready: prioritised and assigned
+  Ready --> InProgress: work starts on a branch
+  InProgress --> InReview: pull request opened
+  InReview --> Done: PR merged, issue closed
+  Done --> [*]
+```
+
+## Try it
+
+Create five issues for your project, each with acceptance criteria, a label and an owner, and close one with a pull request.
+
+## Common mistakes
+
+- Issues with only a title
+- Work happening outside the tracker
+
+## Check your understanding
+
+1. What makes an issue actionable?
+2. How does a pull request close an issue?
+
+## Learn more from official sources
+
+- [GitHub Issues (GitHub Docs)](https://docs.github.com/en/issues)
+
+Next: the module lab, [Make your project professional](../exercises/exercise-professional-engineering.md). On the learning platform: <https://learn.unindlabs.com/paths/foundations/lessons/issue-tracking>

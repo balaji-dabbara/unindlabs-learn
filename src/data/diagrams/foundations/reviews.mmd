@@ -1,0 +1,12 @@
+---
+title: A review conversation
+---
+%% caption: Reviewers leave specific comments; the author answers each with a change or a reason, until the pull request is approved.
+sequenceDiagram
+  actor Author
+  actor Reviewer
+  Author->>Reviewer: opens PR with description and tests
+  Reviewer-->>Author: question, suggestion, praise
+  Author->>Reviewer: follow-up commit and replies
+  Reviewer-->>Author: approves
+  Author->>Author: merges into main

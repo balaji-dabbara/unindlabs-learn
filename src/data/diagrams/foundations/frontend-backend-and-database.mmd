@@ -1,0 +1,17 @@
+---
+title: The three layers of an application
+---
+%% caption: The frontend shows the interface, the backend enforces the rules and the database keeps the data. A request passes through all three and back.
+flowchart LR
+  user(["User"])
+  fe["Frontend<br/>browser or phone"]
+  be["Backend<br/>rules and logic"]
+  db[("Database<br/>stored data")]
+  user -->|"tap Order"| fe
+  fe -->|"request"| be
+  be -->|"save order"| db
+  be -.->|"response"| fe
+  class user user
+  class fe client
+  class be service
+  class db data

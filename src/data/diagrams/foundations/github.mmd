@@ -1,0 +1,14 @@
+---
+title: Sharing work through GitHub
+---
+%% caption: git push sends your commits to GitHub, where others can see them, and git pull brings their changes to you.
+flowchart LR
+  you["Your laptop<br/>local repository"]
+  gh[("GitHub<br/>remote repository")]
+  mate["Teammate’s laptop"]
+  you -->|"git push"| gh
+  gh -->|"git pull"| mate
+  mate -->|"git push"| gh
+  gh -.->|"git pull"| you
+  class you,mate client
+  class gh data

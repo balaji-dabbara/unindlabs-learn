@@ -1,0 +1,15 @@
+---
+title: Documenting with AI
+---
+%% caption: Let AI draft the documentation, then check every statement against the real code before you publish it.
+flowchart LR
+  code["Your code"]
+  ai{{"AI drafts docs"}}
+  check["Check each statement<br/>against the code"]
+  trim["Remove what readers<br/>do not need"]
+  docs[("Published docs")]
+  code --> ai --> check --> trim --> docs
+  class code client
+  class ai agent
+  class check,trim service
+  class docs data

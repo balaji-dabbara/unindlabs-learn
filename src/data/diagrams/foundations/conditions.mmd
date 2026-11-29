@@ -1,0 +1,22 @@
+---
+title: Choosing a grade band
+---
+%% caption: Conditions are checked in order. The first one that is true decides which code runs.
+flowchart TB
+  mark["Read mark"]
+  a{"mark >= 80?"}
+  b{"mark >= 60?"}
+  c{"mark >= 40?"}
+  ga(["A"])
+  gb(["B"])
+  gc(["C"])
+  gf(["F"])
+  mark --> a
+  a -->|"yes"| ga
+  a -->|"no"| b
+  b -->|"yes"| gb
+  b -->|"no"| c
+  c -->|"yes"| gc
+  c -->|"no"| gf
+  class mark client
+  class ga,gb,gc,gf user

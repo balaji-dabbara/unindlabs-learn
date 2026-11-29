@@ -1,0 +1,14 @@
+---
+title: From pseudocode to C#
+---
+%% caption: Each line of pseudocode becomes one or a few lines of C#, so the logic is right before you worry about syntax.
+flowchart LR
+  p1["SET highest TO first mark"]
+  p2["FOR EACH mark"]
+  p3["IF mark > highest<br/>SET highest TO mark"]
+  p4["PRINT highest"]
+  code["C# code<br/>var highest = marks[0];<br/>foreach ... if ..."]
+  p1 --> p2 --> p3 --> p4
+  p4 -->|"translate"| code
+  class p1,p2,p3,p4 client
+  class code service

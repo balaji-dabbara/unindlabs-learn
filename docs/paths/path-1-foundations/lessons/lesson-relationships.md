@@ -1,0 +1,69 @@
+---
+contentType: lesson
+lessonId: lesson-relationships
+pathId: path-1
+moduleId: module-relational-databases
+title: Relationships
+objectives:
+  - 'One-to-many: one course has many lessons'
+  - 'Many-to-many: students and courses, through an enrolments table'
+  - Foreign keys enforce relationships
+estimatedEffort: milestone-based
+---
+
+<!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->
+
+# Lesson: Relationships
+
+Module: [Relational databases](../modules/module-relational-databases.md)
+
+Relationships connect tables, such as students enrolling in courses. Modelling them correctly avoids duplicated and inconsistent data.
+
+## Key concepts
+
+- One-to-many: one course has many lessons
+- Many-to-many: students and courses, through an enrolments table
+- Foreign keys enforce relationships
+
+## Diagram
+
+**Students and courses.** A many-to-many relationship needs a linking table: one student takes many courses, and one course has many students.
+
+```mermaid
+erDiagram
+  STUDENT ||--o{ ENROLMENT : "enrols in"
+  COURSE ||--o{ ENROLMENT : "has"
+  STUDENT {
+    int id PK
+    string name
+  }
+  COURSE {
+    string code PK
+    string title
+  }
+  ENROLMENT {
+    int student_id FK
+    string course_code FK
+    date enrolled_on
+  }
+```
+
+## Try it
+
+Create students, courses and enrolments tables, and enrol three students on two courses each.
+
+## Common mistakes
+
+- Copying course names into the students table
+- Forgetting the linking table for many-to-many
+
+## Check your understanding
+
+1. How do you model a many-to-many relationship?
+2. What stops an enrolment for a course that does not exist?
+
+## Learn more from official sources
+
+- [Foreign key support (SQLite)](https://www.sqlite.org/foreignkeys.html)
+
+Next: the module lab, [First database](../exercises/exercise-relational-databases.md). On the learning platform: <https://learn.unindlabs.com/paths/foundations/lessons/relationships>

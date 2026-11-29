@@ -1,0 +1,70 @@
+---
+contentType: lesson
+lessonId: lesson-lists
+pathId: path-1
+moduleId: module-working-with-data
+title: Lists
+objectives:
+  - 'Adding, removing and finding items'
+  - Counting with `Count`
+  - Sorting and looping over a list
+estimatedEffort: milestone-based
+---
+
+<!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->
+
+# Lesson: Lists
+
+Module: [Working with data](../modules/module-working-with-data.md)
+
+A `List<T>` is like an array that can grow and shrink. It is the collection you will use most often.
+
+## Key concepts
+
+- Adding, removing and finding items
+- Counting with `Count`
+- Sorting and looping over a list
+
+## Diagram
+
+**A list grows and shrinks.** Unlike an array, a list can add and remove items. Items after a removed one move up.
+
+```mermaid
+flowchart LR
+  l1["List<br/>Maths, Physics"]
+  add["Add Chemistry"]
+  l2["List<br/>Maths, Physics, Chemistry"]
+  remove["Remove Physics"]
+  l3["List<br/>Maths, Chemistry"]
+  l1 --> add --> l2 --> remove --> l3
+  class l1,l2,l3 data
+  class add,remove service
+%% Shared Unind styles, appended to every diagram. Use them with `class <node ids> <style>`.
+  classDef user fill:#fff4ec,stroke:#f26a21,color:#7a3410
+  classDef client fill:#eef2fa,stroke:#142b5c,color:#142b5c
+  classDef service fill:#142b5c,stroke:#142b5c,color:#ffffff
+  classDef data fill:#e8f5ee,stroke:#257f55,color:#174f35
+  classDef queue fill:#f5f7fb,stroke:#68738b,color:#2b3550
+  classDef agent fill:#fde7d9,stroke:#c2500f,color:#7a3410
+  classDef external fill:#ffffff,stroke:#68738b,color:#2b3550,stroke-dasharray:6 4
+```
+
+## Try it
+
+Build a to-do list in the console: add items, remove one by number, and print the list after each change.
+
+## Common mistakes
+
+- Changing a list while looping over it with `foreach`
+- Removing by index after the list has shifted
+
+## Check your understanding
+
+1. How is a list different from an array?
+2. Why can you not remove items inside a `foreach` over the same list?
+
+## Learn more from official sources
+
+- [List<T> class (Microsoft Learn)](https://learn.microsoft.com/en-us/dotnet/api/system.collections.generic.list-1)
+
+Next: the module lab, [Class marks register](../exercises/exercise-working-with-data.md). On the learning platform: <https://learn.unindlabs.com/paths/foundations/lessons/lists>

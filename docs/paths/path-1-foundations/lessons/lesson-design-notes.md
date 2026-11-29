@@ -1,0 +1,75 @@
+---
+contentType: lesson
+lessonId: lesson-design-notes
+pathId: path-1
+moduleId: module-professional-engineering
+title: Design notes
+objectives:
+  - 'Goal, design, data model and decisions'
+  - A diagram of the main parts
+  - Recording a decision with the alternative you rejected
+estimatedEffort: milestone-based
+---
+
+<!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->
+
+# Lesson: Design notes
+
+Module: [Professional engineering](../modules/module-professional-engineering.md)
+
+A short design note records what you will build and why, so the team can catch problems before code is written.
+
+## Key concepts
+
+- Goal, design, data model and decisions
+- A diagram of the main parts
+- Recording a decision with the alternative you rejected
+
+## Diagram
+
+**What goes in a design note.** A one-page design note covers the goal, the design, the data and at least one decision with the alternative you rejected.
+
+```mermaid
+flowchart LR
+  note["Design note"]
+  goal["Goal"]
+  diagram["Diagram of<br/>the main parts"]
+  data["Data model"]
+  decision["Decision"]
+  alt["Rejected alternative<br/>and why"]
+  note --> goal
+  note --> diagram
+  note --> data
+  note --> decision --> alt
+  class note service
+  class goal,diagram,data,decision client
+  class alt external
+%% Shared Unind styles, appended to every diagram. Use them with `class <node ids> <style>`.
+  classDef user fill:#fff4ec,stroke:#f26a21,color:#7a3410
+  classDef client fill:#eef2fa,stroke:#142b5c,color:#142b5c
+  classDef service fill:#142b5c,stroke:#142b5c,color:#ffffff
+  classDef data fill:#e8f5ee,stroke:#257f55,color:#174f35
+  classDef queue fill:#f5f7fb,stroke:#68738b,color:#2b3550
+  classDef agent fill:#fde7d9,stroke:#c2500f,color:#7a3410
+  classDef external fill:#ffffff,stroke:#68738b,color:#2b3550,stroke-dasharray:6 4
+```
+
+## Try it
+
+Write a one-page design note for your next feature with a Mermaid diagram and one recorded decision.
+
+## Common mistakes
+
+- Writing the note after the code
+- Listing features with no decisions or trade-offs
+
+## Check your understanding
+
+1. What should a design note contain?
+2. Why record rejected alternatives?
+
+## Learn more from official sources
+
+- [Architecture decision records](https://adr.github.io/)
+
+Next: the module lab, [Make your project professional](../exercises/exercise-professional-engineering.md). On the learning platform: <https://learn.unindlabs.com/paths/foundations/lessons/design-notes>

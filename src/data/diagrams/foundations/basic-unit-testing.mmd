@@ -1,0 +1,12 @@
+---
+title: Arrange, act, assert
+---
+%% caption: A unit test sets up what it needs, does one thing and checks the result, automatically, every time it runs.
+flowchart LR
+  arrange["Arrange<br/>create a task with<br/>an empty title"]
+  act["Act<br/>call Validate()"]
+  assert["Assert<br/>result is invalid"]
+  runner(["dotnet test<br/>passed"])
+  arrange --> act --> assert --> runner
+  class arrange,act,assert service
+  class runner user

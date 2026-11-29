@@ -1,0 +1,14 @@
+---
+title: What a README answers
+---
+%% caption: A good README answers a newcomer’s questions in order, so they can run and contribute without asking you.
+flowchart TB
+  readme["README.md"]
+  what["What is it<br/>and why?"]
+  install["How do I install it?"]
+  run["How do I run it?"]
+  test["How do I test it?"]
+  contribute["How do I contribute?"]
+  readme --> what --> install --> run --> test --> contribute
+  class readme service
+  class what,install,run,test,contribute client

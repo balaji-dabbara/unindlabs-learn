@@ -1,0 +1,13 @@
+---
+title: How a web application reaches the browser
+---
+%% caption: The browser downloads HTML, CSS and JavaScript from a web server, then the page calls an API for data.
+sequenceDiagram
+  participant Browser
+  participant Web as Web server
+  participant API
+  Browser->>Web: GET /
+  Web-->>Browser: HTML, CSS, JavaScript
+  Browser->>API: GET /api/events
+  API-->>Browser: JSON data
+  Browser->>Browser: shows the page

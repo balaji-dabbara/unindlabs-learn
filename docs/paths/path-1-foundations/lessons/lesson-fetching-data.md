@@ -1,0 +1,61 @@
+---
+contentType: lesson
+lessonId: lesson-fetching-data
+pathId: path-1
+moduleId: module-api-integration
+title: Fetching data
+objectives:
+  - '`fetch` with `async` and `await`'
+  - Reading JSON with `response.json()`
+  - Showing a loading state while waiting
+estimatedEffort: milestone-based
+---
+
+<!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->
+
+# Lesson: Fetching data
+
+Module: [API integration](../modules/module-api-integration.md)
+
+Pages load data from APIs with `fetch`, then display it. This is how a static page becomes a real application.
+
+## Key concepts
+
+- `fetch` with `async` and `await`
+- Reading JSON with `response.json()`
+- Showing a loading state while waiting
+
+## Diagram
+
+**Fetching data when the page loads.** The page shows a loading state, calls the API and then renders the data it gets back.
+
+```mermaid
+sequenceDiagram
+  participant Page
+  participant API
+  Page->>Page: show Loading…
+  Page->>API: fetch GET /api/notes
+  API-->>Page: 200 and JSON list
+  Page->>Page: response.json()
+  Page->>Page: render the notes
+```
+
+## Try it
+
+Load notes from your API when the page opens and render them as a list, with a ‘Loading…’ message while waiting.
+
+## Common mistakes
+
+- Not waiting for the response before using the data
+- Leaving a blank page while data loads
+
+## Check your understanding
+
+1. What does `await` do with `fetch`?
+2. Why show a loading state?
+
+## Learn more from official sources
+
+- [Using the Fetch API (MDN)](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch)
+
+Next: the module lab, [Connect the page to an API](../exercises/exercise-api-integration.md). On the learning platform: <https://learn.unindlabs.com/paths/foundations/lessons/fetching-data>

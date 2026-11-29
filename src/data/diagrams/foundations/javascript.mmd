@@ -1,0 +1,13 @@
+---
+title: JavaScript reacting to a user
+---
+%% caption: An event listener runs a function when the user acts, and the function updates the page through the DOM.
+sequenceDiagram
+  actor User
+  participant Page as Page (DOM)
+  participant JS as JavaScript
+  User->>Page: clicks Add
+  Page->>JS: submit event
+  JS->>JS: read the input value
+  JS->>Page: create a new list item
+  Page-->>User: note appears without reloading

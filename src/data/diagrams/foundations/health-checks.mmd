@@ -1,0 +1,17 @@
+---
+title: How health checks are used
+---
+%% caption: The hosting platform keeps calling the health endpoint and restarts the app when it reports a problem.
+sequenceDiagram
+  participant Platform as Hosting platform
+  participant App
+  participant DB as Database
+  loop every 30 seconds
+    Platform->>App: GET /health
+    App->>DB: can I connect?
+    DB-->>App: yes
+    App-->>Platform: Healthy
+  end
+  Platform->>App: GET /health
+  App-->>Platform: Unhealthy, database down
+  Platform->>App: restart or alert

@@ -1,0 +1,75 @@
+---
+contentType: lesson
+lessonId: lesson-refactoring-with-ai
+pathId: path-1
+moduleId: module-ai-assisted-development
+title: Refactoring with AI
+objectives:
+  - Refactor only with tests in place
+  - 'Small, reviewable steps'
+  - 'Common refactorings: extract method, rename, remove duplication'
+estimatedEffort: milestone-based
+---
+
+<!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->
+
+# Lesson: Refactoring with AI
+
+Module: [AI-assisted development](../modules/module-ai-assisted-development.md)
+
+Refactoring improves code’s structure without changing what it does. AI can suggest refactorings, and tests prove nothing broke.
+
+## Key concepts
+
+- Refactor only with tests in place
+- Small, reviewable steps
+- Common refactorings: extract method, rename, remove duplication
+
+## Diagram
+
+**Refactoring safely with AI.** Tests come first. Apply AI suggestions in small steps and run the tests after each one.
+
+```mermaid
+flowchart LR
+  tests["Tests pass"]
+  ai{{"AI suggests a<br/>refactoring"}}
+  apply["Apply one small step"]
+  run{"Tests still pass?"}
+  commit[("Commit")]
+  undo["Undo the step"]
+  tests --> ai --> apply --> run
+  run -->|"yes"| commit --> ai
+  run -->|"no"| undo --> ai
+  class tests,commit data
+  class ai agent
+  class apply service
+  class undo external
+%% Shared Unind styles, appended to every diagram. Use them with `class <node ids> <style>`.
+  classDef user fill:#fff4ec,stroke:#f26a21,color:#7a3410
+  classDef client fill:#eef2fa,stroke:#142b5c,color:#142b5c
+  classDef service fill:#142b5c,stroke:#142b5c,color:#ffffff
+  classDef data fill:#e8f5ee,stroke:#257f55,color:#174f35
+  classDef queue fill:#f5f7fb,stroke:#68738b,color:#2b3550
+  classDef agent fill:#fde7d9,stroke:#c2500f,color:#7a3410
+  classDef external fill:#ffffff,stroke:#68738b,color:#2b3550,stroke-dasharray:6 4
+```
+
+## Try it
+
+Ask an assistant to refactor one long method, apply it in small commits and run the tests after each one.
+
+## Common mistakes
+
+- Refactoring without tests
+- Accepting a large rewrite you do not understand
+
+## Check your understanding
+
+1. What does refactoring mean?
+2. Why refactor in small steps?
+
+## Learn more from official sources
+
+- [GitHub Copilot documentation](https://docs.github.com/en/copilot)
+
+Next: the module lab, [Improve code with an AI assistant](../exercises/exercise-ai-assisted-development.md). On the learning platform: <https://learn.unindlabs.com/paths/foundations/lessons/refactoring-with-ai>

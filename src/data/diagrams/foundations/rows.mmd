@@ -1,0 +1,13 @@
+---
+title: Rows are records
+---
+%% caption: Each row is one record with a value for every column. A missing value is NULL.
+flowchart TB
+  header["STUDENT: id | name | email"]
+  r1["1 | Asha | asha@example.com"]
+  r2["2 | Ravi | ravi@example.com"]
+  r3["3 | Meena | NULL"]
+  header --- r1 --- r2 --- r3
+  class header service
+  class r1,r2 data
+  class r3 queue

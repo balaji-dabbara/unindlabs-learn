@@ -1,0 +1,16 @@
+---
+title: What is in browser developer tools
+---
+%% caption: Developer tools let you inspect and change the live page, see requests, read errors and test phone layouts.
+flowchart LR
+  devtools["Developer tools<br/>F12"]
+  elements["Elements<br/>HTML and CSS"]
+  console["Console<br/>errors and JavaScript"]
+  network["Network<br/>every request"]
+  device["Device mode<br/>phone layouts"]
+  devtools --> elements
+  devtools --> console
+  devtools --> network
+  devtools --> device
+  class devtools service
+  class elements,console,network,device client

@@ -1,0 +1,74 @@
+---
+contentType: lesson
+lessonId: lesson-net-sdk
+pathId: path-1
+moduleId: module-developer-setup
+title: .NET SDK
+objectives:
+  - Installing the SDK and checking it with `dotnet --version`
+  - Creating projects with `dotnet new` templates
+  - Building and running with `dotnet build` and `dotnet run`
+estimatedEffort: milestone-based
+---
+
+<!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->
+
+# Lesson: .NET SDK
+
+Module: [Developer setup](../modules/module-developer-setup.md)
+
+The .NET SDK is the toolkit that creates, builds, runs and tests C# programs. Every C# project you build in this path uses it.
+
+## Key concepts
+
+- Installing the SDK and checking it with `dotnet --version`
+- Creating projects with `dotnet new` templates
+- Building and running with `dotnet build` and `dotnet run`
+
+## Diagram
+
+**What the .NET SDK does.** The dotnet command creates a project from a template, builds it into a program and runs it.
+
+```mermaid
+flowchart LR
+  new["dotnet new console"]
+  project["Project files<br/>Program.cs, .csproj"]
+  build["dotnet build"]
+  output[("Compiled program<br/>bin/")]
+  run["dotnet run"]
+  result(["Output in the terminal"])
+  new --> project --> build --> output --> run --> result
+  class new,build,run service
+  class project client
+  class output data
+  class result user
+%% Shared Unind styles, appended to every diagram. Use them with `class <node ids> <style>`.
+  classDef user fill:#fff4ec,stroke:#f26a21,color:#7a3410
+  classDef client fill:#eef2fa,stroke:#142b5c,color:#142b5c
+  classDef service fill:#142b5c,stroke:#142b5c,color:#ffffff
+  classDef data fill:#e8f5ee,stroke:#257f55,color:#174f35
+  classDef queue fill:#f5f7fb,stroke:#68738b,color:#2b3550
+  classDef agent fill:#fde7d9,stroke:#c2500f,color:#7a3410
+  classDef external fill:#ffffff,stroke:#68738b,color:#2b3550,stroke-dasharray:6 4
+```
+
+## Try it
+
+Install the .NET SDK, list the available templates with `dotnet new list` and create, build and run a console app.
+
+## Common mistakes
+
+- Installing only the runtime, which cannot build code
+- Running commands outside the project folder
+
+## Check your understanding
+
+1. What does `dotnet new` do?
+2. What is the difference between `dotnet build` and `dotnet run`?
+
+## Learn more from official sources
+
+- [Install .NET on Windows (Microsoft Learn)](https://learn.microsoft.com/en-us/dotnet/core/install/windows)
+- [dotnet command-line tools (Microsoft Learn)](https://learn.microsoft.com/en-us/dotnet/core/tools/)
+
+Next: the module lab, [Set up your workbench](../exercises/exercise-developer-setup.md). On the learning platform: <https://learn.unindlabs.com/paths/foundations/lessons/net-sdk>

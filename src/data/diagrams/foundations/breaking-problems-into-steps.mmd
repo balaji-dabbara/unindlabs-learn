@@ -1,0 +1,18 @@
+---
+title: Decomposing a problem
+---
+%% caption: A big problem becomes manageable when it is split into small steps you can solve and test one at a time.
+flowchart TB
+  big["Make a revision timetable"]
+  s1["List the subjects"]
+  s2["Get the exam dates"]
+  s3["Count the days left"]
+  s4["Share the days<br/>between subjects"]
+  s5["Print the timetable"]
+  big --> s1
+  big --> s2
+  big --> s3
+  big --> s4
+  big --> s5
+  class big service
+  class s1,s2,s3,s4,s5 client

@@ -1,0 +1,76 @@
+---
+contentType: lesson
+lessonId: lesson-verifying-ai-output
+pathId: path-1
+moduleId: module-learning-with-ai
+title: Verifying AI output
+objectives:
+  - Run the code and test edge cases rather than just reading it
+  - Check claims about libraries against official documentation
+  - 'Watch for invented methods, outdated syntax and missing error handling'
+estimatedEffort: milestone-based
+---
+
+<!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->
+
+# Lesson: Verifying AI output
+
+Module: [Learning with AI](../modules/module-learning-with-ai.md)
+
+AI assistants can be confidently wrong. Checking their answers against running code and official documentation is a core professional habit.
+
+## Key concepts
+
+- Run the code and test edge cases rather than just reading it
+- Check claims about libraries against official documentation
+- Watch for invented methods, outdated syntax and missing error handling
+
+## Diagram
+
+**Checking an AI answer.** Run the code, test edge cases and compare with official documentation before you trust an AI answer.
+
+```mermaid
+flowchart TB
+  answer{{"AI answer"}}
+  run["Run the code"]
+  edge["Try edge cases"]
+  docs["Check official docs"]
+  ok{"All good?"}
+  use["Use it, and note<br/>what you checked"]
+  fix["Correct it or<br/>ask again"]
+  answer --> run --> edge --> docs --> ok
+  ok -->|"yes"| use
+  ok -->|"no"| fix
+  class answer agent
+  class run,edge,docs service
+  class use data
+  class fix external
+%% Shared Unind styles, appended to every diagram. Use them with `class <node ids> <style>`.
+  classDef user fill:#fff4ec,stroke:#f26a21,color:#7a3410
+  classDef client fill:#eef2fa,stroke:#142b5c,color:#142b5c
+  classDef service fill:#142b5c,stroke:#142b5c,color:#ffffff
+  classDef data fill:#e8f5ee,stroke:#257f55,color:#174f35
+  classDef queue fill:#f5f7fb,stroke:#68738b,color:#2b3550
+  classDef agent fill:#fde7d9,stroke:#c2500f,color:#7a3410
+  classDef external fill:#ffffff,stroke:#68738b,color:#2b3550,stroke-dasharray:6 4
+```
+
+## Try it
+
+Ask an AI assistant three C# questions. Run each answer, check it on Microsoft Learn and mark it right, partly right or wrong.
+
+## Common mistakes
+
+- Assuming code is correct because it compiles
+- Using an API the AI invented without checking it exists
+
+## Check your understanding
+
+1. Name two ways to check an AI answer.
+2. What are signs that an answer may be out of date?
+
+## Learn more from official sources
+
+- [C# documentation (Microsoft Learn)](https://learn.microsoft.com/en-us/dotnet/csharp/)
+
+Next: the module lab, [Learn a concept with AI, then prove it](../exercises/exercise-learning-with-ai.md). On the learning platform: <https://learn.unindlabs.com/paths/foundations/lessons/verifying-ai-output>

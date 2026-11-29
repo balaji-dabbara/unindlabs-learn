@@ -1,0 +1,18 @@
+---
+title: How an AI application works
+---
+%% caption: The app sends a prompt to a model, then checks the answer before showing it, because model answers can be wrong.
+flowchart LR
+  user(["User question"])
+  app["AI app"]
+  prompt["Prompt with rules<br/>and context"]
+  model{{"AI model"}}
+  check["Check the answer"]
+  out["Answer shown<br/>to the user"]
+  user --> app --> prompt --> model
+  model --> check --> out
+  class user user
+  class app client
+  class prompt,check service
+  class model agent
+  class out data

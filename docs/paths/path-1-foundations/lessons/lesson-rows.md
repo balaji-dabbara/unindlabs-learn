@@ -1,0 +1,70 @@
+---
+contentType: lesson
+lessonId: lesson-rows
+pathId: path-1
+moduleId: module-relational-databases
+title: Rows
+objectives:
+  - A row holds one value for each column
+  - Rows are added with `INSERT` and read with `SELECT`
+  - Missing values are `NULL`
+estimatedEffort: milestone-based
+---
+
+<!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->
+
+# Lesson: Rows
+
+Module: [Relational databases](../modules/module-relational-databases.md)
+
+Each row in a table is one record, such as one student. Rows are what you add, read, change and remove.
+
+## Key concepts
+
+- A row holds one value for each column
+- Rows are added with `INSERT` and read with `SELECT`
+- Missing values are `NULL`
+
+## Diagram
+
+**Rows are records.** Each row is one record with a value for every column. A missing value is NULL.
+
+```mermaid
+flowchart TB
+  header["STUDENT: id | name | email"]
+  r1["1 | Asha | asha@example.com"]
+  r2["2 | Ravi | ravi@example.com"]
+  r3["3 | Meena | NULL"]
+  header --- r1 --- r2 --- r3
+  class header service
+  class r1,r2 data
+  class r3 queue
+%% Shared Unind styles, appended to every diagram. Use them with `class <node ids> <style>`.
+  classDef user fill:#fff4ec,stroke:#f26a21,color:#7a3410
+  classDef client fill:#eef2fa,stroke:#142b5c,color:#142b5c
+  classDef service fill:#142b5c,stroke:#142b5c,color:#ffffff
+  classDef data fill:#e8f5ee,stroke:#257f55,color:#174f35
+  classDef queue fill:#f5f7fb,stroke:#68738b,color:#2b3550
+  classDef agent fill:#fde7d9,stroke:#c2500f,color:#7a3410
+  classDef external fill:#ffffff,stroke:#68738b,color:#2b3550,stroke-dasharray:6 4
+```
+
+## Try it
+
+Insert five students as rows, then select them all and count them.
+
+## Common mistakes
+
+- Storing several values in one column, such as a list of courses
+- Treating `NULL` as zero or an empty string
+
+## Check your understanding
+
+1. What is a row?
+2. What does `NULL` mean?
+
+## Learn more from official sources
+
+- [INSERT (SQLite)](https://www.sqlite.org/lang_insert.html)
+
+Next: the module lab, [First database](../exercises/exercise-relational-databases.md). On the learning platform: <https://learn.unindlabs.com/paths/foundations/lessons/rows>

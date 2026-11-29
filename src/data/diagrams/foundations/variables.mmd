@@ -1,0 +1,14 @@
+---
+title: Variables as labelled boxes
+---
+%% caption: A variable is a named place that holds a value. Assigning a new value replaces the old one.
+flowchart LR
+  name["name<br/>Asha"]
+  age["age<br/>19"]
+  marks["marks<br/>72"]
+  update["marks = marks + 5"]
+  newmarks["marks<br/>77"]
+  marks --> update --> newmarks
+  class name,age,marks data
+  class update service
+  class newmarks data

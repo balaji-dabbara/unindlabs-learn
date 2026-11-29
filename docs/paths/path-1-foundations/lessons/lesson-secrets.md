@@ -1,0 +1,73 @@
+---
+contentType: lesson
+lessonId: lesson-secrets
+pathId: path-1
+moduleId: module-security-awareness
+title: Secrets
+objectives:
+  - 'Keep secrets in configuration, environment variables or user secrets'
+  - Use `.gitignore` for local secret files
+  - Rotate a secret immediately if it leaks
+estimatedEffort: milestone-based
+---
+
+<!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->
+
+# Lesson: Secrets
+
+Module: [Security awareness](../modules/module-security-awareness.md)
+
+Secrets, such as passwords, API keys and connection strings, must never be in your code or repository. Once pushed, assume they are leaked.
+
+## Key concepts
+
+- Keep secrets in configuration, environment variables or user secrets
+- Use `.gitignore` for local secret files
+- Rotate a secret immediately if it leaks
+
+## Diagram
+
+**Keeping secrets out of the code.** Code reads secrets from configuration that lives outside the repository, so pushing to GitHub never leaks them.
+
+```mermaid
+flowchart LR
+  code["Your code<br/>reads ConnectionString"]
+  secrets[("User secrets or<br/>environment variables")]
+  repo[("GitHub repository<br/>no secrets")]
+  leak["Secret committed?<br/>Rotate it now"]
+  secrets --> code
+  code -->|"git push"| repo
+  repo -.-> leak
+  class code client
+  class secrets data
+  class repo data
+  class leak external
+%% Shared Unind styles, appended to every diagram. Use them with `class <node ids> <style>`.
+  classDef user fill:#fff4ec,stroke:#f26a21,color:#7a3410
+  classDef client fill:#eef2fa,stroke:#142b5c,color:#142b5c
+  classDef service fill:#142b5c,stroke:#142b5c,color:#ffffff
+  classDef data fill:#e8f5ee,stroke:#257f55,color:#174f35
+  classDef queue fill:#f5f7fb,stroke:#68738b,color:#2b3550
+  classDef agent fill:#fde7d9,stroke:#c2500f,color:#7a3410
+  classDef external fill:#ffffff,stroke:#68738b,color:#2b3550,stroke-dasharray:6 4
+```
+
+## Try it
+
+Move your connection string into .NET user secrets and confirm it no longer appears anywhere in your repository.
+
+## Common mistakes
+
+- Committing a key ‘just for testing’
+- Deleting a secret in a new commit and thinking it is gone from history
+
+## Check your understanding
+
+1. Where should a local development secret live?
+2. What should you do if a secret is pushed?
+
+## Learn more from official sources
+
+- [Safe storage of app secrets (Microsoft Learn)](https://learn.microsoft.com/en-us/aspnet/core/security/app-secrets)
+
+Next: the module lab, [Secure the task tracker](../exercises/exercise-security-awareness.md). On the learning platform: <https://learn.unindlabs.com/paths/foundations/lessons/secrets>

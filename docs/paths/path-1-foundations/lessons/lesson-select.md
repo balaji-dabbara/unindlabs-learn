@@ -1,0 +1,71 @@
+---
+contentType: lesson
+lessonId: lesson-select
+pathId: path-1
+moduleId: module-sql-fundamentals
+title: SELECT
+objectives:
+  - Choosing columns and filtering with `WHERE`
+  - Sorting with `ORDER BY` and limiting with `LIMIT`
+  - Joining tables with `JOIN`
+estimatedEffort: milestone-based
+---
+
+<!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->
+
+# Lesson: SELECT
+
+Module: [SQL fundamentals](../modules/module-sql-fundamentals.md)
+
+`SELECT` asks the database a question and returns the matching rows. It is the SQL statement you will write most often.
+
+## Key concepts
+
+- Choosing columns and filtering with `WHERE`
+- Sorting with `ORDER BY` and limiting with `LIMIT`
+- Joining tables with `JOIN`
+
+## Diagram
+
+**How a SELECT query works.** The database finds the rows that match, keeps the columns you asked for and sorts them.
+
+```mermaid
+flowchart LR
+  table[("BOOK table<br/>all rows")]
+  where["WHERE author = 'Narayan'"]
+  cols["SELECT title, year"]
+  order["ORDER BY year"]
+  result["Result rows"]
+  table --> where --> cols --> order --> result
+  class table data
+  class where,cols,order service
+  class result client
+%% Shared Unind styles, appended to every diagram. Use them with `class <node ids> <style>`.
+  classDef user fill:#fff4ec,stroke:#f26a21,color:#7a3410
+  classDef client fill:#eef2fa,stroke:#142b5c,color:#142b5c
+  classDef service fill:#142b5c,stroke:#142b5c,color:#ffffff
+  classDef data fill:#e8f5ee,stroke:#257f55,color:#174f35
+  classDef queue fill:#f5f7fb,stroke:#68738b,color:#2b3550
+  classDef agent fill:#fde7d9,stroke:#c2500f,color:#7a3410
+  classDef external fill:#ffffff,stroke:#68738b,color:#2b3550,stroke-dasharray:6 4
+```
+
+## Try it
+
+Write queries for all books by one author, every loan with the member’s name, and the five most recent loans.
+
+## Common mistakes
+
+- Forgetting the join condition and getting every combination
+- Using `SELECT *` everywhere
+
+## Check your understanding
+
+1. What does `WHERE` do?
+2. What does a `JOIN` do?
+
+## Learn more from official sources
+
+- [SELECT (SQLite)](https://www.sqlite.org/lang_select.html)
+
+Next: the module lab, [Query the library](../exercises/exercise-sql-fundamentals.md). On the learning platform: <https://learn.unindlabs.com/paths/foundations/lessons/select>

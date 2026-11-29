@@ -1,0 +1,12 @@
+---
+title: Input, process, output
+---
+%% caption: Almost every program takes input, processes it with rules and produces output.
+flowchart LR
+  input["Input<br/>bill total, number of friends"]
+  process["Process<br/>check input, divide, round"]
+  output["Output<br/>each person pays"]
+  input --> process --> output
+  class input client
+  class process service
+  class output data

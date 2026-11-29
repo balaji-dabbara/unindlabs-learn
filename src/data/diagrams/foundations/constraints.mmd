@@ -1,0 +1,18 @@
+---
+title: Constraints protect the data
+---
+%% caption: The database itself rejects rows that break the rules, even if the application has a bug.
+flowchart LR
+  insert["INSERT a new book"]
+  nn{"Title present?<br/>NOT NULL"}
+  uq{"ISBN unused?<br/>UNIQUE"}
+  ck{"Year sensible?<br/>CHECK"}
+  saved[("Saved")]
+  rejected["Rejected with an error"]
+  insert --> nn -->|"yes"| uq -->|"yes"| ck -->|"yes"| saved
+  nn -->|"no"| rejected
+  uq -->|"no"| rejected
+  ck -->|"no"| rejected
+  class insert client
+  class saved data
+  class rejected external

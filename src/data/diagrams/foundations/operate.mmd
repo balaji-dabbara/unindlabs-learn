@@ -1,0 +1,16 @@
+---
+title: Operating software after release
+---
+%% caption: Monitoring and user feedback show how the software behaves in real use, and feed the next round of planning.
+flowchart LR
+  live["Live software"]
+  monitor["Monitoring<br/>logs and alerts"]
+  feedback(["User feedback"])
+  fix["Fix problems"]
+  plan["Plan improvements"]
+  live --> monitor --> fix --> live
+  live --> feedback --> plan --> live
+  class live service
+  class monitor queue
+  class feedback user
+  class fix,plan client

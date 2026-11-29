@@ -1,0 +1,63 @@
+---
+contentType: lesson
+lessonId: lesson-console-applications
+pathId: path-1
+moduleId: module-types-of-applications
+title: Console applications
+objectives:
+  - Input comes from the keyboard or arguments; output is text
+  - 'Console apps are great for tools, scripts and automation'
+  - You create one in .NET with `dotnet new console`
+estimatedEffort: milestone-based
+---
+
+<!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->
+
+# Lesson: Console applications
+
+Module: [Types of applications](../modules/module-types-of-applications.md)
+
+Console applications run in a terminal and talk to the user with text. They are the simplest kind of program to build, which makes them perfect for learning and for developer tools.
+
+## Key concepts
+
+- Input comes from the keyboard or arguments; output is text
+- Console apps are great for tools, scripts and automation
+- You create one in .NET with `dotnet new console`
+
+## Diagram
+
+**How a console application works.** A console app reads text from the keyboard, processes it and writes text back to the terminal.
+
+```mermaid
+sequenceDiagram
+  actor User
+  participant Terminal
+  participant App as Console app
+  User->>Terminal: types dotnet run
+  Terminal->>App: starts the program
+  App->>Terminal: What is your name?
+  User->>Terminal: Asha
+  Terminal->>App: Asha
+  App->>Terminal: Hello, Asha!
+```
+
+## Try it
+
+Create a console app that asks for your name and favourite subject and prints a personalised message.
+
+## Common mistakes
+
+- Assuming console apps are old-fashioned and not useful
+- Not handling empty input
+
+## Check your understanding
+
+1. Where does a console app get its input?
+2. Name a professional tool that is a console application.
+
+## Learn more from official sources
+
+- [Tour of C# (Microsoft Learn)](https://learn.microsoft.com/en-us/dotnet/csharp/tour-of-csharp/)
+
+Next: the module lab, [Classify real software](../exercises/exercise-types-of-applications.md). On the learning platform: <https://learn.unindlabs.com/paths/foundations/lessons/console-applications>

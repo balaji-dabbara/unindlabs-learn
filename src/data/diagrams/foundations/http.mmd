@@ -1,0 +1,13 @@
+---
+title: An HTTP exchange
+---
+%% caption: The client sends a method and URL; the server answers with a status code, headers and a body.
+sequenceDiagram
+  participant Client
+  participant Server
+  Client->>Server: GET /api/tasks/7
+  Server-->>Client: 200 OK and the task as JSON
+  Client->>Server: GET /api/tasks/999
+  Server-->>Client: 404 Not Found
+  Client->>Server: POST /api/tasks with an empty title
+  Server-->>Client: 400 Bad Request

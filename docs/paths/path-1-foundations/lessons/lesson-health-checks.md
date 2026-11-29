@@ -1,0 +1,66 @@
+---
+contentType: lesson
+lessonId: lesson-health-checks
+pathId: path-1
+moduleId: module-monitoring-basics
+title: Health checks
+objectives:
+  - A `/health` endpoint that returns healthy or unhealthy
+  - Checking dependencies such as the database
+  - Platforms poll health checks and act on failures
+estimatedEffort: milestone-based
+---
+
+<!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->
+
+# Lesson: Health checks
+
+Module: [Monitoring basics](../modules/module-monitoring-basics.md)
+
+A health check is an endpoint that says whether the app and its dependencies are working. Hosting platforms use it to restart or replace broken instances.
+
+## Key concepts
+
+- A `/health` endpoint that returns healthy or unhealthy
+- Checking dependencies such as the database
+- Platforms poll health checks and act on failures
+
+## Diagram
+
+**How health checks are used.** The hosting platform keeps calling the health endpoint and restarts the app when it reports a problem.
+
+```mermaid
+sequenceDiagram
+  participant Platform as Hosting platform
+  participant App
+  participant DB as Database
+  loop every 30 seconds
+    Platform->>App: GET /health
+    App->>DB: can I connect?
+    DB-->>App: yes
+    App-->>Platform: Healthy
+  end
+  Platform->>App: GET /health
+  App-->>Platform: Unhealthy, database down
+  Platform->>App: restart or alert
+```
+
+## Try it
+
+Add ASP.NET Core health checks with a database check, then stop the database and watch the result change.
+
+## Common mistakes
+
+- Health checks that always say healthy
+- Slow health checks that time out
+
+## Check your understanding
+
+1. What does a health check report?
+2. Who uses health checks?
+
+## Learn more from official sources
+
+- [Health checks in ASP.NET Core (Microsoft Learn)](https://learn.microsoft.com/en-us/aspnet/core/host-and-deploy/health-checks)
+
+Next: the module lab, [Make the app observable](../exercises/exercise-monitoring-basics.md). On the learning platform: <https://learn.unindlabs.com/paths/foundations/lessons/health-checks>

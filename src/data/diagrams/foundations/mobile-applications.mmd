@@ -1,0 +1,18 @@
+---
+title: A mobile app and its backend
+---
+%% caption: A mobile app is installed on the device and can use its features, but usually shares the same backend API as the web app.
+flowchart LR
+  phone["Mobile app<br/>installed on phone"]
+  device["Device features<br/>camera, GPS, notifications"]
+  web["Web app"]
+  api["Shared backend API"]
+  db[("Database")]
+  phone --- device
+  phone -->|"HTTPS"| api
+  web -->|"HTTPS"| api
+  api --> db
+  class phone,web client
+  class device external
+  class api service
+  class db data

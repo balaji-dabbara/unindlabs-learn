@@ -1,0 +1,10 @@
+---
+title: Inserting a row safely
+---
+%% caption: The app sends the values as parameters, so user input can never change the SQL itself.
+sequenceDiagram
+  participant App as C# app
+  participant DB as SQLite
+  App->>DB: INSERT INTO book (title, author) VALUES (@title, @author)
+  App->>DB: @title = Malgudi Days, @author = R. K. Narayan
+  DB-->>App: 1 row inserted, new id 11

@@ -1,0 +1,19 @@
+---
+title: Rules for responsible AI use
+---
+%% caption: Decide what can go into a prompt, disclose your AI use and stay responsible for everything you submit.
+flowchart LR
+  input["What you want<br/>to share"]
+  safe{"Secrets or<br/>personal data?"}
+  stop["Do not share"]
+  ai{{"AI assistant"}}
+  disclose["Disclose AI use<br/>in your notes"]
+  own["You own and can<br/>explain the result"]
+  input --> safe
+  safe -->|"yes"| stop
+  safe -->|"no"| ai --> disclose --> own
+  class input client
+  class stop external
+  class ai agent
+  class disclose service
+  class own data

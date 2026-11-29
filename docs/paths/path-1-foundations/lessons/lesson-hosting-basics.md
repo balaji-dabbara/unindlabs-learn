@@ -1,0 +1,74 @@
+---
+contentType: lesson
+lessonId: lesson-hosting-basics
+pathId: path-1
+moduleId: module-deployment-concepts
+title: Hosting basics
+objectives:
+  - Your app runs on a server with a public address
+  - 'Options include app services, containers and serverless functions'
+  - 'Configuration and secrets are set on the host, not in code'
+estimatedEffort: milestone-based
+---
+
+<!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->
+
+# Lesson: Hosting basics
+
+Module: [Deployment concepts](../modules/module-deployment-concepts.md)
+
+Hosting means running your application on a server that users can reach over the internet. Cloud services make this possible without managing hardware.
+
+## Key concepts
+
+- Your app runs on a server with a public address
+- Options include app services, containers and serverless functions
+- Configuration and secrets are set on the host, not in code
+
+## Diagram
+
+**Where a hosted app runs.** A host runs your app on a server with a public address and gives it its configuration and secrets.
+
+```mermaid
+flowchart LR
+  users(["Users"])
+  dns["yourapp.example.com"]
+  host["Host<br/>App Service or container"]
+  config[("Configuration<br/>and secrets")]
+  db[("Database")]
+  users --> dns --> host
+  config --> host
+  host --> db
+  class users user
+  class dns external
+  class host service
+  class config,db data
+%% Shared Unind styles, appended to every diagram. Use them with `class <node ids> <style>`.
+  classDef user fill:#fff4ec,stroke:#f26a21,color:#7a3410
+  classDef client fill:#eef2fa,stroke:#142b5c,color:#142b5c
+  classDef service fill:#142b5c,stroke:#142b5c,color:#ffffff
+  classDef data fill:#e8f5ee,stroke:#257f55,color:#174f35
+  classDef queue fill:#f5f7fb,stroke:#68738b,color:#2b3550
+  classDef agent fill:#fde7d9,stroke:#c2500f,color:#7a3410
+  classDef external fill:#ffffff,stroke:#68738b,color:#2b3550,stroke-dasharray:6 4
+```
+
+## Try it
+
+Compare Azure App Service and running a container for your task tracker, covering cost, effort and scaling.
+
+## Common mistakes
+
+- Assuming it works in the cloud because it works on your laptop
+- Hard-coding local paths and settings
+
+## Check your understanding
+
+1. What does hosting give you?
+2. Where should configuration live on a host?
+
+## Learn more from official sources
+
+- [Azure App Service documentation (Microsoft Learn)](https://learn.microsoft.com/en-us/azure/app-service/)
+
+Next: the module lab, [Plan a deployment](../exercises/exercise-deployment-concepts.md). On the learning platform: <https://learn.unindlabs.com/paths/foundations/lessons/hosting-basics>

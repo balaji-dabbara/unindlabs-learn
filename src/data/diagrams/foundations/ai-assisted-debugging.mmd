@@ -1,0 +1,15 @@
+---
+title: Debugging with an AI assistant
+---
+%% caption: Give the AI the error and the code, then test each suggested cause yourself, one at a time.
+sequenceDiagram
+  actor You
+  participant AI as AI assistant
+  participant Debugger
+  You->>AI: error message, code, what you expected
+  AI-->>You: three possible causes
+  loop for each cause
+    You->>Debugger: test the hypothesis
+    Debugger-->>You: confirmed or ruled out
+  end
+  You->>You: fix the real cause and re-run

@@ -1,0 +1,14 @@
+---
+title: Moving through a page with the keyboard
+---
+%% caption: Tab moves focus through links, fields and buttons in page order, and Enter or Space activates them.
+flowchart LR
+  skip["Skip link"]
+  nav["Navigation links"]
+  title["Note title field"]
+  body["Note text field"]
+  add["Add button"]
+  skip -->|"Tab"| nav -->|"Tab"| title -->|"Tab"| body -->|"Tab"| add
+  add -.->|"Enter adds the note"| title
+  class skip,nav,title,body client
+  class add service

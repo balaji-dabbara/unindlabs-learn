@@ -1,0 +1,17 @@
+---
+title: Moving around in the terminal
+---
+%% caption: The terminal always has a current folder. Commands such as cd, ls and mkdir move around and change the file system.
+flowchart TB
+  home["home folder"]
+  projects["projects/"]
+  workbench["workbench/<br/>you are here: pwd"]
+  notes["notes.txt"]
+  src["src/"]
+  home -->|"cd projects"| projects
+  projects -->|"cd workbench"| workbench
+  workbench -->|"ls shows"| notes
+  workbench -->|"mkdir src"| src
+  class home,projects client
+  class workbench service
+  class notes,src data

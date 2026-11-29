@@ -2,15 +2,15 @@
 
 # Path 1 Syllabus: Foundations of Software Engineering
 
-Start from zero and build your first real software projects.
+Start from zero and deliver a complete software application.
 
-Build strong software foundations before moving into advanced engineering and AI. You learn to program in C#, use Git from the first day, model data, build APIs and web front ends, and learn with AI assistants. Every module ends with a hands-on lab, and every milestone with a project a mentor reviews.
+Build software engineering fundamentals, learn modern development workflows, understand how software systems work, and deliver a complete end-to-end application using professional tools and AI assistance. Every module ends with a hands-on lab and every milestone with a mentor-reviewed project.
 
 ## At a glance
 
 - **Who it's for:** School students, first-year learners and complete beginners
 - **Entry:** Open to beginners. No prior coding required.
-- **Pace:** Milestone-based. You move forward when your work is ready, not by calendar weeks.
+- **Pace:** Six milestones, designed for a six-week target cadence in a full-time batch. You still move forward when your work is ready, not by the calendar.
 - **Format:** Mentor-led beginner batches with hands-on labs and weekly reviews
 
 ## Before you start
@@ -25,203 +25,525 @@ Work through the lessons, then finish the module lab. A lab is complete only whe
 
 ## Milestones
 
-### Milestone 1: Think like a developer
+### Milestone 1: Software engineering foundations
 
-**Goal:** Break down problems, write clear C# programs that solve them, and keep every change in Git.
+**Goal:** Explain how software is built, deployed and maintained, and set up a professional developer workstation.
 
-#### Developer setup & Git
+#### How software works
+
+Lessons:
+
+- Programs and applications
+- Frontend, backend and database
+- APIs and services
+- Cloud overview
+
+**Module lab: Map an app you use**
+
+Take an app you use every day and explain how it works as a system of parts.
+
+Tasks:
+
+1. Choose an app you use daily, such as a food delivery or messaging app.
+2. Draw its frontend, backend, database and the APIs between them, as a Mermaid flowchart.
+3. List three things that happen on the server when you tap one button.
+4. Mark which parts you think run in the cloud, and why.
+
+Done when:
+
+- The diagram shows at least a frontend, a backend, a database and one external service.
+- Each arrow is labelled with what travels along it, such as a request or data.
+- You can explain the diagram to your mentor without notes.
+
+Submit: Written notes. Stretch: Compare your diagram with a classmate’s for a different app and list three differences.
+
+#### Types of applications
+
+Lessons:
+
+- Console applications
+- Web applications
+- Mobile applications
+- APIs
+- Background services
+- AI applications
+
+**Module lab: Classify real software**
+
+Sort real products into application types and explain what each type is good at.
+
+Tasks:
+
+1. List ten pieces of software you have used, from apps to websites to tools.
+2. Classify each as console, web, mobile, API, background service or AI application; some may be more than one.
+3. For three of them, explain why that type suits the problem.
+4. Pick one type you would like to build first and say why.
+
+Done when:
+
+- All ten items are classified with a one-line reason each.
+- At least one item combines two or more types, and you explain how.
+- The three explanations name a real strength of the type, such as offline use or reach.
+
+Submit: Written notes. Stretch: Find one product that started as one type and later added another, and explain why.
+
+#### Software engineering workflow
+
+Lessons:
+
+- Plan
+- Build
+- Test
+- Deploy
+- Operate
+
+**Module lab: Trace the lifecycle of a feature**
+
+Follow one small feature through every stage of the software engineering workflow.
+
+Tasks:
+
+1. Pick a small feature, such as ‘reset my password’.
+2. Write what happens to it at each stage: plan, build, test, deploy and operate.
+3. Name one artefact produced at each stage, such as an issue, a commit or a log.
+4. Note what goes wrong if a stage is skipped.
+
+Done when:
+
+- All five stages are covered with a concrete artefact each.
+- The ‘skipped stage’ notes describe a realistic failure.
+- The write-up fits on one page.
+
+Submit: Written notes. Stretch: Turn your write-up into a Mermaid flowchart with the artefacts on the arrows.
+
+#### Developer setup
 
 Lessons:
 
 - Terminal basics
-- VS Code and the .NET SDK
-- Git basics: commits and history
-- Pushing your work to GitHub
+- VS Code
+- .NET SDK
+- Git
+- GitHub
 
 **Module lab: Set up your workbench**
 
-Prepare the machine and repository you will use for the whole path, and prove the workflow works end to end.
+Prepare the machine and accounts you will use for the whole path, and prove they work together.
 
 Tasks:
 
-1. Install the .NET SDK, VS Code and Git, and record each version from the terminal in SETUP.md.
-2. Create a GitHub repository with a README and a .gitignore for .NET.
-3. Create a console project with `dotnet new console`, run it, and commit it in small commits with clear messages.
-4. Push to GitHub and check in the browser that every file you expect is there.
+1. Install VS Code, the .NET SDK and Git, and record each version from the terminal in SETUP.md.
+2. Create a GitHub account if you do not have one, and set your Git name and email.
+3. Create a console project with `dotnet new console`, run it and commit it.
+4. Push it to a new GitHub repository and check every file is there in the browser.
 
 Done when:
 
-- The repository is shared with your mentor and has at least three commits with descriptive messages.
+- SETUP.md lists the tool versions and the commands you ran.
 - `dotnet run` works from a fresh clone by following only the README.
 - No build output (`bin/`, `obj/`) is committed.
 
-Submit: Code in your repository. Stretch: Add a GitHub profile README that links to this repository.
+Submit: Code in your repository. Stretch: Add a GitHub profile README that links to the repository.
 
-#### Programming foundations with C#
+#### Learning with AI
 
 Lessons:
 
-- How software works
-- Variables, types and control flow
-- Functions and reusable logic
-- Collections: arrays, lists and dictionaries
-- Debugging basics
+- Using AI effectively
+- Prompting basics
+- Verifying AI output
+- Responsible AI usage
 
-**Module lab: Gradebook calculator**
+**Module lab: Learn a concept with AI, then prove it**
 
-Write a console program that reads marks for a class and reports results, using functions and collections instead of one long block of code.
+Use an AI assistant to learn something new, and check every claim it makes.
 
 Tasks:
 
-1. Read student names and marks from the console until the user enters a blank line.
-2. Store them in a list or dictionary and calculate the average, highest and lowest mark.
-3. Put each calculation in its own function with a clear name.
-4. Reject invalid input (not a number, or outside 0 to 100) with a helpful message instead of crashing.
-5. Step through one calculation in the debugger and write down what you observed in NOTES.md.
+1. Ask an AI assistant to explain one concept from this milestone, such as what an API is.
+2. Improve your prompt twice by adding context and an example, and record all three answers in AI-LOG.md.
+3. Check two claims from the answers against official documentation.
+4. Write your own explanation in five sentences without the assistant.
 
 Done when:
 
-- The program handles empty input, invalid numbers and out-of-range marks without crashing.
-- No function is longer than about 25 lines.
-- Results are correct for the sample of five students listed in the README.
+- AI-LOG.md shows three prompts and how the answers improved.
+- At least one claim is confirmed and one is corrected or qualified, with a source link.
+- Your own explanation is accurate and in your own words.
 
-Submit: Code in your repository. Stretch: Load marks from a CSV file as well as from the console.
+Submit: Written notes. Stretch: Write an AI usage note for your repository: tools you use, what you never share and how you check output.
 
-#### Learning with AI assistants
+**Milestone project:**
+
+- [Developer workstation and first repository](projects/project-developer-workstation-and-first-repository.md): A complete developer workstation and your first published GitHub repository
+
+### Milestone 2: Think like a developer
+
+**Goal:** Break problems into steps and write, structure and debug C# programs that solve them.
+
+#### Problem solving
 
 Lessons:
 
-- Using AI to explain code
+- Breaking problems into steps
+- Input, process, output
+- Pseudocode
+- Flowcharts
+
+**Module lab: Plan before you code**
+
+Solve a real problem on paper first, so that the code becomes the easy part.
+
+Tasks:
+
+1. Choose a problem, such as splitting a restaurant bill between friends.
+2. Write its inputs, processing steps and outputs.
+3. Write pseudocode for the solution, including what happens with bad input.
+4. Draw a Mermaid flowchart of the same logic and walk through it with two test examples.
+
+Done when:
+
+- Inputs, processing and outputs are all listed.
+- The pseudocode handles at least one invalid input.
+- Both test examples give the expected result when traced through the flowchart.
+
+Submit: Written notes. Stretch: Ask a classmate to follow your pseudocode by hand and fix any step they misread.
+
+#### Programming fundamentals
+
+Lessons:
+
+- Variables
+- Data types
+- Conditions
+- Loops
+- Functions
+
+**Module lab: Grade band calculator**
+
+Turn your planning skills into a working C# program built from small functions.
+
+Tasks:
+
+1. Read a mark from 0 to 100 and print a grade band from A to F.
+2. Reject invalid input with `int.TryParse` and a helpful message.
+3. Repeat until the user types `q`, then print how many marks were entered.
+4. Put the grade logic in its own function and call it from the loop.
+
+Done when:
+
+- The program never crashes on bad input.
+- Boundary marks (0, 39, 40, 100) give the right bands.
+- No function is longer than about 25 lines.
+
+Submit: Code in your repository. Stretch: Add an option to show the average of all marks entered.
+
+#### Working with data
+
+Lessons:
+
+- Arrays
+- Lists
+- Dictionaries
+
+**Module lab: Class marks register**
+
+Store and query many values at once using the right collection for each job.
+
+Tasks:
+
+1. Store five students and their marks in a `Dictionary<string, int>`.
+2. Keep a `List<string>` of students who need extra help (mark below 40).
+3. Print every student sorted by mark, highest first.
+4. Look up one student by name, handling a name that does not exist.
+
+Done when:
+
+- Each collection is used for a job it suits, explained in a comment.
+- Looking up a missing name prints a clear message instead of crashing.
+- Results are correct for the sample data in the README.
+
+Submit: Code in your repository. Stretch: Load the students from a text file instead of hard-coding them.
+
+#### Debugging fundamentals
+
+Lessons:
+
+- Reading errors
+- Debugger basics
 - AI-assisted debugging
-- Checking AI answers
-- Responsible and honest AI use
 
-**Module lab: Debug with AI, then verify**
+**Module lab: Fix a broken program**
 
-Use an AI assistant to understand and fix a broken program, and prove every fix yourself instead of trusting the answer.
+Find and fix bugs methodically, with the debugger and an AI assistant, and prove each fix.
 
 Tasks:
 
 1. Run the buggy program your mentor provides and reproduce each failure.
-2. Ask an AI assistant to explain the code and suggest causes; record each prompt and answer in AI-LOG.md.
-3. Fix each bug yourself, one commit per fix, and confirm the fix by running the program.
-4. Mark each AI suggestion as correct, partly correct or wrong, with your reason.
+2. Read each error message and write down the file, line and what it means.
+3. Use breakpoints to find the cause of each bug, then fix it in its own commit.
+4. Ask an AI assistant for causes of the hardest bug and record whether it was right.
 
 Done when:
 
-- Every bug is fixed and each fix is shown working with sample input.
-- AI-LOG.md records at least one suggestion that was wrong or incomplete, and how you found out.
-- You can explain every changed line to your mentor without the assistant.
+- Every bug is fixed, with one commit per fix.
+- NOTES.md explains the root cause of each bug, not just the fix.
+- You can explain every changed line without the assistant.
 
-Submit: Written notes. Stretch: Write a short guide for classmates: three prompts that help you learn rather than copy.
+Submit: Code in your repository. Stretch: Write a short guide for classmates: your steps for debugging any program.
 
 **Milestone project:**
 
-- [Student workflow console app](projects/project-student-workflow-console-app.md): A console app in C# that solves a real student workflow problem, kept in Git from the first commit
+- [Student utilities console application](projects/project-student-utilities-console-application.md): A student utilities console application, such as a grade calculator, expense tracker or study planner
 
-### Milestone 2: Work with data
+### Milestone 3: Building software with data
 
-**Goal:** Model data in a relational database and expose it through a simple, tested API.
+**Goal:** Design a relational database, query it with SQL and expose it through a simple API.
 
-#### Data fundamentals
+#### Relational databases
 
 Lessons:
 
-- Tables and records
-- Data modelling basics
-- SQL basics
-- CRUD operations
+- Tables
+- Rows
+- Keys
+- Relationships
+
+**Module lab: First database**
+
+Create a small relational database and see how keys and relationships protect your data.
+
+Tasks:
+
+1. Create SQLite tables for students and courses, each with a primary key.
+2. Add an enrolments table that links them with foreign keys.
+3. Insert five students, three courses and eight enrolments.
+4. Try to enrol a student in a course that does not exist and record what happens.
+
+Done when:
+
+- Every table has a primary key.
+- The foreign keys reject the invalid enrolment.
+- The script runs on an empty database without errors.
+
+Submit: Code in your repository. Stretch: Draw your tables as a Mermaid ER diagram.
+
+#### Data modelling
+
+Lessons:
+
+- Entities
+- Attributes
+- Constraints
 
 **Module lab: Model a college library**
 
-Design and query a small relational database for a college library.
+Design the data model for a college library before you build it.
 
 Tasks:
 
-1. Design tables for books, members and loans, with primary and foreign keys.
-2. Write the CREATE TABLE script for SQLite and commit it.
-3. Insert realistic sample data: at least 10 books, 5 members and 8 loans.
-4. Write queries for overdue loans, books never borrowed and loans per member.
+1. Identify the entities: books, members and loans, plus any others you need.
+2. List the attributes of each entity with a data type.
+3. Add constraints: required fields, unique values and sensible checks.
+4. Draw the model as a Mermaid ER diagram and review it with a partner.
 
 Done when:
 
-- The script runs on an empty database without errors.
-- Each query returns the expected rows for your sample data, shown in QUERIES.md.
-- Foreign keys stop you creating a loan for a book that does not exist.
+- Each fact is stored in exactly one place.
+- Every constraint has a reason written next to it.
+- The ER diagram matches the attribute list.
 
-Submit: Code in your repository. Stretch: Add an index and explain which query it speeds up and why.
+Submit: Written report. Stretch: Add a reservations entity and explain how it changes the model.
 
-#### API basics
+#### SQL fundamentals
 
 Lessons:
 
-- HTTP methods
+- SELECT
+- INSERT
+- UPDATE
+- DELETE
+- CRUD concepts
+
+**Module lab: Query the library**
+
+Use SQL to answer real questions about the library and change its data safely.
+
+Tasks:
+
+1. Insert realistic sample data: at least 10 books, 5 members and 8 loans.
+2. Write SELECT queries for overdue loans, books never borrowed and loans per member.
+3. Write an UPDATE that returns a book and a DELETE that removes a cancelled member.
+4. Map each statement to the CRUD operation it performs.
+
+Done when:
+
+- Each query returns the expected rows, shown in QUERIES.md.
+- Every UPDATE and DELETE has a WHERE clause.
+- The CRUD mapping is complete and correct.
+
+Submit: Code in your repository. Stretch: Add an index and explain which query it speeds up.
+
+#### Introduction to APIs
+
+Lessons:
+
+- HTTP
+- Requests and responses
 - JSON
-- Building your first endpoint with ASP.NET Core minimal APIs
-- Testing an API with an HTTP client
 
-**Module lab: Notes API**
+**Module lab: Inspect a real API**
 
-Build a small HTTP API for personal notes, and test every endpoint before anyone else uses it.
+See HTTP, requests, responses and JSON in action before you build your own API.
 
 Tasks:
 
-1. Create a minimal API with endpoints to list, create, read, update and delete notes.
-2. Store notes in SQLite.
-3. Return the right status code (200, 201, 400, 404) for each case.
-4. Write a `.http` file that calls every endpoint, including the failure cases.
+1. Call a public API, such as a public holidays API, from a `.http` file or the browser.
+2. Record the method, URL, status code and two headers of the response.
+3. Copy a JSON response and label each object, array and value type.
+4. Make a request that fails and record its status code and body.
 
 Done when:
 
-- Every endpoint behaves as the README describes.
-- Invalid input returns 400 with a clear message, and missing notes return 404.
-- Data survives an API restart.
+- Every part of the request and response is labelled correctly.
+- The JSON types are all identified.
+- The failed request is explained in plain language.
 
-Submit: Code in your repository. Stretch: Add keyword search with a query string parameter.
+Submit: Written notes. Stretch: Draw the request and response as a Mermaid sequence diagram.
 
-**Milestone project:**
+**Milestone projects:**
 
-- [Task-tracker API](projects/project-task-tracker-api.md): A basic task-tracker API with data saved in a relational database
+- [College library database](projects/project-college-library-database.md): A college library database with realistic data and queries
+- [Task tracker API with SQLite](projects/project-task-tracker-api-with-sqlite.md): A task tracker API with data saved in SQLite
 
-### Milestone 3: Build complete web features
+### Milestone 4: Build web features
 
-**Goal:** Design a small web application, then connect its UI and API into a working whole.
+**Goal:** Build accessible web pages that send and receive data from your API, and debug them with browser tools.
 
-#### Front-end essentials
+#### Front-end foundations
 
 Lessons:
 
-- HTML and CSS
-- JavaScript basics
-- Calling your API from the browser
-- Accessibility basics
+- HTML
+- CSS
+- JavaScript
 
-**Module lab: Notes web page**
+**Module lab: Notes page layout**
 
-Build a web page for your Notes API that everyone can use, including keyboard and screen-reader users.
+Build the structure, style and behaviour of a notes page without any framework.
 
 Tasks:
 
-1. Build an HTML page that lists notes and has a form to add one.
-2. Call your API with `fetch` and show loading and error states.
-3. Style it with CSS so it works on a phone and on a laptop.
-4. Check it using only the keyboard, and with an accessibility checker such as Lighthouse.
+1. Build a page with a header, a list of notes and a form, using semantic HTML.
+2. Style it with CSS so it works on a phone and a laptop.
+3. Use JavaScript to add a note to the list without reloading the page.
+4. Show how many notes there are, updating as notes are added.
 
 Done when:
 
-- Creating, listing and deleting notes works end to end against your API.
-- Every form field has a label and the page works without a mouse.
-- The Lighthouse accessibility score is 90 or above, with a screenshot in the README.
+- The HTML uses semantic elements and headings in order.
+- The layout works at phone and laptop widths.
+- Adding notes works without a page reload.
 
-Submit: Live demo. Stretch: Add edit-in-place for a note.
+Submit: Code in your repository. Stretch: Let users delete a note, with a confirmation step.
 
-#### Teamwork on GitHub
+#### Browser developer tools
 
 Lessons:
 
-- Branches and pull requests
-- Code review etiquette
-- Resolving simple merge conflicts
+- Developer tools
+- Network tab
+- Console
+
+**Module lab: Debug a web page with developer tools**
+
+Use the browser’s own tools to find out why a page is slow or broken.
+
+Tasks:
+
+1. Open developer tools on your notes page and inspect an element’s CSS.
+2. Use the Network tab to record every request the page makes, with status and time.
+3. Use the Console to run a line of JavaScript against the page.
+4. Find and fix one bug your mentor adds to the page, using only developer tools.
+
+Done when:
+
+- Your notes list each request with method, status and time.
+- The bug is found with developer tools and fixed in a commit.
+- You can explain what the Network tab shows for a failed request.
+
+Submit: Written notes. Stretch: Throttle the network to a slow 3G profile and note what changes.
+
+#### API integration
+
+Lessons:
+
+- Fetching data
+- Sending data
+- Error handling
+
+**Module lab: Connect the page to an API**
+
+Make your page load and save data through a real API, and behave well when it fails.
+
+Tasks:
+
+1. Load notes from your API with `fetch` when the page opens.
+2. Send new notes to the API with a POST request from the form.
+3. Show a loading state, an empty state and a clear error message.
+4. Stop the API and check the page shows the error instead of breaking.
+
+Done when:
+
+- Notes load from and save to the API end to end.
+- Every response is checked with `response.ok`.
+- Loading, empty and error states are all visible when they happen.
+
+Submit: Code in your repository. Stretch: Retry a failed request once before showing the error.
+
+#### Accessibility fundamentals
+
+Lessons:
+
+- Semantic HTML and labels
+- Keyboard access
+- Colour contrast and testing
+
+**Module lab: Make the notes page accessible**
+
+Check that everyone can use your page, including keyboard and screen-reader users.
+
+Tasks:
+
+1. Give every form field a label and every button meaningful text.
+2. Use the page with only the keyboard and fix anything you cannot reach.
+3. Check colour contrast and fix any text that fails.
+4. Run Lighthouse’s accessibility check and fix every issue it reports.
+
+Done when:
+
+- The whole page works without a mouse, with visible focus.
+- All text meets contrast requirements.
+- The Lighthouse accessibility score is 90 or above, with before and after screenshots.
+
+Submit: Written report. Stretch: Try the page with a screen reader and fix one thing that sounded confusing.
+
+**Milestone projects:**
+
+- [Notes application](projects/project-notes-application.md): A notes application with a web front end and an API
+- [Task tracker web interface](projects/project-task-tracker-web-interface.md): A web interface connected to your task tracker API
+
+### Milestone 5: Team software development
+
+**Goal:** Work on shared code through branches, pull requests and reviews, and test and document what you build.
+
+#### GitHub workflow
+
+Lessons:
+
+- Branches
+- Pull requests
+- Reviews
 
 **Module lab: Review swap**
 
@@ -229,10 +551,10 @@ Work with a partner through branches and pull requests, the way a real team does
 
 Tasks:
 
-1. Each of you opens a pull request with a small feature on the other person’s repository.
+1. Each of you opens a pull request with a small feature on the other’s repository.
 2. Review your partner’s pull request with at least three specific, kind comments.
 3. Answer the review on your own pull request with follow-up commits.
-4. Create a merge conflict on purpose, resolve it, and explain the resolution in the pull request.
+4. Create a merge conflict on purpose, resolve it and explain the resolution in the pull request.
 
 Done when:
 
@@ -242,89 +564,231 @@ Done when:
 
 Submit: Code in your repository. Stretch: Add a pull request template to the repository.
 
-#### Designing a small app
+#### Professional engineering
 
 Lessons:
 
-- Sketching client, API and database
-- Deciding what goes where
-- Writing a simple design note
+- Writing READMEs
+- Design notes
+- Issue tracking
 
-**Module lab: One-page design note**
+**Module lab: Make your project professional**
 
-Before you build the milestone project, write down how it will work.
+Document and organise your Task Tracker so that a new teammate could join tomorrow.
 
 Tasks:
 
-1. Draw the browser, API and database and how a request flows between them.
-2. List each screen and the API calls it needs.
-3. Write the data model and one decision, with the alternative you rejected.
-4. Get feedback from your mentor and update the note.
+1. Rewrite the README with purpose, setup, usage and how to contribute.
+2. Write a one-page design note with a diagram and one decision with its alternative.
+3. Create at least five GitHub issues with acceptance criteria for the next improvements.
+4. Ask a classmate to set up the project from your README and fix anything that confused them.
 
 Done when:
 
-- The note fits on one page and someone else could start building from it.
-- Every screen maps to at least one API endpoint.
-- It records at least one trade-off and why you chose it.
+- A classmate sets up the project from the README alone.
+- The design note includes a diagram and a recorded trade-off.
+- Every issue has acceptance criteria and a label.
 
-Submit: Written report. Stretch: Add a list of risks and how you would test each one.
+Submit: Written report. Stretch: Add a CONTRIBUTING.md describing your branch and review rules.
 
-**Milestone project:**
-
-- [Task tracker web app](projects/project-task-tracker-web-app.md): A web app that creates, updates and tracks real tasks end to end
-
-### Milestone 4: Ship your first capstone (capstone)
-
-**Goal:** Plan and ship a complete beginner-friendly software product.
-
-#### Capstone execution
+#### AI-assisted development
 
 Lessons:
 
-- Planning
-- Build and testing
-- Demo and feedback
+- Generating tests with AI
+- Documentation with AI
+- Refactoring with AI
 
-**Module lab: Capstone kick-off**
+**Module lab: Improve code with an AI assistant**
 
-Turn your capstone idea into a plan your team can deliver.
+Use an AI assistant to test, document and refactor code, and stay responsible for the result.
 
 Tasks:
 
-1. Agree a problem statement and three must-have features as a team.
-2. Break the work into GitHub issues with acceptance criteria and an owner for each.
-3. Set up the shared repository with branch protection and a README.
-4. Plan the demo: what you will show and how you will prove it works.
+1. Ask an assistant to suggest unit tests for one function, then fix or remove any that are wrong.
+2. Ask it to draft documentation for one module, then correct it against the real code.
+3. Ask it to refactor one long method, and check the tests still pass afterwards.
+4. Record in the pull request what the assistant got right, wrong and what you changed.
 
 Done when:
 
-- Every must-have feature has at least one issue with acceptance criteria.
-- Each team member owns at least one issue.
-- Your mentor approves the plan before the build starts.
+- Every generated test passes and checks real behaviour.
+- The documentation matches the code exactly.
+- The refactored code passes the same tests as before.
 
-Submit: Written report. Stretch: Write a test plan that says how each feature will be checked before the demo.
+Submit: Code in your repository. Stretch: Compare two assistants on the same refactoring and note the differences.
+
+#### Testing fundamentals
+
+Lessons:
+
+- Test cases
+- Manual testing
+- Basic unit testing
+
+**Module lab: Test the task tracker**
+
+Prove your task tracker works, and keeps working, with planned tests.
+
+Tasks:
+
+1. Write test cases for creating, completing and deleting tasks, including invalid input.
+2. Run them manually against the API and record the results in a table.
+3. Write xUnit tests for at least three business rules.
+4. Fix any bug the tests reveal and add a test that would have caught it.
+
+Done when:
+
+- Test cases cover success and failure for each feature.
+- The unit tests pass with `dotnet test`.
+- Every bug found has a matching test.
+
+Submit: Code in your repository. Stretch: Run your unit tests automatically on every push with a simple GitHub Actions workflow.
+
+**Milestone projects:**
+
+- [Partner code review exercise](projects/project-partner-code-review-exercise.md): A partner code review exercise on real pull requests
+- [Task tracker with a team workflow](projects/project-task-tracker-with-a-team-workflow.md): The task tracker enhanced with a team collaboration workflow
+
+### Milestone 6: Ship software (capstone)
+
+**Goal:** Make your application secure, deployable and observable, then deliver and demo a complete product as a team.
+
+#### Security awareness
+
+Lessons:
+
+- Authentication vs authorisation
+- Input validation
+- Secrets
+
+**Module lab: Secure the task tracker**
+
+Find and fix the most common security mistakes in your own application.
+
+Tasks:
+
+1. Write down who should be able to do what in your app, separating authentication from authorisation.
+2. Validate every input on the server and return clear 400 errors.
+3. Move every secret, such as a connection string, out of the code into configuration or user secrets.
+4. Search your Git history for secrets and record what you found.
+
+Done when:
+
+- Invalid input is rejected on the server, not only in the browser.
+- No secrets are in the code or the repository.
+- Your notes explain authentication and authorisation with an example from your app.
+
+Submit: Code in your repository. Stretch: Add a simple sign-in so that only signed-in users can delete tasks.
+
+#### Deployment concepts
+
+Lessons:
+
+- Hosting basics
+- CI/CD overview
+
+**Module lab: Plan a deployment**
+
+Understand where your app would run and how changes would reach it automatically.
+
+Tasks:
+
+1. Compare two ways to host your app, such as a cloud app service and a container, in a short table.
+2. Draw the path from a Git push to a running app as a Mermaid flowchart.
+3. Write a GitHub Actions workflow that builds and tests the app on every push.
+4. List what would need to change for the app to run in the cloud.
+
+Done when:
+
+- The hosting comparison covers cost, effort and scaling.
+- The workflow runs and shows a passing check.
+- The deployment diagram includes build, test and deploy steps.
+
+Submit: Written report. Stretch: Deploy the app to a free hosting tier and share the link.
+
+#### Monitoring basics
+
+Lessons:
+
+- Logs
+- Errors
+- Health checks
+
+**Module lab: Make the app observable**
+
+Make your app tell you when something is wrong.
+
+Tasks:
+
+1. Add structured logging for each API request and every error.
+2. Return friendly error responses while logging the details.
+3. Add a `/health` endpoint that checks the database connection.
+4. Break the database connection on purpose and show what the logs and health check report.
+
+Done when:
+
+- Every request and error appears in the logs with useful detail.
+- No internal error details are returned to the user.
+- The health check fails when the database is unavailable.
+
+Submit: Code in your repository. Stretch: Count errors per endpoint and print a summary when the app stops.
+
+#### Product delivery
+
+Lessons:
+
+- Demo preparation
+- Feedback
+- Iteration
+
+**Module lab: Rehearse, gather feedback, improve**
+
+Practise delivering your product the way teams do: demo, listen and improve.
+
+Tasks:
+
+1. Plan a short demo around two user journeys, including one error case.
+2. Rehearse it with another team and collect their feedback.
+3. Turn each feedback point into a GitHub issue and prioritise them.
+4. Deliver the top improvement and show it in a second, shorter demo.
+
+Done when:
+
+- The demo shows working software, not slides.
+- Every feedback point has an issue.
+- The improvement is merged and shown working.
+
+Submit: Presentation. Stretch: Record the demo so that absent teammates can watch it.
 
 **Capstone project:**
 
-[Beginner-to-builder product](capstone/capstone-beginner-to-builder-product.md): A complete beginner-to-builder capstone where your team ships a working software product with a front end, API, data model and version-controlled workflow.
+[End-to-end team application](capstone/capstone-end-to-end-team-application.md): A complete application built by your team, with a frontend, an API, a database, a GitHub repository, documentation, evidence of AI-assisted development and a team collaboration workflow.
 
 ## Outcomes
 
 When you finish, you will be able to:
 
-- Write clear, readable C# programs and debug them confidently
-- Use Git, branches and pull requests in a team workflow from the first day
-- Model data in a relational database and build basic APIs on it
-- Build accessible front-end pages that work with real backend data
-- Use AI assistants to learn and debug, and check their answers
-- Plan, design and ship a complete beginner-level project as a team
+- Explain how modern software systems work
+- Use Git and GitHub in a professional workflow
+- Use AI responsibly to learn and develop software
+- Write and debug C# applications
+- Design simple relational databases
+- Build REST APIs
+- Create web interfaces using HTML, CSS and JavaScript
+- Work with pull requests and code reviews
+- Test, document and present software
+- Deliver a complete end-to-end application
 
 ## Skills you will build
 
+- How software works
 - C# programming
-- Git from day one
-- SQL fundamentals
-- API basics
+- Git & GitHub
+- SQL & databases
+- REST APIs
 - Web front end
+- Testing & code review
+- Learning with AI
 - AI-assisted debugging
-- AI for learning and code explanations
+- AI-generated tests & docs

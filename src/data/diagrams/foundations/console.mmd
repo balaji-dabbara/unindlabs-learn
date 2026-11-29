@@ -1,0 +1,18 @@
+---
+title: Using the Console
+---
+%% caption: The Console shows JavaScript errors and logged values, and lets you run code against the live page.
+flowchart LR
+  script["Page script"]
+  log["console.log(value)"]
+  error["Uncaught error<br/>with line number"]
+  consolePanel["Console panel"]
+  you(["You run code<br/>against the page"])
+  script --> log --> consolePanel
+  script --> error --> consolePanel
+  you --> consolePanel
+  class script client
+  class log service
+  class error external
+  class consolePanel queue
+  class you user

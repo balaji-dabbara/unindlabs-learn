@@ -1,0 +1,14 @@
+---
+title: Improving a prompt
+---
+%% caption: Each round adds context, a clear task and an example, and the answers get more useful.
+flowchart LR
+  p1["Explain loops"]
+  p2["+ context<br/>I am a C# beginner"]
+  p3["+ task and format<br/>three short examples"]
+  p4["+ example<br/>like my marks program"]
+  answer{{"Useful answer"}}
+  p1 --> p2 --> p3 --> p4 --> answer
+  class p1 external
+  class p2,p3,p4 client
+  class answer agent

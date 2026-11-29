@@ -1,0 +1,17 @@
+---
+title: A CI/CD pipeline
+---
+%% caption: Every push builds and tests the code automatically. Only changes that pass can be deployed.
+flowchart LR
+  push["git push"]
+  build["Build"]
+  test["Run tests"]
+  pass{"All pass?"}
+  deploy["Deploy"]
+  stop["Stop and report<br/>the failure"]
+  push --> build --> test --> pass
+  pass -->|"yes"| deploy
+  pass -->|"no"| stop
+  class push client
+  class build,test,deploy service
+  class stop external

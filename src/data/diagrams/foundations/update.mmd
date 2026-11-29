@@ -1,0 +1,15 @@
+---
+title: Updating exactly one row
+---
+%% caption: The WHERE clause decides which rows change. Leave it out and every row changes.
+flowchart LR
+  stmt["UPDATE loan<br/>SET returned_on = today"]
+  where{"WHERE id = 7?"}
+  one[("1 row changed")]
+  all["No WHERE:<br/>every row changed!"]
+  stmt --> where
+  where -->|"with WHERE"| one
+  where -->|"forgot WHERE"| all
+  class stmt service
+  class one data
+  class all external

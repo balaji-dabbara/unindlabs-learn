@@ -1,0 +1,14 @@
+---
+title: The CSS box model
+---
+%% caption: Every element is a box: the content, then padding, then the border, then the margin around it.
+flowchart LR
+  margin["Margin<br/>space outside"]
+  border["Border"]
+  padding["Padding<br/>space inside"]
+  content["Content<br/>text or image"]
+  margin --> border --> padding --> content
+  class margin external
+  class border queue
+  class padding client
+  class content data
