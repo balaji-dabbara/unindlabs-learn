@@ -17,6 +17,8 @@ estimatedEffort: about 15 min
 
 Module: [Relational databases](../modules/module-relational-databases.md)
 
+_Where this fits: A table defines the columns. Each record you store in it is a row, and rows are what your programs add, read and change._
+
 Each row in a table is one record, such as one student. Rows are what you add, read, change and remove.
 
 ## Key concepts
@@ -62,6 +64,12 @@ INSERT INTO student (name, email) VALUES ('Asha', 'asha@example.com');
 INSERT INTO student (name, email) VALUES ('Ravi', NULL);
 SELECT * FROM student;
 ```
+
+**Try it yourself:**
+
+1. Install SQLite: `winget install --id SQLite.SQLite -e` on Windows, or `brew install sqlite` on macOS.
+2. Open a practice database: `sqlite3 practice.db`.
+3. Paste the statements and press Enter. Run the CREATE TABLE examples from earlier lessons first if a table is missing.
 
 ## Try it
 

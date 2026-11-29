@@ -17,6 +17,8 @@ estimatedEffort: about 25 min
 
 Module: [Programming fundamentals](../modules/module-programming-fundamentals.md)
 
+_Where this fits: With values stored in typed variables, programs can make decisions about them. Conditions are the decision diamonds from your flowcharts, written in C#._
+
 Conditions let a program make decisions: do one thing if something is true, and another if it is not.
 
 ## Key concepts
@@ -78,6 +80,12 @@ string band = 72 switch
     _ => "F"
 };
 ```
+
+**Try it yourself:**
+
+1. In a terminal: `dotnet new console -o TryIt`, then `cd TryIt`.
+2. Open the folder in VS Code (`code .`) and replace everything in `Program.cs` with the code above.
+3. Run it with `dotnet run` and compare the output with the comments.
 
 ## Try it
 

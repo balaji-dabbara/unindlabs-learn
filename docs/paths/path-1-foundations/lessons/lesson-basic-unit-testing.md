@@ -17,6 +17,8 @@ estimatedEffort: about 30 min
 
 Module: [Testing fundamentals](../modules/module-testing-fundamentals.md)
 
+_Where this fits: Manual tests are quick to start but slow to repeat. Unit tests automate the important ones so they run every time the code changes._
+
 Unit tests are small pieces of code that check one behaviour automatically. They let you change code with confidence.
 
 ## Key concepts
@@ -69,6 +71,12 @@ public class DeliveryFeeTests
     }
 }
 ```
+
+**Try it yourself:**
+
+1. Create a test project: `dotnet new xunit -o TryTests`, then `cd TryTests`.
+2. Add a `Pricing` class with `public static decimal DeliveryFee(decimal basket) => basket >= 199m ? 0m : 30m;` and paste the test class into `UnitTest1.cs`.
+3. Run `dotnet test`: all three cases should pass. Change the rule to see them fail.
 
 ## Try it
 

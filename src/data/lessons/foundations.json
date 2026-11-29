@@ -32,10 +32,16 @@
         "text": "The smallest C# program is a single file with one instruction. A real application grows by adding many programs like this, plus data and an interface.",
         "code": {
           "language": "csharp",
-          "source": "Console.WriteLine(\"Hello from my first program!\");"
+          "source": "Console.WriteLine(\"Hello from my first program!\");",
+          "run": [
+            "In a terminal: `dotnet new console -o TryIt`, then `cd TryIt`.",
+            "Open the folder in VS Code (`code .`) and replace everything in `Program.cs` with the code above.",
+            "Run it with `dotnet run` and compare the output with the comments."
+          ]
         }
       }
-    ]
+    ],
+    "leadIn": "Welcome to Path 1. Before installing anything or writing code, we start with the big picture: what software actually is, beginning with the difference between a program and an application."
   },
   "frontend-backend-and-database": {
     "overview": "Most applications have three layers: the frontend people see, the backend that holds the rules, and the database that stores data. Every feature you build touches at least one of them.",
@@ -69,7 +75,8 @@
         "title": "Amazon product page",
         "text": "The product page you see is the frontend. Prices, stock and delivery dates come from backend services, which read them from databases. If the backend did not check the price, anyone could edit the page in their browser and pay less."
       }
-    ]
+    ],
+    "leadIn": "You have seen that an application is several programs working together. The most common way to split those programs is into three layers, and this lesson introduces them."
   },
   "apis-and-services": {
     "overview": "An API is a contract that lets one program ask another for data or actions. Services are programs that offer APIs. They are how frontends, backends and other companies’ systems talk to each other.",
@@ -104,10 +111,16 @@
         "text": "Programs call APIs over HTTP. This call asks a public API for India’s public holidays and prints the JSON it returns.",
         "code": {
           "language": "csharp",
-          "source": "using var http = new HttpClient();\nstring json = await http.GetStringAsync(\n    \"https://date.nager.at/api/v3/PublicHolidays/2026/IN\");\nConsole.WriteLine(json);"
+          "source": "using var http = new HttpClient();\nstring json = await http.GetStringAsync(\n    \"https://date.nager.at/api/v3/PublicHolidays/2026/IN\");\nConsole.WriteLine(json);",
+          "run": [
+            "In a terminal: `dotnet new console -o TryIt`, then `cd TryIt`.",
+            "Open the folder in VS Code (`code .`) and replace everything in `Program.cs` with the code above.",
+            "Run it with `dotnet run` and compare the output with the comments."
+          ]
         }
       }
-    ]
+    ],
+    "leadIn": "The frontend, backend and database have to talk to each other, and to other companies’ systems too. That conversation happens through APIs, the glue between every layer you just met."
   },
   "cloud-overview": {
     "overview": "The cloud means running software on computers in someone else’s data centre, paying for what you use. Most modern applications are hosted in the cloud rather than on servers a company owns.",
@@ -141,7 +154,8 @@
         "title": "Results day on a college portal",
         "text": "A results website is quiet all year and then overloaded for a day. On a cloud platform it can scale out to many servers for results day and back down afterwards, so the college pays for the busy day only."
       }
-    ]
+    ],
+    "leadIn": "Backends, databases and services all need computers to run on. Today those computers are usually in the cloud, which is where this lesson takes you."
   },
   "console-applications": {
     "overview": "Console applications run in a terminal and talk to the user with text. They are the simplest kind of program to build, which makes them perfect for learning and for developer tools.",
@@ -176,10 +190,16 @@
         "text": "Console apps read from the keyboard and write text back.",
         "code": {
           "language": "csharp",
-          "source": "Console.Write(\"What is your name? \");\nstring? name = Console.ReadLine();\nConsole.WriteLine($\"Hello, {name}!\");"
+          "source": "Console.Write(\"What is your name? \");\nstring? name = Console.ReadLine();\nConsole.WriteLine($\"Hello, {name}!\");",
+          "run": [
+            "In a terminal: `dotnet new console -o TryIt`, then `cd TryIt`.",
+            "Open the folder in VS Code (`code .`) and replace everything in `Program.cs` with the code above.",
+            "Run it with `dotnet run` and compare the output with the comments."
+          ]
         }
       }
-    ]
+    ],
+    "leadIn": "You now know how the parts of an application fit together. Next we look at the different shapes applications come in, starting with the simplest one, which is also the first you will build."
   },
   "web-applications": {
     "overview": "Web applications run in a browser and are delivered from a server, so users need nothing installed. They reach the most people on the most devices.",
@@ -214,10 +234,15 @@
         "text": "A browser turns HTML like this into a page. Real web apps add CSS for style and JavaScript for behaviour.",
         "code": {
           "language": "html",
-          "source": "<!doctype html>\n<html lang=\"en\">\n  <body>\n    <h1>Campus events</h1>\n    <p>Welcome! Events load here.</p>\n  </body>\n</html>"
+          "source": "<!doctype html>\n<html lang=\"en\">\n  <body>\n    <h1>Campus events</h1>\n    <p>Welcome! Events load here.</p>\n  </body>\n</html>",
+          "run": [
+            "Save the code as `index.html` in a new folder.",
+            "Open the file in your browser (double-click it, or drag it into a browser window)."
+          ]
         }
       }
-    ]
+    ],
+    "leadIn": "Console apps talk to one person through a terminal. Web applications reach anyone with a browser, using the frontend, backend and database layers you met earlier."
   },
   "mobile-applications": {
     "overview": "Mobile applications are installed on phones and tablets. They can use device features such as the camera, location and notifications, and can work offline.",
@@ -255,7 +280,8 @@
         "title": "Instagram on Android and iOS",
         "text": "The same account works on an Android phone, an iPhone and the website, because all three apps call the same backend APIs."
       }
-    ]
+    ],
+    "leadIn": "Web apps run in a browser; mobile apps are installed on the phone itself. This lesson shows what that gives you, and why they still share a backend with the web app."
   },
   "apis": {
     "overview": "Some applications have no screen at all: they are APIs that other software calls. Weather data, payments and maps are all delivered to other apps through APIs.",
@@ -290,10 +316,15 @@
         "text": "An API endpoint such as `GET /forecast?city=Hyderabad` might return JSON like this, which any app can display in its own way.",
         "code": {
           "language": "json",
-          "source": "{\n  \"city\": \"Hyderabad\",\n  \"date\": \"2026-11-28\",\n  \"maxTempC\": 29,\n  \"rainChance\": 0.1\n}"
+          "source": "{\n  \"city\": \"Hyderabad\",\n  \"date\": \"2026-11-28\",\n  \"maxTempC\": 29,\n  \"rainChance\": 0.1\n}",
+          "run": [
+            "Save it as `example.json` in VS Code.",
+            "Right-click and choose Format Document. VS Code underlines any syntax error in red."
+          ]
         }
       }
-    ]
+    ],
+    "leadIn": "Web and mobile apps both call backend APIs. Some applications are only an API, with no screen at all, and this lesson looks at that type."
   },
   "background-services": {
     "overview": "Background services run without a user watching: sending emails, resizing images or cleaning up old data on a schedule. They keep applications responsive by doing slow work out of sight.",
@@ -328,10 +359,16 @@
         "text": "A worker service repeats a job in the background until the app stops.",
         "code": {
           "language": "csharp",
-          "source": "public class ReminderWorker : BackgroundService\n{\n    protected override async Task ExecuteAsync(CancellationToken stoppingToken)\n    {\n        while (!stoppingToken.IsCancellationRequested)\n        {\n            Console.WriteLine(\"Checking for due assignment reminders...\");\n            await Task.Delay(TimeSpan.FromMinutes(1), stoppingToken);\n        }\n    }\n}"
+          "source": "public class ReminderWorker : BackgroundService\n{\n    protected override async Task ExecuteAsync(CancellationToken stoppingToken)\n    {\n        while (!stoppingToken.IsCancellationRequested)\n        {\n            Console.WriteLine(\"Checking for due assignment reminders...\");\n            await Task.Delay(TimeSpan.FromMinutes(1), stoppingToken);\n        }\n    }\n}",
+          "run": [
+            "In a terminal: `dotnet new worker -o TryWorker`, then `cd TryWorker` and `code .`.",
+            "Add a file `ReminderWorker.cs` with the code above, and in `Program.cs` replace `AddHostedService<Worker>()` with `AddHostedService<ReminderWorker>()`.",
+            "Run it with `dotnet run`, watch a message appear every minute, then stop it with Ctrl+C."
+          ]
         }
       }
-    ]
+    ],
+    "leadIn": "APIs answer requests straight away. Some work is too slow for that, so it moves into background services that run out of sight."
   },
   "ai-applications": {
     "overview": "AI applications use models, such as large language models, to understand text, answer questions or generate content. They are built like other apps, with an extra service: the model.",
@@ -365,7 +402,8 @@
         "title": "Cloud AI services",
         "text": "Azure OpenAI, Amazon Bedrock and Google Vertex AI let developers call AI models from their own apps through an API, with the provider running the model."
       }
-    ]
+    ],
+    "leadIn": "The last application type is the newest: applications built around AI models. They are built from the same parts as everything else, plus one more service."
   },
   "plan": {
     "overview": "Planning decides what to build and why before anyone writes code. Small, clear plans save far more time than they cost.",
@@ -399,7 +437,8 @@
           "source": "Story: As a student, I want to reset my password so that I can sign in if I forget it.\n\nAcceptance criteria:\n- A reset link is emailed within one minute\n- The link stops working after 30 minutes\n- The new password must be at least 12 characters"
         }
       }
-    ]
+    ],
+    "leadIn": "You now know what software is made of and the shapes it takes. The next question is how professional teams build it, and every piece of work starts with a plan."
   },
   "build": {
     "overview": "Building is writing the code and turning it into something that runs. Professionals build in small steps, saving each step in version control.",
@@ -430,10 +469,15 @@
         "text": "Professionals save working steps often. A history like this is easy to review and to undo.",
         "code": {
           "language": "bash",
-          "source": "git commit -m \"Print welcome message\"\ngit commit -m \"Read the student name from input\"\ngit commit -m \"Reject empty names with a clear message\""
+          "source": "git commit -m \"Print welcome message\"\ngit commit -m \"Read the student name from input\"\ngit commit -m \"Reject empty names with a clear message\"",
+          "run": [
+            "Open a terminal: PowerShell on Windows, Terminal on macOS.",
+            "Run the commands one line at a time and read the output of each."
+          ]
         }
       }
-    ]
+    ],
+    "leadIn": "With a plan and clear acceptance criteria, it is time to build. This lesson shows how professionals build in small, safe steps."
   },
   "test": {
     "overview": "Testing checks that software does what it should, including when things go wrong. Finding a bug before release is far cheaper than finding it after.",
@@ -467,7 +511,8 @@
           "source": "Normal: ₹300 between 3 people -> ₹100 each\nEdge:   ₹100 between 3 people -> ₹33.34, ₹33.33, ₹33.33\nError:  ₹100 between 0 people -> show an error"
         }
       }
-    ]
+    ],
+    "leadIn": "Building something is only half the job; you also have to prove it works. Testing checks the normal cases, the edge cases and the errors before users find them."
   },
   "deploy": {
     "overview": "Deploying puts a new version of software where users can reach it. Good teams make deployment automatic, repeatable and easy to undo.",
@@ -501,7 +546,8 @@
         "title": "Deploying to the cloud",
         "text": "Azure App Service, AWS Elastic Beanstalk and Google Cloud Run all accept a new version of your app and switch traffic to it, usually from an automated pipeline."
       }
-    ]
+    ],
+    "leadIn": "Once a change is built and tested, it has to reach users. Deploying is how working code gets from your laptop to production safely."
   },
   "operate": {
     "overview": "Operating means keeping software healthy after release: watching it, fixing problems and learning from users. Most of a product’s life is spent here.",
@@ -535,7 +581,8 @@
         "title": "Monitoring tools on each cloud",
         "text": "Azure Monitor, Amazon CloudWatch and Google Cloud Monitoring collect logs and metrics from running apps and alert the team when something goes wrong."
       }
-    ]
+    ],
+    "leadIn": "After deployment the software is live, and the work changes from building to running it. Operating closes the loop and feeds the next plan."
   },
   "terminal-basics": {
     "overview": "The terminal lets you control your computer with typed commands. Developers use it every day to create projects, run code and use Git.",
@@ -566,10 +613,15 @@
         "text": "These commands work in PowerShell, macOS and Linux terminals.",
         "code": {
           "language": "bash",
-          "source": "pwd                 # where am I?\nls                  # what is here?\nmkdir workbench     # make a folder\ncd workbench        # go into it\ncd ..               # go back up"
+          "source": "pwd                 # where am I?\nls                  # what is here?\nmkdir workbench     # make a folder\ncd workbench        # go into it\ncd ..               # go back up",
+          "run": [
+            "Open a terminal: PowerShell on Windows, Terminal on macOS.",
+            "Run the commands one line at a time and read the output of each."
+          ]
         }
       }
-    ]
+    ],
+    "leadIn": "You know how software is planned, built, tested, deployed and operated. Now you set up your own tools to do it, starting with the terminal, which almost every other tool is driven from."
   },
   "vs-code": {
     "overview": "VS Code is a free code editor used by millions of developers. Learning its main features makes you faster from the first day.",
@@ -600,14 +652,19 @@
         "text": "Opening the folder, not a single file, lets VS Code understand the whole project.",
         "code": {
           "language": "bash",
-          "source": "cd my-first-app\ncode ."
+          "source": "cd my-first-app\ncode .",
+          "run": [
+            "Open a terminal: PowerShell on Windows, Terminal on macOS.",
+            "Run the commands one line at a time and read the output of each."
+          ]
         }
       },
       {
         "title": "Used by professionals",
         "text": "VS Code is used widely across companies of every size, and the same editor works on Windows, macOS and Linux and in the browser through GitHub Codespaces."
       }
-    ]
+    ],
+    "leadIn": "With the terminal you can drive tools by typing. VS Code gives you an editor built around your project, with a terminal inside it."
   },
   "net-sdk": {
     "overview": "The .NET SDK is the toolkit that creates, builds, runs and tests C# programs. Every C# project you build in this path uses it.",
@@ -642,10 +699,15 @@
         "text": "The `dotnet` command does everything from creating a project to running it.",
         "code": {
           "language": "bash",
-          "source": "dotnet --version\ndotnet new console -o HelloApp\ncd HelloApp\ndotnet run"
+          "source": "dotnet --version\ndotnet new console -o HelloApp\ncd HelloApp\ndotnet run",
+          "run": [
+            "Open a terminal: PowerShell on Windows, Terminal on macOS.",
+            "Run the commands one line at a time and read the output of each."
+          ]
         }
       }
-    ]
+    ],
+    "leadIn": "Your editor is ready, but it needs a toolkit to turn C# into running programs. That toolkit is the .NET SDK, and you will use it in almost every lesson from now on."
   },
   "git": {
     "overview": "Git records the history of your project as a series of commits, so you can see what changed and undo mistakes. Every professional team uses it.",
@@ -680,14 +742,19 @@
         "text": "Every Git project starts like this.",
         "code": {
           "language": "bash",
-          "source": "git init\ngit add Program.cs\ngit commit -m \"Add hello world program\"\ngit log --oneline"
+          "source": "git init\ngit add Program.cs\ngit commit -m \"Add hello world program\"\ngit log --oneline",
+          "run": [
+            "Open a terminal: PowerShell on Windows, Terminal on macOS.",
+            "Run the commands one line at a time and read the output of each."
+          ]
         }
       },
       {
         "title": "Open-source at scale",
         "text": "Large projects such as Linux, .NET and VS Code are developed in Git by thousands of contributors, each change recorded as a commit with an author and a message."
       }
-    ]
+    ],
+    "leadIn": "You can now create and run programs. Before you write more, you need a way to save each working step, which is the job of Git."
   },
   "github": {
     "overview": "GitHub hosts Git repositories online so mentors and teammates can see, review and build on your work. Pushing regularly also backs up your work.",
@@ -718,14 +785,20 @@
         "text": "Connect your local repository to GitHub and share it.",
         "code": {
           "language": "bash",
-          "source": "git remote add origin https://github.com/your-name/hello-app.git\ngit branch -M main\ngit push -u origin main"
+          "source": "git remote add origin https://github.com/your-name/hello-app.git\ngit branch -M main\ngit push -u origin main",
+          "run": [
+            "Create an empty repository on GitHub first (no README), and replace `your-name/hello-app` with your own.",
+            "Run the commands from your project folder, which must already be a Git repository with at least one commit.",
+            "Refresh the repository page on GitHub to see your files."
+          ]
         }
       },
       {
         "title": "Your public portfolio",
         "text": "Recruiters often look at GitHub profiles. A clean repository with a clear README is evidence of real work that a certificate cannot show."
       }
-    ]
+    ],
+    "leadIn": "Git keeps your history on your own machine. GitHub puts it online, so mentors and teammates can see and build on it."
   },
   "using-ai-effectively": {
     "overview": "AI assistants can explain code, suggest fixes and answer questions, which speeds up learning. Used well they are a patient tutor; used badly they stop you learning.",
@@ -755,7 +828,8 @@
         "title": "GitHub Copilot, ChatGPT and Claude",
         "text": "Developers use these assistants to explain unfamiliar code, suggest tests and draft documentation. The best results come from people who already tried the problem and ask specific questions."
       }
-    ]
+    ],
+    "leadIn": "Your workstation is ready. The last tool to learn is the AI assistant you installed, and the first skill is using it to learn rather than to avoid learning."
   },
   "prompting-basics": {
     "overview": "A prompt is what you ask an AI model. Clear prompts with context and examples get far better answers than one-line questions.",
@@ -789,7 +863,8 @@
           "source": "Weak:   explain loops\n\nStrong: I am learning C# and know variables and if statements.\n        Explain for and while loops with one short example each,\n        using a list of student marks. Keep it under 150 words."
         }
       }
-    ]
+    ],
+    "leadIn": "Using AI well starts with asking well. This lesson shows how context, a clear task and an example turn vague answers into useful ones."
   },
   "verifying-ai-output": {
     "overview": "AI assistants can be confidently wrong. Checking their answers against running code and official documentation is a core professional habit.",
@@ -820,10 +895,16 @@
         "text": "An assistant might suggest this to average marks. It compiles, but integer division throws away the decimals: 7 / 2 gives 3, not 3.5. Testing with real numbers catches it.",
         "code": {
           "language": "csharp",
-          "source": "int total = 7;\nint count = 2;\ndouble average = total / count;   // 3, not 3.5!\ndouble fixedAverage = (double)total / count; // 3.5"
+          "source": "int total = 7;\nint count = 2;\ndouble average = total / count;   // 3, not 3.5!\ndouble fixedAverage = (double)total / count; // 3.5",
+          "run": [
+            "In a terminal: `dotnet new console -o TryIt`, then `cd TryIt`.",
+            "Open the folder in VS Code (`code .`) and replace everything in `Program.cs` with the code above.",
+            "Run it with `dotnet run` and compare the output with the comments."
+          ]
         }
       }
-    ]
+    ],
+    "leadIn": "Better prompts give better answers, but even good answers can be wrong. This lesson teaches you to check them before you rely on them."
   },
   "responsible-ai-usage": {
     "overview": "Responsible AI use means being honest about when you used it, protecting private data and owning the result.",
@@ -861,7 +942,8 @@
           "source": "AI use: I used GitHub Copilot to suggest the date validation.\nI changed it to reject past dates and added two tests for it."
         }
       }
-    ]
+    ],
+    "leadIn": "You can now prompt and verify. The last part of using AI is doing it responsibly: protecting data, being honest and owning what you submit."
   },
   "breaking-problems-into-steps": {
     "overview": "Big problems feel impossible until you break them into small steps. Decomposition is the most important skill a developer has.",
@@ -891,7 +973,8 @@
         "title": "Ordering food, step by step",
         "text": "Even “order food” is many steps: find restaurants near you, show their menus, build a basket, check the address, take payment, send the order to the restaurant and track delivery. Each step can be built and tested on its own."
       }
-    ]
+    ],
+    "leadIn": "Milestone 1 gave you the big picture and your tools. Milestone 2 turns you into someone who solves problems with code, and that starts before any code: breaking a problem into steps."
   },
   "input-process-output": {
     "overview": "Almost every program follows the same shape: take input, process it, produce output. Naming each part makes any problem easier to solve.",
@@ -922,10 +1005,16 @@
         "text": "Input, process and output are easy to see in a small program.",
         "code": {
           "language": "csharp",
-          "source": "// Input\ndecimal total = 1250m;\nint people = 4;\n\n// Process\ndecimal share = Math.Round(total / people, 2);\n\n// Output\nConsole.WriteLine($\"Each person pays ₹{share}\");"
+          "source": "// Input\ndecimal total = 1250m;\nint people = 4;\n\n// Process\ndecimal share = Math.Round(total / people, 2);\n\n// Output\nConsole.WriteLine($\"Each person pays ₹{share}\");",
+          "run": [
+            "In a terminal: `dotnet new console -o TryIt`, then `cd TryIt`.",
+            "Open the folder in VS Code (`code .`) and replace everything in `Program.cs` with the code above.",
+            "Run it with `dotnet run` and compare the output with the comments."
+          ]
         }
       }
-    ]
+    ],
+    "leadIn": "Once a problem is in steps, it helps to see its shape. Almost every program follows the same one: input, process, output."
   },
   "pseudocode": {
     "overview": "Pseudocode is a plain-language description of an algorithm. It lets you get the logic right before worrying about syntax.",
@@ -964,10 +1053,16 @@
         "text": "Each pseudocode line becomes a line of code.",
         "code": {
           "language": "csharp",
-          "source": "int[] marks = { 72, 88, 65, 91, 54 };\nint highest = marks[0];\nforeach (int mark in marks)\n{\n    if (mark > highest) highest = mark;\n}\nConsole.WriteLine(highest); // 91"
+          "source": "int[] marks = { 72, 88, 65, 91, 54 };\nint highest = marks[0];\nforeach (int mark in marks)\n{\n    if (mark > highest) highest = mark;\n}\nConsole.WriteLine(highest); // 91",
+          "run": [
+            "In a terminal: `dotnet new console -o TryIt`, then `cd TryIt`.",
+            "Open the folder in VS Code (`code .`) and replace everything in `Program.cs` with the code above.",
+            "Run it with `dotnet run` and compare the output with the comments."
+          ]
         }
       }
-    ]
+    ],
+    "leadIn": "You can describe what a program takes in and gives out. Pseudocode lets you write the processing steps clearly, in plain language, before any syntax."
   },
   "flowcharts": {
     "overview": "Flowcharts draw logic as boxes and arrows, which makes decisions and loops easy to see and discuss with others.",
@@ -1001,7 +1096,8 @@
         "title": "ATM PIN entry",
         "text": "Cash machines lock a card after a few wrong PIN attempts. That rule is a loop with a decision, exactly what a flowchart shows clearly before anyone writes code."
       }
-    ]
+    ],
+    "leadIn": "Pseudocode describes logic in words. Flowcharts draw the same logic, which makes decisions and loops easier to see and discuss."
   },
   "variables": {
     "overview": "A variable is a named place to store a value that your program can read and change. Good names make code easy to understand.",
@@ -1032,10 +1128,16 @@
         "text": "Each variable has a name, a type and a value that can change.",
         "code": {
           "language": "csharp",
-          "source": "string name = \"Asha\";\nint age = 19;\nint marks = 72;\nmarks = marks + 5; // now 77\nConsole.WriteLine($\"{name} ({age}) scored {marks}\");"
+          "source": "string name = \"Asha\";\nint age = 19;\nint marks = 72;\nmarks = marks + 5; // now 77\nConsole.WriteLine($\"{name} ({age}) scored {marks}\");",
+          "run": [
+            "In a terminal: `dotnet new console -o TryIt`, then `cd TryIt`.",
+            "Open the folder in VS Code (`code .`) and replace everything in `Program.cs` with the code above.",
+            "Run it with `dotnet run` and compare the output with the comments."
+          ]
         }
       }
-    ]
+    ],
+    "leadIn": "Your plans are ready to become C#. The first building block is the variable, a named place to keep the values your plan works with."
   },
   "data-types": {
     "overview": "Every value has a type, such as a number, text or true/false. Types tell C# what you can do with a value and catch many mistakes early.",
@@ -1066,10 +1168,16 @@
         "text": "Banking and shopping apps never use `double` for money, because it cannot store values like 0.1 exactly.",
         "code": {
           "language": "csharp",
-          "source": "double d = 0.1 + 0.2;   // 0.30000000000000004\ndecimal m = 0.1m + 0.2m; // 0.3\n\nif (int.TryParse(Console.ReadLine(), out int quantity))\n    Console.WriteLine($\"You ordered {quantity}\");\nelse\n    Console.WriteLine(\"Please enter a whole number\");"
+          "source": "double d = 0.1 + 0.2;   // 0.30000000000000004\ndecimal m = 0.1m + 0.2m; // 0.3\n\nif (int.TryParse(Console.ReadLine(), out int quantity))\n    Console.WriteLine($\"You ordered {quantity}\");\nelse\n    Console.WriteLine(\"Please enter a whole number\");",
+          "run": [
+            "In a terminal: `dotnet new console -o TryIt`, then `cd TryIt`.",
+            "Open the folder in VS Code (`code .`) and replace everything in `Program.cs` with the code above.",
+            "Run it with `dotnet run` and compare the output with the comments."
+          ]
         }
       }
-    ]
+    ],
+    "leadIn": "Every variable holds a particular kind of value. Data types say which kind, and choosing the right one prevents a whole class of bugs."
   },
   "conditions": {
     "overview": "Conditions let a program make decisions: do one thing if something is true, and another if it is not.",
@@ -1100,10 +1208,16 @@
         "text": "Food and shopping apps decide delivery fees with conditions like this.",
         "code": {
           "language": "csharp",
-          "source": "decimal basket = 240m;\ndecimal delivery = basket >= 199m ? 0m : 30m;\n\nstring band = 72 switch\n{\n    >= 80 => \"A\",\n    >= 60 => \"B\",\n    >= 40 => \"C\",\n    _ => \"F\"\n};"
+          "source": "decimal basket = 240m;\ndecimal delivery = basket >= 199m ? 0m : 30m;\n\nstring band = 72 switch\n{\n    >= 80 => \"A\",\n    >= 60 => \"B\",\n    >= 40 => \"C\",\n    _ => \"F\"\n};",
+          "run": [
+            "In a terminal: `dotnet new console -o TryIt`, then `cd TryIt`.",
+            "Open the folder in VS Code (`code .`) and replace everything in `Program.cs` with the code above.",
+            "Run it with `dotnet run` and compare the output with the comments."
+          ]
         }
       }
-    ]
+    ],
+    "leadIn": "With values stored in typed variables, programs can make decisions about them. Conditions are the decision diamonds from your flowcharts, written in C#."
   },
   "loops": {
     "overview": "Loops repeat code, so a program can process many items or keep going until something happens.",
@@ -1134,10 +1248,16 @@
         "text": "A restaurant dashboard loops over the day’s orders to total the sales.",
         "code": {
           "language": "csharp",
-          "source": "decimal[] orders = { 240m, 180m, 560m };\ndecimal total = 0;\nforeach (decimal order in orders)\n{\n    total += order;\n}\nConsole.WriteLine($\"Today: ₹{total}\");"
+          "source": "decimal[] orders = { 240m, 180m, 560m };\ndecimal total = 0;\nforeach (decimal order in orders)\n{\n    total += order;\n}\nConsole.WriteLine($\"Today: ₹{total}\");",
+          "run": [
+            "In a terminal: `dotnet new console -o TryIt`, then `cd TryIt`.",
+            "Open the folder in VS Code (`code .`) and replace everything in `Program.cs` with the code above.",
+            "Run it with `dotnet run` and compare the output with the comments."
+          ]
         }
       }
-    ]
+    ],
+    "leadIn": "Decisions let a program choose. Loops let it repeat, which is the other arrow shape you drew in flowcharts."
   },
   "functions": {
     "overview": "Functions (methods in C#) give a name to a piece of logic so you can reuse and test it. Small functions make programs easier to read and change.",
@@ -1168,10 +1288,16 @@
         "text": "One function, called from many places, with one clear job.",
         "code": {
           "language": "csharp",
-          "source": "static decimal DeliveryFee(decimal basket) =>\n    basket >= 199m ? 0m : 30m;\n\nConsole.WriteLine(DeliveryFee(240m)); // 0\nConsole.WriteLine(DeliveryFee(150m)); // 30"
+          "source": "static decimal DeliveryFee(decimal basket) =>\n    basket >= 199m ? 0m : 30m;\n\nConsole.WriteLine(DeliveryFee(240m)); // 0\nConsole.WriteLine(DeliveryFee(150m)); // 30",
+          "run": [
+            "In a terminal: `dotnet new console -o TryIt`, then `cd TryIt`.",
+            "Open the folder in VS Code (`code .`) and replace everything in `Program.cs` with the code above.",
+            "Run it with `dotnet run` and compare the output with the comments."
+          ]
         }
       }
-    ]
+    ],
+    "leadIn": "Your programs can now store, decide and repeat. Functions let you name a piece of that logic and reuse it, which keeps programs readable as they grow."
   },
   "arrays": {
     "overview": "An array holds a fixed number of values of the same type, each at a numbered position. It is the simplest collection.",
@@ -1202,10 +1328,16 @@
         "text": "Arrays suit a fixed number of values, such as seven days.",
         "code": {
           "language": "csharp",
-          "source": "int[] temps = { 31, 33, 29, 35, 34, 30, 32 };\nConsole.WriteLine(temps[0]);        // Monday: 31\nConsole.WriteLine(temps.Length);    // 7\nConsole.WriteLine(temps.Max());     // 35"
+          "source": "int[] temps = { 31, 33, 29, 35, 34, 30, 32 };\nConsole.WriteLine(temps[0]);        // Monday: 31\nConsole.WriteLine(temps.Length);    // 7\nConsole.WriteLine(temps.Max());     // 35",
+          "run": [
+            "In a terminal: `dotnet new console -o TryIt`, then `cd TryIt`.",
+            "Open the folder in VS Code (`code .`) and replace everything in `Program.cs` with the code above.",
+            "Run it with `dotnet run` and compare the output with the comments."
+          ]
         }
       }
-    ]
+    ],
+    "leadIn": "So far each variable has held one value. Real programs handle many values at once, and arrays are the simplest way to hold them."
   },
   "lists": {
     "overview": "A `List<T>` is like an array that can grow and shrink. It is the collection you will use most often.",
@@ -1236,10 +1368,16 @@
         "text": "Baskets grow and shrink as you add and remove items, so lists suit them.",
         "code": {
           "language": "csharp",
-          "source": "var basket = new List<string> { \"Rice\", \"Dal\" };\nbasket.Add(\"Curd\");\nbasket.Remove(\"Dal\");\nConsole.WriteLine(string.Join(\", \", basket)); // Rice, Curd\nConsole.WriteLine(basket.Count);              // 2"
+          "source": "var basket = new List<string> { \"Rice\", \"Dal\" };\nbasket.Add(\"Curd\");\nbasket.Remove(\"Dal\");\nConsole.WriteLine(string.Join(\", \", basket)); // Rice, Curd\nConsole.WriteLine(basket.Count);              // 2",
+          "run": [
+            "In a terminal: `dotnet new console -o TryIt`, then `cd TryIt`.",
+            "Open the folder in VS Code (`code .`) and replace everything in `Program.cs` with the code above.",
+            "Run it with `dotnet run` and compare the output with the comments."
+          ]
         }
       }
-    ]
+    ],
+    "leadIn": "Arrays have a fixed size. Lists can grow and shrink, which suits most real data, such as a basket or a to-do list."
   },
   "dictionaries": {
     "overview": "A dictionary stores pairs of keys and values, so you can look things up instantly by key, such as a mark by a student’s name.",
@@ -1270,10 +1408,16 @@
         "text": "Apps look up values by a key, such as an area by its PIN code.",
         "code": {
           "language": "csharp",
-          "source": "var areas = new Dictionary<string, string>\n{\n    [\"500081\"] = \"Madhapur\",\n    [\"560034\"] = \"Koramangala\"\n};\n\nif (areas.TryGetValue(\"500081\", out string? area))\n    Console.WriteLine(area);\nelse\n    Console.WriteLine(\"Unknown PIN code\");"
+          "source": "var areas = new Dictionary<string, string>\n{\n    [\"500081\"] = \"Madhapur\",\n    [\"560034\"] = \"Koramangala\"\n};\n\nif (areas.TryGetValue(\"500081\", out string? area))\n    Console.WriteLine(area);\nelse\n    Console.WriteLine(\"Unknown PIN code\");",
+          "run": [
+            "In a terminal: `dotnet new console -o TryIt`, then `cd TryIt`.",
+            "Open the folder in VS Code (`code .`) and replace everything in `Program.cs` with the code above.",
+            "Run it with `dotnet run` and compare the output with the comments."
+          ]
         }
       }
-    ]
+    ],
+    "leadIn": "Lists keep items in order. Dictionaries let you find an item instantly by a key, such as a mark by a student’s name."
   },
   "reading-errors": {
     "overview": "Error messages tell you what went wrong and where. Reading them carefully is the fastest way to fix most bugs.",
@@ -1307,7 +1451,8 @@
           "source": "Unhandled exception. System.DivideByZeroException:\n  Attempted to divide by zero.\n   at Program.<Main>$(String[] args) in C:\\apps\\Splitter\\Program.cs:line 6"
         }
       }
-    ]
+    ],
+    "leadIn": "You can now write real programs, which means you will also meet real errors. Fixing them starts with reading what the error message tells you."
   },
   "debugger-basics": {
     "overview": "A debugger pauses your program so you can look inside it while it runs. It is much faster than guessing or adding print statements everywhere.",
@@ -1338,10 +1483,16 @@
         "text": "Pause inside the loop to watch `total` change each time round.",
         "code": {
           "language": "csharp",
-          "source": "decimal total = 0;\nforeach (decimal price in prices)\n{\n    total += price; // set a breakpoint here and watch total\n}"
+          "source": "decimal total = 0;\nforeach (decimal price in prices)\n{\n    total += price; // set a breakpoint here and watch total\n}",
+          "run": [
+            "Create a console app (`dotnet new console -o TryDebug`) and add `decimal[] prices = { 120m, 80m, 45m };` above the code.",
+            "Click in the margin next to `total += price;` to set a breakpoint.",
+            "Press F5 in VS Code, then step with F10 and watch `total` in the Variables panel."
+          ]
         }
       }
-    ]
+    ],
+    "leadIn": "Error messages tell you where something failed. The debugger lets you pause the program there and see why."
   },
   "ai-assisted-debugging": {
     "overview": "AI assistants can suggest likely causes of a bug from the error and the code. They are good at common mistakes, but you must confirm the cause yourself.",
@@ -1375,7 +1526,8 @@
           "source": "This C# method should return the average mark, but returns 3 for\nmarks 3 and 4. Here is the code: [code]. I expected 3.5.\nWhat are the likely causes, and how can I confirm each one?"
         }
       }
-    ]
+    ],
+    "leadIn": "You can now debug with messages and breakpoints. An AI assistant can suggest causes faster, as long as you test its ideas the way you learned in Milestone 1."
   },
   "tables": {
     "overview": "A relational database stores data in tables, each about one kind of thing, such as students or books. Tables are the foundation of almost every business application.",
@@ -1406,14 +1558,20 @@
         "text": "Every table has columns with names and types.",
         "code": {
           "language": "sql",
-          "source": "CREATE TABLE student (\n    id        INTEGER PRIMARY KEY,\n    name      TEXT NOT NULL,\n    email     TEXT UNIQUE,\n    joined_on TEXT\n);"
+          "source": "CREATE TABLE student (\n    id        INTEGER PRIMARY KEY,\n    name      TEXT NOT NULL,\n    email     TEXT UNIQUE,\n    joined_on TEXT\n);",
+          "run": [
+            "Install SQLite: `winget install --id SQLite.SQLite -e` on Windows, or `brew install sqlite` on macOS.",
+            "Open a practice database: `sqlite3 practice.db`.",
+            "Paste the statements and press Enter. Run the CREATE TABLE examples from earlier lessons first if a table is missing."
+          ]
         }
       },
       {
         "title": "Tables everywhere",
         "text": "An online shop keeps tables for customers, products and orders. A bank keeps tables for accounts and transactions."
       }
-    ]
+    ],
+    "leadIn": "Milestone 2 kept data inside your program, which disappears when it stops. Milestone 3 stores data so it lasts and can be shared, starting with database tables."
   },
   "rows": {
     "overview": "Each row in a table is one record, such as one student. Rows are what you add, read, change and remove.",
@@ -1444,10 +1602,16 @@
         "text": "Each INSERT adds a row; SELECT reads them back.",
         "code": {
           "language": "sql",
-          "source": "INSERT INTO student (name, email) VALUES ('Asha', 'asha@example.com');\nINSERT INTO student (name, email) VALUES ('Ravi', NULL);\nSELECT * FROM student;"
+          "source": "INSERT INTO student (name, email) VALUES ('Asha', 'asha@example.com');\nINSERT INTO student (name, email) VALUES ('Ravi', NULL);\nSELECT * FROM student;",
+          "run": [
+            "Install SQLite: `winget install --id SQLite.SQLite -e` on Windows, or `brew install sqlite` on macOS.",
+            "Open a practice database: `sqlite3 practice.db`.",
+            "Paste the statements and press Enter. Run the CREATE TABLE examples from earlier lessons first if a table is missing."
+          ]
         }
       }
-    ]
+    ],
+    "leadIn": "A table defines the columns. Each record you store in it is a row, and rows are what your programs add, read and change."
   },
   "keys": {
     "overview": "Keys identify rows. A primary key makes each row unique; a foreign key links a row to a row in another table.",
@@ -1478,10 +1642,16 @@
         "text": "Every order in a shopping app has a unique order number, so support can find exactly that order. That number works like a primary key.",
         "code": {
           "language": "sql",
-          "source": "CREATE TABLE enrolment (\n    id          INTEGER PRIMARY KEY,\n    student_id  INTEGER NOT NULL REFERENCES student(id),\n    course_code TEXT NOT NULL\n);"
+          "source": "CREATE TABLE enrolment (\n    id          INTEGER PRIMARY KEY,\n    student_id  INTEGER NOT NULL REFERENCES student(id),\n    course_code TEXT NOT NULL\n);",
+          "run": [
+            "Install SQLite: `winget install --id SQLite.SQLite -e` on Windows, or `brew install sqlite` on macOS.",
+            "Open a practice database: `sqlite3 practice.db`.",
+            "Paste the statements and press Enter. Run the CREATE TABLE examples from earlier lessons first if a table is missing."
+          ]
         }
       }
-    ]
+    ],
+    "leadIn": "With many rows in a table, you need a way to point at exactly one. That is what keys do, and they also link tables together."
   },
   "relationships": {
     "overview": "Relationships connect tables, such as students enrolling in courses. Modelling them correctly avoids duplicated and inconsistent data.",
@@ -1512,14 +1682,20 @@
         "text": "One student takes many courses and one course has many students, so a linking table holds the pairs.",
         "code": {
           "language": "sql",
-          "source": "SELECT s.name, e.course_code\nFROM student s\nJOIN enrolment e ON e.student_id = s.id\nORDER BY s.name;"
+          "source": "SELECT s.name, e.course_code\nFROM student s\nJOIN enrolment e ON e.student_id = s.id\nORDER BY s.name;",
+          "run": [
+            "Install SQLite: `winget install --id SQLite.SQLite -e` on Windows, or `brew install sqlite` on macOS.",
+            "Open a practice database: `sqlite3 practice.db`.",
+            "Paste the statements and press Enter. Run the CREATE TABLE examples from earlier lessons first if a table is missing."
+          ]
         }
       },
       {
         "title": "Customers and orders",
         "text": "In an online shop, one customer has many orders, but each order belongs to one customer: a one-to-many relationship."
       }
-    ]
+    ],
+    "leadIn": "Foreign keys link one table to another. This lesson uses them to model real relationships, such as students taking courses."
   },
   "entities": {
     "overview": "Entities are the things your application needs to remember, such as books, members and loans. Finding them is the first step in data modelling.",
@@ -1549,7 +1725,8 @@
         "title": "Entities in a food delivery app",
         "text": "Reading “customers order dishes from restaurants and partners deliver them” gives the entities: customer, order, dish, restaurant and delivery partner. The order is an event, but it is still an entity."
       }
-    ]
+    ],
+    "leadIn": "You can now build tables and relationships. Before building, good engineers design the model, which starts with finding the entities in a problem."
   },
   "attributes": {
     "overview": "Attributes are the facts you store about each entity, such as a book’s title and author. Each becomes a column.",
@@ -1580,10 +1757,16 @@
         "text": "Each attribute becomes a column with a type.",
         "code": {
           "language": "sql",
-          "source": "CREATE TABLE book (\n    id             INTEGER PRIMARY KEY,\n    title          TEXT NOT NULL,\n    author         TEXT NOT NULL,\n    isbn           TEXT UNIQUE,\n    published_year INTEGER\n);"
+          "source": "CREATE TABLE book (\n    id             INTEGER PRIMARY KEY,\n    title          TEXT NOT NULL,\n    author         TEXT NOT NULL,\n    isbn           TEXT UNIQUE,\n    published_year INTEGER\n);",
+          "run": [
+            "Install SQLite: `winget install --id SQLite.SQLite -e` on Windows, or `brew install sqlite` on macOS.",
+            "Open a practice database: `sqlite3 practice.db`.",
+            "Paste the statements and press Enter. Run the CREATE TABLE examples from earlier lessons first if a table is missing."
+          ]
         }
       }
-    ]
+    ],
+    "leadIn": "Entities say what you store things about. Attributes say what you store about each one, and where each fact belongs."
   },
   "constraints": {
     "overview": "Constraints are rules the database enforces, such as ‘every book has a title’. They protect your data even when application code has bugs.",
@@ -1614,10 +1797,16 @@
         "text": "The database rejects bad rows itself.",
         "code": {
           "language": "sql",
-          "source": "CREATE TABLE loan (\n    id          INTEGER PRIMARY KEY,\n    book_id     INTEGER NOT NULL REFERENCES book(id),\n    borrowed_on TEXT NOT NULL,\n    due_on      TEXT NOT NULL,\n    CHECK (due_on > borrowed_on)\n);"
+          "source": "CREATE TABLE loan (\n    id          INTEGER PRIMARY KEY,\n    book_id     INTEGER NOT NULL REFERENCES book(id),\n    borrowed_on TEXT NOT NULL,\n    due_on      TEXT NOT NULL,\n    CHECK (due_on > borrowed_on)\n);",
+          "run": [
+            "Install SQLite: `winget install --id SQLite.SQLite -e` on Windows, or `brew install sqlite` on macOS.",
+            "Open a practice database: `sqlite3 practice.db`.",
+            "Paste the statements and press Enter. Run the CREATE TABLE examples from earlier lessons first if a table is missing."
+          ]
         }
       }
-    ]
+    ],
+    "leadIn": "With entities and attributes designed, constraints make the database enforce your rules itself, even when application code has a bug."
   },
   "select": {
     "overview": "`SELECT` asks the database a question and returns the matching rows. It is the SQL statement you will write most often.",
@@ -1648,10 +1837,16 @@
         "text": "A librarian’s question, answered with one query.",
         "code": {
           "language": "sql",
-          "source": "SELECT m.name, b.title, l.due_on\nFROM loan l\nJOIN member m ON m.id = l.member_id\nJOIN book b   ON b.id = l.book_id\nWHERE l.returned_on IS NULL\n  AND l.due_on < DATE('now')\nORDER BY l.due_on;"
+          "source": "SELECT m.name, b.title, l.due_on\nFROM loan l\nJOIN member m ON m.id = l.member_id\nJOIN book b   ON b.id = l.book_id\nWHERE l.returned_on IS NULL\n  AND l.due_on < DATE('now')\nORDER BY l.due_on;",
+          "run": [
+            "Install SQLite: `winget install --id SQLite.SQLite -e` on Windows, or `brew install sqlite` on macOS.",
+            "Open a practice database: `sqlite3 practice.db`.",
+            "Paste the statements and press Enter. Run the CREATE TABLE examples from earlier lessons first if a table is missing."
+          ]
         }
       }
-    ]
+    ],
+    "leadIn": "Your data model is designed and built. SQL is how programs talk to it, and the statement you will use most is SELECT, for asking questions."
   },
   "insert": {
     "overview": "`INSERT` adds new rows to a table. Applications insert data every time a user creates something.",
@@ -1686,10 +1881,16 @@
         "text": "Parameters keep user input separate from the SQL, which prevents SQL injection.",
         "code": {
           "language": "csharp",
-          "source": "using var cmd = connection.CreateCommand();\ncmd.CommandText = \"INSERT INTO book (title, author) VALUES ($title, $author)\";\ncmd.Parameters.AddWithValue(\"$title\", title);\ncmd.Parameters.AddWithValue(\"$author\", author);\ncmd.ExecuteNonQuery();"
+          "source": "using var cmd = connection.CreateCommand();\ncmd.CommandText = \"INSERT INTO book (title, author) VALUES ($title, $author)\";\ncmd.Parameters.AddWithValue(\"$title\", title);\ncmd.Parameters.AddWithValue(\"$author\", author);\ncmd.ExecuteNonQuery();",
+          "run": [
+            "Create a console app and add the SQLite library: `dotnet add package Microsoft.Data.Sqlite`.",
+            "Open a connection first: `using var connection = new SqliteConnection(\"Data Source=library.db\"); connection.Open();` (add `using Microsoft.Data.Sqlite;` at the top), and set `title` and `author`.",
+            "Paste the code, run it with `dotnet run`, then check the row with `sqlite3 library.db \"SELECT * FROM book;\"`."
+          ]
         }
       }
-    ]
+    ],
+    "leadIn": "SELECT reads data. INSERT adds it, and this lesson also shows how to do that safely when the values come from users."
   },
   "update": {
     "overview": "`UPDATE` changes existing rows, such as marking a book as returned. Getting the `WHERE` clause right is critical.",
@@ -1720,10 +1921,16 @@
         "text": "The WHERE clause limits the change to exactly one loan.",
         "code": {
           "language": "sql",
-          "source": "UPDATE loan\nSET returned_on = DATE('now')\nWHERE id = 7;"
+          "source": "UPDATE loan\nSET returned_on = DATE('now')\nWHERE id = 7;",
+          "run": [
+            "Install SQLite: `winget install --id SQLite.SQLite -e` on Windows, or `brew install sqlite` on macOS.",
+            "Open a practice database: `sqlite3 practice.db`.",
+            "Paste the statements and press Enter. Run the CREATE TABLE examples from earlier lessons first if a table is missing."
+          ]
         }
       }
-    ]
+    ],
+    "leadIn": "Data changes over time: a book is returned, a task is completed. UPDATE changes existing rows, and getting its WHERE clause right matters."
   },
   "delete": {
     "overview": "`DELETE` removes rows. Because deleted data is hard to get back, professionals delete carefully, or mark rows as inactive instead.",
@@ -1754,10 +1961,16 @@
         "text": "Many apps never truly delete accounts at once; they mark them inactive so that history and audits still work.",
         "code": {
           "language": "sql",
-          "source": "-- Soft delete: keep the row, hide it from the app\nUPDATE member SET active = 0 WHERE id = 3;\n\n-- Hard delete: remove the row for good\nDELETE FROM member WHERE id = 3;"
+          "source": "-- Soft delete: keep the row, hide it from the app\nUPDATE member SET active = 0 WHERE id = 3;\n\n-- Hard delete: remove the row for good\nDELETE FROM member WHERE id = 3;",
+          "run": [
+            "Install SQLite: `winget install --id SQLite.SQLite -e` on Windows, or `brew install sqlite` on macOS.",
+            "Open a practice database: `sqlite3 practice.db`.",
+            "Paste the statements and press Enter. Run the CREATE TABLE examples from earlier lessons first if a table is missing."
+          ]
         }
       }
-    ]
+    ],
+    "leadIn": "The last change you can make is removing data. DELETE does that, and this lesson shows why professionals often avoid deleting at all."
   },
   "crud-concepts": {
     "overview": "Create, read, update and delete (CRUD) are the four basic things applications do with data. They map directly to SQL statements and API methods.",
@@ -1791,7 +2004,8 @@
           "source": "Create  POST   /notes      INSERT INTO note ...\nRead    GET    /notes/7    SELECT ... WHERE id = 7\nUpdate  PUT    /notes/7    UPDATE note ... WHERE id = 7\nDelete  DELETE /notes/7    DELETE FROM note WHERE id = 7"
         }
       }
-    ]
+    ],
+    "leadIn": "You have now used all four SQL statements that change and read data. Together they are called CRUD, and the same four operations appear in every API you will build."
   },
   "http": {
     "overview": "HTTP is how browsers and apps talk to servers. Every request has a method, a URL and headers, and every response has a status code.",
@@ -1822,10 +2036,15 @@
         "text": "This is the text a browser and a server actually exchange.",
         "code": {
           "language": "http",
-          "source": "GET /api/tasks/7 HTTP/1.1\nHost: tasks.example.com\nAccept: application/json\n\nHTTP/1.1 200 OK\nContent-Type: application/json\n\n{ \"id\": 7, \"title\": \"Revise SQL\", \"done\": false }"
+          "source": "GET /api/tasks/7 HTTP/1.1\nHost: tasks.example.com\nAccept: application/json\n\nHTTP/1.1 200 OK\nContent-Type: application/json\n\n{ \"id\": 7, \"title\": \"Revise SQL\", \"done\": false }",
+          "run": [
+            "This shows the raw text of a request and its response, so there is nothing to run.",
+            "To see real ones, open developer tools (F12), go to the Network tab, reload any page and click a request."
+          ]
         }
       }
-    ]
+    ],
+    "leadIn": "Your database is ready to be shared. Programs share data through APIs, which mostly speak HTTP, so this lesson looks at how HTTP works."
   },
   "requests-and-responses": {
     "overview": "Every HTTP conversation is a request from a client and a response from a server. Understanding both halves is the key to building and debugging APIs.",
@@ -1856,14 +2075,20 @@
         "text": "You can send requests from VS Code and read the response.",
         "code": {
           "language": "http",
-          "source": "POST https://localhost:5001/api/tasks\nContent-Type: application/json\n\n{\n  \"title\": \"Submit lab report\",\n  \"dueOn\": \"2026-12-05\"\n}"
+          "source": "POST https://localhost:5001/api/tasks\nContent-Type: application/json\n\n{\n  \"title\": \"Submit lab report\",\n  \"dueOn\": \"2026-12-05\"\n}",
+          "run": [
+            "In VS Code, install the REST Client extension (humao.rest-client).",
+            "Save the request in a file ending in `.http`, changing the address to your own API if needed.",
+            "Click “Send Request” above the request to see the response."
+          ]
         }
       },
       {
         "title": "What happens when you search",
         "text": "When you search on Flipkart or Amazon, the app sends a request with your search words and gets back a response listing matching products, which it then displays."
       }
-    ]
+    ],
+    "leadIn": "HTTP defines methods and status codes. Each conversation is a request and a response, and this lesson takes both apart."
   },
   "json": {
     "overview": "JSON is the most common format for sending data between APIs and apps. It is plain text that both people and programs can read.",
@@ -1894,10 +2119,16 @@
         "text": "`System.Text.Json` converts between C# objects and JSON.",
         "code": {
           "language": "csharp",
-          "source": "using System.Text.Json;\n\nvar task = new TaskItem(\"Revise SQL\", false);\nstring json = JsonSerializer.Serialize(task);\n// {\"Title\":\"Revise SQL\",\"Done\":false}\nTaskItem? back = JsonSerializer.Deserialize<TaskItem>(json);\n\n// In a top-level program, types go after the statements.\nrecord TaskItem(string Title, bool Done);"
+          "source": "using System.Text.Json;\n\nvar task = new TaskItem(\"Revise SQL\", false);\nstring json = JsonSerializer.Serialize(task);\n// {\"Title\":\"Revise SQL\",\"Done\":false}\nTaskItem? back = JsonSerializer.Deserialize<TaskItem>(json);\n\n// In a top-level program, types go after the statements.\nrecord TaskItem(string Title, bool Done);",
+          "run": [
+            "In a terminal: `dotnet new console -o TryIt`, then `cd TryIt`.",
+            "Open the folder in VS Code (`code .`) and replace everything in `Program.cs` with the code above.",
+            "Run it with `dotnet run` and compare the output with the comments."
+          ]
         }
       }
-    ]
+    ],
+    "leadIn": "Requests and responses carry data in their bodies, usually as JSON. This lesson shows what JSON looks like and how C# reads and writes it, ready for your Task Tracker API project."
   },
   "html": {
     "overview": "HTML gives a web page its structure: headings, paragraphs, lists, forms and buttons. Semantic HTML also makes pages accessible and easier to style.",
@@ -1932,10 +2163,15 @@
         "text": "Semantic elements say what each part is, which helps screen readers and search engines.",
         "code": {
           "language": "html",
-          "source": "<header>\n  <h1>My notes</h1>\n</header>\n<main>\n  <ul id=\"notes\"></ul>\n  <form id=\"note-form\">\n    <label for=\"note\">New note</label>\n    <input id=\"note\" name=\"note\" required>\n    <button type=\"submit\">Add</button>\n  </form>\n</main>"
+          "source": "<header>\n  <h1>My notes</h1>\n</header>\n<main>\n  <ul id=\"notes\"></ul>\n  <form id=\"note-form\">\n    <label for=\"note\">New note</label>\n    <input id=\"note\" name=\"note\" required>\n    <button type=\"submit\">Add</button>\n  </form>\n</main>",
+          "run": [
+            "Save the code as `index.html` in a new folder.",
+            "Open the file in your browser (double-click it, or drag it into a browser window)."
+          ]
         }
       }
-    ]
+    ],
+    "leadIn": "Milestone 3 gave your data an API. Milestone 4 gives it a face: a web page people can use, starting with the HTML that structures it."
   },
   "css": {
     "overview": "CSS controls how a page looks: colours, spacing, layout and how it adapts to different screens.",
@@ -1970,14 +2206,19 @@
         "text": "Side by side on a laptop, stacked on a phone, using flexbox and a media query.",
         "code": {
           "language": "css",
-          "source": "main {\n  display: flex;\n  gap: 24px;\n}\n\n@media (max-width: 600px) {\n  main {\n    flex-direction: column;\n  }\n}"
+          "source": "main {\n  display: flex;\n  gap: 24px;\n}\n\n@media (max-width: 600px) {\n  main {\n    flex-direction: column;\n  }\n}",
+          "run": [
+            "Put the CSS inside a `<style>` tag in the `<head>` of your `index.html`, or in a `styles.css` file linked with `<link rel=\"stylesheet\" href=\"styles.css\">`.",
+            "Reload the page, then resize the window (or use device mode in developer tools) to see the effect."
+          ]
         }
       },
       {
         "title": "Responsive sites you use",
         "text": "Sites such as BBC News and Wikipedia rearrange the same content for phones and laptops with CSS, instead of building two separate websites."
       }
-    ]
+    ],
+    "leadIn": "HTML gives the page its structure. CSS gives it its look, and makes it work on phones as well as laptops."
   },
   "javascript": {
     "overview": "JavaScript makes pages interactive. You already know programming from C#, so this lesson focuses on what is different in the browser.",
@@ -2012,10 +2253,16 @@
         "text": "The event listener runs when the form is submitted and updates the page directly.",
         "code": {
           "language": "javascript",
-          "source": "const form = document.querySelector(\"#note-form\");\nconst list = document.querySelector(\"#notes\");\n\nform.addEventListener(\"submit\", (event) => {\n  event.preventDefault();\n  const item = document.createElement(\"li\");\n  item.textContent = form.note.value; // textContent, never innerHTML\n  list.append(item);\n  form.reset();\n});"
+          "source": "const form = document.querySelector(\"#note-form\");\nconst list = document.querySelector(\"#notes\");\n\nform.addEventListener(\"submit\", (event) => {\n  event.preventDefault();\n  const item = document.createElement(\"li\");\n  item.textContent = form.note.value; // textContent, never innerHTML\n  list.append(item);\n  form.reset();\n});",
+          "run": [
+            "Open your notes page in the browser (it needs the `#notes` list and `#note-form` from the HTML lesson).",
+            "Open developer tools with F12 and go to the Console tab.",
+            "Paste the code and press Enter, or add it in a `<script>` tag at the end of the page."
+          ]
         }
       }
-    ]
+    ],
+    "leadIn": "Your page has structure and style, but it cannot react yet. JavaScript makes it respond to what users do."
   },
   "developer-tools": {
     "overview": "Every browser has built-in developer tools for inspecting pages, styles, scripts and requests. They are how web developers see what is really happening.",
@@ -2045,7 +2292,8 @@
         "title": "Seeing how a big site is built",
         "text": "Open developer tools on any site you use, such as Amazon or YouTube, and inspect a button: you can see its HTML and every CSS rule that styles it, and edit them live (only on your screen)."
       }
-    ]
+    ],
+    "leadIn": "Your page now has HTML, CSS and JavaScript. When something looks or behaves wrong, browser developer tools show you what is really happening."
   },
   "network-tab": {
     "overview": "The Network tab shows every request a page makes, with its status, size and timing. It is the first place to look when data does not appear.",
@@ -2075,7 +2323,8 @@
         "title": "What happens when a page loads",
         "text": "Open the Network tab on a site like Flipkart and reload: you will see dozens of requests for HTML, images, scripts and API calls, each with its status and time. Slow or red requests are the first place to look when something breaks."
       }
-    ]
+    ],
+    "leadIn": "Developer tools show the page itself. The Network tab shows its conversations with servers, which matters as soon as the page calls an API."
   },
   "console": {
     "overview": "The browser Console shows JavaScript errors and messages, and lets you run code against the live page.",
@@ -2106,10 +2355,16 @@
         "text": "Type these into the Console on your notes page.",
         "code": {
           "language": "javascript",
-          "source": "document.querySelectorAll(\"#notes li\").length   // how many notes?\nconsole.table([...document.querySelectorAll(\"#notes li\")].map(li => li.textContent))"
+          "source": "document.querySelectorAll(\"#notes li\").length   // how many notes?\nconsole.table([...document.querySelectorAll(\"#notes li\")].map(li => li.textContent))",
+          "run": [
+            "Open your notes page in the browser (it needs the `#notes` list and `#note-form` from the HTML lesson).",
+            "Open developer tools with F12 and go to the Console tab.",
+            "Paste the code and press Enter, or add it in a `<script>` tag at the end of the page."
+          ]
         }
       }
-    ]
+    ],
+    "leadIn": "The Network tab shows requests. The Console shows JavaScript errors and lets you run code against the live page."
   },
   "fetching-data": {
     "overview": "Pages load data from APIs with `fetch`, then display it. This is how a static page becomes a real application.",
@@ -2140,14 +2395,20 @@
         "text": "The page asks the API for data and renders it.",
         "code": {
           "language": "javascript",
-          "source": "async function loadNotes() {\n  list.textContent = \"Loading…\";\n  const response = await fetch(\"/api/notes\");\n  const notes = await response.json();\n  list.replaceChildren(...notes.map((note) => {\n    const item = document.createElement(\"li\");\n    item.textContent = note.text;\n    return item;\n  }));\n}"
+          "source": "async function loadNotes() {\n  list.textContent = \"Loading…\";\n  const response = await fetch(\"/api/notes\");\n  const notes = await response.json();\n  list.replaceChildren(...notes.map((note) => {\n    const item = document.createElement(\"li\");\n    item.textContent = note.text;\n    return item;\n  }));\n}",
+          "run": [
+            "Open your notes page in the browser (it needs the `#notes` list and `#note-form` from the HTML lesson).",
+            "Open developer tools with F12 and go to the Console tab.",
+            "Paste the code and press Enter, or add it in a `<script>` tag at the end of the page."
+          ]
         }
       },
       {
         "title": "Infinite scroll",
         "text": "Instagram and YouTube fetch the next batch of posts or videos as you scroll near the bottom, instead of loading everything at once."
       }
-    ]
+    ],
+    "leadIn": "With developer tools ready to help, you can connect your page to a real API. The first step is fetching data when the page loads."
   },
   "sending-data": {
     "overview": "To create or change data, the page sends it to the API, usually as JSON in a POST or PUT request.",
@@ -2178,10 +2439,16 @@
         "text": "The body is JSON, and the header says so.",
         "code": {
           "language": "javascript",
-          "source": "const response = await fetch(\"/api/notes\", {\n  method: \"POST\",\n  headers: { \"Content-Type\": \"application/json\" },\n  body: JSON.stringify({ text: form.note.value }),\n});\nconst saved = await response.json();"
+          "source": "const response = await fetch(\"/api/notes\", {\n  method: \"POST\",\n  headers: { \"Content-Type\": \"application/json\" },\n  body: JSON.stringify({ text: form.note.value }),\n});\nconst saved = await response.json();",
+          "run": [
+            "Open your notes page in the browser (it needs the `#notes` list and `#note-form` from the HTML lesson).",
+            "Open developer tools with F12 and go to the Console tab.",
+            "Paste the code and press Enter, or add it in a `<script>` tag at the end of the page."
+          ]
         }
       }
-    ]
+    ],
+    "leadIn": "Your page can read data from the API. Next it sends data back, so users can create things, not just view them."
   },
   "error-handling": {
     "overview": "Networks fail and servers return errors. Good front ends show clear messages instead of breaking or showing nothing.",
@@ -2212,14 +2479,20 @@
         "text": "Network failures throw; error statuses do not, so check `response.ok`.",
         "code": {
           "language": "javascript",
-          "source": "try {\n  const response = await fetch(\"/api/notes\");\n  if (!response.ok) {\n    showError(`The server said ${response.status}. Please try again.`);\n    return;\n  }\n  render(await response.json());\n} catch {\n  showError(\"Cannot reach the server. Check your connection.\");\n}"
+          "source": "try {\n  const response = await fetch(\"/api/notes\");\n  if (!response.ok) {\n    showError(`The server said ${response.status}. Please try again.`);\n    return;\n  }\n  render(await response.json());\n} catch {\n  showError(\"Cannot reach the server. Check your connection.\");\n}",
+          "run": [
+            "Open your notes page in the browser (it needs the `#notes` list and `#note-form` from the HTML lesson).",
+            "Open developer tools with F12 and go to the Console tab.",
+            "Paste the code and press Enter, or add it in a `<script>` tag at the end of the page."
+          ]
         }
       },
       {
         "title": "Offline messages in apps you use",
         "text": "WhatsApp shows ‘Waiting for network’ and YouTube shows ‘You’re offline’ instead of a blank screen. That is error handling designed for real users."
       }
-    ]
+    ],
+    "leadIn": "Fetching and sending work when everything goes right. Real networks fail, and this lesson makes your page handle that gracefully."
   },
   "semantic-html-and-labels": {
     "overview": "Screen readers and other assistive tools rely on semantic HTML and labels to tell users what each part of a page is.",
@@ -2254,10 +2527,15 @@
         "text": "Screen readers announce the label and the button text.",
         "code": {
           "language": "html",
-          "source": "<label for=\"email\">Email address</label>\n<input id=\"email\" type=\"email\" autocomplete=\"email\">\n\n<button type=\"submit\">Create account</button>\n<img src=\"logo.svg\" alt=\"Unind Labs\">"
+          "source": "<label for=\"email\">Email address</label>\n<input id=\"email\" type=\"email\" autocomplete=\"email\">\n\n<button type=\"submit\">Create account</button>\n<img src=\"logo.svg\" alt=\"Unind Labs\">",
+          "run": [
+            "Save the code as `index.html` in a new folder.",
+            "Open the file in your browser (double-click it, or drag it into a browser window)."
+          ]
         }
       }
-    ]
+    ],
+    "leadIn": "Your notes page works end to end. Now you make sure it works for everyone, starting with the labels and structure that assistive tools rely on."
   },
   "keyboard-access": {
     "overview": "Many people use a keyboard instead of a mouse. Every action on your page must work with Tab, Enter and Space.",
@@ -2288,10 +2566,15 @@
         "text": "A `div` with a click handler cannot be reached with Tab; a `button` works with Tab, Enter and Space for free.",
         "code": {
           "language": "html",
-          "source": "<!-- Not keyboard accessible -->\n<div onclick=\"addNote()\">Add</div>\n\n<!-- Keyboard accessible -->\n<button type=\"button\" onclick=\"addNote()\">Add</button>"
+          "source": "<!-- Not keyboard accessible -->\n<div onclick=\"addNote()\">Add</div>\n\n<!-- Keyboard accessible -->\n<button type=\"button\" onclick=\"addNote()\">Add</button>",
+          "run": [
+            "Save the code as `index.html` in a new folder.",
+            "Open the file in your browser (double-click it, or drag it into a browser window)."
+          ]
         }
       }
-    ]
+    ],
+    "leadIn": "Labels tell screen readers what things are. Keyboard access makes sure people who do not use a mouse can reach and use every control."
   },
   "colour-contrast-and-testing": {
     "overview": "Text must have enough contrast to be readable, and information must not rely on colour alone. Automated checks catch many problems quickly.",
@@ -2326,10 +2609,15 @@
         "text": "Never remove focus outlines; style them instead.",
         "code": {
           "language": "css",
-          "source": "button:focus-visible {\n  outline: 3px solid #f26a21;\n  outline-offset: 2px;\n}"
+          "source": "button:focus-visible {\n  outline: 3px solid #f26a21;\n  outline-offset: 2px;\n}",
+          "run": [
+            "Put the CSS inside a `<style>` tag in the `<head>` of your `index.html`, or in a `styles.css` file linked with `<link rel=\"stylesheet\" href=\"styles.css\">`.",
+            "Reload the page, then resize the window (or use device mode in developer tools) to see the effect."
+          ]
         }
       }
-    ]
+    ],
+    "leadIn": "With structure and keyboard access in place, the last checks are visual contrast and testing the whole page with tools and by hand."
   },
   "branches": {
     "overview": "Branches let you work on a change without disturbing `main`, so several people can work at once safely.",
@@ -2364,10 +2652,15 @@
         "text": "Work on a branch, then open a pull request.",
         "code": {
           "language": "bash",
-          "source": "git switch -c feature/add-due-dates\n# edit, then commit\ngit commit -am \"Add due dates to tasks\"\ngit push -u origin feature/add-due-dates"
+          "source": "git switch -c feature/add-due-dates\n# edit, then commit\ngit commit -am \"Add due dates to tasks\"\ngit push -u origin feature/add-due-dates",
+          "run": [
+            "Open a terminal: PowerShell on Windows, Terminal on macOS.",
+            "Run the commands one line at a time and read the output of each."
+          ]
         }
       }
-    ]
+    ],
+    "leadIn": "Milestones 2 to 4 built software on your own. Milestone 5 is about building it with a team, starting with branches, which let several people work at once."
   },
   "pull-requests": {
     "overview": "A pull request asks the team to review and merge your branch. It is where code is discussed, improved and approved.",
@@ -2398,10 +2691,15 @@
         "text": "Reviewers should know what changed, why, and how it was tested.",
         "code": {
           "language": "markdown",
-          "source": "## What\nAdds due dates to tasks and shows overdue tasks in red.\n\n## Why\nCloses #12. Students asked to see what is overdue.\n\n## How I tested\n- Unit tests for the overdue rule\n- Manually created tasks due yesterday, today and tomorrow"
+          "source": "## What\nAdds due dates to tasks and shows overdue tasks in red.\n\n## Why\nCloses #12. Students asked to see what is overdue.\n\n## How I tested\n- Unit tests for the overdue rule\n- Manually created tasks due yesterday, today and tomorrow",
+          "run": [
+            "Save it as a `.md` file in your repository, such as `README.md`.",
+            "Preview it in VS Code with Ctrl+Shift+V (Cmd+Shift+V on macOS), or view it on GitHub."
+          ]
         }
       }
-    ]
+    ],
+    "leadIn": "A branch holds your change. A pull request asks the team to review it and merge it into main."
   },
   "reviews": {
     "overview": "Code review catches bugs and spreads knowledge, but only if feedback is given and received well.",
@@ -2439,7 +2737,8 @@
         "title": "Review at scale",
         "text": "Open-source projects such as .NET and React accept changes only after review by maintainers, often with automated checks first."
       }
-    ]
+    ],
+    "leadIn": "Pull requests exist so that others can review your work. This lesson is about giving and receiving that feedback well."
   },
   "writing-readmes": {
     "overview": "A README is the front door of a project. A good one lets a newcomer understand, run and contribute to it without asking you.",
@@ -2470,10 +2769,15 @@
         "text": "Start with these sections.",
         "code": {
           "language": "markdown",
-          "source": "# Task Tracker\n\nA simple API and web app for a study group's tasks.\n\n## Run it\n```bash\ndotnet run --project src/TaskTracker.Api\n```\n\n## Test it\n```bash\ndotnet test\n```\n\n## Contributing\nOpen an issue first, then a pull request from a branch."
+          "source": "# Task Tracker\n\nA simple API and web app for a study group's tasks.\n\n## Run it\n```bash\ndotnet run --project src/TaskTracker.Api\n```\n\n## Test it\n```bash\ndotnet test\n```\n\n## Contributing\nOpen an issue first, then a pull request from a branch.",
+          "run": [
+            "Save it as a `.md` file in your repository, such as `README.md`.",
+            "Preview it in VS Code with Ctrl+Shift+V (Cmd+Shift+V on macOS), or view it on GitHub."
+          ]
         }
       }
-    ]
+    ],
+    "leadIn": "Reviews help teammates understand a change. A README helps a newcomer understand the whole project, which is the first step in professional documentation."
   },
   "design-notes": {
     "overview": "A short design note records what you will build and why, so the team can catch problems before code is written.",
@@ -2504,10 +2808,15 @@
         "text": "Short enough to read in two minutes.",
         "code": {
           "language": "markdown",
-          "source": "# Design: due dates\n\nGoal: show students which tasks are overdue.\n\nDesign: add a due_on column; the API returns isOverdue.\n\nDecision: calculate isOverdue in the API, not the browser.\nRejected: calculating in the browser, because phone clocks can be wrong."
+          "source": "# Design: due dates\n\nGoal: show students which tasks are overdue.\n\nDesign: add a due_on column; the API returns isOverdue.\n\nDecision: calculate isOverdue in the API, not the browser.\nRejected: calculating in the browser, because phone clocks can be wrong.",
+          "run": [
+            "Save it as a `.md` file in your repository, such as `README.md`.",
+            "Preview it in VS Code with Ctrl+Shift+V (Cmd+Shift+V on macOS), or view it on GitHub."
+          ]
         }
       }
-    ]
+    ],
+    "leadIn": "A README explains what a project is and how to run it. A design note explains why it is built the way it is."
   },
   "issue-tracking": {
     "overview": "Issues are how a team knows what to do, who is doing it and when it is done. Clear issues prevent wasted work.",
@@ -2538,10 +2847,15 @@
         "text": "Anyone could pick this up and know when it is done.",
         "code": {
           "language": "markdown",
-          "source": "Title: Show overdue tasks in red\n\nAs a student, I want overdue tasks highlighted so I notice them.\n\nAcceptance criteria:\n- [ ] Tasks past their due date show in red\n- [ ] Completed tasks are never shown as overdue\n- [ ] The colour is not the only signal (add an \"Overdue\" label)"
+          "source": "Title: Show overdue tasks in red\n\nAs a student, I want overdue tasks highlighted so I notice them.\n\nAcceptance criteria:\n- [ ] Tasks past their due date show in red\n- [ ] Completed tasks are never shown as overdue\n- [ ] The colour is not the only signal (add an \"Overdue\" label)",
+          "run": [
+            "Save it as a `.md` file in your repository, such as `README.md`.",
+            "Preview it in VS Code with Ctrl+Shift+V (Cmd+Shift+V on macOS), or view it on GitHub."
+          ]
         }
       }
-    ]
+    ],
+    "leadIn": "READMEs and design notes describe the project. Issues describe the work still to do, and connect it to the pull requests that deliver it."
   },
   "generating-tests-with-ai": {
     "overview": "AI assistants can suggest test cases quickly, including edge cases you might miss. You still decide which tests are correct and useful.",
@@ -2572,10 +2886,16 @@
         "text": "Keep the ones that check real rules; fix any that encode a bug.",
         "code": {
           "language": "csharp",
-          "source": "[Fact]\npublic void Task_with_empty_title_is_invalid()\n{\n    var task = new TaskItem(Title: \"\", DueOn: DateOnly.FromDateTime(DateTime.Today));\n    Assert.False(task.IsValid());\n}"
+          "source": "[Fact]\npublic void Task_with_empty_title_is_invalid()\n{\n    var task = new TaskItem(Title: \"\", DueOn: DateOnly.FromDateTime(DateTime.Today));\n    Assert.False(task.IsValid());\n}",
+          "run": [
+            "Create a test project: `dotnet new xunit -o TryTests`, then `cd TryTests`.",
+            "Add a `TaskItem` record with an `IsValid()` method (or reference your Task Tracker project), and paste the test into `UnitTest1.cs`.",
+            "Run `dotnet test` and check the test passes for the right reason."
+          ]
         }
       }
-    ]
+    ],
+    "leadIn": "Your team workflow is in place. Now you bring the AI assistant into it, starting with drafting tests, while you stay in charge of what correct means."
   },
   "documentation-with-ai": {
     "overview": "AI can draft documentation from your code in seconds. Your job is to make sure it is accurate, clear and useful to the reader.",
@@ -2606,10 +2926,15 @@
         "text": "AI can draft these; you check every word against the code.",
         "code": {
           "language": "csharp",
-          "source": "/// <summary>\n/// Returns true when the task is not done and its due date is before today.\n/// </summary>\npublic bool IsOverdue(DateOnly today) => !Done && DueOn < today;"
+          "source": "/// <summary>\n/// Returns true when the task is not done and its due date is before today.\n/// </summary>\npublic bool IsOverdue(DateOnly today) => !Done && DueOn < today;",
+          "run": [
+            "Add the method to a `TaskItem` class in your Task Tracker project.",
+            "Hover over a call to `IsOverdue` in VS Code: the summary appears as a tooltip."
+          ]
         }
       }
-    ]
+    ],
+    "leadIn": "AI can draft tests; it can also draft documentation. As with tests, your job is to make sure what it writes is true."
   },
   "refactoring-with-ai": {
     "overview": "Refactoring improves code’s structure without changing what it does. AI can suggest refactorings, and tests prove nothing broke.",
@@ -2640,10 +2965,15 @@
         "text": "A small, safe refactoring: same behaviour, clearer code.",
         "code": {
           "language": "csharp",
-          "source": "// Before\nif (!task.Done && task.DueOn < today) Console.WriteLine(\"Overdue\");\n\n// After\nif (task.IsOverdue(today)) Console.WriteLine(\"Overdue\");"
+          "source": "// Before\nif (!task.Done && task.DueOn < today) Console.WriteLine(\"Overdue\");\n\n// After\nif (task.IsOverdue(today)) Console.WriteLine(\"Overdue\");",
+          "run": [
+            "Find a condition in your own project that you repeat or that is hard to read.",
+            "Move it into a well-named method, as shown, then run your tests (`dotnet test`) to prove the behaviour did not change."
+          ]
         }
       }
-    ]
+    ],
+    "leadIn": "With tests and documentation in place, you can safely improve code’s structure. AI can suggest refactorings, and your tests prove nothing broke."
   },
   "test-cases": {
     "overview": "A test case describes an input, the steps and the expected result. Writing them first makes clear what ‘working’ means.",
@@ -2677,7 +3007,8 @@
           "source": "Case            Input                       Expected\nNormal          title \"Revise SQL\"          201 Created\nEdge            title of 100 characters     201 Created\nError           empty title                 400 Bad Request\nError           due date not a date         400 Bad Request"
         }
       }
-    ]
+    ],
+    "leadIn": "You have used tests generated by AI. Now you learn to design tests yourself, starting with test cases written from acceptance criteria."
   },
   "manual-testing": {
     "overview": "Manual testing is a person following test cases and recording what really happens. It is quick to start and finds problems automated tests miss.",
@@ -2708,10 +3039,15 @@
         "text": "Steps to reproduce let anyone see the bug for themselves.",
         "code": {
           "language": "markdown",
-          "source": "Title: Deleting a task returns 500\n\nSteps:\n1. POST /api/tasks with title \"Test\"\n2. DELETE /api/tasks/{id} twice\n\nExpected: second delete returns 404\nActual: second delete returns 500"
+          "source": "Title: Deleting a task returns 500\n\nSteps:\n1. POST /api/tasks with title \"Test\"\n2. DELETE /api/tasks/{id} twice\n\nExpected: second delete returns 404\nActual: second delete returns 500",
+          "run": [
+            "Save it as a `.md` file in your repository, such as `README.md`.",
+            "Preview it in VS Code with Ctrl+Shift+V (Cmd+Shift+V on macOS), or view it on GitHub."
+          ]
         }
       }
-    ]
+    ],
+    "leadIn": "Test cases describe what to check. Manual testing is running them by hand and recording what really happens."
   },
   "basic-unit-testing": {
     "overview": "Unit tests are small pieces of code that check one behaviour automatically. They let you change code with confidence.",
@@ -2746,10 +3082,16 @@
         "text": "Arrange, act, assert, run with `dotnet test`.",
         "code": {
           "language": "csharp",
-          "source": "public class DeliveryFeeTests\n{\n    [Theory]\n    [InlineData(250, 0)]\n    [InlineData(199, 0)]\n    [InlineData(150, 30)]\n    public void Fee_depends_on_basket(decimal basket, decimal expected)\n    {\n        Assert.Equal(expected, Pricing.DeliveryFee(basket));\n    }\n}"
+          "source": "public class DeliveryFeeTests\n{\n    [Theory]\n    [InlineData(250, 0)]\n    [InlineData(199, 0)]\n    [InlineData(150, 30)]\n    public void Fee_depends_on_basket(decimal basket, decimal expected)\n    {\n        Assert.Equal(expected, Pricing.DeliveryFee(basket));\n    }\n}",
+          "run": [
+            "Create a test project: `dotnet new xunit -o TryTests`, then `cd TryTests`.",
+            "Add a `Pricing` class with `public static decimal DeliveryFee(decimal basket) => basket >= 199m ? 0m : 30m;` and paste the test class into `UnitTest1.cs`.",
+            "Run `dotnet test`: all three cases should pass. Change the rule to see them fail."
+          ]
         }
       }
-    ]
+    ],
+    "leadIn": "Manual tests are quick to start but slow to repeat. Unit tests automate the important ones so they run every time the code changes."
   },
   "authentication-vs-authorisation": {
     "overview": "Authentication proves who someone is; authorisation decides what they are allowed to do. Mixing them up is a common cause of security bugs.",
@@ -2784,10 +3126,16 @@
         "text": "Only signed-in users can call this endpoint, and only admins can delete.",
         "code": {
           "language": "csharp",
-          "source": "app.MapGet(\"/api/tasks\", GetTasks).RequireAuthorization();\napp.MapDelete(\"/api/tasks/{id}\", DeleteTask)\n   .RequireAuthorization(policy => policy.RequireRole(\"admin\"));"
+          "source": "app.MapGet(\"/api/tasks\", GetTasks).RequireAuthorization();\napp.MapDelete(\"/api/tasks/{id}\", DeleteTask)\n   .RequireAuthorization(policy => policy.RequireRole(\"admin\"));",
+          "run": [
+            "Read this one rather than run it: protecting endpoints needs a sign-in method (an identity provider) configured first, which you set up in Path 2.",
+            "Notice the two levels: the first endpoint needs any signed-in user (authentication); the second also needs the admin role (authorisation).",
+            "In the Security awareness lab, write the same rules for your own Task Tracker in plain language."
+          ]
         }
       }
-    ]
+    ],
+    "leadIn": "Your application is built, documented and tested by a team. Milestone 6 gets it ready to ship, and the first step is security, starting with who users are and what they may do."
   },
   "input-validation": {
     "overview": "Never trust input from users or other systems. Validating it on the server stops bugs, bad data and many attacks.",
@@ -2818,10 +3166,16 @@
         "text": "Reject bad input with a clear 400 response.",
         "code": {
           "language": "csharp",
-          "source": "app.MapPost(\"/api/tasks\", (TaskInput input) =>\n{\n    if (string.IsNullOrWhiteSpace(input.Title) || input.Title.Length > 100)\n        return Results.BadRequest(\"Title is required and must be 100 characters or fewer.\");\n    // save the task...\n    return Results.Created(\"/api/tasks\", input);\n});"
+          "source": "app.MapPost(\"/api/tasks\", (TaskInput input) =>\n{\n    if (string.IsNullOrWhiteSpace(input.Title) || input.Title.Length > 100)\n        return Results.BadRequest(\"Title is required and must be 100 characters or fewer.\");\n    // save the task...\n    return Results.Created(\"/api/tasks\", input);\n});",
+          "run": [
+            "In a terminal: `dotnet new web -o TryApi`, then `cd TryApi` and `code .`.",
+            "In `Program.cs`, add `record TaskInput(string Title);` at the end of the file and the endpoint above before `app.Run();`. Send it an empty title to see the 400 response.",
+            "Run it with `dotnet run` and open the URL it prints, or call it from a `.http` file."
+          ]
         }
       }
-    ]
+    ],
+    "leadIn": "Authorisation controls who can act. Input validation controls what they can send, because no input can be trusted."
   },
   "secrets": {
     "overview": "Secrets, such as passwords, API keys and connection strings, must never be in your code or repository. Once pushed, assume they are leaked.",
@@ -2856,10 +3210,16 @@
         "text": "Keep the connection string out of the repository.",
         "code": {
           "language": "bash",
-          "source": "dotnet user-secrets init\ndotnet user-secrets set \"ConnectionStrings:Tasks\" \"Data Source=tasks.db\""
+          "source": "dotnet user-secrets init\ndotnet user-secrets set \"ConnectionStrings:Tasks\" \"Data Source=tasks.db\"",
+          "run": [
+            "Run the commands from your Task Tracker API project folder.",
+            "Read the value in code with `builder.Configuration.GetConnectionString(\"Tasks\")`.",
+            "Check that the value does not appear anywhere in your repository: `git grep \"Data Source\"`."
+          ]
         }
       }
-    ]
+    ],
+    "leadIn": "Validation protects your app from bad input. Keeping secrets out of your code protects the keys and passwords your app depends on."
   },
   "hosting-basics": {
     "overview": "Hosting means running your application on a server that users can reach over the internet. Cloud services make this possible without managing hardware.",
@@ -2894,10 +3254,16 @@
         "text": "One command can create and deploy a web app.",
         "code": {
           "language": "bash",
-          "source": "az webapp up --name task-tracker-demo --runtime \"DOTNETCORE:8.0\" --sku F1"
+          "source": "az webapp up --name task-tracker-demo --sku F1",
+          "run": [
+            "Install the Azure CLI and sign in with `az login` (you need an Azure account; students can use Azure for Students).",
+            "From your web project folder, run the command. It creates the app and deploys your code.",
+            "Open the URL it prints. Delete the resources afterwards with `az group delete` if you do not need them."
+          ]
         }
       }
-    ]
+    ],
+    "leadIn": "With the basics of security covered, your app is ready to leave your laptop. Hosting is where it will run for real users."
   },
   "ci-cd-overview": {
     "overview": "CI/CD automates building, testing and deploying every change, so releases are frequent, safe and boring.",
@@ -2928,14 +3294,20 @@
         "text": "Build and test on every push.",
         "code": {
           "language": "yaml",
-          "source": "name: CI\non: [push, pull_request]\njobs:\n  build:\n    runs-on: ubuntu-latest\n    steps:\n      - uses: actions/checkout@v4\n      - uses: actions/setup-dotnet@v4\n        with:\n          dotnet-version: 8.0.x\n      - run: dotnet test"
+          "source": "name: CI\non: [push, pull_request]\njobs:\n  build:\n    runs-on: ubuntu-latest\n    steps:\n      - uses: actions/checkout@v4\n      - uses: actions/setup-dotnet@v4\n        with:\n          dotnet-version: 10.0.x\n      - run: dotnet test",
+          "run": [
+            "In your repository, save the file as `.github/workflows/ci.yml`.",
+            "Commit and push it to GitHub.",
+            "Open the Actions tab of your repository on GitHub and watch the workflow run."
+          ]
         }
       },
       {
         "title": "Pipelines on each cloud",
         "text": "Besides GitHub Actions, Azure DevOps Pipelines, AWS CodePipeline and Google Cloud Build all run the same build, test and deploy steps."
       }
-    ]
+    ],
+    "leadIn": "Hosting gives your app somewhere to run. CI/CD gets every change there automatically, building and testing it on the way."
   },
   "logs": {
     "overview": "Logs are messages your application writes about what it is doing. In production they are often the only way to know what happened.",
@@ -2966,10 +3338,16 @@
         "text": "Named values make logs searchable.",
         "code": {
           "language": "csharp",
-          "source": "app.MapPost(\"/api/tasks\", (TaskInput input, ILogger<Program> logger) =>\n{\n    logger.LogInformation(\"Creating task {Title}\", input.Title);\n    // ...\n});"
+          "source": "app.MapPost(\"/api/tasks\", (TaskInput input, ILogger<Program> logger) =>\n{\n    logger.LogInformation(\"Creating task {Title}\", input.Title);\n    // ...\n});",
+          "run": [
+            "In a terminal: `dotnet new web -o TryApi`, then `cd TryApi` and `code .`.",
+            "In `Program.cs`, add `record TaskInput(string Title);` at the end of the file and the endpoint above before `app.Run();`. Watch the terminal for the log line when you call it.",
+            "Run it with `dotnet run` and open the URL it prints, or call it from a `.http` file."
+          ]
         }
       }
-    ]
+    ],
+    "leadIn": "Once an app is live, you need to know what it is doing. Logs are the first thing engineers reach for."
   },
   "errors": {
     "overview": "Every application has errors. Handling them well means users see a friendly message while engineers get the details.",
@@ -3000,10 +3378,16 @@
         "text": "When a big site fails, you see a friendly page, while engineers see the full details in their logs and dashboards.",
         "code": {
           "language": "csharp",
-          "source": "app.UseExceptionHandler(errorApp => errorApp.Run(async context =>\n{\n    context.Response.StatusCode = 500;\n    await context.Response.WriteAsJsonAsync(new { message = \"Something went wrong. Please try again.\" });\n}));"
+          "source": "app.UseExceptionHandler(errorApp => errorApp.Run(async context =>\n{\n    context.Response.StatusCode = 500;\n    await context.Response.WriteAsJsonAsync(new { message = \"Something went wrong. Please try again.\" });\n}));",
+          "run": [
+            "In a terminal: `dotnet new web -o TryApi`, then `cd TryApi` and `code .`.",
+            "In `Program.cs`, add the exception handler after `builder.Build()`, plus an endpoint that throws, such as `app.MapGet(\"/boom\", () => { throw new Exception(\"Test\"); });`. Call `/boom` to see the friendly message.",
+            "Run it with `dotnet run` and open the URL it prints, or call it from a `.http` file."
+          ]
         }
       }
-    ]
+    ],
+    "leadIn": "Logs record what happened. Good error handling decides what users see when something fails, while the details go to the logs."
   },
   "health-checks": {
     "overview": "A health check is an endpoint that says whether the app and its dependencies are working. Hosting platforms use it to restart or replace broken instances.",
@@ -3034,14 +3418,20 @@
         "text": "Hosting platforms call `/health` to decide whether to restart your app.",
         "code": {
           "language": "csharp",
-          "source": "builder.Services.AddHealthChecks();\n// ...\napp.MapHealthChecks(\"/health\");"
+          "source": "builder.Services.AddHealthChecks();\n// ...\napp.MapHealthChecks(\"/health\");",
+          "run": [
+            "In a terminal: `dotnet new web -o TryApi`, then `cd TryApi` and `code .`.",
+            "In `Program.cs`, add `builder.Services.AddHealthChecks();` before `builder.Build()` and `app.MapHealthChecks(\"/health\");` after it. Open `/health` in the browser: it should say Healthy.",
+            "Run it with `dotnet run` and open the URL it prints, or call it from a `.http` file."
+          ]
         }
       },
       {
         "title": "Health checks on every cloud",
         "text": "Azure App Service, AWS load balancers and Google Cloud Run can all call a health endpoint and stop sending traffic to an instance that reports unhealthy."
       }
-    ]
+    ],
+    "leadIn": "Logs and error handling tell people about problems. Health checks tell the hosting platform, so it can restart a broken app automatically."
   },
   "demo-preparation": {
     "overview": "A demo shows people your software working. Good demos follow real user journeys and are rehearsed, so they work on the day.",
@@ -3071,7 +3461,8 @@
         "title": "Product launches",
         "text": "Product launches and conference keynotes are rehearsed many times with prepared data and backup recordings, because live demos fail in surprising ways."
       }
-    ]
+    ],
+    "leadIn": "Your app is secure, deployable and observable. The last step is delivering it to people, which starts with a demo that proves it works."
   },
   "feedback": {
     "overview": "Feedback from users and mentors tells you what to improve. Collecting it well, and not defending against it, is a professional skill.",
@@ -3101,7 +3492,8 @@
         "title": "Beta programmes",
         "text": "Apps such as WhatsApp release beta versions to volunteers to collect feedback and crash reports before features reach everyone."
       }
-    ]
+    ],
+    "leadIn": "A demo shows your work; feedback tells you how to make it better. This lesson is about collecting it well."
   },
   "iteration": {
     "overview": "Iteration means improving a product in small cycles: build, release, learn, improve. Real products are never finished; they get better step by step.",
@@ -3131,6 +3523,7 @@
         "title": "Products that started small",
         "text": "Many products launched with one core feature and grew in small iterations based on what users did. Online marketplaces and food delivery apps typically started in a handful of cities with a few categories before expanding."
       }
-    ]
+    ],
+    "leadIn": "Feedback is only useful if you act on it. Iteration turns it into small improvements, the same cycle you met in the very first lessons, and the habit you will take into your capstone and Path 2."
   }
 }

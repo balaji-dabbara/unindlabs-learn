@@ -17,6 +17,8 @@ estimatedEffort: about 15 min
 
 Module: [Deployment concepts](../modules/module-deployment-concepts.md)
 
+_Where this fits: With the basics of security covered, your app is ready to leave your laptop. Hosting is where it will run for real users._
+
 Hosting means running your application on a server that users can reach over the internet. Cloud services make this possible without managing hardware.
 
 ## Key concepts
@@ -66,8 +68,14 @@ The same app could run on Azure App Service, AWS Elastic Beanstalk or Google Clo
 One command can create and deploy a web app.
 
 ```bash
-az webapp up --name task-tracker-demo --runtime "DOTNETCORE:8.0" --sku F1
+az webapp up --name task-tracker-demo --sku F1
 ```
+
+**Try it yourself:**
+
+1. Install the Azure CLI and sign in with `az login` (you need an Azure account; students can use Azure for Students).
+2. From your web project folder, run the command. It creates the app and deploys your code.
+3. Open the URL it prints. Delete the resources afterwards with `az group delete` if you do not need them.
 
 ## Try it
 

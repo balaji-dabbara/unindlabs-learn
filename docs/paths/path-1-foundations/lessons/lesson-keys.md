@@ -17,6 +17,8 @@ estimatedEffort: about 25 min
 
 Module: [Relational databases](../modules/module-relational-databases.md)
 
+_Where this fits: With many rows in a table, you need a way to point at exactly one. That is what keys do, and they also link tables together._
+
 Keys identify rows. A primary key makes each row unique; a foreign key links a row to a row in another table.
 
 ## Key concepts
@@ -58,6 +60,12 @@ CREATE TABLE enrolment (
     course_code TEXT NOT NULL
 );
 ```
+
+**Try it yourself:**
+
+1. Install SQLite: `winget install --id SQLite.SQLite -e` on Windows, or `brew install sqlite` on macOS.
+2. Open a practice database: `sqlite3 practice.db`.
+3. Paste the statements and press Enter. Run the CREATE TABLE examples from earlier lessons first if a table is missing.
 
 ## Try it
 

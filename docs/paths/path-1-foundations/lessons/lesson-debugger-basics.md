@@ -17,6 +17,8 @@ estimatedEffort: about 25 min
 
 Module: [Debugging fundamentals](../modules/module-debugging-fundamentals.md)
 
+_Where this fits: Error messages tell you where something failed. The debugger lets you pause the program there and see why._
+
 A debugger pauses your program so you can look inside it while it runs. It is much faster than guessing or adding print statements everywhere.
 
 ## Key concepts
@@ -68,6 +70,12 @@ foreach (decimal price in prices)
     total += price; // set a breakpoint here and watch total
 }
 ```
+
+**Try it yourself:**
+
+1. Create a console app (`dotnet new console -o TryDebug`) and add `decimal[] prices = { 120m, 80m, 45m };` above the code.
+2. Click in the margin next to `total += price;` to set a breakpoint.
+3. Press F5 in VS Code, then step with F10 and watch `total` in the Variables panel.
 
 ## Try it
 

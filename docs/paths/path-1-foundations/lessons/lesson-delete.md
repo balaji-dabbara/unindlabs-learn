@@ -17,6 +17,8 @@ estimatedEffort: about 15 min
 
 Module: [SQL fundamentals](../modules/module-sql-fundamentals.md)
 
+_Where this fits: The last change you can make is removing data. DELETE does that, and this lesson shows why professionals often avoid deleting at all._
+
 `DELETE` removes rows. Because deleted data is hard to get back, professionals delete carefully, or mark rows as inactive instead.
 
 ## Key concepts
@@ -68,6 +70,12 @@ UPDATE member SET active = 0 WHERE id = 3;
 -- Hard delete: remove the row for good
 DELETE FROM member WHERE id = 3;
 ```
+
+**Try it yourself:**
+
+1. Install SQLite: `winget install --id SQLite.SQLite -e` on Windows, or `brew install sqlite` on macOS.
+2. Open a practice database: `sqlite3 practice.db`.
+3. Paste the statements and press Enter. Run the CREATE TABLE examples from earlier lessons first if a table is missing.
 
 ## Try it
 

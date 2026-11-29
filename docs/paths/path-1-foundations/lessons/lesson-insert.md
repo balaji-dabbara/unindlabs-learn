@@ -17,6 +17,8 @@ estimatedEffort: about 15 min
 
 Module: [SQL fundamentals](../modules/module-sql-fundamentals.md)
 
+_Where this fits: SELECT reads data. INSERT adds it, and this lesson also shows how to do that safely when the values come from users._
+
 `INSERT` adds new rows to a table. Applications insert data every time a user creates something.
 
 ## Key concepts
@@ -53,6 +55,12 @@ cmd.Parameters.AddWithValue("$title", title);
 cmd.Parameters.AddWithValue("$author", author);
 cmd.ExecuteNonQuery();
 ```
+
+**Try it yourself:**
+
+1. Create a console app and add the SQLite library: `dotnet add package Microsoft.Data.Sqlite`.
+2. Open a connection first: `using var connection = new SqliteConnection("Data Source=library.db"); connection.Open();` (add `using Microsoft.Data.Sqlite;` at the top), and set `title` and `author`.
+3. Paste the code, run it with `dotnet run`, then check the row with `sqlite3 library.db "SELECT * FROM book;"`.
 
 ## Try it
 

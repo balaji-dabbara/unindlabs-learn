@@ -17,6 +17,8 @@ estimatedEffort: about 15 min
 
 Module: [Front-end foundations](../modules/module-front-end-foundations.md)
 
+_Where this fits: HTML gives the page its structure. CSS gives it its look, and makes it work on phones as well as laptops._
+
 CSS controls how a page looks: colours, spacing, layout and how it adapts to different screens.
 
 ## Key concepts
@@ -70,6 +72,11 @@ main {
   }
 }
 ```
+
+**Try it yourself:**
+
+1. Put the CSS inside a `<style>` tag in the `<head>` of your `index.html`, or in a `styles.css` file linked with `<link rel="stylesheet" href="styles.css">`.
+2. Reload the page, then resize the window (or use device mode in developer tools) to see the effect.
 
 ### Responsive sites you use
 

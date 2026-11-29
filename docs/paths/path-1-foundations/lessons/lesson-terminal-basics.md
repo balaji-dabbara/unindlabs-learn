@@ -17,6 +17,8 @@ estimatedEffort: about 40 min
 
 Module: [Developer setup](../modules/module-developer-setup.md)
 
+_Where this fits: You know how software is planned, built, tested, deployed and operated. Now you set up your own tools to do it, starting with the terminal, which almost every other tool is driven from._
+
 The terminal lets you control your computer with typed commands. Developers use it every day to create projects, run code and use Git.
 
 ## Key concepts
@@ -68,6 +70,11 @@ mkdir workbench     # make a folder
 cd workbench        # go into it
 cd ..               # go back up
 ```
+
+**Try it yourself:**
+
+1. Open a terminal: PowerShell on Windows, Terminal on macOS.
+2. Run the commands one line at a time and read the output of each.
 
 ## Try it
 

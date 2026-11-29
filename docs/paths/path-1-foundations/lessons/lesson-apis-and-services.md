@@ -17,6 +17,8 @@ estimatedEffort: about 15 min
 
 Module: [How software works](../modules/module-how-software-works.md)
 
+_Where this fits: The frontend, backend and database have to talk to each other, and to other companies’ systems too. That conversation happens through APIs, the glue between every layer you just met._
+
 An API is a contract that lets one program ask another for data or actions. Services are programs that offer APIs. They are how frontends, backends and other companies’ systems talk to each other.
 
 ## Key concepts
@@ -71,6 +73,12 @@ string json = await http.GetStringAsync(
     "https://date.nager.at/api/v3/PublicHolidays/2026/IN");
 Console.WriteLine(json);
 ```
+
+**Try it yourself:**
+
+1. In a terminal: `dotnet new console -o TryIt`, then `cd TryIt`.
+2. Open the folder in VS Code (`code .`) and replace everything in `Program.cs` with the code above.
+3. Run it with `dotnet run` and compare the output with the comments.
 
 ## Try it
 

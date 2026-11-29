@@ -17,6 +17,8 @@ estimatedEffort: about 30 min
 
 Module: [Security awareness](../modules/module-security-awareness.md)
 
+_Where this fits: Your application is built, documented and tested by a team. Milestone 6 gets it ready to ship, and the first step is security, starting with who users are and what they may do._
+
 Authentication proves who someone is; authorisation decides what they are allowed to do. Mixing them up is a common cause of security bugs.
 
 ## Key concepts
@@ -60,6 +62,12 @@ app.MapGet("/api/tasks", GetTasks).RequireAuthorization();
 app.MapDelete("/api/tasks/{id}", DeleteTask)
    .RequireAuthorization(policy => policy.RequireRole("admin"));
 ```
+
+**Try it yourself:**
+
+1. Read this one rather than run it: protecting endpoints needs a sign-in method (an identity provider) configured first, which you set up in Path 2.
+2. Notice the two levels: the first endpoint needs any signed-in user (authentication); the second also needs the admin role (authorisation).
+3. In the Security awareness lab, write the same rules for your own Task Tracker in plain language.
 
 ## Try it
 

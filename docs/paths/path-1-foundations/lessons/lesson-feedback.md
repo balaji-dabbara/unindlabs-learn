@@ -17,6 +17,8 @@ estimatedEffort: about 15 min
 
 Module: [Product delivery](../modules/module-product-delivery.md)
 
+_Where this fits: A demo shows your work; feedback tells you how to make it better. This lesson is about collecting it well._
+
 Feedback from users and mentors tells you what to improve. Collecting it well, and not defending against it, is a professional skill.
 
 ## Key concepts

@@ -47,6 +47,12 @@ export function Examples({ examples }: { examples: LessonExample[] }) {
             <h3>{example.title}</h3>
             <p>{rich(example.text)}</p>
             {example.code && <CodeBlock language={example.code.language} source={example.code.source} />}
+            {example.code?.run?.length ? (
+              <div className="try-steps">
+                <p>Try it yourself</p>
+                <ol>{example.code.run.map((step) => <li key={step}>{rich(step)}</li>)}</ol>
+              </div>
+            ) : null}
           </article>
         ))}
       </div>

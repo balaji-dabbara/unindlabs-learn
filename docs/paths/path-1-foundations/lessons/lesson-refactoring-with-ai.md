@@ -17,6 +17,8 @@ estimatedEffort: about 25 min
 
 Module: [AI-assisted development](../modules/module-ai-assisted-development.md)
 
+_Where this fits: With tests and documentation in place, you can safely improve code’s structure. AI can suggest refactorings, and your tests prove nothing broke._
+
 Refactoring improves code’s structure without changing what it does. AI can suggest refactorings, and tests prove nothing broke.
 
 ## Key concepts
@@ -69,6 +71,11 @@ if (!task.Done && task.DueOn < today) Console.WriteLine("Overdue");
 // After
 if (task.IsOverdue(today)) Console.WriteLine("Overdue");
 ```
+
+**Try it yourself:**
+
+1. Find a condition in your own project that you repeat or that is hard to read.
+2. Move it into a well-named method, as shown, then run your tests (`dotnet test`) to prove the behaviour did not change.
 
 ## Try it
 

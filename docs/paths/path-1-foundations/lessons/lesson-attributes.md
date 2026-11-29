@@ -17,6 +17,8 @@ estimatedEffort: about 15 min
 
 Module: [Data modelling](../modules/module-data-modelling.md)
 
+_Where this fits: Entities say what you store things about. Attributes say what you store about each one, and where each fact belongs._
+
 Attributes are the facts you store about each entity, such as a book’s title and author. Each becomes a column.
 
 ## Key concepts
@@ -69,6 +71,12 @@ CREATE TABLE book (
     published_year INTEGER
 );
 ```
+
+**Try it yourself:**
+
+1. Install SQLite: `winget install --id SQLite.SQLite -e` on Windows, or `brew install sqlite` on macOS.
+2. Open a practice database: `sqlite3 practice.db`.
+3. Paste the statements and press Enter. Run the CREATE TABLE examples from earlier lessons first if a table is missing.
 
 ## Try it
 

@@ -17,6 +17,8 @@ estimatedEffort: about 15 min
 
 Module: [Software engineering workflow](../modules/module-software-engineering-workflow.md)
 
+_Where this fits: Building something is only half the job; you also have to prove it works. Testing checks the normal cases, the edge cases and the errors before users find them._
+
 Testing checks that software does what it should, including when things go wrong. Finding a bug before release is far cheaper than finding it after.
 
 ## Key concepts

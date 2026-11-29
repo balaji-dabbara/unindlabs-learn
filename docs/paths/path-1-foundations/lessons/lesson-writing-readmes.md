@@ -17,6 +17,8 @@ estimatedEffort: about 15 min
 
 Module: [Professional engineering](../modules/module-professional-engineering.md)
 
+_Where this fits: Reviews help teammates understand a change. A README helps a newcomer understand the whole project, which is the first step in professional documentation._
+
 A README is the front door of a project. A good one lets a newcomer understand, run and contribute to it without asking you.
 
 ## Key concepts
@@ -76,6 +78,11 @@ dotnet test
 ## Contributing
 Open an issue first, then a pull request from a branch.
 ```
+
+**Try it yourself:**
+
+1. Save it as a `.md` file in your repository, such as `README.md`.
+2. Preview it in VS Code with Ctrl+Shift+V (Cmd+Shift+V on macOS), or view it on GitHub.
 
 ## Try it
 

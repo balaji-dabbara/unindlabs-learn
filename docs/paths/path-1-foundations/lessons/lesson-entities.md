@@ -17,6 +17,8 @@ estimatedEffort: about 15 min
 
 Module: [Data modelling](../modules/module-data-modelling.md)
 
+_Where this fits: You can now build tables and relationships. Before building, good engineers design the model, which starts with finding the entities in a problem._
+
 Entities are the things your application needs to remember, such as books, members and loans. Finding them is the first step in data modelling.
 
 ## Key concepts

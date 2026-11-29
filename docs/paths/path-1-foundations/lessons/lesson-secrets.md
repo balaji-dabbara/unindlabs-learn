@@ -17,6 +17,8 @@ estimatedEffort: about 25 min
 
 Module: [Security awareness](../modules/module-security-awareness.md)
 
+_Where this fits: Validation protects your app from bad input. Keeping secrets out of your code protects the keys and passwords your app depends on._
+
 Secrets, such as passwords, API keys and connection strings, must never be in your code or repository. Once pushed, assume they are leaked.
 
 ## Key concepts
@@ -68,6 +70,12 @@ Keep the connection string out of the repository.
 dotnet user-secrets init
 dotnet user-secrets set "ConnectionStrings:Tasks" "Data Source=tasks.db"
 ```
+
+**Try it yourself:**
+
+1. Run the commands from your Task Tracker API project folder.
+2. Read the value in code with `builder.Configuration.GetConnectionString("Tasks")`.
+3. Check that the value does not appear anywhere in your repository: `git grep "Data Source"`.
 
 ## Try it
 

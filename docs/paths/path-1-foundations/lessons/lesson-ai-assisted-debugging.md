@@ -17,6 +17,8 @@ estimatedEffort: about 25 min
 
 Module: [Debugging fundamentals](../modules/module-debugging-fundamentals.md)
 
+_Where this fits: You can now debug with messages and breakpoints. An AI assistant can suggest causes faster, as long as you test its ideas the way you learned in Milestone 1._
+
 AI assistants can suggest likely causes of a bug from the error and the code. They are good at common mistakes, but you must confirm the cause yourself.
 
 ## Key concepts

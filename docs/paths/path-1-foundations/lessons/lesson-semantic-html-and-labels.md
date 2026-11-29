@@ -17,6 +17,8 @@ estimatedEffort: about 25 min
 
 Module: [Accessibility fundamentals](../modules/module-accessibility-fundamentals.md)
 
+_Where this fits: Your notes page works end to end. Now you make sure it works for everyone, starting with the labels and structure that assistive tools rely on._
+
 Screen readers and other assistive tools rely on semantic HTML and labels to tell users what each part of a page is.
 
 ## Key concepts
@@ -68,6 +70,11 @@ Screen readers announce the label and the button text.
 <button type="submit">Create account</button>
 <img src="logo.svg" alt="Unind Labs">
 ```
+
+**Try it yourself:**
+
+1. Save the code as `index.html` in a new folder.
+2. Open the file in your browser (double-click it, or drag it into a browser window).
 
 ## Try it
 

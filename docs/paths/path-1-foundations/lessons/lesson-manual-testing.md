@@ -17,6 +17,8 @@ estimatedEffort: about 25 min
 
 Module: [Testing fundamentals](../modules/module-testing-fundamentals.md)
 
+_Where this fits: Test cases describe what to check. Manual testing is running them by hand and recording what really happens._
+
 Manual testing is a person following test cases and recording what really happens. It is quick to start and finds problems automated tests miss.
 
 ## Key concepts
@@ -71,6 +73,11 @@ Steps:
 Expected: second delete returns 404
 Actual: second delete returns 500
 ```
+
+**Try it yourself:**
+
+1. Save it as a `.md` file in your repository, such as `README.md`.
+2. Preview it in VS Code with Ctrl+Shift+V (Cmd+Shift+V on macOS), or view it on GitHub.
 
 ## Try it
 

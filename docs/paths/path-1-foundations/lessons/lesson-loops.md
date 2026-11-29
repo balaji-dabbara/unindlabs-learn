@@ -17,6 +17,8 @@ estimatedEffort: about 25 min
 
 Module: [Programming fundamentals](../modules/module-programming-fundamentals.md)
 
+_Where this fits: Decisions let a program choose. Loops let it repeat, which is the other arrow shape you drew in flowcharts._
+
 Loops repeat code, so a program can process many items or keep going until something happens.
 
 ## Key concepts
@@ -69,6 +71,12 @@ foreach (decimal order in orders)
 }
 Console.WriteLine($"Today: ₹{total}");
 ```
+
+**Try it yourself:**
+
+1. In a terminal: `dotnet new console -o TryIt`, then `cd TryIt`.
+2. Open the folder in VS Code (`code .`) and replace everything in `Program.cs` with the code above.
+3. Run it with `dotnet run` and compare the output with the comments.
 
 ## Try it
 

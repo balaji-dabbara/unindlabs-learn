@@ -17,6 +17,8 @@ estimatedEffort: about 25 min
 
 Module: [Browser developer tools](../modules/module-browser-developer-tools.md)
 
+_Where this fits: The Network tab shows requests. The Console shows JavaScript errors and lets you run code against the live page._
+
 The browser Console shows JavaScript errors and messages, and lets you run code against the live page.
 
 ## Key concepts
@@ -66,6 +68,12 @@ Type these into the Console on your notes page.
 document.querySelectorAll("#notes li").length   // how many notes?
 console.table([...document.querySelectorAll("#notes li")].map(li => li.textContent))
 ```
+
+**Try it yourself:**
+
+1. Open your notes page in the browser (it needs the `#notes` list and `#note-form` from the HTML lesson).
+2. Open developer tools with F12 and go to the Console tab.
+3. Paste the code and press Enter, or add it in a `<script>` tag at the end of the page.
 
 ## Try it
 

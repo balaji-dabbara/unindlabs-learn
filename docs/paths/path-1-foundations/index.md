@@ -89,6 +89,7 @@ Open to beginners. No prior coding required.
 
 ## Syllabus
 
+- [Before you start: set up your tools](setup.md)
 - [Full syllabus](syllabus.md)
 - On the learning platform: <https://learn.unindlabs.com/paths/foundations>
 

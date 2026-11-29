@@ -17,6 +17,8 @@ estimatedEffort: about 30 min
 
 Module: [API integration](../modules/module-api-integration.md)
 
+_Where this fits: Fetching and sending work when everything goes right. Real networks fail, and this lesson makes your page handle that gracefully._
+
 Networks fail and servers return errors. Good front ends show clear messages instead of breaking or showing nothing.
 
 ## Key concepts
@@ -75,6 +77,12 @@ try {
   showError("Cannot reach the server. Check your connection.");
 }
 ```
+
+**Try it yourself:**
+
+1. Open your notes page in the browser (it needs the `#notes` list and `#note-form` from the HTML lesson).
+2. Open developer tools with F12 and go to the Console tab.
+3. Paste the code and press Enter, or add it in a `<script>` tag at the end of the page.
 
 ### Offline messages in apps you use
 

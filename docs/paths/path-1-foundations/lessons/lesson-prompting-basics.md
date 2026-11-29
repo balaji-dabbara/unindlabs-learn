@@ -17,6 +17,8 @@ estimatedEffort: about 20 min
 
 Module: [Learning with AI](../modules/module-learning-with-ai.md)
 
+_Where this fits: Using AI well starts with asking well. This lesson shows how context, a clear task and an example turn vague answers into useful ones._
+
 A prompt is what you ask an AI model. Clear prompts with context and examples get far better answers than one-line questions.
 
 ## Key concepts

@@ -17,6 +17,8 @@ estimatedEffort: about 30 min
 
 Module: [Developer setup](../modules/module-developer-setup.md)
 
+_Where this fits: Git keeps your history on your own machine. GitHub puts it online, so mentors and teammates can see and build on it._
+
 GitHub hosts Git repositories online so mentors and teammates can see, review and build on your work. Pushing regularly also backs up your work.
 
 ## Key concepts
@@ -63,6 +65,12 @@ git remote add origin https://github.com/your-name/hello-app.git
 git branch -M main
 git push -u origin main
 ```
+
+**Try it yourself:**
+
+1. Create an empty repository on GitHub first (no README), and replace `your-name/hello-app` with your own.
+2. Run the commands from your project folder, which must already be a Git repository with at least one commit.
+3. Refresh the repository page on GitHub to see your files.
 
 ### Your public portfolio
 

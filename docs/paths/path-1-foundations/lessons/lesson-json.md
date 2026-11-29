@@ -17,6 +17,8 @@ estimatedEffort: about 25 min
 
 Module: [Introduction to APIs](../modules/module-introduction-to-apis.md)
 
+_Where this fits: Requests and responses carry data in their bodies, usually as JSON. This lesson shows what JSON looks like and how C# reads and writes it, ready for your Task Tracker API project._
+
 JSON is the most common format for sending data between APIs and apps. It is plain text that both people and programs can read.
 
 ## Key concepts
@@ -77,6 +79,12 @@ TaskItem? back = JsonSerializer.Deserialize<TaskItem>(json);
 // In a top-level program, types go after the statements.
 record TaskItem(string Title, bool Done);
 ```
+
+**Try it yourself:**
+
+1. In a terminal: `dotnet new console -o TryIt`, then `cd TryIt`.
+2. Open the folder in VS Code (`code .`) and replace everything in `Program.cs` with the code above.
+3. Run it with `dotnet run` and compare the output with the comments.
 
 ## Try it
 

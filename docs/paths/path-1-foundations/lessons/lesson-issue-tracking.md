@@ -17,6 +17,8 @@ estimatedEffort: about 25 min
 
 Module: [Professional engineering](../modules/module-professional-engineering.md)
 
+_Where this fits: READMEs and design notes describe the project. Issues describe the work still to do, and connect it to the pull requests that deliver it._
+
 Issues are how a team knows what to do, who is doing it and when it is done. Clear issues prevent wasted work.
 
 ## Key concepts
@@ -57,6 +59,11 @@ Acceptance criteria:
 - [ ] Completed tasks are never shown as overdue
 - [ ] The colour is not the only signal (add an "Overdue" label)
 ```
+
+**Try it yourself:**
+
+1. Save it as a `.md` file in your repository, such as `README.md`.
+2. Preview it in VS Code with Ctrl+Shift+V (Cmd+Shift+V on macOS), or view it on GitHub.
 
 ## Try it
 

@@ -17,6 +17,8 @@ estimatedEffort: about 25 min
 
 Module: [Software engineering workflow](../modules/module-software-engineering-workflow.md)
 
+_Where this fits: You now know what software is made of and the shapes it takes. The next question is how professional teams build it, and every piece of work starts with a plan._
+
 Planning decides what to build and why before anyone writes code. Small, clear plans save far more time than they cost.
 
 ## Key concepts

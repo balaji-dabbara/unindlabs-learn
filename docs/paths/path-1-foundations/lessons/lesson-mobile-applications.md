@@ -17,6 +17,8 @@ estimatedEffort: about 15 min
 
 Module: [Types of applications](../modules/module-types-of-applications.md)
 
+_Where this fits: Web apps run in a browser; mobile apps are installed on the phone itself. This lesson shows what that gives you, and why they still share a backend with the web app._
+
 Mobile applications are installed on phones and tablets. They can use device features such as the camera, location and notifications, and can work offline.
 
 ## Key concepts

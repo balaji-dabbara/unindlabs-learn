@@ -17,6 +17,8 @@ estimatedEffort: about 25 min
 
 Module: [Types of applications](../modules/module-types-of-applications.md)
 
+_Where this fits: Console apps talk to one person through a terminal. Web applications reach anyone with a browser, using the frontend, backend and database layers you met earlier._
+
 Web applications run in a browser and are delivered from a server, so users need nothing installed. They reach the most people on the most devices.
 
 ## Key concepts
@@ -62,6 +64,11 @@ A browser turns HTML like this into a page. Real web apps add CSS for style and 
   </body>
 </html>
 ```
+
+**Try it yourself:**
+
+1. Save the code as `index.html` in a new folder.
+2. Open the file in your browser (double-click it, or drag it into a browser window).
 
 ## Try it
 

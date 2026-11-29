@@ -17,6 +17,8 @@ estimatedEffort: about 30 min
 
 Module: [Front-end foundations](../modules/module-front-end-foundations.md)
 
+_Where this fits: Milestone 3 gave your data an API. Milestone 4 gives it a face: a web page people can use, starting with the HTML that structures it._
+
 HTML gives a web page its structure: headings, paragraphs, lists, forms and buttons. Semantic HTML also makes pages accessible and easier to style.
 
 ## Key concepts
@@ -80,6 +82,11 @@ Semantic elements say what each part is, which helps screen readers and search e
   </form>
 </main>
 ```
+
+**Try it yourself:**
+
+1. Save the code as `index.html` in a new folder.
+2. Open the file in your browser (double-click it, or drag it into a browser window).
 
 ## Try it
 

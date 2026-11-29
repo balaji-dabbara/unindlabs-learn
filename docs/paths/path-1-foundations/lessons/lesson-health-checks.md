@@ -17,6 +17,8 @@ estimatedEffort: about 25 min
 
 Module: [Monitoring basics](../modules/module-monitoring-basics.md)
 
+_Where this fits: Logs and error handling tell people about problems. Health checks tell the hosting platform, so it can restart a broken app automatically._
+
 A health check is an endpoint that says whether the app and its dependencies are working. Hosting platforms use it to restart or replace broken instances.
 
 ## Key concepts
@@ -58,6 +60,12 @@ builder.Services.AddHealthChecks();
 // ...
 app.MapHealthChecks("/health");
 ```
+
+**Try it yourself:**
+
+1. In a terminal: `dotnet new web -o TryApi`, then `cd TryApi` and `code .`.
+2. In `Program.cs`, add `builder.Services.AddHealthChecks();` before `builder.Build()` and `app.MapHealthChecks("/health");` after it. Open `/health` in the browser: it should say Healthy.
+3. Run it with `dotnet run` and open the URL it prints, or call it from a `.http` file.
 
 ### Health checks on every cloud
 

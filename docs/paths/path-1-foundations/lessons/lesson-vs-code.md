@@ -17,6 +17,8 @@ estimatedEffort: about 30 min
 
 Module: [Developer setup](../modules/module-developer-setup.md)
 
+_Where this fits: With the terminal you can drive tools by typing. VS Code gives you an editor built around your project, with a terminal inside it._
+
 VS Code is a free code editor used by millions of developers. Learning its main features makes you faster from the first day.
 
 ## Key concepts
@@ -64,6 +66,11 @@ Opening the folder, not a single file, lets VS Code understand the whole project
 cd my-first-app
 code .
 ```
+
+**Try it yourself:**
+
+1. Open a terminal: PowerShell on Windows, Terminal on macOS.
+2. Run the commands one line at a time and read the output of each.
 
 ### Used by professionals
 

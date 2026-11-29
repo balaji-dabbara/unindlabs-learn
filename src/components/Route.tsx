@@ -44,6 +44,13 @@ export function Toc({ items }: { items: { id: string; label: string }[] }) {
   );
 }
 
+/** The first sentence of what comes next, so learners see how the next step follows from this one. */
+const teaser = (step: Step) => {
+  const text = step.kind === 'lab' ? step.item.brief : step.item.content.overview;
+  const first = text.match(/^.+?[.!?](\s|$)/)?.[0] ?? text;
+  return first.replace(/`/g, '').trim();
+};
+
 /** "Keep going on your route": where you are in the module and path, and what comes next. */
 export function RouteBlock({ path, current, done }: { path: Path; current: Step; done: string[] }) {
   const all = stepsOf(path);
@@ -76,6 +83,7 @@ export function RouteBlock({ path, current, done }: { path: Path; current: Step;
           <Link className="up-next" to={next.href}>
             <span className="up-next__label">Up next · {next.kind === 'lab' ? 'Module lab' : 'Lesson'} · {formatMinutes(next.kind === 'lab' ? next.item.minutes : next.item.content.minutes)}</span>
             <strong>{next.title}</strong>
+            <span className="up-next__teaser">{teaser(next)}</span>
             <span className="up-next__cta">Continue →</span>
           </Link>
         ) : (

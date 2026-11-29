@@ -17,6 +17,8 @@ estimatedEffort: about 25 min
 
 Module: [Product delivery](../modules/module-product-delivery.md)
 
+_Where this fits: Your app is secure, deployable and observable. The last step is delivering it to people, which starts with a demo that proves it works._
+
 A demo shows people your software working. Good demos follow real user journeys and are rehearsed, so they work on the day.
 
 ## Key concepts

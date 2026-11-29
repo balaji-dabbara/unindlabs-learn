@@ -17,6 +17,8 @@ estimatedEffort: about 30 min
 
 Module: [Developer setup](../modules/module-developer-setup.md)
 
+_Where this fits: Your editor is ready, but it needs a toolkit to turn C# into running programs. That toolkit is the .NET SDK, and you will use it in almost every lesson from now on._
+
 The .NET SDK is the toolkit that creates, builds, runs and tests C# programs. Every C# project you build in this path uses it.
 
 ## Key concepts
@@ -66,6 +68,11 @@ dotnet new console -o HelloApp
 cd HelloApp
 dotnet run
 ```
+
+**Try it yourself:**
+
+1. Open a terminal: PowerShell on Windows, Terminal on macOS.
+2. Run the commands one line at a time and read the output of each.
 
 ## Try it
 

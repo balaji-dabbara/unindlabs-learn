@@ -17,6 +17,8 @@ estimatedEffort: about 25 min
 
 Module: [Working with data](../modules/module-working-with-data.md)
 
+_Where this fits: Arrays have a fixed size. Lists can grow and shrink, which suits most real data, such as a basket or a to-do list._
+
 A `List<T>` is like an array that can grow and shrink. It is the collection you will use most often.
 
 ## Key concepts
@@ -64,6 +66,12 @@ basket.Remove("Dal");
 Console.WriteLine(string.Join(", ", basket)); // Rice, Curd
 Console.WriteLine(basket.Count);              // 2
 ```
+
+**Try it yourself:**
+
+1. In a terminal: `dotnet new console -o TryIt`, then `cd TryIt`.
+2. Open the folder in VS Code (`code .`) and replace everything in `Program.cs` with the code above.
+3. Run it with `dotnet run` and compare the output with the comments.
 
 ## Try it
 

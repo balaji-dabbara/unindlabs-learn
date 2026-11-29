@@ -17,6 +17,8 @@ estimatedEffort: about 25 min
 
 Module: [Problem solving](../modules/module-problem-solving.md)
 
+_Where this fits: Milestone 1 gave you the big picture and your tools. Milestone 2 turns you into someone who solves problems with code, and that starts before any code: breaking a problem into steps._
+
 Big problems feel impossible until you break them into small steps. Decomposition is the most important skill a developer has.
 
 ## Key concepts

@@ -17,6 +17,8 @@ estimatedEffort: about 20 min
 
 Module: [GitHub workflow](../modules/module-github-workflow.md)
 
+_Where this fits: A branch holds your change. A pull request asks the team to review it and merge it into main._
+
 A pull request asks the team to review and merge your branch. It is where code is discussed, improved and approved.
 
 ## Key concepts
@@ -59,6 +61,11 @@ Closes #12. Students asked to see what is overdue.
 - Unit tests for the overdue rule
 - Manually created tasks due yesterday, today and tomorrow
 ```
+
+**Try it yourself:**
+
+1. Save it as a `.md` file in your repository, such as `README.md`.
+2. Preview it in VS Code with Ctrl+Shift+V (Cmd+Shift+V on macOS), or view it on GitHub.
 
 ## Try it
 

@@ -2,12 +2,15 @@ import { useEffect, useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { Header } from '../components/Header';
 import { ProgressBar, StepMark } from '../components/Progress';
+import { useSetup } from './SetupPage';
 import { labsOf, lessonsOf, milestoneMinutes, moduleMinutes, modulesOf, pathMinutes, paths, type Module, type Path } from '../data/curriculum';
 import { isModuleDone, stepsOf, summarise, useProgress } from '../lib/progress';
 import { formatMinutes, plural } from '../lib/text';
 
 export function PathPage({ path }: { path: Path }) {
   const { done } = useProgress(path.id);
+  const { done: setupItems } = useSetup(path.id);
+  const setupDone = path.setup ? path.setup.items.filter((item) => setupItems.includes(item.id)).length : 0;
   const { hash } = useLocation();
   const summary = summarise(path, done);
   const steps = stepsOf(path);
@@ -109,6 +112,20 @@ export function PathPage({ path }: { path: Path }) {
             <p className="info-card__text">{path.pace} Every module ends with a hands-on lab you finish only when every acceptance criterion is met, and every milestone ends with a mentor-reviewed project.</p>
           </div>
         </section>
+
+        {path.setup && (
+          <section className={`setup-card${setupDone === path.setup.items.length ? ' setup-card--done' : ''}`} aria-labelledby="setup-heading">
+            <span className="setup-card__number" aria-hidden="true">{setupDone === path.setup.items.length ? '✓' : 0}</span>
+            <div className="setup-card__body">
+              <p className="stepper__label">Step 0 · Before you start · {setupDone} of {path.setup.items.length} tools ready</p>
+              <h2 id="setup-heading">Set up your tools</h2>
+              <p>{path.setup.items.map((item) => item.title).join(', ')}. Links and steps for Windows and macOS.</p>
+            </div>
+            <Link className="button" to={`/paths/${path.id}/setup`}>
+              {setupDone === path.setup.items.length ? 'Review setup' : 'Open the setup guide'} <span aria-hidden="true">→</span>
+            </Link>
+          </section>
+        )}
 
         <section className="lp-route" aria-labelledby="route-heading">
           <div className="lp-route__head">

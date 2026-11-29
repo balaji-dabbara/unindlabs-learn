@@ -17,6 +17,8 @@ estimatedEffort: about 25 min
 
 Module: [API integration](../modules/module-api-integration.md)
 
+_Where this fits: Your page can read data from the API. Next it sends data back, so users can create things, not just view them._
+
 To create or change data, the page sends it to the API, usually as JSON in a POST or PUT request.
 
 ## Key concepts
@@ -57,6 +59,12 @@ const response = await fetch("/api/notes", {
 });
 const saved = await response.json();
 ```
+
+**Try it yourself:**
+
+1. Open your notes page in the browser (it needs the `#notes` list and `#note-form` from the HTML lesson).
+2. Open developer tools with F12 and go to the Console tab.
+3. Paste the code and press Enter, or add it in a `<script>` tag at the end of the page.
 
 ## Try it
 

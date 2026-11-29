@@ -17,6 +17,8 @@ estimatedEffort: about 30 min
 
 Module: [GitHub workflow](../modules/module-github-workflow.md)
 
+_Where this fits: Milestones 2 to 4 built software on your own. Milestone 5 is about building it with a team, starting with branches, which let several people work at once._
+
 Branches let you work on a change without disturbing `main`, so several people can work at once safely.
 
 ## Key concepts
@@ -56,6 +58,11 @@ git switch -c feature/add-due-dates
 git commit -am "Add due dates to tasks"
 git push -u origin feature/add-due-dates
 ```
+
+**Try it yourself:**
+
+1. Open a terminal: PowerShell on Windows, Terminal on macOS.
+2. Run the commands one line at a time and read the output of each.
 
 ## Try it
 

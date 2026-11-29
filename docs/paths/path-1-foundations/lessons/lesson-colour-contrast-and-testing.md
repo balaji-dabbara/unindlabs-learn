@@ -17,6 +17,8 @@ estimatedEffort: about 25 min
 
 Module: [Accessibility fundamentals](../modules/module-accessibility-fundamentals.md)
 
+_Where this fits: With structure and keyboard access in place, the last checks are visual contrast and testing the whole page with tools and by hand._
+
 Text must have enough contrast to be readable, and information must not rely on colour alone. Automated checks catch many problems quickly.
 
 ## Key concepts
@@ -73,6 +75,11 @@ button:focus-visible {
   outline-offset: 2px;
 }
 ```
+
+**Try it yourself:**
+
+1. Put the CSS inside a `<style>` tag in the `<head>` of your `index.html`, or in a `styles.css` file linked with `<link rel="stylesheet" href="styles.css">`.
+2. Reload the page, then resize the window (or use device mode in developer tools) to see the effect.
 
 ## Try it
 

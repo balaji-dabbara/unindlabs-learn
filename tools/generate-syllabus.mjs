@@ -208,6 +208,7 @@ async function renderIndex(p, dir) {
     "",
     "## Syllabus",
     "",
+    ...(p.setup ? ["- [Before you start: set up your tools](setup.md)"] : []),
     `- [Full syllabus](syllabus.md)`,
     `- On the learning platform: <${learnUrl(p)}>`,
     "",
@@ -342,6 +343,7 @@ function renderLesson(p, m, mod, topic) {
     "",
     `Module: [${mod.title}](../modules/${ids(p, m, mod).moduleId}.md)`,
     "",
+    ...(content.leadIn ? [`_Where this fits: ${content.leadIn}_`, ""] : []),
     content.overview,
     "",
     "## Key concepts",
@@ -361,6 +363,7 @@ function renderLesson(p, m, mod, topic) {
             example.text,
             "",
             ...(example.code ? ["```" + (example.code.language === "text" ? "" : example.code.language), example.code.source, "```", ""] : []),
+            ...(example.code?.run?.length ? ["**Try it yourself:**", "", numbered(example.code.run), ""] : []),
           ]),
         ]
       : []),
@@ -458,6 +461,33 @@ for (const p of syllabus.paths) {
   }
 }
 
+function renderSetup(p) {
+  const lines = [
+    banner,
+    "",
+    `# Before you start: set up your tools (Path ${p.number})`,
+    "",
+    p.setup.intro,
+    "",
+  ];
+  p.setup.items.forEach((item, index) => {
+    lines.push(
+      `## ${index + 1}. ${item.title}${item.required ? " (required)" : ""}`,
+      "",
+      item.why,
+      "",
+      numbered(item.steps),
+      "",
+      `**Check it works:** ${/[.!?]$/.test(item.verify) ? item.verify : "`" + item.verify + "`"}`,
+      "",
+      list(item.links.map(([title, url]) => `[${title}](${url})`)),
+      "",
+    );
+  });
+  lines.push(`Track your setup on the learning platform: <${learnUrl(p, "/setup")}>`, "");
+  return lines.join("\n");
+}
+
 /** Every file this generator owns, keyed by absolute path. */
 const outputs = new Map();
 const add = (dir, rel, content) => outputs.set(path.join(pathsDir, dir, rel), content);
@@ -466,6 +496,7 @@ for (const p of syllabus.paths) {
   const dir = dirs.find((name) => name.startsWith(`path-${p.number}-`));
   if (!dir) throw new Error(`No docs/paths/path-${p.number}-* folder for ${p.id}`);
   add(dir, "syllabus.md", renderSyllabus(p));
+  if (p.setup) add(dir, "setup.md", renderSetup(p));
   add(dir, "index.md", await renderIndex(p, dir));
   add(dir, `capstone/${capstoneId(p)}.md`, renderCapstone(p));
   p.milestones.forEach((m, i) => {

@@ -17,6 +17,8 @@ estimatedEffort: about 25 min
 
 Module: [Software engineering workflow](../modules/module-software-engineering-workflow.md)
 
+_Where this fits: With a plan and clear acceptance criteria, it is time to build. This lesson shows how professionals build in small, safe steps._
+
 Building is writing the code and turning it into something that runs. Professionals build in small steps, saving each step in version control.
 
 ## Key concepts
@@ -65,6 +67,11 @@ git commit -m "Print welcome message"
 git commit -m "Read the student name from input"
 git commit -m "Reject empty names with a clear message"
 ```
+
+**Try it yourself:**
+
+1. Open a terminal: PowerShell on Windows, Terminal on macOS.
+2. Run the commands one line at a time and read the output of each.
 
 ## Try it
 

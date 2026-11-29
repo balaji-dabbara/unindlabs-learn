@@ -17,6 +17,8 @@ estimatedEffort: about 35 min
 
 Module: [Types of applications](../modules/module-types-of-applications.md)
 
+_Where this fits: Web and mobile apps both call backend APIs. Some applications are only an API, with no screen at all, and this lesson looks at that type._
+
 Some applications have no screen at all: they are APIs that other software calls. Weather data, payments and maps are all delivered to other apps through APIs.
 
 ## Key concepts
@@ -74,6 +76,11 @@ An API endpoint such as `GET /forecast?city=Hyderabad` might return JSON like th
   "rainChance": 0.1
 }
 ```
+
+**Try it yourself:**
+
+1. Save it as `example.json` in VS Code.
+2. Right-click and choose Format Document. VS Code underlines any syntax error in red.
 
 ## Try it
 

@@ -17,6 +17,8 @@ estimatedEffort: about 15 min
 
 Module: [Types of applications](../modules/module-types-of-applications.md)
 
+_Where this fits: APIs answer requests straight away. Some work is too slow for that, so it moves into background services that run out of sight._
+
 Background services run without a user watching: sending emails, resizing images or cleaning up old data on a schedule. They keep applications responsive by doing slow work out of sight.
 
 ## Key concepts
@@ -81,6 +83,12 @@ public class ReminderWorker : BackgroundService
     }
 }
 ```
+
+**Try it yourself:**
+
+1. In a terminal: `dotnet new worker -o TryWorker`, then `cd TryWorker` and `code .`.
+2. Add a file `ReminderWorker.cs` with the code above, and in `Program.cs` replace `AddHostedService<Worker>()` with `AddHostedService<ReminderWorker>()`.
+3. Run it with `dotnet run`, watch a message appear every minute, then stop it with Ctrl+C.
 
 ## Try it
 

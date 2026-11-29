@@ -17,6 +17,8 @@ estimatedEffort: about 25 min
 
 Module: [API integration](../modules/module-api-integration.md)
 
+_Where this fits: With developer tools ready to help, you can connect your page to a real API. The first step is fetching data when the page loads._
+
 Pages load data from APIs with `fetch`, then display it. This is how a static page becomes a real application.
 
 ## Key concepts
@@ -60,6 +62,12 @@ async function loadNotes() {
   }));
 }
 ```
+
+**Try it yourself:**
+
+1. Open your notes page in the browser (it needs the `#notes` list and `#note-form` from the HTML lesson).
+2. Open developer tools with F12 and go to the Console tab.
+3. Paste the code and press Enter, or add it in a `<script>` tag at the end of the page.
 
 ### Infinite scroll
 

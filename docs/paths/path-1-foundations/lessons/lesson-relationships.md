@@ -17,6 +17,8 @@ estimatedEffort: about 25 min
 
 Module: [Relational databases](../modules/module-relational-databases.md)
 
+_Where this fits: Foreign keys link one table to another. This lesson uses them to model real relationships, such as students taking courses._
+
 Relationships connect tables, such as students enrolling in courses. Modelling them correctly avoids duplicated and inconsistent data.
 
 ## Key concepts
@@ -62,6 +64,12 @@ FROM student s
 JOIN enrolment e ON e.student_id = s.id
 ORDER BY s.name;
 ```
+
+**Try it yourself:**
+
+1. Install SQLite: `winget install --id SQLite.SQLite -e` on Windows, or `brew install sqlite` on macOS.
+2. Open a practice database: `sqlite3 practice.db`.
+3. Paste the statements and press Enter. Run the CREATE TABLE examples from earlier lessons first if a table is missing.
 
 ### Customers and orders
 

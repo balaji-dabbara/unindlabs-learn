@@ -17,6 +17,8 @@ estimatedEffort: about 25 min
 
 Module: [Monitoring basics](../modules/module-monitoring-basics.md)
 
+_Where this fits: Logs record what happened. Good error handling decides what users see when something fails, while the details go to the logs._
+
 Every application has errors. Handling them well means users see a friendly message while engineers get the details.
 
 ## Key concepts
@@ -67,6 +69,12 @@ app.UseExceptionHandler(errorApp => errorApp.Run(async context =>
     await context.Response.WriteAsJsonAsync(new { message = "Something went wrong. Please try again." });
 }));
 ```
+
+**Try it yourself:**
+
+1. In a terminal: `dotnet new web -o TryApi`, then `cd TryApi` and `code .`.
+2. In `Program.cs`, add the exception handler after `builder.Build()`, plus an endpoint that throws, such as `app.MapGet("/boom", () => { throw new Exception("Test"); });`. Call `/boom` to see the friendly message.
+3. Run it with `dotnet run` and open the URL it prints, or call it from a `.http` file.
 
 ## Try it
 

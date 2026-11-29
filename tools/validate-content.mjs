@@ -144,6 +144,15 @@ for (const p of syllabus.paths) {
   }
   const cap = p.capstoneBrief;
   if (!cap?.title || !cap.scenario || cap.scenario.length < 60) fail(`${p.id} needs a capstone brief with a title and a scenario`);
+  // Optional "Before you start" setup guide.
+  for (const item of p.setup?.items || []) {
+    const where = `${p.id} setup "${item.title ?? item.id}"`;
+    if (!item.id || !item.title || !item.why || !item.verify) fail(`${where} needs an id, title, why and a verify check`);
+    if (!Array.isArray(item.steps) || !item.steps.length) fail(`${where} needs install steps`);
+    if (!Array.isArray(item.links) || !item.links.length || !item.links.every((l) => Array.isArray(l) && l.length === 2 && /^https:\/\//.test(l[1]))) {
+      fail(`${where} needs official links as [title, https URL]`);
+    }
+  }
   if (!Array.isArray(cap?.phases) || cap.phases.length < 3) fail(`${p.id} capstone brief needs at least 3 phases`);
   if (!Array.isArray(cap?.rubric) || cap.rubric.length < 4) fail(`${p.id} capstone brief needs at least 4 rubric items`);
 
@@ -173,7 +182,13 @@ for (const p of syllabus.paths) {
       if (example.code && (!codeLanguages.includes(example.code.language) || !example.code.source?.trim())) {
         fail(`${where} example "${example.title}" needs code in one of: ${codeLanguages.join(", ")}`);
       }
+      // On paths that require examples, every runnable snippet says how to try it.
+      if (p.examplesRequired && example.code && example.code.language !== "text" && !example.code.run?.length) {
+        fail(`${where} example "${example.title}" needs "run" steps so learners can try it`);
+      }
     }
+    // Lead-ins connect each lesson to the one before it.
+    if (p.leadInsRequired && (!lesson.leadIn || lesson.leadIn.length < 40)) fail(`${where} needs a lead-in connecting it to the previous lesson`);
     for (const ref of lesson.references || []) {
       if (!Array.isArray(ref) || ref.length !== 2 || !ref[0] || !/^https:\/\//.test(ref[1])) fail(`${where} references must be [title, https URL]`);
     }

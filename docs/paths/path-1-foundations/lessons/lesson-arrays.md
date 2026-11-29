@@ -17,6 +17,8 @@ estimatedEffort: about 25 min
 
 Module: [Working with data](../modules/module-working-with-data.md)
 
+_Where this fits: So far each variable has held one value. Real programs handle many values at once, and arrays are the simplest way to hold them._
+
 An array holds a fixed number of values of the same type, each at a numbered position. It is the simplest collection.
 
 ## Key concepts
@@ -64,6 +66,12 @@ Console.WriteLine(temps[0]);        // Monday: 31
 Console.WriteLine(temps.Length);    // 7
 Console.WriteLine(temps.Max());     // 35
 ```
+
+**Try it yourself:**
+
+1. In a terminal: `dotnet new console -o TryIt`, then `cd TryIt`.
+2. Open the folder in VS Code (`code .`) and replace everything in `Program.cs` with the code above.
+3. Run it with `dotnet run` and compare the output with the comments.
 
 ## Try it
 

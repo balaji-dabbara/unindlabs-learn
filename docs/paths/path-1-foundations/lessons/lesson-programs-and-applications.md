@@ -17,6 +17,8 @@ estimatedEffort: about 30 min
 
 Module: [How software works](../modules/module-how-software-works.md)
 
+_Where this fits: Welcome to Path 1. Before installing anything or writing code, we start with the big picture: what software actually is, beginning with the difference between a program and an application._
+
 A program is a set of instructions a computer follows. An application is one or more programs packaged to solve a problem for people. Knowing the difference helps you see what you are really building.
 
 ## Key concepts
@@ -72,6 +74,12 @@ The smallest C# program is a single file with one instruction. A real applicatio
 ```csharp
 Console.WriteLine("Hello from my first program!");
 ```
+
+**Try it yourself:**
+
+1. In a terminal: `dotnet new console -o TryIt`, then `cd TryIt`.
+2. Open the folder in VS Code (`code .`) and replace everything in `Program.cs` with the code above.
+3. Run it with `dotnet run` and compare the output with the comments.
 
 ## Try it
 

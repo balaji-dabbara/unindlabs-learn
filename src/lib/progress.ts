@@ -24,7 +24,7 @@ export function readProgress(pathId: string): string[] {
 
 export function writeProgress(pathId: string, ids: string[]) {
   localStorage.setItem(key(pathId), JSON.stringify([...new Set(ids)]));
-  window.dispatchEvent(new CustomEvent(changeEvent, { detail: pathId }));
+  window.dispatchEvent(new window.CustomEvent(changeEvent, { detail: pathId }));
 }
 
 /** Completed ids for a path, kept in sync across components and browser tabs. */

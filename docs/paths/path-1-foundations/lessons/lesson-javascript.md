@@ -17,6 +17,8 @@ estimatedEffort: about 25 min
 
 Module: [Front-end foundations](../modules/module-front-end-foundations.md)
 
+_Where this fits: Your page has structure and style, but it cannot react yet. JavaScript makes it respond to what users do._
+
 JavaScript makes pages interactive. You already know programming from C#, so this lesson focuses on what is different in the browser.
 
 ## Key concepts
@@ -61,6 +63,12 @@ form.addEventListener("submit", (event) => {
   form.reset();
 });
 ```
+
+**Try it yourself:**
+
+1. Open your notes page in the browser (it needs the `#notes` list and `#note-form` from the HTML lesson).
+2. Open developer tools with F12 and go to the Console tab.
+3. Paste the code and press Enter, or add it in a `<script>` tag at the end of the page.
 
 ## Try it
 

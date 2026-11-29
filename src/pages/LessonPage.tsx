@@ -46,6 +46,9 @@ export function LessonPage({ path }: { path: Path }) {
           <p className="lesson-meta">
             {formatMinutes(lesson.content.minutes)} · {path.level} · {complete ? 'Completed ✓' : 'Not completed yet'} · Milestone {milestoneNumber}: {lowerFirst(milestone.goal)}
           </p>
+          {lesson.content.leadIn && (
+            <p className="lead-in"><span>Where this fits</span> {rich(lesson.content.leadIn)}</p>
+          )}
           {module.intro &&
             (position === 0 ? (
               <section className="module-intro" aria-labelledby="module-intro-heading">

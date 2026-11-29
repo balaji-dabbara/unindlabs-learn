@@ -17,6 +17,8 @@ estimatedEffort: about 15 min
 
 Module: [Problem solving](../modules/module-problem-solving.md)
 
+_Where this fits: Pseudocode describes logic in words. Flowcharts draw the same logic, which makes decisions and loops easier to see and discuss._
+
 Flowcharts draw logic as boxes and arrows, which makes decisions and loops easy to see and discuss with others.
 
 ## Key concepts

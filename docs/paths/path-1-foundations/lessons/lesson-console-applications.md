@@ -17,6 +17,8 @@ estimatedEffort: about 25 min
 
 Module: [Types of applications](../modules/module-types-of-applications.md)
 
+_Where this fits: You now know how the parts of an application fit together. Next we look at the different shapes applications come in, starting with the simplest one, which is also the first you will build._
+
 Console applications run in a terminal and talk to the user with text. They are the simplest kind of program to build, which makes them perfect for learning and for developer tools.
 
 ## Key concepts
@@ -59,6 +61,12 @@ Console.Write("What is your name? ");
 string? name = Console.ReadLine();
 Console.WriteLine($"Hello, {name}!");
 ```
+
+**Try it yourself:**
+
+1. In a terminal: `dotnet new console -o TryIt`, then `cd TryIt`.
+2. Open the folder in VS Code (`code .`) and replace everything in `Program.cs` with the code above.
+3. Run it with `dotnet run` and compare the output with the comments.
 
 ## Try it
 

@@ -17,6 +17,8 @@ estimatedEffort: about 20 min
 
 Module: [GitHub workflow](../modules/module-github-workflow.md)
 
+_Where this fits: Pull requests exist so that others can review your work. This lesson is about giving and receiving that feedback well._
+
 Code review catches bugs and spreads knowledge, but only if feedback is given and received well.
 
 ## Key concepts

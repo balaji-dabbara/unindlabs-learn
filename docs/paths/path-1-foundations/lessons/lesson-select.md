@@ -17,6 +17,8 @@ estimatedEffort: about 25 min
 
 Module: [SQL fundamentals](../modules/module-sql-fundamentals.md)
 
+_Where this fits: Your data model is designed and built. SQL is how programs talk to it, and the statement you will use most is SELECT, for asking questions._
+
 `SELECT` asks the database a question and returns the matching rows. It is the SQL statement you will write most often.
 
 ## Key concepts
@@ -67,6 +69,12 @@ WHERE l.returned_on IS NULL
   AND l.due_on < DATE('now')
 ORDER BY l.due_on;
 ```
+
+**Try it yourself:**
+
+1. Install SQLite: `winget install --id SQLite.SQLite -e` on Windows, or `brew install sqlite` on macOS.
+2. Open a practice database: `sqlite3 practice.db`.
+3. Paste the statements and press Enter. Run the CREATE TABLE examples from earlier lessons first if a table is missing.
 
 ## Try it
 

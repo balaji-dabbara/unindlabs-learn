@@ -17,6 +17,8 @@ estimatedEffort: about 30 min
 
 Module: [Problem solving](../modules/module-problem-solving.md)
 
+_Where this fits: Once a problem is in steps, it helps to see its shape. Almost every program follows the same one: input, process, output._
+
 Almost every program follows the same shape: take input, process it, produce output. Naming each part makes any problem easier to solve.
 
 ## Key concepts
@@ -67,6 +69,12 @@ decimal share = Math.Round(total / people, 2);
 // Output
 Console.WriteLine($"Each person pays ₹{share}");
 ```
+
+**Try it yourself:**
+
+1. In a terminal: `dotnet new console -o TryIt`, then `cd TryIt`.
+2. Open the folder in VS Code (`code .`) and replace everything in `Program.cs` with the code above.
+3. Run it with `dotnet run` and compare the output with the comments.
 
 ## Try it
 

@@ -17,6 +17,8 @@ estimatedEffort: about 25 min
 
 Module: [Problem solving](../modules/module-problem-solving.md)
 
+_Where this fits: You can describe what a program takes in and gives out. Pseudocode lets you write the processing steps clearly, in plain language, before any syntax._
+
 Pseudocode is a plain-language description of an algorithm. It lets you get the logic right before worrying about syntax.
 
 ## Key concepts
@@ -78,6 +80,12 @@ foreach (int mark in marks)
 }
 Console.WriteLine(highest); // 91
 ```
+
+**Try it yourself:**
+
+1. In a terminal: `dotnet new console -o TryIt`, then `cd TryIt`.
+2. Open the folder in VS Code (`code .`) and replace everything in `Program.cs` with the code above.
+3. Run it with `dotnet run` and compare the output with the comments.
 
 ## Try it
 

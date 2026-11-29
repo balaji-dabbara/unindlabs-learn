@@ -17,6 +17,8 @@ estimatedEffort: about 30 min
 
 Module: [Working with data](../modules/module-working-with-data.md)
 
+_Where this fits: Lists keep items in order. Dictionaries let you find an item instantly by a key, such as a mark by a student’s name._
+
 A dictionary stores pairs of keys and values, so you can look things up instantly by key, such as a mark by a student’s name.
 
 ## Key concepts
@@ -73,6 +75,12 @@ if (areas.TryGetValue("500081", out string? area))
 else
     Console.WriteLine("Unknown PIN code");
 ```
+
+**Try it yourself:**
+
+1. In a terminal: `dotnet new console -o TryIt`, then `cd TryIt`.
+2. Open the folder in VS Code (`code .`) and replace everything in `Program.cs` with the code above.
+3. Run it with `dotnet run` and compare the output with the comments.
 
 ## Try it
 

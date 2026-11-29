@@ -17,6 +17,8 @@ estimatedEffort: about 15 min
 
 Module: [Product delivery](../modules/module-product-delivery.md)
 
+_Where this fits: Feedback is only useful if you act on it. Iteration turns it into small improvements, the same cycle you met in the very first lessons, and the habit you will take into your capstone and Path 2._
+
 Iteration means improving a product in small cycles: build, release, learn, improve. Real products are never finished; they get better step by step.
 
 ## Key concepts

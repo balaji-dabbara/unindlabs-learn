@@ -17,6 +17,8 @@ estimatedEffort: about 30 min
 
 Module: [Monitoring basics](../modules/module-monitoring-basics.md)
 
+_Where this fits: Once an app is live, you need to know what it is doing. Logs are the first thing engineers reach for._
+
 Logs are messages your application writes about what it is doing. In production they are often the only way to know what happened.
 
 ## Key concepts
@@ -57,6 +59,12 @@ app.MapPost("/api/tasks", (TaskInput input, ILogger<Program> logger) =>
     // ...
 });
 ```
+
+**Try it yourself:**
+
+1. In a terminal: `dotnet new web -o TryApi`, then `cd TryApi` and `code .`.
+2. In `Program.cs`, add `record TaskInput(string Title);` at the end of the file and the endpoint above before `app.Run();`. Watch the terminal for the log line when you call it.
+3. Run it with `dotnet run` and open the URL it prints, or call it from a `.http` file.
 
 ## Try it
 

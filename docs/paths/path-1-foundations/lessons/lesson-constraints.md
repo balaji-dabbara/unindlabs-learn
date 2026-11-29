@@ -17,6 +17,8 @@ estimatedEffort: about 25 min
 
 Module: [Data modelling](../modules/module-data-modelling.md)
 
+_Where this fits: With entities and attributes designed, constraints make the database enforce your rules itself, even when application code has a bug._
+
 Constraints are rules the database enforces, such as ‘every book has a title’. They protect your data even when application code has bugs.
 
 ## Key concepts
@@ -71,6 +73,12 @@ CREATE TABLE loan (
     CHECK (due_on > borrowed_on)
 );
 ```
+
+**Try it yourself:**
+
+1. Install SQLite: `winget install --id SQLite.SQLite -e` on Windows, or `brew install sqlite` on macOS.
+2. Open a practice database: `sqlite3 practice.db`.
+3. Paste the statements and press Enter. Run the CREATE TABLE examples from earlier lessons first if a table is missing.
 
 ## Try it
 

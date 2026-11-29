@@ -40,11 +40,27 @@ type RawPath = Omit<Path, 'milestones'> & { milestones: RawMilestone[] };
 
 export type CodeLanguage = 'csharp' | 'sql' | 'html' | 'css' | 'javascript' | 'json' | 'http' | 'bash' | 'yaml' | 'markdown' | 'text';
 
+/** One tool to install before the path starts. */
+export type SetupItem = {
+  id: string;
+  title: string;
+  why: string;
+  required: boolean;
+  /** Official download and setup pages, as [title, url]. */
+  links: [string, string][];
+  steps: string[];
+  /** A command (or check) that proves the tool works. */
+  verify: string;
+};
+
+export type PathSetup = { intro: string; items: SetupItem[] };
+
 /** A real-world example: a product or platform people know, and an optional code snippet. */
 export type LessonExample = {
   title: string;
   text: string;
-  code?: { language: CodeLanguage; source: string };
+  /** Minimal steps to try the code yourself. */
+  code?: { language: CodeLanguage; source: string; run?: string[] };
 };
 
 /** The teaching content of one lesson. */
@@ -60,6 +76,8 @@ export type LessonContent = {
   minutes: number;
   /** Real-world examples relating the concept to products and platforms, with code where it helps. */
   examples?: LessonExample[];
+  /** One or two sentences connecting this lesson to the one before it. */
+  leadIn?: string;
 };
 
 export type LessonDiagram =
@@ -180,6 +198,10 @@ export type Path = {
   examplesRequired?: boolean;
   /** When true, the validator requires an introduction for every module in the path. */
   moduleIntrosRequired?: boolean;
+  /** When true, the validator requires a lead-in for every lesson in the path. */
+  leadInsRequired?: boolean;
+  /** "Before you start" setup guide: the minimum tools to install before the first milestone. */
+  setup?: PathSetup;
 };
 
 export const slugify = (text: string) =>

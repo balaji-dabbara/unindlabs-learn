@@ -17,6 +17,8 @@ estimatedEffort: about 35 min
 
 Module: [Learning with AI](../modules/module-learning-with-ai.md)
 
+_Where this fits: Better prompts give better answers, but even good answers can be wrong. This lesson teaches you to check them before you rely on them._
+
 AI assistants can be confidently wrong. Checking their answers against running code and official documentation is a core professional habit.
 
 ## Key concepts
@@ -69,6 +71,12 @@ int count = 2;
 double average = total / count;   // 3, not 3.5!
 double fixedAverage = (double)total / count; // 3.5
 ```
+
+**Try it yourself:**
+
+1. In a terminal: `dotnet new console -o TryIt`, then `cd TryIt`.
+2. Open the folder in VS Code (`code .`) and replace everything in `Program.cs` with the code above.
+3. Run it with `dotnet run` and compare the output with the comments.
 
 ## Try it
 

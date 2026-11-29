@@ -17,6 +17,8 @@ estimatedEffort: about 25 min
 
 Module: [Deployment concepts](../modules/module-deployment-concepts.md)
 
+_Where this fits: Hosting gives your app somewhere to run. CI/CD gets every change there automatically, building and testing it on the way._
+
 CI/CD automates building, testing and deploying every change, so releases are frequent, safe and boring.
 
 ## Key concepts
@@ -71,9 +73,15 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-dotnet@v4
         with:
-          dotnet-version: 8.0.x
+          dotnet-version: 10.0.x
       - run: dotnet test
 ```
+
+**Try it yourself:**
+
+1. In your repository, save the file as `.github/workflows/ci.yml`.
+2. Commit and push it to GitHub.
+3. Open the Actions tab of your repository on GitHub and watch the workflow run.
 
 ### Pipelines on each cloud
 

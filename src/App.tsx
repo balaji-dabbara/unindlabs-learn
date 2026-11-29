@@ -5,6 +5,7 @@ import { HomePage } from './pages/HomePage';
 import { LabPage } from './pages/LabPage';
 import { LessonPage } from './pages/LessonPage';
 import { PathPage } from './pages/PathPage';
+import { SetupPage } from './pages/SetupPage';
 import { ResourcesPage } from './pages/ResourcesPage';
 
 /** Launchpad links to `/academy/<launchpadId>`; send them to the matching LMS path. */
@@ -35,6 +36,7 @@ export default function App() {
         {paths.map((path) => (
           <Route key={path.id}>
             <Route path={`/paths/${path.id}`} element={<PathPage path={path} />} />
+            <Route path={`/paths/${path.id}/setup`} element={<SetupPage path={path} />} />
             <Route path={`/paths/${path.id}/lessons/:lessonId`} element={<LessonPage path={path} />} />
             <Route path={`/paths/${path.id}/labs/:moduleId`} element={<LabPage path={path} />} />
           </Route>

@@ -17,6 +17,8 @@ estimatedEffort: about 15 min
 
 Module: [SQL fundamentals](../modules/module-sql-fundamentals.md)
 
+_Where this fits: Data changes over time: a book is returned, a task is completed. UPDATE changes existing rows, and getting its WHERE clause right matters._
+
 `UPDATE` changes existing rows, such as marking a book as returned. Getting the `WHERE` clause right is critical.
 
 ## Key concepts
@@ -64,6 +66,12 @@ UPDATE loan
 SET returned_on = DATE('now')
 WHERE id = 7;
 ```
+
+**Try it yourself:**
+
+1. Install SQLite: `winget install --id SQLite.SQLite -e` on Windows, or `brew install sqlite` on macOS.
+2. Open a practice database: `sqlite3 practice.db`.
+3. Paste the statements and press Enter. Run the CREATE TABLE examples from earlier lessons first if a table is missing.
 
 ## Try it
 

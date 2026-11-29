@@ -17,6 +17,8 @@ estimatedEffort: about 25 min
 
 Module: [How software works](../modules/module-how-software-works.md)
 
+_Where this fits: Backends, databases and services all need computers to run on. Today those computers are usually in the cloud, which is where this lesson takes you._
+
 The cloud means running software on computers in someone else’s data centre, paying for what you use. Most modern applications are hosted in the cloud rather than on servers a company owns.
 
 ## Key concepts

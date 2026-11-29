@@ -17,6 +17,8 @@ estimatedEffort: about 30 min
 
 Module: [Types of applications](../modules/module-types-of-applications.md)
 
+_Where this fits: The last application type is the newest: applications built around AI models. They are built from the same parts as everything else, plus one more service._
+
 AI applications use models, such as large language models, to understand text, answer questions or generate content. They are built like other apps, with an extra service: the model.
 
 ## Key concepts

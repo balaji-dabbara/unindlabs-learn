@@ -17,6 +17,8 @@ estimatedEffort: about 30 min
 
 Module: [Programming fundamentals](../modules/module-programming-fundamentals.md)
 
+_Where this fits: Your plans are ready to become C#. The first building block is the variable, a named place to keep the values your plan works with._
+
 A variable is a named place to store a value that your program can read and change. Good names make code easy to understand.
 
 ## Key concepts
@@ -65,6 +67,12 @@ int marks = 72;
 marks = marks + 5; // now 77
 Console.WriteLine($"{name} ({age}) scored {marks}");
 ```
+
+**Try it yourself:**
+
+1. In a terminal: `dotnet new console -o TryIt`, then `cd TryIt`.
+2. Open the folder in VS Code (`code .`) and replace everything in `Program.cs` with the code above.
+3. Run it with `dotnet run` and compare the output with the comments.
 
 ## Try it
 

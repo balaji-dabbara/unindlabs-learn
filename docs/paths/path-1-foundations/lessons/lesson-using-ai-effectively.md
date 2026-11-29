@@ -17,6 +17,8 @@ estimatedEffort: about 15 min
 
 Module: [Learning with AI](../modules/module-learning-with-ai.md)
 
+_Where this fits: Your workstation is ready. The last tool to learn is the AI assistant you installed, and the first skill is using it to learn rather than to avoid learning._
+
 AI assistants can explain code, suggest fixes and answer questions, which speeds up learning. Used well they are a patient tutor; used badly they stop you learning.
 
 ## Key concepts

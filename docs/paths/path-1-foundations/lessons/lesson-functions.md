@@ -17,6 +17,8 @@ estimatedEffort: about 25 min
 
 Module: [Programming fundamentals](../modules/module-programming-fundamentals.md)
 
+_Where this fits: Your programs can now store, decide and repeat. Functions let you name a piece of that logic and reuse it, which keeps programs readable as they grow._
+
 Functions (methods in C#) give a name to a piece of logic so you can reuse and test it. Small functions make programs easier to read and change.
 
 ## Key concepts
@@ -65,6 +67,12 @@ static decimal DeliveryFee(decimal basket) =>
 Console.WriteLine(DeliveryFee(240m)); // 0
 Console.WriteLine(DeliveryFee(150m)); // 30
 ```
+
+**Try it yourself:**
+
+1. In a terminal: `dotnet new console -o TryIt`, then `cd TryIt`.
+2. Open the folder in VS Code (`code .`) and replace everything in `Program.cs` with the code above.
+3. Run it with `dotnet run` and compare the output with the comments.
 
 ## Try it
 

@@ -17,6 +17,8 @@ estimatedEffort: about 15 min
 
 Module: [AI-assisted development](../modules/module-ai-assisted-development.md)
 
+_Where this fits: AI can draft tests; it can also draft documentation. As with tests, your job is to make sure what it writes is true._
+
 AI can draft documentation from your code in seconds. Your job is to make sure it is accurate, clear and useful to the reader.
 
 ## Key concepts
@@ -65,6 +67,11 @@ AI can draft these; you check every word against the code.
 /// </summary>
 public bool IsOverdue(DateOnly today) => !Done && DueOn < today;
 ```
+
+**Try it yourself:**
+
+1. Add the method to a `TaskItem` class in your Task Tracker project.
+2. Hover over a call to `IsOverdue` in VS Code: the summary appears as a tooltip.
 
 ## Try it
 

@@ -17,6 +17,8 @@ estimatedEffort: about 35 min
 
 Module: [Debugging fundamentals](../modules/module-debugging-fundamentals.md)
 
+_Where this fits: You can now write real programs, which means you will also meet real errors. Fixing them starts with reading what the error message tells you._
+
 Error messages tell you what went wrong and where. Reading them carefully is the fastest way to fix most bugs.
 
 ## Key concepts

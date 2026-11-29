@@ -17,6 +17,8 @@ estimatedEffort: about 20 min
 
 Module: [How software works](../modules/module-how-software-works.md)
 
+_Where this fits: You have seen that an application is several programs working together. The most common way to split those programs is into three layers, and this lesson introduces them._
+
 Most applications have three layers: the frontend people see, the backend that holds the rules, and the database that stores data. Every feature you build touches at least one of them.
 
 ## Key concepts

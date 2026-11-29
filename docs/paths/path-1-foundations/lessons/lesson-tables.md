@@ -17,6 +17,8 @@ estimatedEffort: about 25 min
 
 Module: [Relational databases](../modules/module-relational-databases.md)
 
+_Where this fits: Milestone 2 kept data inside your program, which disappears when it stops. Milestone 3 stores data so it lasts and can be shared, starting with database tables._
+
 A relational database stores data in tables, each about one kind of thing, such as students or books. Tables are the foundation of almost every business application.
 
 ## Key concepts
@@ -55,6 +57,12 @@ CREATE TABLE student (
     joined_on TEXT
 );
 ```
+
+**Try it yourself:**
+
+1. Install SQLite: `winget install --id SQLite.SQLite -e` on Windows, or `brew install sqlite` on macOS.
+2. Open a practice database: `sqlite3 practice.db`.
+3. Paste the statements and press Enter. Run the CREATE TABLE examples from earlier lessons first if a table is missing.
 
 ### Tables everywhere
 

@@ -17,6 +17,8 @@ estimatedEffort: about 30 min
 
 Module: [Browser developer tools](../modules/module-browser-developer-tools.md)
 
+_Where this fits: Developer tools show the page itself. The Network tab shows its conversations with servers, which matters as soon as the page calls an API._
+
 The Network tab shows every request a page makes, with its status, size and timing. It is the first place to look when data does not appear.
 
 ## Key concepts

@@ -17,6 +17,8 @@ estimatedEffort: about 25 min
 
 Module: [Software engineering workflow](../modules/module-software-engineering-workflow.md)
 
+_Where this fits: Once a change is built and tested, it has to reach users. Deploying is how working code gets from your laptop to production safely._
+
 Deploying puts a new version of software where users can reach it. Good teams make deployment automatic, repeatable and easy to undo.
 
 ## Key concepts

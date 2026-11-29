@@ -17,6 +17,8 @@ estimatedEffort: about 15 min
 
 Module: [Software engineering workflow](../modules/module-software-engineering-workflow.md)
 
+_Where this fits: After deployment the software is live, and the work changes from building to running it. Operating closes the loop and feeds the next plan._
+
 Operating means keeping software healthy after release: watching it, fixing problems and learning from users. Most of a product’s life is spent here.
 
 ## Key concepts

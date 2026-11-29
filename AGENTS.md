@@ -60,8 +60,14 @@ marketing site and should not be merged into the Launchpad repository.
   know (Uber, Amazon, Swiggy, UPI apps) and to Azure, AWS and Google Cloud, but describe products in
   general terms and never claim how a company built its systems. Code must be correct; standalone C#
   snippets should compile as a top-level program.
-- Paths can set `diagramsRequired` and `examplesRequired` to make diagrams and examples mandatory
-  for every lesson (Path 1 sets both).
+- Lessons can have a `leadIn` (one or two sentences connecting them to the previous lesson) so the
+  path reads as one story; modules can have an `intro`. Code examples carry `run` steps: the minimum
+  commands to try them (console app, web app, worker, xUnit, SQLite, browser and so on).
+- A path can have a `setup` guide (`/paths/<id>/setup`, Step 0): tools to install before the first
+  milestone, each with why, steps for Windows and macOS, official links and a check command. Verify
+  every link and package id before adding it.
+- Paths can set `diagramsRequired`, `examplesRequired`, `moduleIntrosRequired` and `leadInsRequired`
+  to make those mandatory for every lesson or module (Path 1 sets all four).
 - Every milestone project is a brief (`summary`, `title`, `problem`, `deliverables`, `evaluation`)
   and every path has a `capstoneBrief` (`title`, `scenario`, `phases`, `rubric`).
 - Every module ends with a **lab** (`modules[].lab`): a title, a brief, at least 3 tasks, at least 3

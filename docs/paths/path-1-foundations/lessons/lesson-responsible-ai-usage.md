@@ -17,6 +17,8 @@ estimatedEffort: about 25 min
 
 Module: [Learning with AI](../modules/module-learning-with-ai.md)
 
+_Where this fits: You can now prompt and verify. The last part of using AI is doing it responsibly: protecting data, being honest and owning what you submit._
+
 Responsible AI use means being honest about when you used it, protecting private data and owning the result.
 
 ## Key concepts

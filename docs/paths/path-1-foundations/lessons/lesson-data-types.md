@@ -17,6 +17,8 @@ estimatedEffort: about 20 min
 
 Module: [Programming fundamentals](../modules/module-programming-fundamentals.md)
 
+_Where this fits: Every variable holds a particular kind of value. Data types say which kind, and choosing the right one prevents a whole class of bugs._
+
 Every value has a type, such as a number, text or true/false. Types tell C# what you can do with a value and catch many mistakes early.
 
 ## Key concepts
@@ -70,6 +72,12 @@ if (int.TryParse(Console.ReadLine(), out int quantity))
 else
     Console.WriteLine("Please enter a whole number");
 ```
+
+**Try it yourself:**
+
+1. In a terminal: `dotnet new console -o TryIt`, then `cd TryIt`.
+2. Open the folder in VS Code (`code .`) and replace everything in `Program.cs` with the code above.
+3. Run it with `dotnet run` and compare the output with the comments.
 
 ## Try it
 

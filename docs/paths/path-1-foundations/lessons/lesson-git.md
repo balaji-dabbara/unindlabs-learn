@@ -17,6 +17,8 @@ estimatedEffort: about 35 min
 
 Module: [Developer setup](../modules/module-developer-setup.md)
 
+_Where this fits: You can now create and run programs. Before you write more, you need a way to save each working step, which is the job of Git._
+
 Git records the history of your project as a series of commits, so you can see what changed and undo mistakes. Every professional team uses it.
 
 ## Key concepts
@@ -64,6 +66,11 @@ git add Program.cs
 git commit -m "Add hello world program"
 git log --oneline
 ```
+
+**Try it yourself:**
+
+1. Open a terminal: PowerShell on Windows, Terminal on macOS.
+2. Run the commands one line at a time and read the output of each.
 
 ### Open-source at scale
 

@@ -17,6 +17,8 @@ estimatedEffort: about 25 min
 
 Module: [SQL fundamentals](../modules/module-sql-fundamentals.md)
 
+_Where this fits: You have now used all four SQL statements that change and read data. Together they are called CRUD, and the same four operations appear in every API you will build._
+
 Create, read, update and delete (CRUD) are the four basic things applications do with data. They map directly to SQL statements and API methods.
 
 ## Key concepts

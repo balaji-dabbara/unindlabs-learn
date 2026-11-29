@@ -17,6 +17,8 @@ estimatedEffort: about 25 min
 
 Module: [AI-assisted development](../modules/module-ai-assisted-development.md)
 
+_Where this fits: Your team workflow is in place. Now you bring the AI assistant into it, starting with drafting tests, while you stay in charge of what correct means._
+
 AI assistants can suggest test cases quickly, including edge cases you might miss. You still decide which tests are correct and useful.
 
 ## Key concepts
@@ -71,6 +73,12 @@ public void Task_with_empty_title_is_invalid()
     Assert.False(task.IsValid());
 }
 ```
+
+**Try it yourself:**
+
+1. Create a test project: `dotnet new xunit -o TryTests`, then `cd TryTests`.
+2. Add a `TaskItem` record with an `IsValid()` method (or reference your Task Tracker project), and paste the test into `UnitTest1.cs`.
+3. Run `dotnet test` and check the test passes for the right reason.
 
 ## Try it
 

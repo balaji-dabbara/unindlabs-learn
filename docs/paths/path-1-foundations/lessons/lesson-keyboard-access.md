@@ -17,6 +17,8 @@ estimatedEffort: about 25 min
 
 Module: [Accessibility fundamentals](../modules/module-accessibility-fundamentals.md)
 
+_Where this fits: Labels tell screen readers what things are. Keyboard access makes sure people who do not use a mouse can reach and use every control._
+
 Many people use a keyboard instead of a mouse. Every action on your page must work with Tab, Enter and Space.
 
 ## Key concepts
@@ -65,6 +67,11 @@ A `div` with a click handler cannot be reached with Tab; a `button` works with T
 <!-- Keyboard accessible -->
 <button type="button" onclick="addNote()">Add</button>
 ```
+
+**Try it yourself:**
+
+1. Save the code as `index.html` in a new folder.
+2. Open the file in your browser (double-click it, or drag it into a browser window).
 
 ## Try it
 

@@ -17,6 +17,8 @@ estimatedEffort: about 30 min
 
 Module: [Introduction to APIs](../modules/module-introduction-to-apis.md)
 
+_Where this fits: HTTP defines methods and status codes. Each conversation is a request and a response, and this lesson takes both apart._
+
 Every HTTP conversation is a request from a client and a response from a server. Understanding both halves is the key to building and debugging APIs.
 
 ## Key concepts
@@ -72,6 +74,12 @@ Content-Type: application/json
   "dueOn": "2026-12-05"
 }
 ```
+
+**Try it yourself:**
+
+1. In VS Code, install the REST Client extension (humao.rest-client).
+2. Save the request in a file ending in `.http`, changing the address to your own API if needed.
+3. Click “Send Request” above the request to see the response.
 
 ### What happens when you search
 

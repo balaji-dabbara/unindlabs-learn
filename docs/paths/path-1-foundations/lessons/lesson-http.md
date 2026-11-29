@@ -17,6 +17,8 @@ estimatedEffort: about 20 min
 
 Module: [Introduction to APIs](../modules/module-introduction-to-apis.md)
 
+_Where this fits: Your database is ready to be shared. Programs share data through APIs, which mostly speak HTTP, so this lesson looks at how HTTP works._
+
 HTTP is how browsers and apps talk to servers. Every request has a method, a URL and headers, and every response has a status code.
 
 ## Key concepts
@@ -59,6 +61,11 @@ Content-Type: application/json
 
 { "id": 7, "title": "Revise SQL", "done": false }
 ```
+
+**Try it yourself:**
+
+1. This shows the raw text of a request and its response, so there is nothing to run.
+2. To see real ones, open developer tools (F12), go to the Network tab, reload any page and click a request.
 
 ## Try it
 

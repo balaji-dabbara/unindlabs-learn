@@ -17,6 +17,8 @@ estimatedEffort: about 20 min
 
 Module: [Browser developer tools](../modules/module-browser-developer-tools.md)
 
+_Where this fits: Your page now has HTML, CSS and JavaScript. When something looks or behaves wrong, browser developer tools show you what is really happening._
+
 Every browser has built-in developer tools for inspecting pages, styles, scripts and requests. They are how web developers see what is really happening.
 
 ## Key concepts

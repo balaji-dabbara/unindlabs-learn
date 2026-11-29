@@ -17,6 +17,8 @@ estimatedEffort: about 25 min
 
 Module: [Professional engineering](../modules/module-professional-engineering.md)
 
+_Where this fits: A README explains what a project is and how to run it. A design note explains why it is built the way it is._
+
 A short design note records what you will build and why, so the team can catch problems before code is written.
 
 ## Key concepts
@@ -72,6 +74,11 @@ Design: add a due_on column; the API returns isOverdue.
 Decision: calculate isOverdue in the API, not the browser.
 Rejected: calculating in the browser, because phone clocks can be wrong.
 ```
+
+**Try it yourself:**
+
+1. Save it as a `.md` file in your repository, such as `README.md`.
+2. Preview it in VS Code with Ctrl+Shift+V (Cmd+Shift+V on macOS), or view it on GitHub.
 
 ## Try it
 
