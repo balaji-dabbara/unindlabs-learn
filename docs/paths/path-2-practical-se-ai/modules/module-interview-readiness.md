@@ -22,11 +22,11 @@ Part of [Deliver as a team: capstone](../milestones/milestone-team-capstone.md).
 
 ## Lessons
 
-1. [Data structures & algorithms practice](https://learn.unindlabs.com/paths/practical-ai/lessons/data-structures-and-algorithms-practice)
-2. [Complexity analysis (Big O)](https://learn.unindlabs.com/paths/practical-ai/lessons/complexity-analysis-big-o)
-3. [System design basics for interviews](https://learn.unindlabs.com/paths/practical-ai/lessons/system-design-basics-for-interviews)
-4. [Explaining your projects](https://learn.unindlabs.com/paths/practical-ai/lessons/explaining-your-projects)
-5. [Mock technical interviews](https://learn.unindlabs.com/paths/practical-ai/lessons/mock-technical-interviews)
+1. [Data structures & algorithms practice](../lessons/lesson-data-structures-and-algorithms-practice.md)
+2. [Complexity analysis (Big O)](../lessons/lesson-complexity-analysis-big-o.md)
+3. [System design basics for interviews](../lessons/lesson-system-design-basics-for-interviews.md)
+4. [Explaining your projects](../lessons/lesson-explaining-your-projects.md)
+5. [Mock technical interviews](../lessons/lesson-mock-technical-interviews.md)
 
 ## Module lab
 

@@ -20,9 +20,9 @@ Part of [Build APIs and data](../milestones/milestone-apis-and-data.md).
 
 ## Lessons
 
-1. [GitHub Actions basics](https://learn.unindlabs.com/paths/practical-ai/lessons/github-actions-basics)
-2. [Running tests on every pull request](https://learn.unindlabs.com/paths/practical-ai/lessons/running-tests-on-every-pull-request)
-3. [Branch protection & required checks](https://learn.unindlabs.com/paths/practical-ai/lessons/branch-protection-and-required-checks)
+1. [GitHub Actions basics](../lessons/lesson-github-actions-basics.md)
+2. [Running tests on every pull request](../lessons/lesson-running-tests-on-every-pull-request.md)
+3. [Branch protection & required checks](../lessons/lesson-branch-protection-and-required-checks.md)
 
 ## Module lab
 

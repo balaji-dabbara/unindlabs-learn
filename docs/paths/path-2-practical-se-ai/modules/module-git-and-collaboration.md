@@ -21,10 +21,10 @@ Part of [Code like a professional](../milestones/milestone-code-foundations.md).
 
 ## Lessons
 
-1. [Branching strategies](https://learn.unindlabs.com/paths/practical-ai/lessons/branching-strategies)
-2. [Pull requests on GitHub](https://learn.unindlabs.com/paths/practical-ai/lessons/pull-requests-on-github)
-3. [Code review](https://learn.unindlabs.com/paths/practical-ai/lessons/code-review)
-4. [Resolving conflicts](https://learn.unindlabs.com/paths/practical-ai/lessons/resolving-conflicts)
+1. [Branching strategies](../lessons/lesson-branching-strategies.md)
+2. [Pull requests on GitHub](../lessons/lesson-pull-requests-on-github.md)
+3. [Code review](../lessons/lesson-code-review.md)
+4. [Resolving conflicts](../lessons/lesson-resolving-conflicts.md)
 
 ## Module lab
 

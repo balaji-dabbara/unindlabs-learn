@@ -21,10 +21,10 @@ Part of [Automate delivery on Azure](../milestones/milestone-automate-delivery.m
 
 ## Lessons
 
-1. [GitHub Actions & Azure DevOps Pipelines](https://learn.unindlabs.com/paths/production-agentic/lessons/github-actions-and-azure-devops-pipelines)
-2. [Release strategies](https://learn.unindlabs.com/paths/production-agentic/lessons/release-strategies)
-3. [Rollbacks](https://learn.unindlabs.com/paths/production-agentic/lessons/rollbacks)
-4. [Feature flags](https://learn.unindlabs.com/paths/production-agentic/lessons/feature-flags)
+1. [GitHub Actions & Azure DevOps Pipelines](../lessons/lesson-github-actions-and-azure-devops-pipelines.md)
+2. [Release strategies](../lessons/lesson-release-strategies.md)
+3. [Rollbacks](../lessons/lesson-rollbacks.md)
+4. [Feature flags](../lessons/lesson-feature-flags.md)
 
 ## Module lab
 

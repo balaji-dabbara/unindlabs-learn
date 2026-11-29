@@ -87,7 +87,7 @@ Submit: Code in your repository. Stretch: Pair with a reviewer on someone elseâ€
 
 **Milestone project:**
 
-- A first production ticket delivered through full code review and release flow
+- [First production ticket](projects/project-first-production-ticket.md): A first production ticket delivered through full code review and release flow
 
 ### Milestone 2: Deliver customer-facing features
 
@@ -151,7 +151,7 @@ Submit: Written report. Stretch: Automate one manual regression check.
 
 **Milestone project:**
 
-- A customer-facing feature delivered, monitored and validated in production
+- [Customer-facing feature in production](projects/project-customer-facing-feature-in-production.md): A customer-facing feature delivered, monitored and validated in production
 
 ### Milestone 3: Operate and improve live systems
 
@@ -215,7 +215,7 @@ Submit: Written report. Stretch: Add your new test cases to the evaluation suite
 
 **Milestone project:**
 
-- A reliability or AI-quality improvement rolled out to a live system
+- [Live reliability or AI-quality improvement](projects/project-live-reliability-or-ai-quality-improvement.md): A reliability or AI-quality improvement rolled out to a live system
 
 ### Milestone 4: Portfolio showcase capstone (capstone)
 
@@ -251,7 +251,7 @@ Submit: Presentation. Stretch: Publish a public version that respects client con
 
 **Capstone project:**
 
-A real-project showcase with merged pull requests, delivery outcomes, production reliability improvements and a mentor-reviewed engineering case study from live Product Lab work.
+[Real-project showcase](capstone/capstone-real-project-showcase.md): A real-project showcase with merged pull requests, delivery outcomes, production reliability improvements and a mentor-reviewed engineering case study from live Product Lab work.
 
 ## Outcomes
 

@@ -6,8 +6,10 @@ The following extension points are intentionally deferred beyond Phase 1.
 
 - [ ] Migrate the project brief catalogue (Launchpad `src/content/projects.ts`) into `docs/paths/<path>/projects/`.
 - [x] Replace the starter milestone, module, lesson and exercise pages with pages generated from the canonical syllabus, including a lab for every module.
-- [ ] Replace the starter project briefs and capstone blueprints in `docs/paths/<path>/projects/` and `capstone/` with briefs that match the canonical milestone projects.
-- [ ] Write real lesson content for each syllabus topic (lesson pages currently use a shared template).
+- [x] Replace the starter project briefs and capstone blueprints with generated briefs for every milestone project and capstone.
+- [x] Write teaching content for every lesson: overview, key concepts, practice, common mistakes, check questions and verified official references.
+- [ ] Add worked code examples and short videos to lessons, starting with Path 1.
+- [ ] Check lesson reference links automatically on a schedule, since external pages move.
 
 ## Identity and access
 

@@ -21,10 +21,10 @@ Part of [Deliver customer-facing features](../milestones/milestone-internship-fe
 
 ## Lessons
 
-1. [Backend and API delivery](https://learn.unindlabs.com/paths/internship/lessons/backend-and-api-delivery)
-2. [Front-end integration](https://learn.unindlabs.com/paths/internship/lessons/front-end-integration)
-3. [Test automation in CI](https://learn.unindlabs.com/paths/internship/lessons/test-automation-in-ci)
-4. [Instrumentation and logging](https://learn.unindlabs.com/paths/internship/lessons/instrumentation-and-logging)
+1. [Backend and API delivery](../lessons/lesson-backend-and-api-delivery.md)
+2. [Front-end integration](../lessons/lesson-front-end-integration.md)
+3. [Test automation in CI](../lessons/lesson-test-automation-in-ci.md)
+4. [Instrumentation and logging](../lessons/lesson-instrumentation-and-logging.md)
 
 ## Module lab
 

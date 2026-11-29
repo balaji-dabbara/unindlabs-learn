@@ -21,10 +21,10 @@ Part of [Deliver as a team: capstone](../milestones/milestone-team-capstone.md).
 
 ## Lessons
 
-1. [Agile sprints](https://learn.unindlabs.com/paths/practical-ai/lessons/agile-sprints)
-2. [Issue tracking](https://learn.unindlabs.com/paths/practical-ai/lessons/issue-tracking)
-3. [Estimation](https://learn.unindlabs.com/paths/practical-ai/lessons/estimation)
-4. [Demos & retrospectives](https://learn.unindlabs.com/paths/practical-ai/lessons/demos-and-retrospectives)
+1. [Agile sprints](../lessons/lesson-agile-sprints.md)
+2. [Issue tracking](../lessons/lesson-issue-tracking.md)
+3. [Estimation](../lessons/lesson-estimation.md)
+4. [Demos & retrospectives](../lessons/lesson-demos-and-retrospectives.md)
 
 ## Module lab
 

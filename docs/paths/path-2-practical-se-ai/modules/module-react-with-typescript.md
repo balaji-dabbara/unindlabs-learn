@@ -21,10 +21,10 @@ Part of [Ship a full-stack app to Azure](../milestones/milestone-full-stack-clou
 
 ## Lessons
 
-1. [TypeScript essentials](https://learn.unindlabs.com/paths/practical-ai/lessons/typescript-essentials)
-2. [Components, props & state](https://learn.unindlabs.com/paths/practical-ai/lessons/components-props-and-state)
-3. [Calling APIs & handling errors](https://learn.unindlabs.com/paths/practical-ai/lessons/calling-apis-and-handling-errors)
-4. [Accessibility in practice](https://learn.unindlabs.com/paths/practical-ai/lessons/accessibility-in-practice)
+1. [TypeScript essentials](../lessons/lesson-typescript-essentials.md)
+2. [Components, props & state](../lessons/lesson-components-props-and-state.md)
+3. [Calling APIs & handling errors](../lessons/lesson-calling-apis-and-handling-errors.md)
+4. [Accessibility in practice](../lessons/lesson-accessibility-in-practice.md)
 
 ## Module lab
 

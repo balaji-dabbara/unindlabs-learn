@@ -21,10 +21,10 @@ Part of [Operate and improve live systems](../milestones/milestone-internship-op
 
 ## Lessons
 
-1. [Prompt and retrieval quality checks](https://learn.unindlabs.com/paths/internship/lessons/prompt-and-retrieval-quality-checks)
-2. [Guardrail validation](https://learn.unindlabs.com/paths/internship/lessons/guardrail-validation)
-3. [Evaluation reports](https://learn.unindlabs.com/paths/internship/lessons/evaluation-reports)
-4. [Cost and latency improvements](https://learn.unindlabs.com/paths/internship/lessons/cost-and-latency-improvements)
+1. [Prompt and retrieval quality checks](../lessons/lesson-prompt-and-retrieval-quality-checks.md)
+2. [Guardrail validation](../lessons/lesson-guardrail-validation.md)
+3. [Evaluation reports](../lessons/lesson-evaluation-reports.md)
+4. [Cost and latency improvements](../lessons/lesson-cost-and-latency-improvements.md)
 
 ## Module lab
 

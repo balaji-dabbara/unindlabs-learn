@@ -111,6 +111,12 @@ const plural = (count: number, word: string) => `${count} ${word}${count === 1 ?
 const lowerFirst = (text: string) =>
   /^[A-Z][a-z]/.test(text) ? text.charAt(0).toLowerCase() + text.slice(1) : text;
 
+/** Renders `backtick` spans in lesson text as inline code. */
+const rich = (text: string) =>
+  text.split(/(`[^`]+`)/g).map((part, index) =>
+    part.startsWith('`') && part.endsWith('`') ? <code key={index}>{part.slice(1, -1)}</code> : part,
+  );
+
 function saveProgress(pathId: string, ids: string[]) {
   localStorage.setItem(`lms-progress-${pathId}`, JSON.stringify(ids));
 }
@@ -248,19 +254,33 @@ function PathPage({ path }: { path: Path }) {
                       </article>
                     ))}
                   </div>
-                  {milestone.projects.length > 0 && (
-                    <div className="activity-card">
-                      <span>{milestone.projects.length === 1 ? 'Milestone project' : 'Milestone projects'}</span>
-                      <ul>
-                        {milestone.projects.map((project) => <li key={project}>{project}</li>)}
-                      </ul>
-                    </div>
-                  )}
+                  {milestone.projects.map((project) => (
+                    <details className="activity-card brief" key={project.title}>
+                      <summary>
+                        <span>Milestone project · mentor reviewed</span>
+                        <strong>{project.title}</strong>
+                        <em>{project.summary}</em>
+                      </summary>
+                      <p>{project.problem}</p>
+                      <h5>Deliverables</h5>
+                      <ul>{project.deliverables.map((item) => <li key={item}>{item}</li>)}</ul>
+                      <h5>How it is assessed</h5>
+                      <ul>{project.evaluation.map((item) => <li key={item}>{item}</li>)}</ul>
+                    </details>
+                  ))}
                   {milestone.capstone && (
-                    <div className="activity-card">
-                      <span>Capstone project</span>
-                      <p>{path.capstone}</p>
-                    </div>
+                    <details className="activity-card brief" open>
+                      <summary>
+                        <span>Capstone project</span>
+                        <strong>{path.capstoneBrief.title}</strong>
+                        <em>{path.capstone}</em>
+                      </summary>
+                      <p>{path.capstoneBrief.scenario}</p>
+                      <h5>Phases</h5>
+                      <ol>{path.capstoneBrief.phases.map((item) => <li key={item}>{item}</li>)}</ol>
+                      <h5>Rubric</h5>
+                      <ul>{path.capstoneBrief.rubric.map((item) => <li key={item}>{item}</li>)}</ul>
+                    </details>
                   )}
                 </li>
               ))}
@@ -331,14 +351,38 @@ function LessonPage({ path }: { path: Path }) {
           <div className="breadcrumb"><Link to="/">Learning</Link><span>/</span><Link to={`/paths/${path.id}`}>{path.shortTitle}</Link><span>/</span><Link to={`/paths/${path.id}#${milestone.id}`}>Milestone {milestoneNumber}</Link><span>/</span><span>{module.title}</span></div>
           <p className="eyebrow">{module.title} · Lesson {position + 1} of {module.lessons.length}</p>
           <h1>{lesson.title}</h1>
-          <p className="lesson-summary">Milestone {milestoneNumber}, {milestone.title}: {lowerFirst(milestone.goal)}</p>
+          <p className="lesson-summary">{rich(lesson.content.overview)}</p>
+          <p className="lesson-context">Milestone {milestoneNumber}, {milestone.title}: {lowerFirst(milestone.goal)}</p>
 
           <section className="lesson-section">
-            <h2>Learning objectives</h2>
-            <ul>
-              <li>Explain {lowerFirst(lesson.title)} in your own words and why teams use it.</li>
-              <li>Apply it in a small, testable piece of work.</li>
-              <li>Note the trade-offs and open questions to raise in review.</li>
+            <h2>Key concepts</h2>
+            <ul>{lesson.content.concepts.map((item) => <li key={item}>{rich(item)}</li>)}</ul>
+          </section>
+
+          <section className="lesson-section">
+            <h2>Try it</h2>
+            <div className="activity-card">
+              <span>Practice</span>
+              <p>{rich(lesson.content.practice)}</p>
+            </div>
+          </section>
+
+          <section className="lesson-section">
+            <h2>Common mistakes</h2>
+            <ul>{lesson.content.pitfalls.map((item) => <li key={item}>{rich(item)}</li>)}</ul>
+          </section>
+
+          <section className="lesson-section">
+            <h2>Check your understanding</h2>
+            <ol className="check-questions">{lesson.content.check.map((item) => <li key={item}>{rich(item)}</li>)}</ol>
+          </section>
+
+          <section className="lesson-section">
+            <h2>Learn more from official sources</h2>
+            <ul className="reference-list">
+              {lesson.content.references.map(([title, url]) => (
+                <li key={url}><a href={url} target="_blank" rel="noreferrer">{title} <span aria-hidden="true">↗</span></a></li>
+              ))}
             </ul>
           </section>
 
@@ -430,7 +474,7 @@ function LabPage({ path }: { path: Path }) {
           <li key={key}>
             <label>
               <input type="checkbox" checked={checks.includes(key)} onChange={() => toggleCheck(key)} />
-              <span>{item}</span>
+              <span>{rich(item)}</span>
             </label>
           </li>
         );
@@ -448,7 +492,7 @@ function LabPage({ path }: { path: Path }) {
           <div className="breadcrumb"><Link to="/">Learning</Link><span>/</span><Link to={`/paths/${path.id}`}>{path.shortTitle}</Link><span>/</span><Link to={`/paths/${path.id}#${milestone.id}`}>Milestone {milestoneNumber}</Link><span>/</span><span>{module.title}</span></div>
           <p className="eyebrow">{module.title} · Module lab</p>
           <h1>{lab.title}</h1>
-          <p className="lesson-summary">{lab.brief}</p>
+          <p className="lesson-summary">{rich(lab.brief)}</p>
 
           <dl className="lab-facts">
             <div><dt>Submit</dt><dd>{submissionLabels[lab.submission]}</dd></div>

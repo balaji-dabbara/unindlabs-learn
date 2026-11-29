@@ -22,11 +22,11 @@ Part of [Think like a developer](../milestones/milestone-basic-thinking-and-code
 
 ## Lessons
 
-1. [How software works](https://learn.unindlabs.com/paths/foundations/lessons/how-software-works)
-2. [Variables, types and control flow](https://learn.unindlabs.com/paths/foundations/lessons/variables-types-and-control-flow)
-3. [Functions and reusable logic](https://learn.unindlabs.com/paths/foundations/lessons/functions-and-reusable-logic)
-4. [Collections: arrays, lists and dictionaries](https://learn.unindlabs.com/paths/foundations/lessons/collections-arrays-lists-and-dictionaries)
-5. [Debugging basics](https://learn.unindlabs.com/paths/foundations/lessons/debugging-basics)
+1. [How software works](../lessons/lesson-how-software-works.md)
+2. [Variables, types and control flow](../lessons/lesson-variables-types-and-control-flow.md)
+3. [Functions and reusable logic](../lessons/lesson-functions-and-reusable-logic.md)
+4. [Collections: arrays, lists and dictionaries](../lessons/lesson-collections-arrays-lists-and-dictionaries.md)
+5. [Debugging basics](../lessons/lesson-debugging-basics.md)
 
 ## Module lab
 

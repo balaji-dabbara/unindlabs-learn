@@ -110,8 +110,12 @@ For learners who have completed Path 1, or can demonstrate equivalent coding fun
 
 ## Project briefs
 
-1. [Knowledge Assistant API](projects/project-knowledge-assistant-api.md)
+1. [Developer command-line tool](projects/project-developer-command-line-tool.md)
+2. [Tested REST API with CI](projects/project-tested-rest-api-with-ci.md)
+3. [Full-stack app on Azure](projects/project-full-stack-app-on-azure.md)
+4. [RAG assistant over your own documents](projects/project-rag-assistant-over-your-own-documents.md)
+5. [First build on your platform track](projects/project-first-build-on-your-platform-track.md)
 
 ## Capstone blueprint
 
-1. [Applied AI Workflow Blueprint](capstone/capstone-ai-workflow.md)
+1. [Deployed full-stack product with an AI feature](capstone/capstone-deployed-full-stack-product-with-an-ai-feature.md)

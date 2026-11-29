@@ -21,10 +21,10 @@ Part of [Operate in production](../milestones/milestone-operate.md).
 
 ## Lessons
 
-1. [Azure Monitor & Application Insights](https://learn.unindlabs.com/paths/production-agentic/lessons/azure-monitor-and-application-insights)
-2. [Structured logging & KQL](https://learn.unindlabs.com/paths/production-agentic/lessons/structured-logging-and-kql)
-3. [Tracing with OpenTelemetry](https://learn.unindlabs.com/paths/production-agentic/lessons/tracing-with-opentelemetry)
-4. [Alerting](https://learn.unindlabs.com/paths/production-agentic/lessons/alerting)
+1. [Azure Monitor & Application Insights](../lessons/lesson-azure-monitor-and-application-insights.md)
+2. [Structured logging & KQL](../lessons/lesson-structured-logging-and-kql.md)
+3. [Tracing with OpenTelemetry](../lessons/lesson-tracing-with-opentelemetry.md)
+4. [Alerting](../lessons/lesson-alerting.md)
 
 ## Module lab
 

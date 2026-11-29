@@ -1,4 +1,8 @@
 import syllabus from './syllabus.json';
+import foundationsLessons from './lessons/foundations.json';
+import internshipLessons from './lessons/internship.json';
+import practicalAiLessons from './lessons/practical-ai.json';
+import productionAgenticLessons from './lessons/production-agentic.json';
 
 /**
  * The canonical, detailed UNIND syllabus. `syllabus.json` is the single source: the LMS renders
@@ -6,7 +10,8 @@ import syllabus from './syllabus.json';
  * The Launchpad marketing site keeps only a high-level summary of each path.
  *
  * Structure: path → milestones → modules → lessons (one per syllabus topic) → a hands-on module
- * lab, with milestone projects and exactly one final capstone milestone. No durations, fees or prices.
+ * lab, with milestone project briefs and exactly one final capstone milestone. Lesson content lives
+ * in `lessons/<path id>.json`, keyed by lesson id. No durations, fees or prices.
  */
 
 export type SkillStage = 'Introduced' | 'Practised' | 'Production-ready' | '—';
@@ -17,14 +22,43 @@ type RawMilestone = {
   title: string;
   goal: string;
   modules: RawModule[];
-  projects: string[];
+  projects: ProjectBrief[];
   capstone?: boolean;
 };
 type RawPath = Omit<Path, 'milestones'> & { milestones: RawMilestone[] };
 
+/** The teaching content of one lesson. */
+export type LessonContent = {
+  overview: string;
+  concepts: string[];
+  practice: string;
+  pitfalls: string[];
+  check: string[];
+  /** Official sources, as [title, url]. Summarise and link; never copy. */
+  references: [string, string][];
+};
+
 export type Lesson = {
   id: string;
   title: string;
+  content: LessonContent;
+};
+
+/** A milestone project, reviewed by a mentor before the learner moves on. */
+export type ProjectBrief = {
+  /** One-line summary shown in lists. */
+  summary: string;
+  title: string;
+  problem: string;
+  deliverables: string[];
+  evaluation: string[];
+};
+
+export type CapstoneBrief = {
+  title: string;
+  scenario: string;
+  phases: string[];
+  rubric: string[];
 };
 
 export type SubmissionType = 'code' | 'notes' | 'report' | 'demo' | 'presentation';
@@ -55,7 +89,7 @@ export type Milestone = {
   goal: string;
   modules: Module[];
   /** Milestone projects reviewed by a mentor before the learner moves on. */
-  projects: string[];
+  projects: ProjectBrief[];
   capstone?: boolean;
 };
 
@@ -80,6 +114,7 @@ export type Path = {
   aiHighlights: string[];
   milestones: Milestone[];
   capstone: string;
+  capstoneBrief: CapstoneBrief;
   outcomes: string[];
 };
 
@@ -91,6 +126,19 @@ export const slugify = (text: string) =>
     .replace(/[^a-z0-9]+/g, '-')
     .replace(/^-+|-+$/g, '');
 
+const lessonContent: Record<string, Record<string, LessonContent>> = {
+  foundations: foundationsLessons as unknown as Record<string, LessonContent>,
+  'practical-ai': practicalAiLessons as unknown as Record<string, LessonContent>,
+  'production-agentic': productionAgenticLessons as unknown as Record<string, LessonContent>,
+  internship: internshipLessons as unknown as Record<string, LessonContent>,
+};
+
+const contentFor = (pathId: string, lessonId: string) => {
+  const content = lessonContent[pathId]?.[lessonId];
+  if (!content) throw new Error(`No lesson content for ${pathId}/${lessonId}`);
+  return content;
+};
+
 const buildPath = (raw: RawPath): Path => ({
   ...raw,
   milestones: raw.milestones.map((milestone) => ({
@@ -98,7 +146,11 @@ const buildPath = (raw: RawPath): Path => ({
     modules: milestone.modules.map((module) => ({
       id: slugify(module.title),
       title: module.title,
-      lessons: module.topics.map((topic) => ({ id: slugify(topic), title: topic })),
+      lessons: module.topics.map((topic) => ({
+        id: slugify(topic),
+        title: topic,
+        content: contentFor(raw.id, slugify(topic)),
+      })),
       lab: { id: `lab-${slugify(module.title)}`, ...module.lab },
     })),
   })),

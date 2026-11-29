@@ -21,10 +21,10 @@ Part of [Build complete web features](../milestones/milestone-basic-web-projects
 
 ## Lessons
 
-1. [HTML and CSS](https://learn.unindlabs.com/paths/foundations/lessons/html-and-css)
-2. [JavaScript basics](https://learn.unindlabs.com/paths/foundations/lessons/javascript-basics)
-3. [Calling your API from the browser](https://learn.unindlabs.com/paths/foundations/lessons/calling-your-api-from-the-browser)
-4. [Accessibility basics](https://learn.unindlabs.com/paths/foundations/lessons/accessibility-basics)
+1. [HTML and CSS](../lessons/lesson-html-and-css.md)
+2. [JavaScript basics](../lessons/lesson-javascript-basics.md)
+3. [Calling your API from the browser](../lessons/lesson-calling-your-api-from-the-browser.md)
+4. [Accessibility basics](../lessons/lesson-accessibility-basics.md)
 
 ## Module lab
 

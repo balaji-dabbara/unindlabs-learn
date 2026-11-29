@@ -22,11 +22,11 @@ Part of [Code like a professional](../milestones/milestone-code-foundations.md).
 
 ## Lessons
 
-1. [Object-oriented design](https://learn.unindlabs.com/paths/practical-ai/lessons/object-oriented-design)
-2. [Collections & LINQ](https://learn.unindlabs.com/paths/practical-ai/lessons/collections-and-linq)
-3. [Async & error handling](https://learn.unindlabs.com/paths/practical-ai/lessons/async-and-error-handling)
-4. [Data structures & problem solving](https://learn.unindlabs.com/paths/practical-ai/lessons/data-structures-and-problem-solving)
-5. [Clean, readable code](https://learn.unindlabs.com/paths/practical-ai/lessons/clean-readable-code)
+1. [Object-oriented design](../lessons/lesson-object-oriented-design.md)
+2. [Collections & LINQ](../lessons/lesson-collections-and-linq.md)
+3. [Async & error handling](../lessons/lesson-async-and-error-handling.md)
+4. [Data structures & problem solving](../lessons/lesson-data-structures-and-problem-solving.md)
+5. [Clean, readable code](../lessons/lesson-clean-readable-code.md)
 
 ## Module lab
 

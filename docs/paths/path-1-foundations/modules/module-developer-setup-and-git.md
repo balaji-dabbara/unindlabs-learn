@@ -21,10 +21,10 @@ Part of [Think like a developer](../milestones/milestone-basic-thinking-and-code
 
 ## Lessons
 
-1. [Terminal basics](https://learn.unindlabs.com/paths/foundations/lessons/terminal-basics)
-2. [VS Code and the .NET SDK](https://learn.unindlabs.com/paths/foundations/lessons/vs-code-and-the-net-sdk)
-3. [Git basics: commits and history](https://learn.unindlabs.com/paths/foundations/lessons/git-basics-commits-and-history)
-4. [Pushing your work to GitHub](https://learn.unindlabs.com/paths/foundations/lessons/pushing-your-work-to-github)
+1. [Terminal basics](../lessons/lesson-terminal-basics.md)
+2. [VS Code and the .NET SDK](../lessons/lesson-vs-code-and-the-net-sdk.md)
+3. [Git basics: commits and history](../lessons/lesson-git-basics-commits-and-history.md)
+4. [Pushing your work to GitHub](../lessons/lesson-pushing-your-work-to-github.md)
 
 ## Module lab
 

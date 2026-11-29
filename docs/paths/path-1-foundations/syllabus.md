@@ -117,7 +117,7 @@ Submit: Written notes. Stretch: Write a short guide for classmates: three prompt
 
 **Milestone project:**
 
-- A console app in C# that solves a real student workflow problem, kept in Git from the first commit
+- [Student workflow console app](projects/project-student-workflow-console-app.md): A console app in C# that solves a real student workflow problem, kept in Git from the first commit
 
 ### Milestone 2: Work with data
 
@@ -181,7 +181,7 @@ Submit: Code in your repository. Stretch: Add keyword search with a query string
 
 **Milestone project:**
 
-- A basic task-tracker API with data saved in a relational database
+- [Task-tracker API](projects/project-task-tracker-api.md): A basic task-tracker API with data saved in a relational database
 
 ### Milestone 3: Build complete web features
 
@@ -271,7 +271,7 @@ Submit: Written report. Stretch: Add a list of risks and how you would test each
 
 **Milestone project:**
 
-- A web app that creates, updates and tracks real tasks end to end
+- [Task tracker web app](projects/project-task-tracker-web-app.md): A web app that creates, updates and tracks real tasks end to end
 
 ### Milestone 4: Ship your first capstone (capstone)
 
@@ -306,7 +306,7 @@ Submit: Written report. Stretch: Write a test plan that says how each feature wi
 
 **Capstone project:**
 
-A complete beginner-to-builder capstone where your team ships a working software product with a front end, API, data model and version-controlled workflow.
+[Beginner-to-builder product](capstone/capstone-beginner-to-builder-product.md): A complete beginner-to-builder capstone where your team ships a working software product with a front end, API, data model and version-controlled workflow.
 
 ## Outcomes
 

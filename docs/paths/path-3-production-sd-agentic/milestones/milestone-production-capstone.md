@@ -6,7 +6,7 @@ title: 'Run it live: capstone'
 goal: Take a production-grade system from design to live operation as a team.
 completionSignals:
   - Every module lab in this milestone meets all of its acceptance criteria.
-  - 'Mentor has reviewed and accepted the capstone: A production-grade system with an agentic AI component, taken from design to live operation, with automated delivery, observability, evaluations, an on-call runbook and a postmortem from a simulated incident.'
+  - 'Mentor has reviewed and accepted the capstone: Production system with an agentic AI component.'
 moduleRefs:
   - module-capstone-delivery
 ---
@@ -23,6 +23,6 @@ moduleRefs:
 
 ## Capstone project
 
-A production-grade system with an agentic AI component, taken from design to live operation, with automated delivery, observability, evaluations, an on-call runbook and a postmortem from a simulated incident.
+[Production system with an agentic AI component](../capstone/capstone-production-system-with-an-agentic-ai-component.md): A production-grade system with an agentic AI component, taken from design to live operation, with automated delivery, observability, evaluations, an on-call runbook and a postmortem from a simulated incident.
 
 On the learning platform: <https://learn.unindlabs.com/paths/production-agentic#production-capstone>

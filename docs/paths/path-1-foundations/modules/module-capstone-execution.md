@@ -20,9 +20,9 @@ Part of [Ship your first capstone](../milestones/milestone-basic-capstone.md).
 
 ## Lessons
 
-1. [Planning](https://learn.unindlabs.com/paths/foundations/lessons/planning)
-2. [Build and testing](https://learn.unindlabs.com/paths/foundations/lessons/build-and-testing)
-3. [Demo and feedback](https://learn.unindlabs.com/paths/foundations/lessons/demo-and-feedback)
+1. [Planning](../lessons/lesson-planning.md)
+2. [Build and testing](../lessons/lesson-build-and-testing.md)
+3. [Demo and feedback](../lessons/lesson-demo-and-feedback.md)
 
 ## Module lab
 

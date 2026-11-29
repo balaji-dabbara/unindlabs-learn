@@ -21,10 +21,10 @@ Part of [Ship a full-stack app to Azure](../milestones/milestone-full-stack-clou
 
 ## Lessons
 
-1. [Deploying to Azure App Service](https://learn.unindlabs.com/paths/practical-ai/lessons/deploying-to-azure-app-service)
-2. [Environments & configuration](https://learn.unindlabs.com/paths/practical-ai/lessons/environments-and-configuration)
-3. [Deploying from GitHub Actions](https://learn.unindlabs.com/paths/practical-ai/lessons/deploying-from-github-actions)
-4. [Logs & Application Insights](https://learn.unindlabs.com/paths/practical-ai/lessons/logs-and-application-insights)
+1. [Deploying to Azure App Service](../lessons/lesson-deploying-to-azure-app-service.md)
+2. [Environments & configuration](../lessons/lesson-environments-and-configuration.md)
+3. [Deploying from GitHub Actions](../lessons/lesson-deploying-from-github-actions.md)
+4. [Logs & Application Insights](../lessons/lesson-logs-and-application-insights.md)
 
 ## Module lab
 

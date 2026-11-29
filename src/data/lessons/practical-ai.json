@@ -1,0 +1,514 @@
+{
+  "object-oriented-design": {
+    "overview": "Object-oriented design organises code around objects that hold data and behaviour together. Done well, it keeps business rules in one place and makes change safe.",
+    "concepts": ["Classes, records and interfaces, and when to use each", "Encapsulation: keeping state private and exposing behaviour", "Composition over inheritance, and dependency injection for testability"],
+    "practice": "Model a loan in a library: a `Loan` class that enforces its own rules (no return before borrow, fines after the due date). Write the rules as methods, not as code scattered across `Program.cs`.",
+    "pitfalls": ["Classes that are only bags of public properties, with the rules elsewhere", "Deep inheritance trees that are hard to change"],
+    "check": ["Why prefer composition over inheritance?", "What does encapsulation protect you from?"],
+    "references": [["Object-oriented programming in C# (Microsoft Learn)", "https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/object-oriented/"]]
+  },
+  "collections-and-linq": {
+    "overview": "LINQ lets you query collections in C# with clear, composable expressions. It replaces many hand-written loops with code that says what you want, not how to get it.",
+    "concepts": ["`Where`, `Select`, `OrderBy`, `GroupBy` and `Any`/`All`", "Deferred execution: queries run when you enumerate them", "Choosing the right collection: `List<T>`, `Dictionary`, `HashSet`"],
+    "practice": "Using a list of loans, write LINQ queries for overdue loans, the five most borrowed books and members with fines over a limit. Write a test for each query.",
+    "pitfalls": ["Enumerating the same query many times and repeating expensive work", "Unreadable chains; split long queries into named steps"],
+    "check": ["What is deferred execution?", "When is a `HashSet` better than a `List`?"],
+    "references": [["LINQ (Microsoft Learn)", "https://learn.microsoft.com/en-us/dotnet/csharp/linq/"]]
+  },
+  "async-and-error-handling": {
+    "overview": "Modern apps wait on files, databases and networks. `async` and `await` keep them responsive, and consistent error handling keeps failures understandable.",
+    "concepts": ["`async`/`await` and `Task`, and why you should not block with `.Result`", "Throwing and catching specific exceptions, and when to let them bubble up", "Cancellation with `CancellationToken`"],
+    "practice": "Load data from a JSON file asynchronously, handle a missing file and invalid JSON with clear messages, and support cancelling the load.",
+    "pitfalls": ["`async void` methods that swallow exceptions", "Catching `Exception` everywhere and hiding real problems"],
+    "check": ["Why avoid `.Result` on a task?", "When should you catch an exception and when should you let it bubble?"],
+    "references": [["Asynchronous programming (Microsoft Learn)", "https://learn.microsoft.com/en-us/dotnet/csharp/asynchronous-programming/"]]
+  },
+  "data-structures-and-problem-solving": {
+    "overview": "Choosing the right data structure often turns a slow, complex solution into a fast, simple one. Problem solving is a skill you build with deliberate practice.",
+    "concepts": ["Arrays, lists, stacks, queues, hash maps and trees", "Breaking a problem down: examples, edge cases, a plan, then code", "Thinking about how the work grows as the input grows"],
+    "practice": "Solve three problems: detect duplicates in a list, check balanced brackets with a stack, and find the shortest queue at a set of counters. State the data structure you chose and why.",
+    "pitfalls": ["Coding before writing down examples and edge cases", "Nested loops over large inputs when a hash map would do"],
+    "check": ["Which data structure suits ‘last in, first out’?", "Why write examples before code?"],
+    "references": [["Collections in .NET (Microsoft Learn)", "https://learn.microsoft.com/en-us/dotnet/standard/collections/"]]
+  },
+  "clean-readable-code": {
+    "overview": "Code is read far more often than it is written. Clean code uses clear names, small functions and consistent style so that others, and your future self, can change it safely.",
+    "concepts": ["Naming that reveals intent", "Small methods with one job, and early returns instead of deep nesting", "Consistent formatting enforced by tools, not by argument"],
+    "practice": "Refactor a messy method of at least 60 lines into readable pieces without changing its behaviour, using tests to prove nothing broke.",
+    "pitfalls": ["Comments that explain what bad code does instead of fixing the code", "Refactoring without tests"],
+    "check": ["What makes a name good?", "Why refactor with tests in place?"],
+    "references": [["Code analysis in .NET (Microsoft Learn)", "https://learn.microsoft.com/en-us/dotnet/fundamentals/code-analysis/overview"]]
+  },
+  "terminal-and-powershell": {
+    "overview": "PowerShell is a powerful shell and scripting language. Scripting repetitive tasks makes setup and builds repeatable for the whole team.",
+    "concepts": ["Commands, pipelines and objects in PowerShell", "Writing scripts with parameters and error checks", "Exit codes and why scripts must fail loudly"],
+    "practice": "Write a PowerShell script that checks the .NET SDK, Git and Node versions, prints a clear pass or fail for each and exits with a non-zero code if anything is missing.",
+    "pitfalls": ["Scripts that keep going after an error", "Hard-coded paths that only work on your machine"],
+    "check": ["Why should a script return a non-zero exit code on failure?", "How does a PowerShell pipeline differ from a text pipeline?"],
+    "references": [["PowerShell documentation (Microsoft Learn)", "https://learn.microsoft.com/en-us/powershell/"]]
+  },
+  "visual-studio-and-vs-code-debugging": {
+    "overview": "Professional debugging goes beyond breakpoints: conditional breakpoints, watches and the call stack let you find hard bugs quickly.",
+    "concepts": ["Conditional breakpoints and logpoints", "The call stack, locals and watch windows", "Debugging tests and attaching to a running process"],
+    "practice": "Debug a failing unit test with a conditional breakpoint that stops only on the failing input. Write the root cause in two sentences.",
+    "pitfalls": ["Adding print statements everywhere instead of using the debugger", "Stopping at the first suspicious line without confirming the cause"],
+    "check": ["When is a conditional breakpoint useful?", "What does the call stack tell you?"],
+    "references": [["Visual Studio debugger (Microsoft Learn)", "https://learn.microsoft.com/en-us/visualstudio/debugger/"], ["VS Code documentation", "https://code.visualstudio.com/docs"]]
+  },
+  "nuget-and-npm": {
+    "overview": "Package managers let you reuse other people’s code safely. NuGet serves .NET and npm serves JavaScript; both need care to keep projects secure and reproducible.",
+    "concepts": ["Adding, updating and removing packages", "Version ranges and lock files for reproducible builds", "Checking a package’s health and licence before you add it"],
+    "practice": "Add a NuGet package to your project, use it, and write a short note on why you chose it, its licence and how actively it is maintained.",
+    "pitfalls": ["Adding a package for something a few lines of code would do", "Ignoring security warnings on dependencies"],
+    "check": ["What does a lock file do?", "What should you check before adding a package?"],
+    "references": [["NuGet documentation (Microsoft Learn)", "https://learn.microsoft.com/en-us/nuget/"]]
+  },
+  "environment-setup-and-configuration": {
+    "overview": "The same code runs in development, test and production with different settings. Configuration keeps those differences out of the code and keeps secrets safe.",
+    "concepts": ["`appsettings.json`, environment-specific files and environment variables", "User secrets for local development", "Never committing secrets or machine-specific paths"],
+    "practice": "Move every hard-coded setting in your project into configuration, use user secrets for the connection string, and document each setting in the README.",
+    "pitfalls": ["Connection strings in source code", "Settings that only work on one laptop"],
+    "check": ["Where should a local development secret live?", "How does ASP.NET Core decide which configuration value wins?"],
+    "references": [["Configuration in ASP.NET Core (Microsoft Learn)", "https://learn.microsoft.com/en-us/aspnet/core/fundamentals/configuration/"]]
+  },
+  "branching-strategies": {
+    "overview": "A branching strategy is the team’s agreement on how changes flow into `main`. Simple trunk-based development with short branches suits most teams.",
+    "concepts": ["Trunk-based development and short-lived feature branches", "Naming branches after issues", "Keeping `main` always releasable"],
+    "practice": "Agree a branching strategy with your team, write it in CONTRIBUTING.md and use it for the next three features.",
+    "pitfalls": ["Long-lived branches that drift far from `main`", "Too many branch types for a small team"],
+    "check": ["What is trunk-based development?", "Why keep branches short-lived?"],
+    "references": [["Pro Git: branching workflows", "https://git-scm.com/book/en/v2"]]
+  },
+  "pull-requests-on-github": {
+    "overview": "A good pull request makes review easy: it is small, explains the why and shows how it was tested.",
+    "concepts": ["Descriptions that link the issue and explain the change", "Draft pull requests for early feedback", "Keeping pull requests small and focused"],
+    "practice": "Open a pull request with a template that asks for the change, the reason, testing done and screenshots, and use it for your next feature.",
+    "pitfalls": ["Mixing unrelated changes in one pull request", "Empty descriptions"],
+    "check": ["What should every pull request description include?", "When would you open a draft pull request?"],
+    "references": [["Pull requests (GitHub Docs)", "https://docs.github.com/en/pull-requests"]]
+  },
+  "code-review": {
+    "overview": "Reviewing code is a core engineering skill. A good reviewer finds real problems, explains them clearly and helps the author improve.",
+    "concepts": ["Reviewing for correctness, design, tests and readability", "Distinguishing blocking issues from suggestions", "Reviewing promptly so the team keeps moving"],
+    "practice": "Review two teammates’ pull requests. Label each comment as blocking, suggestion or question, and include at least one real defect or risk.",
+    "pitfalls": ["Approving without reading", "Nitpicking style that a formatter should handle"],
+    "check": ["What is the difference between a blocking comment and a suggestion?", "What should a reviewer check first?"],
+    "references": [["Reviewing changes in pull requests (GitHub Docs)", "https://docs.github.com/en/pull-requests"]]
+  },
+  "resolving-conflicts": {
+    "overview": "In a busy team, conflicts are normal. Resolving them with rebase or merge while keeping history readable is part of the job.",
+    "concepts": ["Merge versus rebase and their effect on history", "Resolving conflicts and re-running tests", "Never rewriting shared history"],
+    "practice": "Rebase your feature branch on the latest `main`, resolve the conflicts, run the tests and push with `--force-with-lease`.",
+    "pitfalls": ["Force-pushing over a teammate’s work", "Resolving conflicts without running the tests"],
+    "check": ["When is rebasing unsafe?", "What does `--force-with-lease` protect against?"],
+    "references": [["Pro Git: rebasing", "https://git-scm.com/book/en/v2"]]
+  },
+  "ai-coding-assistants-in-the-editor": {
+    "overview": "AI assistants in the editor complete code, explain it and answer questions in context. They can make you much faster, as long as you stay in charge.",
+    "concepts": ["Inline completions, chat and edits in the editor", "Giving context: open files, comments and clear names", "Accepting suggestions only after reading them"],
+    "practice": "Implement a small function twice, once without and once with an AI assistant. Record the time taken and every change you had to make to the AI version.",
+    "pitfalls": ["Accepting long completions without reading them", "Letting the assistant choose the design"],
+    "check": ["How do you give an assistant better context?", "What should you check before accepting a suggestion?"],
+    "references": [["GitHub Copilot documentation", "https://docs.github.com/en/copilot"]]
+  },
+  "prompting-and-planning-tasks": {
+    "overview": "Clear prompts get better results. Writing a short plan first, with the goal, constraints and acceptance criteria, works for AI tools and for people.",
+    "concepts": ["Stating the goal, constraints and expected output", "Breaking work into small steps and checking each one", "Giving examples of the style or format you want"],
+    "practice": "Write a plan for a feature with goal, constraints and acceptance criteria. Give it to an assistant, then compare the result with what you get from a one-line prompt.",
+    "pitfalls": ["Vague prompts such as ‘make it better’", "Asking for everything at once"],
+    "check": ["What belongs in a good task plan?", "Why break work into small steps?"],
+    "references": [["GitHub Copilot documentation", "https://docs.github.com/en/copilot"]]
+  },
+  "reviewing-ai-generated-code": {
+    "overview": "AI-generated code must meet the same bar as any other code. Reviewing it carefully, with tests, is how you catch subtle bugs and security problems.",
+    "concepts": ["Checking logic, edge cases, error handling and security", "Writing tests for generated code before trusting it", "Watching for invented APIs and outdated patterns"],
+    "practice": "Take a piece of AI-generated code, write tests for its edge cases and fix every defect you find. List each defect in the pull request.",
+    "pitfalls": ["Assuming generated code is correct because it looks professional", "Skipping tests for ‘simple’ generated code"],
+    "check": ["What are common defects in AI-generated code?", "Why write tests before accepting it?"],
+    "references": [["OWASP Top 10", "https://owasp.org/www-project-top-ten/"]]
+  },
+  "responsible-ai-use": {
+    "overview": "Responsible AI use protects users, clients and your team. It covers privacy, licensing, honesty and accountability for what you ship.",
+    "concepts": ["Keeping secrets and personal data out of prompts", "Licence and attribution risks in generated code", "Being transparent about AI use in your work"],
+    "practice": "Write an AI usage policy for your team project: approved tools, data you must never share, how output is reviewed and how use is disclosed.",
+    "pitfalls": ["Pasting client code or data into unapproved tools", "Shipping AI output nobody on the team understands"],
+    "check": ["What data should never go into a prompt?", "Who is accountable for AI-generated code you merge?"],
+    "references": [["Azure AI Content Safety (Microsoft Learn)", "https://learn.microsoft.com/en-us/azure/ai-services/content-safety/"]]
+  },
+  "how-the-web-works": {
+    "overview": "Knowing what happens between typing a URL and seeing a page helps you debug slow, broken and insecure web apps.",
+    "concepts": ["DNS, TCP and TLS in a request’s journey", "Browsers, servers, proxies and caches", "Statelessness and how cookies and tokens carry state"],
+    "practice": "Trace one request to your app in the browser’s network tab. Record DNS and connection time, status, headers and caching behaviour.",
+    "pitfalls": ["Assuming HTTP keeps state between requests", "Ignoring caching headers"],
+    "check": ["What does TLS add to HTTP?", "How do servers recognise a returning user?"],
+    "references": [["HTTP (MDN Web Docs)", "https://developer.mozilla.org/en-US/docs/Web/HTTP"]]
+  },
+  "http-and-rest": {
+    "overview": "REST is a common style for designing HTTP APIs around resources. Consistent design makes APIs easy to learn and hard to misuse.",
+    "concepts": ["Resources, URLs and methods", "Status codes and problem details for errors", "Pagination, filtering and versioning"],
+    "practice": "Design the URLs, methods and status codes for an events and bookings API in a table before writing any code. Review it with a teammate.",
+    "pitfalls": ["Verbs in URLs, such as `/createBooking`", "Inconsistent error formats across endpoints"],
+    "check": ["What status code should creating a resource return?", "Why paginate list endpoints?"],
+    "references": [["Create web APIs with ASP.NET Core (Microsoft Learn)", "https://learn.microsoft.com/en-us/aspnet/core/web-api/"]]
+  },
+  "asp-net-core-web-apis": {
+    "overview": "ASP.NET Core is a fast, production-grade framework for web APIs. Its built-in dependency injection, validation and OpenAPI support help you build APIs properly.",
+    "concepts": ["Controllers or minimal APIs, routing and model binding", "Dependency injection and service lifetimes", "Validation, problem details and OpenAPI documentation"],
+    "practice": "Build the events API you designed with validation, problem details for every error and an OpenAPI document. Check it in the generated API explorer.",
+    "pitfalls": ["Putting database code directly in endpoints", "Returning internal exception details to clients"],
+    "check": ["What are the three service lifetimes?", "Why use problem details for errors?"],
+    "references": [["Create web APIs with ASP.NET Core (Microsoft Learn)", "https://learn.microsoft.com/en-us/aspnet/core/web-api/"], ["Handle errors in ASP.NET Core (Microsoft Learn)", "https://learn.microsoft.com/en-us/aspnet/core/fundamentals/error-handling"]]
+  },
+  "real-time-with-signalr": {
+    "overview": "SignalR pushes updates from the server to clients instantly, for features such as live seat counts, chat and notifications.",
+    "concepts": ["Hubs, clients and groups", "When real time is worth it versus polling", "Handling reconnects and scaling out"],
+    "practice": "Add a SignalR hub that pushes the remaining seat count to every client viewing an event whenever a booking is made.",
+    "pitfalls": ["Pushing every change to every client", "Forgetting that clients reconnect and may miss messages"],
+    "check": ["What is a SignalR group for?", "When is polling good enough?"],
+    "references": [["Introduction to SignalR (Microsoft Learn)", "https://learn.microsoft.com/en-us/aspnet/core/signalr/introduction"]]
+  },
+  "authentication-basics": {
+    "overview": "Authentication proves who a user is; authorisation decides what they can do. Getting both right protects your users and your data.",
+    "concepts": ["Cookies versus tokens, and when each fits", "Authorisation policies and roles", "Using a proven identity provider instead of storing passwords yourself"],
+    "practice": "Protect the booking endpoint so only signed-in users can book, and only organisers can create events. Prove both rules with tests that expect 401 and 403.",
+    "pitfalls": ["Writing your own password storage", "Checking permissions only in the user interface"],
+    "check": ["What is the difference between 401 and 403?", "Why use an identity provider?"],
+    "references": [["Authentication in ASP.NET Core (Microsoft Learn)", "https://learn.microsoft.com/en-us/aspnet/core/security/authentication/"]]
+  },
+  "sql-and-azure-sql": {
+    "overview": "Azure SQL is a managed SQL Server database in the cloud. Writing good SQL and understanding indexes matters even when an ORM writes most queries for you.",
+    "concepts": ["Joins, aggregates and subqueries in T-SQL", "Indexes and reading a query plan", "Managed databases: backups, scaling and security"],
+    "practice": "Write a report query that joins events, bookings and users, then add an index and compare the query plan before and after.",
+    "pitfalls": ["Selecting every column with `SELECT *`", "Adding indexes without measuring"],
+    "check": ["What does an index trade off?", "What does a managed database take care of for you?"],
+    "references": [["Azure SQL documentation (Microsoft Learn)", "https://learn.microsoft.com/en-us/azure/azure-sql/"]]
+  },
+  "data-modelling": {
+    "overview": "A strong data model reflects the real domain and protects data integrity. It is much harder to change once the app has users.",
+    "concepts": ["Normalisation and when to denormalise", "Constraints: keys, unique, check and not-null", "Modelling time, status and history"],
+    "practice": "Model events, bookings and users with all constraints. Write three invalid inserts and show the database rejects each one.",
+    "pitfalls": ["Relying on application code alone to keep data valid", "Storing status as free text"],
+    "check": ["What does normalisation prevent?", "Name three kinds of constraint."],
+    "references": [["SQL tutorial (PostgreSQL documentation)", "https://www.postgresql.org/docs/current/tutorial-sql.html"]]
+  },
+  "entity-framework-core": {
+    "overview": "Entity Framework Core maps C# classes to database tables so that you can query with LINQ. It is productive, but you must understand the SQL it generates.",
+    "concepts": ["DbContext, entities and relationships", "Querying with LINQ, tracking and `AsNoTracking`", "Spotting and fixing N+1 queries with `Include` or projection"],
+    "practice": "Implement your data model with EF Core, turn on SQL logging and fix any N+1 query on the main list endpoint.",
+    "pitfalls": ["Loading whole tables into memory", "Lazy loading that hides hundreds of queries"],
+    "check": ["What is an N+1 query?", "When should you use `AsNoTracking`?"],
+    "references": [["Entity Framework Core (Microsoft Learn)", "https://learn.microsoft.com/en-us/ef/core/"]]
+  },
+  "migrations": {
+    "overview": "Migrations version your database schema alongside your code, so that every environment can be built and upgraded the same way.",
+    "concepts": ["Creating and applying migrations", "Reviewing generated migration code before applying it", "Changing columns without losing data"],
+    "practice": "Create a migration that renames a column and keeps its data. Apply it to a database that already has rows and prove nothing was lost.",
+    "pitfalls": ["Editing migrations that have already run elsewhere", "Applying migrations to production by hand"],
+    "check": ["Why review a generated migration?", "How do you change a column without losing data?"],
+    "references": [["Migrations overview (Microsoft Learn)", "https://learn.microsoft.com/en-us/ef/core/managing-schemas/migrations/"]]
+  },
+  "unit-and-integration-tests-with-xunit": {
+    "overview": "Unit tests check small pieces of logic quickly; integration tests check that pieces work together. You need both to change code with confidence.",
+    "concepts": ["Arrange, act, assert, and one behaviour per test", "Integration tests with `WebApplicationFactory` and a real test database", "Test names that describe behaviour"],
+    "practice": "Write unit tests for booking rules and integration tests that call the API end to end against a test database.",
+    "pitfalls": ["Tests that depend on each other or on test order", "Mocking so much that the test proves nothing"],
+    "check": ["What is the difference between a unit and an integration test?", "Why should tests be independent?"],
+    "references": [["Testing in .NET (Microsoft Learn)", "https://learn.microsoft.com/en-us/dotnet/core/testing/"], ["Integration tests in ASP.NET Core (Microsoft Learn)", "https://learn.microsoft.com/en-us/aspnet/core/test/integration-tests"]]
+  },
+  "linting-and-formatting": {
+    "overview": "Linters and formatters catch mistakes and end style debates automatically, so reviews can focus on what matters.",
+    "concepts": ["`dotnet format` and `.editorconfig`", "Roslyn analysers and treating warnings as errors", "Running checks locally and in CI"],
+    "practice": "Add an `.editorconfig`, turn on analysers, fix every warning and make warnings fail the build.",
+    "pitfalls": ["Suppressing warnings instead of fixing them", "Formatting rules that differ between teammates’ editors"],
+    "check": ["What does an analyser catch that a compiler does not?", "Why run the same checks in CI?"],
+    "references": [["Code analysis in .NET (Microsoft Learn)", "https://learn.microsoft.com/en-us/dotnet/fundamentals/code-analysis/overview"]]
+  },
+  "test-driven-habits": {
+    "overview": "Writing a failing test first clarifies what you are building and gives you a safety net as you go. Even if you do not always work test-first, the habit improves design.",
+    "concepts": ["Red, green, refactor", "Writing the smallest test that fails for the right reason", "Using tests to drive simple design"],
+    "practice": "Build one new booking rule test-first and commit after each red, green and refactor step so the history shows the cycle.",
+    "pitfalls": ["Writing tests after the fact that just mirror the code", "Skipping the refactor step"],
+    "check": ["What are the three steps of the TDD cycle?", "Why must a new test fail first?"],
+    "references": [["Testing in .NET (Microsoft Learn)", "https://learn.microsoft.com/en-us/dotnet/core/testing/"]]
+  },
+  "github-actions-basics": {
+    "overview": "GitHub Actions runs automated workflows when things happen in your repository, such as a push or a pull request. It is the foundation of CI.",
+    "concepts": ["Workflows, jobs, steps and runners", "Triggers such as `push` and `pull_request`", "Using marketplace actions and pinning versions"],
+    "practice": "Write a workflow that restores, builds and tests your solution on every push. Break the build on purpose and read the logs.",
+    "pitfalls": ["Copying workflows you do not understand", "Using unpinned third-party actions"],
+    "check": ["What is the difference between a job and a step?", "Why pin action versions?"],
+    "references": [["GitHub Actions documentation", "https://docs.github.com/en/actions"]]
+  },
+  "running-tests-on-every-pull-request": {
+    "overview": "Running tests on every pull request means problems are caught before merge, not after. Fast, reliable CI is what lets teams move quickly.",
+    "concepts": ["Triggering on `pull_request`", "Caching dependencies to keep runs fast", "Publishing test results where reviewers see them"],
+    "practice": "Extend your workflow to run on pull requests, cache NuGet packages and publish a test summary. Compare run times with and without the cache.",
+    "pitfalls": ["Flaky tests that teach people to ignore red builds", "CI so slow that people stop waiting for it"],
+    "check": ["Why is a flaky test dangerous?", "How does caching speed up CI?"],
+    "references": [["GitHub Actions documentation", "https://docs.github.com/en/actions"]]
+  },
+  "branch-protection-and-required-checks": {
+    "overview": "Branch protection makes the rules real: no merging without passing checks and a review. It turns good intentions into a guarantee.",
+    "concepts": ["Protecting `main`", "Required status checks and required reviews", "Rules for administrators too"],
+    "practice": "Protect `main` so a pull request needs a passing CI check and one approval. Prove it by trying to merge a failing pull request.",
+    "pitfalls": ["Allowing administrators to bypass every rule", "Required checks that never run, blocking every merge"],
+    "check": ["What does a required status check do?", "Why protect `main` even in a small team?"],
+    "references": [["Pull requests (GitHub Docs)", "https://docs.github.com/en/pull-requests"]]
+  },
+  "typescript-essentials": {
+    "overview": "TypeScript adds types to JavaScript, catching mistakes before the code runs. It makes large front ends safer to change.",
+    "concepts": ["Basic types, interfaces and type aliases", "Union types and narrowing", "Strict mode and avoiding `any`"],
+    "practice": "Define TypeScript types for your API’s event and booking responses, and fix every error strict mode reports in a small module.",
+    "pitfalls": ["Using `any` to silence errors", "Types that do not match what the API really returns"],
+    "check": ["What does strict mode change?", "How does narrowing work with a union type?"],
+    "references": [["TypeScript documentation", "https://www.typescriptlang.org/docs/"]]
+  },
+  "components-props-and-state": {
+    "overview": "React builds interfaces from components that receive props and manage state. Thinking in components keeps complex screens manageable.",
+    "concepts": ["Function components and props", "State with `useState`, and lifting state up", "Rendering lists with keys"],
+    "practice": "Build typed `EventList`, `EventCard` and `BookingForm` components. Lift the selected event into a parent so both list and form use it.",
+    "pitfalls": ["Copying props into state and letting them drift", "Using array indexes as keys for lists that change"],
+    "check": ["When should state be lifted up?", "Why do list items need stable keys?"],
+    "references": [["Learn React (react.dev)", "https://react.dev/learn"]]
+  },
+  "calling-apis-and-handling-errors": {
+    "overview": "Front ends must handle slow, failed and empty responses gracefully. Users judge your app by how it behaves when things go wrong.",
+    "concepts": ["Fetching data in effects or with a data library", "Loading, empty, error and success states", "Showing server validation errors next to the right field"],
+    "practice": "Connect your components to the API with explicit loading, empty and error states. Simulate a slow network and a server error in the browser and check each state.",
+    "pitfalls": ["Showing a blank screen while loading", "Swallowing errors with an empty `catch`"],
+    "check": ["Which four states should a data view handle?", "How should a form show a server validation error?"],
+    "references": [["Learn React (react.dev)", "https://react.dev/learn"], ["Using the Fetch API (MDN)", "https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch"]]
+  },
+  "accessibility-in-practice": {
+    "overview": "Accessibility in a real app means forms, dialogs and dynamic updates work for keyboard and screen-reader users. It is also often a legal requirement.",
+    "concepts": ["Labels, errors and focus management in forms", "Accessible names and roles for custom components", "Announcing dynamic changes with live regions"],
+    "practice": "Test your booking flow with the keyboard and a screen reader. Fix focus after submitting, and make the success message announce itself.",
+    "pitfalls": ["Clickable `div` elements with no keyboard support", "Moving focus unexpectedly or not at all"],
+    "check": ["What is a live region for?", "How should focus behave after a form is submitted?"],
+    "references": [["Accessibility (MDN)", "https://developer.mozilla.org/en-US/docs/Web/Accessibility"], ["Accessibility fundamentals (W3C WAI)", "https://www.w3.org/WAI/fundamentals/"]]
+  },
+  "deploying-to-azure-app-service": {
+    "overview": "Azure App Service runs web apps without you managing servers. It is a simple, production-ready first home for an API and front end.",
+    "concepts": ["App Service plans, apps and deployment slots", "Deploying a .NET app and serving a front end", "Health checks and HTTPS by default"],
+    "practice": "Deploy your API to App Service, configure a health check endpoint and confirm the app responds over HTTPS.",
+    "pitfalls": ["Choosing a plan size without checking cost", "Deploying from your laptop as the normal process"],
+    "check": ["What is a deployment slot for?", "Why add a health check?"],
+    "references": [["Azure App Service documentation (Microsoft Learn)", "https://learn.microsoft.com/en-us/azure/app-service/"]]
+  },
+  "environments-and-configuration": {
+    "overview": "Staging and production should run the same code with different configuration. Keeping configuration outside the code makes releases predictable.",
+    "concepts": ["App settings and connection strings per environment", "Matching staging to production as closely as practical", "Keeping secrets out of the repository and the pipeline logs"],
+    "practice": "Create staging and production apps with their own settings. Show that the same build runs in both, configured only by app settings.",
+    "pitfalls": ["Staging that is so different it hides production bugs", "Secrets printed in logs"],
+    "check": ["Why should staging resemble production?", "Where should production secrets live?"],
+    "references": [["Configuration in ASP.NET Core (Microsoft Learn)", "https://learn.microsoft.com/en-us/aspnet/core/fundamentals/configuration/"]]
+  },
+  "deploying-from-github-actions": {
+    "overview": "Deploying from a pipeline makes every release repeatable and traceable. Nobody should need to deploy from their own machine.",
+    "concepts": ["Deploy jobs that run after tests pass", "Environments with approvals for production", "Authenticating to Azure without long-lived secrets (OpenID Connect)"],
+    "practice": "Extend your workflow to deploy to staging on merge to `main` and to production after a manual approval.",
+    "pitfalls": ["Deploying even when tests fail", "Storing broad cloud credentials as repository secrets"],
+    "check": ["What does an environment approval add?", "Why prefer OpenID Connect over stored credentials?"],
+    "references": [["Using environments for deployment (GitHub Docs)", "https://docs.github.com/en/actions/deployment/targeting-different-environments/using-environments-for-deployment"]]
+  },
+  "logs-and-application-insights": {
+    "overview": "Once your app is live, logs and telemetry are how you know what it is doing. Application Insights collects requests, errors and dependencies for you.",
+    "concepts": ["Structured logging with `ILogger`", "Requests, dependencies, exceptions and traces in Application Insights", "Finding one user’s request by its operation id"],
+    "practice": "Add Application Insights to your app, make a request that fails, and find its exception and full trace in the portal.",
+    "pitfalls": ["Logging sensitive data", "Logging so much that real problems are buried"],
+    "check": ["Why use structured logs?", "What can Application Insights show about a single request?"],
+    "references": [["Application Insights overview (Microsoft Learn)", "https://learn.microsoft.com/en-us/azure/azure-monitor/app/app-insights-overview"]]
+  },
+  "coding-agents-github-copilot-claude-code-openai-codex-and-cursor": {
+    "overview": "Coding agents go beyond completions: they read a codebase, plan, edit many files and run commands. Knowing what each tool does well helps you choose the right one.",
+    "concepts": ["Editor assistants versus autonomous agents", "How agents use the terminal, tests and repository context", "Where agents shine (well-defined tasks) and where they struggle (vague or novel work)"],
+    "practice": "Give the same small, well-defined issue to two agents. Compare their plans, the quality of the change and how many review comments each needed.",
+    "pitfalls": ["Letting an agent run commands you have not reviewed", "Judging tools on one lucky or unlucky run"],
+    "check": ["How is an agent different from an editor completion?", "What kinds of task suit an agent?"],
+    "references": [["GitHub Copilot documentation", "https://docs.github.com/en/copilot"], ["Claude Code overview", "https://docs.claude.com/en/docs/claude-code/overview"], ["OpenAI Codex (GitHub)", "https://github.com/openai/codex"], ["Cursor documentation", "https://docs.cursor.com/"]]
+  },
+  "delegating-a-ticket-to-an-agent": {
+    "overview": "Delegating to an agent works like delegating to a new teammate: clear scope, acceptance criteria and a way to check the result.",
+    "concepts": ["Writing well-scoped issues with acceptance criteria", "Pointing the agent at tests and conventions", "Checking the plan before letting it change code"],
+    "practice": "Rewrite a vague issue into a well-scoped one with acceptance criteria, delegate it to an agent and record how much rework the result needed.",
+    "pitfalls": ["Delegating vague or risky work", "Skipping the plan review"],
+    "check": ["What makes an issue ready to delegate?", "Why review the agent’s plan first?"],
+    "references": [["GitHub Issues (GitHub Docs)", "https://docs.github.com/en/issues"]]
+  },
+  "agent-instruction-files-and-context": {
+    "overview": "Instruction files such as AGENTS.md tell coding agents how to build, test and style your project. Good instructions make every agent run better.",
+    "concepts": ["What to put in AGENTS.md: commands, conventions and rules", "Keeping instructions short, specific and current", "Context limits and why focused context beats more context"],
+    "practice": "Write an AGENTS.md for your repository with setup, build, test and style rules. Run an agent before and after and compare the results.",
+    "pitfalls": ["Instructions that contradict the actual project", "Huge instruction files nobody maintains"],
+    "check": ["What belongs in AGENTS.md?", "Why can more context make results worse?"],
+    "references": [["AGENTS.md", "https://agents.md/"]]
+  },
+  "reviewing-agent-pull-requests": {
+    "overview": "Agent pull requests need the same review as any other. Because agents change many files quickly, a structured review matters even more.",
+    "concepts": ["Reviewing the diff, the tests and the commands the agent ran", "Checking for scope creep and unrelated changes", "Requesting changes clearly so the agent can act on them"],
+    "practice": "Review an agent pull request with a checklist covering correctness, tests, scope and security. Request at least one change and verify the fix.",
+    "pitfalls": ["Approving because the tests pass", "Missing unrelated files the agent touched"],
+    "check": ["What should you check beyond passing tests?", "How do you spot scope creep in a diff?"],
+    "references": [["Reviewing changes in pull requests (GitHub Docs)", "https://docs.github.com/en/pull-requests"]]
+  },
+  "how-llms-work": {
+    "overview": "Large language models predict the next token based on patterns learned from huge amounts of text. Understanding this explains both their strengths and their failures.",
+    "concepts": ["Tokens, context windows and temperature", "Why models can sound confident and still be wrong", "System, user and assistant messages"],
+    "practice": "Send the same prompt with different temperatures and context, and record how the answers change. Note one example of a confident wrong answer.",
+    "pitfalls": ["Treating model output as facts from a database", "Ignoring context window limits"],
+    "check": ["What is a token?", "Why do LLMs sometimes invent facts?"],
+    "references": [["Azure OpenAI documentation (Microsoft Learn)", "https://learn.microsoft.com/en-us/azure/ai-services/openai/"]]
+  },
+  "azure-openai-apis-and-tool-calling": {
+    "overview": "The Azure OpenAI APIs let your app call models securely. Tool calling lets the model ask your code to look things up or take actions.",
+    "concepts": ["Calling chat completions from C#", "Defining tools with JSON schemas and running them safely", "Structured output for reliable parsing"],
+    "practice": "Build an endpoint that answers questions about your events, with one tool that looks up an event by name. Validate the tool’s arguments before running it.",
+    "pitfalls": ["Running tool calls without validating arguments", "Parsing free text instead of using structured output"],
+    "check": ["What does the model return when it wants a tool called?", "Why validate tool arguments?"],
+    "references": [["Function calling with Azure OpenAI (Microsoft Learn)", "https://learn.microsoft.com/en-us/azure/ai-services/openai/how-to/function-calling"]]
+  },
+  "embeddings-and-azure-ai-search": {
+    "overview": "Embeddings turn text into vectors so that you can find passages by meaning, not just keywords. Azure AI Search stores and searches them at scale.",
+    "concepts": ["What embeddings are and how similarity works", "Chunking documents and indexing them", "Vector, keyword and hybrid search"],
+    "practice": "Chunk and index a set of documents with embeddings, then compare keyword, vector and hybrid search results for five questions.",
+    "pitfalls": ["Chunks so large that the relevant part is diluted", "Assuming vector search always beats keyword search"],
+    "check": ["What does an embedding represent?", "When is hybrid search useful?"],
+    "references": [["Understand embeddings (Microsoft Learn)", "https://learn.microsoft.com/en-us/azure/ai-services/openai/concepts/understand-embeddings"], ["Azure AI Search documentation (Microsoft Learn)", "https://learn.microsoft.com/en-us/azure/search/"]]
+  },
+  "intro-to-rag": {
+    "overview": "Retrieval-augmented generation (RAG) gives the model relevant passages from your own data so that answers are grounded and can cite sources.",
+    "concepts": ["Retrieve, then generate with the retrieved context", "Citing sources and refusing when there is no good evidence", "Measuring quality with a test set"],
+    "practice": "Build a RAG endpoint that cites its sources. Create 20 test questions with expected answers, score the system and analyse every failure.",
+    "pitfalls": ["Judging quality from a few hand-picked questions", "Letting the model answer when retrieval found nothing relevant"],
+    "check": ["Why does RAG reduce invented answers?", "How do you measure RAG quality?"],
+    "references": [["RAG in Azure AI Search (Microsoft Learn)", "https://learn.microsoft.com/en-us/azure/search/retrieval-augmented-generation-overview"]]
+  },
+  "what-mcp-is": {
+    "overview": "The Model Context Protocol (MCP) is an open standard for connecting AI applications to tools and data. One MCP server can serve many different agents.",
+    "concepts": ["Hosts, clients and servers", "Tools, resources and prompts", "Why a standard protocol beats one-off integrations"],
+    "practice": "Read the MCP introduction and draw how a coding agent, an MCP client and two MCP servers connect. Label what each server exposes.",
+    "pitfalls": ["Confusing MCP with a specific product", "Assuming every MCP server is safe to install"],
+    "check": ["What are the three kinds of thing an MCP server can expose?", "What problem does MCP solve?"],
+    "references": [["Model Context Protocol", "https://modelcontextprotocol.io/"]]
+  },
+  "connecting-an-agent-to-mcp-servers": {
+    "overview": "Connecting an agent to MCP servers gives it real abilities, such as reading issues or querying a database. Configuration and trust are the key decisions.",
+    "concepts": ["Configuring MCP servers in a client", "Local versus remote servers", "Authenticating and scoping access"],
+    "practice": "Connect a coding agent to an MCP server such as GitHub’s, use it to complete a real task and save the transcript.",
+    "pitfalls": ["Installing servers from unknown sources", "Granting write access when read access is enough"],
+    "check": ["What is the difference between a local and a remote MCP server?", "How do you limit what a server can do?"],
+    "references": [["Model Context Protocol", "https://modelcontextprotocol.io/"]]
+  },
+  "using-mcp-tools-safely": {
+    "overview": "Tools give agents power, and power needs limits. Safe MCP use means least privilege, human approval for risky actions and awareness of injected instructions.",
+    "concepts": ["Least-privilege permissions for each tool", "Approving actions that change data", "Untrusted content in tool results can carry instructions"],
+    "practice": "List every tool your agent can use, mark each as read or write, remove any it does not need and write down two ways it could be misused.",
+    "pitfalls": ["Auto-approving every tool call", "Trusting text returned by a tool as if it came from the user"],
+    "check": ["Why require approval for write actions?", "How can a tool result attack an agent?"],
+    "references": [["OWASP Top 10 for LLM applications", "https://genai.owasp.org/llm-top-10/"]]
+  },
+  "track-a-android-with-kotlin-and-jetpack-compose": {
+    "overview": "Android apps are built in Kotlin, and Jetpack Compose is the modern way to build their interfaces. This track gives you a first real Android build.",
+    "concepts": ["Kotlin basics for C# developers", "Composable functions and state", "Calling an API and handling no network"],
+    "practice": "Build a Compose screen that lists events from your API, with loading and error states, and run it on an emulator.",
+    "pitfalls": ["Blocking the main thread with network calls", "Ignoring different screen sizes"],
+    "check": ["How is a composable like a React component?", "Why must network calls run off the main thread?"],
+    "references": [["Jetpack Compose (Android Developers)", "https://developer.android.com/compose"]]
+  },
+  "track-b-ios-with-swift-and-swiftui-needs-a-mac": {
+    "overview": "iOS apps are built in Swift, and SwiftUI builds their interfaces declaratively. This track needs a Mac with Xcode.",
+    "concepts": ["Swift basics for C# developers", "SwiftUI views and state", "Calling an API with `async`/`await`"],
+    "practice": "Build a SwiftUI view that lists events from your API, with loading and error states, and run it in the simulator.",
+    "pitfalls": ["Updating the interface from a background thread", "Hard-coding sizes instead of using layout"],
+    "check": ["What does `@State` do in SwiftUI?", "Why do iOS builds need a Mac?"],
+    "references": [["SwiftUI (Apple Developer)", "https://developer.apple.com/swiftui/"]]
+  },
+  "track-c-browser-and-vs-code-extensions": {
+    "overview": "Browser and VS Code extensions add features to tools people already use every day. They are small, shippable products.",
+    "concepts": ["Browser extension manifests, permissions and content scripts", "VS Code extension commands and activation", "Asking for the fewest permissions you need"],
+    "practice": "Build either a browser extension or a VS Code extension that calls your API, and package it so a mentor can install it.",
+    "pitfalls": ["Requesting broad permissions such as access to all sites", "Slow activation that delays the host app"],
+    "check": ["Why keep extension permissions minimal?", "What triggers a VS Code extension to activate?"],
+    "references": [["Chrome extensions documentation", "https://developer.chrome.com/docs/extensions"], ["VS Code extension API", "https://code.visualstudio.com/api"]]
+  },
+  "a-first-look-at-chatgpt-claude-and-teams-apps": {
+    "overview": "AI chat platforms and Microsoft Teams let you put your features where people already work. This lesson surveys how those apps are built.",
+    "concepts": ["Apps and connectors for ChatGPT and Claude, often built on MCP", "Teams apps, bots and message extensions", "Platform review and permission models"],
+    "practice": "Compare how you would expose your events API in ChatGPT, Claude and Teams. Write one paragraph per platform on the approach and its limits.",
+    "pitfalls": ["Assuming every platform works the same way", "Ignoring each platform’s review rules"],
+    "check": ["How does MCP relate to chat-platform connectors?", "What is a Teams message extension?"],
+    "references": [["Apps SDK (OpenAI)", "https://developers.openai.com/apps-sdk"], ["Microsoft Teams platform (Microsoft Learn)", "https://learn.microsoft.com/en-us/microsoftteams/platform/"]]
+  },
+  "agile-sprints": {
+    "overview": "Sprints are short, fixed cycles in which a team plans, builds and reviews a slice of work. They create a steady rhythm of delivery and feedback.",
+    "concepts": ["Sprint planning, the daily stand-up, review and retrospective", "A sprint goal that gives the team focus", "A definition of done the whole team agrees"],
+    "practice": "Run a sprint planning session: agree a sprint goal, choose backlog items and confirm the definition of done. Record the decisions.",
+    "pitfalls": ["Overfilling the sprint", "Stand-ups that turn into long status meetings"],
+    "check": ["What is a sprint goal for?", "What belongs in a definition of done?"],
+    "references": [["The Scrum Guide", "https://scrumguides.org/scrum-guide.html"]]
+  },
+  "issue-tracking": {
+    "overview": "Issues are how a team knows what to do, who is doing it and what done means. Clear issues prevent wasted work.",
+    "concepts": ["Writing issues with context and acceptance criteria", "Labels, milestones and project boards", "Linking pull requests to issues"],
+    "practice": "Write five backlog issues for your capstone with acceptance criteria, labels and owners, and set up a project board.",
+    "pitfalls": ["Issues with only a title", "Work happening outside the tracker"],
+    "check": ["What makes an issue actionable?", "Why link pull requests to issues?"],
+    "references": [["GitHub Issues (GitHub Docs)", "https://docs.github.com/en/issues"]]
+  },
+  "estimation": {
+    "overview": "Estimates help a team decide what fits and spot risky work early. Relative sizing is usually more reliable than guessing hours.",
+    "concepts": ["Relative sizing with story points or t-shirt sizes", "Splitting large items until they are small enough", "Using past delivery to plan, not wishful thinking"],
+    "practice": "Size your capstone backlog with the team using relative estimates. Split anything too large and compare your plan with what you finish.",
+    "pitfalls": ["Treating estimates as promises", "Never comparing estimates with actual results"],
+    "check": ["Why prefer relative sizing?", "What should you do with an item that is too large?"],
+    "references": [["The Scrum Guide", "https://scrumguides.org/scrum-guide.html"]]
+  },
+  "demos-and-retrospectives": {
+    "overview": "Demos show stakeholders working software; retrospectives help the team improve how it works. Both close the feedback loop.",
+    "concepts": ["Demoing working software against the sprint goal", "Running a blameless retrospective", "Turning retrospective points into owned actions"],
+    "practice": "Demo your sprint’s work to mentors, then run a retrospective and agree two improvement actions with owners.",
+    "pitfalls": ["Demoing slides instead of software", "Retrospectives with no follow-up"],
+    "check": ["What should a demo prove?", "How do you make retrospective actions happen?"],
+    "references": [["The Scrum Guide", "https://scrumguides.org/scrum-guide.html"]]
+  },
+  "data-structures-and-algorithms-practice": {
+    "overview": "Technical interviews often test data structures and algorithms. Regular practice on common patterns builds the speed and confidence you need.",
+    "concepts": ["Common patterns: two pointers, sliding window, hash maps, BFS and DFS", "Talking through your approach before coding", "Testing your solution with edge cases"],
+    "practice": "Solve five problems, one per pattern, explaining your approach aloud before coding and testing edge cases afterwards.",
+    "pitfalls": ["Memorising solutions instead of patterns", "Coding in silence during an interview"],
+    "check": ["When is a sliding window useful?", "Why explain your approach before coding?"],
+    "references": [["Collections in .NET (Microsoft Learn)", "https://learn.microsoft.com/en-us/dotnet/standard/collections/"]]
+  },
+  "complexity-analysis-big-o": {
+    "overview": "Big O notation describes how the time or memory a solution needs grows with input size. It lets you compare solutions before you run them.",
+    "concepts": ["O(1), O(log n), O(n), O(n log n) and O(n²)", "Time and space complexity", "Spotting nested loops and repeated work"],
+    "practice": "State the time and space complexity of each of your five practice solutions, then improve one from O(n²) to O(n) or O(n log n).",
+    "pitfalls": ["Ignoring space complexity", "Optimising before the solution is correct"],
+    "check": ["What is the complexity of a lookup in a hash map?", "Why does a nested loop over the same input often mean O(n²)?"],
+    "references": [["Big O notation (Wikipedia)", "https://en.wikipedia.org/wiki/Big_O_notation"]]
+  },
+  "system-design-basics-for-interviews": {
+    "overview": "Junior interviews increasingly include simple system design. A clear structure shows you can think beyond a single function.",
+    "concepts": ["Clarifying requirements and scale first", "Sketching clients, APIs, databases and caches", "Discussing trade-offs and bottlenecks"],
+    "practice": "Design a URL shortener on a whiteboard in front of a peer: requirements, API, data model, scaling and one trade-off.",
+    "pitfalls": ["Jumping to technologies before understanding requirements", "Designing for scale nobody asked for"],
+    "check": ["What should you ask before designing?", "Where would a cache help in a URL shortener?"],
+    "references": [["Azure Architecture Center", "https://learn.microsoft.com/en-us/azure/architecture/"]]
+  },
+  "explaining-your-projects": {
+    "overview": "Interviewers want to know what you did, why and what you learned. A clear story about your own project is often the strongest part of an interview.",
+    "concepts": ["Situation, task, action and result", "Naming your own contribution in a team project", "Discussing a trade-off and what you would change"],
+    "practice": "Prepare and record a short walkthrough of your capstone covering the problem, your contribution, one trade-off and the result. Watch it back and improve it.",
+    "pitfalls": ["Saying ‘we’ for everything so your role is unclear", "Listing technologies without explaining decisions"],
+    "check": ["What does each part of the STAR structure cover?", "Why mention a trade-off?"],
+    "references": [["Markdown basic syntax", "https://www.markdownguide.org/basic-syntax/"]]
+  },
+  "mock-technical-interviews": {
+    "overview": "Mock interviews let you practise under realistic pressure and get honest feedback before the real thing.",
+    "concepts": ["The usual interview structure: introduction, problem, discussion, questions", "Communicating while you solve", "Turning feedback into a practice plan"],
+    "practice": "Take a mock interview with a mentor, record the feedback and write one practice action for each point.",
+    "pitfalls": ["Only practising alone", "Ignoring feedback that is uncomfortable"],
+    "check": ["Why think aloud in an interview?", "How should you act on mock interview feedback?"],
+    "references": [["Big O notation (Wikipedia)", "https://en.wikipedia.org/wiki/Big_O_notation"]]
+  }
+}

@@ -21,10 +21,10 @@ Part of [Automate delivery on Azure](../milestones/milestone-automate-delivery.m
 
 ## Lessons
 
-1. [Docker](https://learn.unindlabs.com/paths/production-agentic/lessons/docker)
-2. [Azure Container Apps](https://learn.unindlabs.com/paths/production-agentic/lessons/azure-container-apps)
-3. [AKS basics](https://learn.unindlabs.com/paths/production-agentic/lessons/aks-basics)
-4. [Environments](https://learn.unindlabs.com/paths/production-agentic/lessons/environments)
+1. [Docker](../lessons/lesson-docker.md)
+2. [Azure Container Apps](../lessons/lesson-azure-container-apps.md)
+3. [AKS basics](../lessons/lesson-aks-basics.md)
+4. [Environments](../lessons/lesson-environments.md)
 
 ## Module lab
 

@@ -6,7 +6,7 @@ title: Build APIs and data
 goal: Design a database and expose it through a well-tested ASP.NET Core API that CI checks on every change.
 completionSignals:
   - Every module lab in this milestone meets all of its acceptance criteria.
-  - 'Mentor has reviewed and accepted: A REST API backed by a relational database, with automated tests that run in CI on every pull request.'
+  - 'Mentor has reviewed and accepted the project: Tested REST API with CI.'
 moduleRefs:
   - module-web-and-apis-with-asp-net-core
   - module-databases
@@ -29,6 +29,6 @@ moduleRefs:
 
 ## Milestone project
 
-- A REST API backed by a relational database, with automated tests that run in CI on every pull request
+- [Tested REST API with CI](../projects/project-tested-rest-api-with-ci.md): A REST API backed by a relational database, with automated tests that run in CI on every pull request
 
 On the learning platform: <https://learn.unindlabs.com/paths/practical-ai#apis-and-data>

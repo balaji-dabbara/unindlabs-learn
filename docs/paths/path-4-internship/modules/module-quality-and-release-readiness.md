@@ -21,10 +21,10 @@ Part of [Deliver customer-facing features](../milestones/milestone-internship-fe
 
 ## Lessons
 
-1. [Regression strategy](https://learn.unindlabs.com/paths/internship/lessons/regression-strategy)
-2. [Rollout checklists](https://learn.unindlabs.com/paths/internship/lessons/rollout-checklists)
-3. [Release notes](https://learn.unindlabs.com/paths/internship/lessons/release-notes)
-4. [Post-release verification](https://learn.unindlabs.com/paths/internship/lessons/post-release-verification)
+1. [Regression strategy](../lessons/lesson-regression-strategy.md)
+2. [Rollout checklists](../lessons/lesson-rollout-checklists.md)
+3. [Release notes](../lessons/lesson-release-notes.md)
+4. [Post-release verification](../lessons/lesson-post-release-verification.md)
 
 ## Module lab
 

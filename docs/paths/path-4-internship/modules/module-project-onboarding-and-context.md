@@ -21,10 +21,10 @@ Part of [Join a delivery squad](../milestones/milestone-internship-onboarding.md
 
 ## Lessons
 
-1. [Domain understanding](https://learn.unindlabs.com/paths/internship/lessons/domain-understanding)
-2. [Architecture walkthroughs](https://learn.unindlabs.com/paths/internship/lessons/architecture-walkthroughs)
-3. [Issue triage and sprint planning](https://learn.unindlabs.com/paths/internship/lessons/issue-triage-and-sprint-planning)
-4. [Definition of done](https://learn.unindlabs.com/paths/internship/lessons/definition-of-done)
+1. [Domain understanding](../lessons/lesson-domain-understanding.md)
+2. [Architecture walkthroughs](../lessons/lesson-architecture-walkthroughs.md)
+3. [Issue triage and sprint planning](../lessons/lesson-issue-triage-and-sprint-planning.md)
+4. [Definition of done](../lessons/lesson-definition-of-done.md)
 
 ## Module lab
 

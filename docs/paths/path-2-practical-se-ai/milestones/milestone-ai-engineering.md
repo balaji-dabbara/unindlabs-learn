@@ -6,7 +6,7 @@ title: Engineer with AI
 goal: 'Delegate work to coding agents safely, add LLM and RAG features to an app, and connect agents to tools with MCP.'
 completionSignals:
   - Every module lab in this milestone meets all of its acceptance criteria.
-  - 'Mentor has reviewed and accepted: A RAG assistant that answers questions over your own documents using Azure OpenAI.'
+  - 'Mentor has reviewed and accepted the project: RAG assistant over your own documents.'
 moduleRefs:
   - module-coding-agents
   - module-building-with-llms
@@ -27,6 +27,6 @@ moduleRefs:
 
 ## Milestone project
 
-- A RAG assistant that answers questions over your own documents using Azure OpenAI
+- [RAG assistant over your own documents](../projects/project-rag-assistant-over-your-own-documents.md): A RAG assistant that answers questions over your own documents using Azure OpenAI
 
 On the learning platform: <https://learn.unindlabs.com/paths/practical-ai#ai-engineering>

@@ -82,8 +82,10 @@ Open to beginners. No prior coding required.
 
 ## Project briefs
 
-1. [CLI Study Planner](projects/project-cli-study-planner.md)
+1. [Student workflow console app](projects/project-student-workflow-console-app.md)
+2. [Task-tracker API](projects/project-task-tracker-api.md)
+3. [Task tracker web app](projects/project-task-tracker-web-app.md)
 
 ## Capstone blueprint
 
-1. [Foundational Service Blueprint](capstone/capstone-foundation-service.md)
+1. [Beginner-to-builder product](capstone/capstone-beginner-to-builder-product.md)

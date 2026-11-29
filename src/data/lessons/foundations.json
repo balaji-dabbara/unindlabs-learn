@@ -1,0 +1,274 @@
+{
+  "terminal-basics": {
+    "overview": "The terminal lets you control your computer with typed commands. Developers use it every day to create projects, run code, use Git and automate repetitive work, so being comfortable here saves hours later.",
+    "concepts": ["The current directory and moving around with `cd`, `ls` (or `dir`) and `pwd`", "Creating, copying, moving and deleting files and folders from the command line", "Running programs with arguments, and reading their output and error messages"],
+    "practice": "Without using the mouse, create a folder called `workbench`, add three empty files, rename one, move one into a subfolder and list the result. Save the commands you used in `commands.txt`.",
+    "pitfalls": ["Running a command in the wrong folder: check where you are with `pwd` before you run anything that changes files", "Deleting with wildcards like `rm *` without listing first to see what would be removed"],
+    "check": ["What is the difference between an absolute and a relative path?", "How would you find out which folder you are in right now?"],
+    "references": [["Command-line tools for .NET (Microsoft Learn)", "https://learn.microsoft.com/en-us/dotnet/core/tools/"], ["PowerShell documentation (Microsoft Learn)", "https://learn.microsoft.com/en-us/powershell/"]]
+  },
+  "vs-code-and-the-net-sdk": {
+    "overview": "VS Code is the editor and the .NET SDK is the toolkit that builds and runs C# programs. Together they give you a fast loop: write code, run it, see the result, fix it.",
+    "concepts": ["Installing the .NET SDK and checking it with `dotnet --version`", "Creating and running a project with `dotnet new console` and `dotnet run`", "Using VS Code features: the C# extension, IntelliSense, the integrated terminal and the Problems panel"],
+    "practice": "Create a console project, change it to print your name and today’s date, run it from the VS Code terminal, then introduce a deliberate typo and read the error in the Problems panel before fixing it.",
+    "pitfalls": ["Opening a single file instead of the project folder, so IntelliSense and debugging do not work", "Ignoring compiler warnings: they often point at real bugs"],
+    "check": ["What does `dotnet run` do before it runs your program?", "Where in VS Code do you see compiler errors and warnings?"],
+    "references": [["Tour of C# (Microsoft Learn)", "https://learn.microsoft.com/en-us/dotnet/csharp/tour-of-csharp/"], ["VS Code documentation", "https://code.visualstudio.com/docs"]]
+  },
+  "git-basics-commits-and-history": {
+    "overview": "Git records the history of your project as a series of commits. Every professional team uses it, and you will use it from your first program so that you can always see what changed and undo mistakes.",
+    "concepts": ["The working directory, the staging area and commits: `git status`, `git add`, `git commit`", "Writing small commits with clear messages that say why, not just what", "Reading history with `git log` and comparing changes with `git diff`"],
+    "practice": "Initialise a repository, make three separate small changes and commit each one with a clear message. Then use `git log --oneline` and `git diff HEAD~1` to explain what each commit changed.",
+    "pitfalls": ["One huge commit with everything in it, which is impossible to review or undo safely", "Committing generated files such as `bin/` and `obj/` instead of adding a `.gitignore`"],
+    "check": ["What is the staging area for?", "What makes a commit message useful to someone reading it months later?"],
+    "references": [["Pro Git book", "https://git-scm.com/book/en/v2"]]
+  },
+  "pushing-your-work-to-github": {
+    "overview": "GitHub hosts your Git repository online so that mentors and teammates can see, review and build on your work. Pushing regularly means your work is backed up and visible.",
+    "concepts": ["Remotes: connecting a local repository to GitHub with `git remote add origin`", "Pushing and pulling with `git push` and `git pull`", "Writing a README that explains what the project is and how to run it"],
+    "practice": "Create a GitHub repository, connect your local project to it, push your commits and add a README with run instructions. Clone it into a new folder and follow your own README to prove it works.",
+    "pitfalls": ["Pushing secrets such as passwords or API keys; once pushed, assume they are leaked", "A README that skips steps you did once and forgot about"],
+    "check": ["What is the difference between `git commit` and `git push`?", "How can you check that someone else could run your project from GitHub?"],
+    "references": [["Get started with GitHub (GitHub Docs)", "https://docs.github.com/en/get-started"]]
+  },
+  "how-software-works": {
+    "overview": "Every program takes input, processes it and produces output. Understanding how source code becomes something a computer runs helps you reason about errors and performance instead of guessing.",
+    "concepts": ["Source code, compilation and running: how C# becomes an executable program", "Input, processing and output as the shape of most programs", "Memory, the file system and the network as places where data lives"],
+    "practice": "Write a program that asks for two numbers and prints their sum. Draw a simple diagram of the input, processing and output, and note what happens if the user types a word instead of a number.",
+    "pitfalls": ["Assuming the computer understands intent: it does exactly what the code says", "Skipping the plan and starting to type before you know the steps"],
+    "check": ["What happens between writing C# code and the program running?", "Name the input, processing and output of a calculator app."],
+    "references": [["C# documentation (Microsoft Learn)", "https://learn.microsoft.com/en-us/dotnet/csharp/"]]
+  },
+  "variables-types-and-control-flow": {
+    "overview": "Variables store values, types say what kind of value they hold, and control flow decides which code runs. These are the building blocks of every program you will write.",
+    "concepts": ["Common types: `int`, `double`, `bool`, `string`, and converting between them safely with `TryParse`", "Decisions with `if`, `else if`, `else` and `switch`", "Repetition with `for`, `while` and `foreach` loops"],
+    "practice": "Write a program that reads a mark from 0 to 100 and prints a grade band (A to F), rejecting invalid input. Then extend it to repeat until the user types `q`.",
+    "pitfalls": ["Using `int.Parse` on user input, which crashes on bad input; prefer `int.TryParse`", "Off-by-one errors in loop conditions, such as `<=` instead of `<`"],
+    "check": ["Why does C# care about types?", "When would you choose a `while` loop over a `for` loop?"],
+    "references": [["Get started with C# (Microsoft Learn training)", "https://learn.microsoft.com/en-us/training/paths/get-started-c-sharp-part-1/"]]
+  },
+  "functions-and-reusable-logic": {
+    "overview": "Functions (methods in C#) give a name to a piece of logic so that you can reuse it and test it. Breaking a program into small functions makes it easier to read, change and debug.",
+    "concepts": ["Parameters and return values: inputs and outputs of a method", "Single responsibility: each method does one clear thing", "Naming methods with verbs that say what they do, such as `CalculateAverage`"],
+    "practice": "Take a long program you wrote earlier and split it into at least three methods, each under 20 lines. Check the program still gives the same output for the same input.",
+    "pitfalls": ["Methods that both calculate and print, which makes them hard to reuse and test", "Duplicating code instead of extracting a method"],
+    "check": ["What makes a method easy to test?", "How do you decide when to split code into a new method?"],
+    "references": [["Tour of C# (Microsoft Learn)", "https://learn.microsoft.com/en-us/dotnet/csharp/tour-of-csharp/"]]
+  },
+  "collections-arrays-lists-and-dictionaries": {
+    "overview": "Real programs handle many values at once. Collections hold groups of data, and choosing the right one makes code simpler and faster.",
+    "concepts": ["Arrays for a fixed number of items, `List<T>` for a growing list", "`Dictionary<TKey, TValue>` for looking things up by a key, such as a student name", "Looping over collections with `foreach`, and adding, removing and finding items"],
+    "practice": "Store five students and their marks in a `Dictionary<string, int>`. Print every student, find the highest mark, and look up one student by name, handling the case where the name is missing.",
+    "pitfalls": ["Changing a list while looping over it with `foreach`, which throws an exception", "Reading a dictionary key that may not exist; use `TryGetValue`"],
+    "check": ["When is a dictionary a better choice than a list?", "What happens if you access index 5 of an array with five items?"],
+    "references": [["Collections in .NET (Microsoft Learn)", "https://learn.microsoft.com/en-us/dotnet/standard/collections/"]]
+  },
+  "debugging-basics": {
+    "overview": "Debugging is finding out why a program does not do what you expect. A debugger lets you pause the program and look inside it, which is far faster than guessing.",
+    "concepts": ["Reading error messages and stack traces from the top", "Breakpoints, stepping over and into code, and watching variable values", "Reproducing a bug reliably before you try to fix it"],
+    "practice": "Set a breakpoint in a loop in one of your programs, step through three iterations and write down how each variable changes. Then find and fix a bug your mentor gives you using only the debugger.",
+    "pitfalls": ["Changing code at random until the error goes away, without understanding the cause", "Fixing the symptom instead of the root cause"],
+    "check": ["What is the difference between stepping over and stepping into?", "Why should you reproduce a bug before fixing it?"],
+    "references": [["VS Code documentation", "https://code.visualstudio.com/docs"], ["Visual Studio debugger (Microsoft Learn)", "https://learn.microsoft.com/en-us/visualstudio/debugger/"]]
+  },
+  "using-ai-to-explain-code": {
+    "overview": "AI assistants can explain unfamiliar code in plain language, which speeds up learning. Used well, they act like a patient tutor; used badly, they stop you from learning at all.",
+    "concepts": ["Asking for explanations line by line, and asking why, not just what", "Giving context: the language, what you already understand and what confuses you", "Using the explanation to write your own version from memory"],
+    "practice": "Paste a short C# method you did not write into an AI assistant and ask it to explain each line. Close the chat, rewrite the method from memory, and compare.",
+    "pitfalls": ["Copying explanations without testing your understanding", "Trusting confident explanations of code that is subtly wrong"],
+    "check": ["What context makes an AI explanation more useful?", "How can you tell whether you really understood the explanation?"],
+    "references": [["GitHub Copilot documentation", "https://docs.github.com/en/copilot"]]
+  },
+  "ai-assisted-debugging": {
+    "overview": "AI assistants can suggest likely causes of a bug from an error message and code. They are good at spotting common mistakes, but you still have to confirm the cause yourself.",
+    "concepts": ["Sharing the exact error, the code and what you expected to happen", "Treating AI suggestions as hypotheses to test, one at a time", "Confirming a fix by reproducing the bug and seeing it disappear"],
+    "practice": "Take a program with a bug, give an AI assistant the error and the code, and list its suggested causes. Test each suggestion with the debugger and record which one was right.",
+    "pitfalls": ["Applying several AI suggestions at once, so you do not know which one fixed it", "Accepting a fix that hides the error, such as an empty `catch` block"],
+    "check": ["Why test AI suggestions one at a time?", "What makes a fix trustworthy?"],
+    "references": [["GitHub Copilot documentation", "https://docs.github.com/en/copilot"]]
+  },
+  "checking-ai-answers": {
+    "overview": "AI assistants can be confidently wrong. Checking their answers against running code and official documentation is a core professional habit, not an optional extra.",
+    "concepts": ["Running the code and testing edge cases rather than reading it and agreeing", "Checking claims about libraries and APIs against official documentation", "Spotting warning signs: invented methods, outdated syntax and missing error handling"],
+    "practice": "Ask an AI assistant three questions about C#, such as how to read a file. For each answer, run the code and check it against Microsoft Learn. Record which answers were right, partly right or wrong.",
+    "pitfalls": ["Assuming code is correct because it compiles", "Using an API the AI invented without checking it exists"],
+    "check": ["Name two ways to check an AI answer.", "What are signs that an answer may be out of date?"],
+    "references": [["C# documentation (Microsoft Learn)", "https://learn.microsoft.com/en-us/dotnet/csharp/"]]
+  },
+  "responsible-and-honest-ai-use": {
+    "overview": "Using AI honestly means being open about when you used it and making sure you can explain everything you submit. Mentors and employers value people who own their work.",
+    "concepts": ["Disclosing AI use in your notes and pull requests", "Never pasting secrets, passwords or private data into AI tools", "Owning the result: you are responsible for every line you submit"],
+    "practice": "Write a short AI-use statement for your repository: which tools you use, what for, what you never share with them, and how you check their output.",
+    "pitfalls": ["Submitting AI-generated work you cannot explain", "Sharing personal or client data with public AI tools"],
+    "check": ["Why disclose AI use?", "What information should never go into an AI prompt?"],
+    "references": [["GitHub Copilot documentation", "https://docs.github.com/en/copilot"]]
+  },
+  "tables-and-records": {
+    "overview": "Relational databases store data in tables made of rows (records) and columns (fields). Almost every business application keeps its important data this way.",
+    "concepts": ["Tables, rows and columns, and choosing a data type for each column", "Primary keys that uniquely identify each row", "Why databases beat text files: queries, consistency and many users at once"],
+    "practice": "Create a SQLite table for students with an id, name and email. Insert five rows and select them back, then try inserting two rows with the same id and read the error.",
+    "pitfalls": ["Storing several values in one column, such as a comma-separated list", "Tables with no primary key"],
+    "check": ["What is a primary key for?", "Why not store everything in one big spreadsheet-like table?"],
+    "references": [["SQLite SQL language reference", "https://www.sqlite.org/lang.html"]]
+  },
+  "data-modelling-basics": {
+    "overview": "Data modelling is deciding which tables you need and how they relate. A good model makes features easy to build; a poor one causes bugs for the life of the project.",
+    "concepts": ["Entities and relationships: one-to-many and many-to-many", "Foreign keys that link tables together", "Avoiding duplicated data so that each fact is stored once"],
+    "practice": "Model a college library on paper: books, members and loans. Mark primary and foreign keys and the relationship between each pair of tables, then explain why loans is a separate table.",
+    "pitfalls": ["Copying the same data into many tables, so updates miss some copies", "Designing tables before you know which questions the app must answer"],
+    "check": ["How do you represent a many-to-many relationship?", "What is a foreign key?"],
+    "references": [["SQL tutorial (PostgreSQL documentation)", "https://www.postgresql.org/docs/current/tutorial-sql.html"]]
+  },
+  "sql-basics": {
+    "overview": "SQL is the language for asking questions of relational databases. A few core statements cover most of what applications need.",
+    "concepts": ["`SELECT` with `WHERE`, `ORDER BY` and `LIMIT`", "Joining tables with `JOIN` on a key", "Grouping and counting with `GROUP BY` and `COUNT`"],
+    "practice": "On your library database, write queries for: all books by one author, every loan with the member’s name, and the number of loans per member. Check each result by hand against your sample data.",
+    "pitfalls": ["Forgetting the join condition and getting every combination of rows", "Testing queries only on data where they happen to work"],
+    "check": ["What does a `JOIN` do?", "How would you count rows per group?"],
+    "references": [["SQLite SQL language reference", "https://www.sqlite.org/lang.html"], ["SQL tutorial (PostgreSQL documentation)", "https://www.postgresql.org/docs/current/tutorial-sql.html"]]
+  },
+  "crud-operations": {
+    "overview": "Create, read, update and delete (CRUD) are the four basic things an application does with data. Getting them right, including the failure cases, is the core of most back ends.",
+    "concepts": ["`INSERT`, `SELECT`, `UPDATE` and `DELETE`", "Always using `WHERE` on `UPDATE` and `DELETE`", "Parameterised queries to prevent SQL injection"],
+    "practice": "Write a small C# program that adds, lists, updates and deletes notes in SQLite using parameterised commands. Try to delete a note that does not exist and handle it gracefully.",
+    "pitfalls": ["Building SQL by joining strings with user input, which allows SQL injection", "Running `DELETE` without `WHERE` and removing every row"],
+    "check": ["What is SQL injection and how do parameters prevent it?", "What should happen when you update a record that does not exist?"],
+    "references": [["SQLite SQL language reference", "https://www.sqlite.org/lang.html"], ["OWASP Top 10", "https://owasp.org/www-project-top-ten/"]]
+  },
+  "http-methods": {
+    "overview": "HTTP is how browsers and apps talk to servers. Each request has a method that says what the client wants to do, and each response has a status code that says what happened.",
+    "concepts": ["`GET`, `POST`, `PUT`, `PATCH` and `DELETE`, and when to use each", "Status codes: 200, 201, 400, 401, 404 and 500", "Requests and responses: URL, headers and body"],
+    "practice": "Open your browser’s developer tools, load any website and inspect three requests. Record the method, URL, status code and one header for each.",
+    "pitfalls": ["Using `GET` for actions that change data", "Returning 200 for every response, even errors"],
+    "check": ["Which method creates a new resource?", "What does a 404 status code mean?"],
+    "references": [["HTTP (MDN Web Docs)", "https://developer.mozilla.org/en-US/docs/Web/HTTP"]]
+  },
+  "json": {
+    "overview": "JSON is the most common format for sending data between APIs and apps. It is plain text that both people and programs can read.",
+    "concepts": ["Objects, arrays, strings, numbers, booleans and null", "Serialising C# objects to JSON and back with `System.Text.Json`", "Validating JSON input instead of trusting it"],
+    "practice": "Write a C# record for a note, serialise a list of notes to JSON, save it to a file, then read it back and print it. Break the file on purpose and handle the error.",
+    "pitfalls": ["Assuming incoming JSON has every field you expect", "Mixing up naming styles, such as `firstName` and `FirstName`"],
+    "check": ["What JSON types are there?", "What should your program do with invalid JSON?"],
+    "references": [["Learn web development (MDN Web Docs)", "https://developer.mozilla.org/en-US/docs/Learn_web_development"]]
+  },
+  "building-your-first-endpoint-with-asp-net-core-minimal-apis": {
+    "overview": "ASP.NET Core minimal APIs let you build an HTTP API in a few lines of C#. It is the quickest way to put your logic behind a URL that other programs can call.",
+    "concepts": ["Creating a project with `dotnet new web` and mapping routes with `MapGet` and `MapPost`", "Route parameters and request bodies", "Returning results with the right status code using `Results.Ok`, `Results.Created` and `Results.NotFound`"],
+    "practice": "Build an API with `GET /notes`, `GET /notes/{id}` and `POST /notes`, storing notes in memory. Return 404 for a missing note and 400 for an empty title.",
+    "pitfalls": ["Putting all logic inside the route handler, which becomes hard to test", "Forgetting to validate input"],
+    "check": ["How do you read a route parameter in a minimal API?", "Which result should a successful create return?"],
+    "references": [["Minimal APIs overview (Microsoft Learn)", "https://learn.microsoft.com/en-us/aspnet/core/fundamentals/minimal-apis"]]
+  },
+  "testing-an-api-with-an-http-client": {
+    "overview": "Before anyone else calls your API, you should call it yourself, including the cases that should fail. HTTP files make those checks repeatable and shareable.",
+    "concepts": ["Writing requests in a `.http` file and running them from the editor", "Testing success and failure cases for every endpoint", "Reading status codes and response bodies critically"],
+    "practice": "Write a `.http` file that calls every endpoint of your Notes API, including invalid input and a missing id. Commit it so a mentor can run the same checks.",
+    "pitfalls": ["Testing only the happy path", "Checking the response body but not the status code"],
+    "check": ["Why test failure cases?", "What should a test of `POST /notes` check?"],
+    "references": [["Use .http files (Microsoft Learn)", "https://learn.microsoft.com/en-us/aspnet/core/test/http-files"]]
+  },
+  "html-and-css": {
+    "overview": "HTML gives a page its structure and CSS gives it its look. Clean, semantic HTML also makes pages accessible and easier to style.",
+    "concepts": ["Semantic elements: `header`, `main`, `nav`, `form`, `button` and headings in order", "CSS selectors, the box model and layout with flexbox", "Responsive design with relative units and media queries"],
+    "practice": "Build a page with a header, a list of notes and a form. Style it with flexbox so it works on a narrow phone screen and a wide laptop screen.",
+    "pitfalls": ["Using `div` for everything, including buttons", "Fixed pixel widths that break on small screens"],
+    "check": ["Why use semantic HTML?", "What does flexbox help you do?"],
+    "references": [["Structuring content with HTML (MDN)", "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content"], ["CSS styling basics (MDN)", "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics"]]
+  },
+  "javascript-basics": {
+    "overview": "JavaScript makes web pages interactive. You already know programming concepts from C#, so this lesson focuses on what is different in the browser.",
+    "concepts": ["Variables with `const` and `let`, functions and arrays in JavaScript", "Selecting elements and handling events such as `click` and `submit`", "Updating the page by changing the DOM"],
+    "practice": "Add a button to your page that adds a note to a list in the browser without reloading the page, and a counter that shows how many notes there are.",
+    "pitfalls": ["Using `var` and getting surprising scope bugs", "Building HTML from user input with `innerHTML`, which allows script injection"],
+    "check": ["What is the DOM?", "Why prefer `textContent` over `innerHTML` for user input?"],
+    "references": [["JavaScript Guide (MDN)", "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide"]]
+  },
+  "calling-your-api-from-the-browser": {
+    "overview": "The browser calls your API with `fetch` and shows the result. Handling loading and errors well is what makes an app feel reliable.",
+    "concepts": ["`fetch` with `async` and `await`, and reading JSON responses", "Showing loading, empty and error states", "Cross-origin requests (CORS) and why the browser blocks some calls"],
+    "practice": "Connect your page to your Notes API: load notes on start, add a note with a form, and show a clear message if the API is down. Stop the API and check the message appears.",
+    "pitfalls": ["Not checking `response.ok`, so errors look like success", "Leaving the user staring at a blank page while data loads"],
+    "check": ["Why check `response.ok`?", "What is CORS for?"],
+    "references": [["Using the Fetch API (MDN)", "https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch"]]
+  },
+  "accessibility-basics": {
+    "overview": "Accessible pages work for everyone, including people who use a keyboard, a screen reader or magnification. Building it in from the start is far easier than fixing it later.",
+    "concepts": ["Labels for every form field and meaningful link and button text", "Keyboard access and visible focus", "Colour contrast and not relying on colour alone"],
+    "practice": "Use your page with only the keyboard, then run Lighthouse’s accessibility check. Fix every issue it reports and record the score before and after.",
+    "pitfalls": ["Placeholder text instead of labels", "Removing focus outlines for looks"],
+    "check": ["How does a screen reader know what a form field is for?", "Why does keyboard access matter?"],
+    "references": [["Accessibility fundamentals (W3C WAI)", "https://www.w3.org/WAI/fundamentals/"], ["Accessibility (MDN)", "https://developer.mozilla.org/en-US/docs/Web/Accessibility"]]
+  },
+  "branches-and-pull-requests": {
+    "overview": "Branches let you work on a change without disturbing `main`, and pull requests let others review it before it is merged. This is how almost every software team works.",
+    "concepts": ["Creating and switching branches with `git switch -c`", "Opening a pull request with a clear title and description", "Keeping branches small and short-lived"],
+    "practice": "Create a branch for a small feature, push it and open a pull request that explains what changed, why, and how you tested it.",
+    "pitfalls": ["Working directly on `main`", "Pull requests so large that nobody can review them properly"],
+    "check": ["Why not commit straight to `main`?", "What belongs in a pull request description?"],
+    "references": [["Pull requests (GitHub Docs)", "https://docs.github.com/en/pull-requests"]]
+  },
+  "code-review-etiquette": {
+    "overview": "Code review catches bugs and spreads knowledge, but only if people give and receive feedback well. Good reviews are specific, kind and focused on the code, not the person.",
+    "concepts": ["Commenting on correctness, readability and tests, in that order", "Asking questions and suggesting alternatives instead of giving orders", "Responding to feedback with follow-up commits or a clear explanation"],
+    "practice": "Review a classmate’s pull request and leave at least three comments: one question, one suggestion and one thing done well. Then reply to every comment on your own pull request.",
+    "pitfalls": ["Vague comments such as ‘this is bad’", "Taking review comments personally"],
+    "check": ["What makes a review comment helpful?", "How should you respond to feedback you disagree with?"],
+    "references": [["Reviewing changes in pull requests (GitHub Docs)", "https://docs.github.com/en/pull-requests"]]
+  },
+  "resolving-simple-merge-conflicts": {
+    "overview": "A merge conflict happens when two changes touch the same lines. Resolving conflicts calmly and correctly is a routine part of team work.",
+    "concepts": ["Why conflicts happen and how Git marks them in a file", "Choosing or combining both changes, then removing the markers", "Testing after resolving, before you commit"],
+    "practice": "With a partner, both edit the same line on different branches and merge. Resolve the conflict so that both intentions are kept, run the program and commit.",
+    "pitfalls": ["Deleting the other person’s change without asking", "Committing files that still contain conflict markers"],
+    "check": ["What do the `<<<<<<<` and `>>>>>>>` markers mean?", "What should you do after resolving a conflict?"],
+    "references": [["Pro Git: basic branching and merging", "https://git-scm.com/book/en/v2"]]
+  },
+  "sketching-client-api-and-database": {
+    "overview": "A quick diagram of the browser, API and database shows how your app fits together before you build it. It helps you spot missing pieces early.",
+    "concepts": ["The three tiers: client, API and database", "Drawing a request flowing from a click to the database and back", "Labelling data and endpoints on the diagram"],
+    "practice": "Draw the architecture of your milestone project and trace one user action, such as adding a task, through every part. Note which endpoint and which table it touches.",
+    "pitfalls": ["Diagrams so detailed they take longer than the code", "Leaving out where data is validated"],
+    "check": ["What are the three tiers of a simple web app?", "Where should input be validated?"],
+    "references": [["The C4 model for software architecture", "https://c4model.com/"]]
+  },
+  "deciding-what-goes-where": {
+    "overview": "Deciding which logic lives in the browser, the API or the database affects security, speed and maintainability. Simple rules of thumb get you a long way.",
+    "concepts": ["Never trust the client: validate and enforce rules on the server", "Keep business rules in one place, usually the API", "Let the database protect its data with keys and constraints"],
+    "practice": "For your milestone project, list five rules (for example, ‘a task title cannot be empty’) and decide where each one is enforced. Explain your choice for each.",
+    "pitfalls": ["Validating only in the browser, which anyone can bypass", "Spreading the same rule across three places that drift apart"],
+    "check": ["Why must the server validate even if the browser does?", "What can a database constraint guarantee?"],
+    "references": [["Azure Architecture Center", "https://learn.microsoft.com/en-us/azure/architecture/"]]
+  },
+  "writing-a-simple-design-note": {
+    "overview": "A short design note records what you will build and why. It lets mentors catch problems before you have written the code.",
+    "concepts": ["The parts of a design note: goal, screens, API, data model and decisions", "Recording a decision with the alternative you rejected", "Keeping it to one page"],
+    "practice": "Write a one-page design note for your milestone project in Markdown and ask your mentor for feedback before you start building.",
+    "pitfalls": ["Writing the note after the code, as decoration", "Listing features without any decisions or trade-offs"],
+    "check": ["What sections should a design note have?", "Why record rejected alternatives?"],
+    "references": [["Architecture decision records", "https://adr.github.io/"], ["Markdown basic syntax", "https://www.markdownguide.org/basic-syntax/"]]
+  },
+  "planning": {
+    "overview": "A capstone succeeds or fails in planning. Turning an idea into small, owned, testable pieces of work is the most important skill a team can practise.",
+    "concepts": ["A clear problem statement and a short list of must-have features", "Breaking features into GitHub issues with acceptance criteria", "Assigning owners and agreeing how the team communicates"],
+    "practice": "As a team, write the problem statement, three must-have features and at least six issues with acceptance criteria and owners on GitHub.",
+    "pitfalls": ["Too many features for the time and skills available", "Issues with no acceptance criteria, so nobody knows when they are done"],
+    "check": ["What makes a good acceptance criterion?", "Why limit the must-have features?"],
+    "references": [["GitHub Issues (GitHub Docs)", "https://docs.github.com/en/issues"]]
+  },
+  "build-and-testing": {
+    "overview": "Building as a team means integrating often and testing as you go, not leaving it to the end. Small, reviewed pull requests keep the product working every day.",
+    "concepts": ["Integrating small changes through pull requests every day", "Testing each feature against its acceptance criteria", "Keeping `main` working at all times"],
+    "practice": "Deliver one feature from your capstone backlog through a pull request that includes how you tested it against each acceptance criterion.",
+    "pitfalls": ["Long-lived branches that are painful to merge", "Testing only on your own machine"],
+    "check": ["Why integrate small changes often?", "How do you know a feature is done?"],
+    "references": [["Pull requests (GitHub Docs)", "https://docs.github.com/en/pull-requests"]]
+  },
+  "demo-and-feedback": {
+    "overview": "A demo shows real users or mentors what you built and proves it works. Feedback afterwards tells you what to improve next.",
+    "concepts": ["Planning a demo around user journeys, not code", "Showing that it works with real data, including an error case", "Collecting feedback and turning it into issues"],
+    "practice": "Run a short rehearsal of your capstone demo for another team. Collect their feedback and create an issue for each point you will act on.",
+    "pitfalls": ["Demoing on a setup that has never been tested", "Defending the work instead of listening to feedback"],
+    "check": ["What should a good demo show?", "What do you do with feedback after a demo?"],
+    "references": [["Scrum Guide: sprint review", "https://scrumguides.org/scrum-guide.html"]]
+  }
+}

@@ -1,5 +1,6 @@
 // Generates the curriculum docs in docs/paths/<path>/ from src/data/syllabus.json, the canonical
-// syllabus: index.md, syllabus.md, milestones/, modules/ and exercises/ (one lab per module).
+// syllabus: index.md, syllabus.md, milestones/, modules/, lessons/, exercises/ (one lab per module),
+// projects/ (one brief per milestone project) and capstone/ (one blueprint per path).
 // Usage: node tools/generate-syllabus.mjs          (write files, remove stale generated files)
 //        node tools/generate-syllabus.mjs --check  (fail if anything is out of date)
 import { mkdir, readFile, readdir, rm, writeFile } from "node:fs/promises";
@@ -12,10 +13,14 @@ const pathsDir = path.join(rootDir, "docs", "paths");
 const check = process.argv.includes("--check");
 
 const syllabus = JSON.parse(await readFile(path.join(rootDir, "src", "data", "syllabus.json"), "utf8"));
+const lessonContent = {};
+for (const p of syllabus.paths) {
+  lessonContent[p.id] = JSON.parse(await readFile(path.join(rootDir, "src", "data", "lessons", `${p.id}.json`), "utf8"));
+}
 const dirs = (await readdir(pathsDir, { withFileTypes: true })).filter((d) => d.isDirectory()).map((d) => d.name);
 
 /** Folders whose contents are fully generated; anything else in them is stale. */
-const generatedFolders = ["milestones", "modules", "exercises", "lessons"];
+const generatedFolders = ["milestones", "modules", "lessons", "exercises", "projects", "capstone"];
 const banner = "<!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->";
 const submissionLabels = { code: "Code in your repository", notes: "Written notes", report: "Written report", demo: "Live demo", presentation: "Presentation" };
 
@@ -31,6 +36,9 @@ const ids = (p, m, mod) => ({
   moduleId: mod && `module-${slugify(mod.title)}`,
   exerciseId: mod && `exercise-${slugify(mod.title)}`,
 });
+const projectId = (project) => `project-${slugify(project.title)}`;
+const capstoneId = (p) => `capstone-${slugify(p.capstoneBrief.title)}`;
+const lessonId = (topic) => `lesson-${slugify(topic)}`;
 
 function renderLab(mod) {
   const lab = mod.lab;
@@ -84,23 +92,14 @@ function renderSyllabus(p) {
     for (const mod of m.modules) {
       lines.push(`#### ${mod.title}`, "", "Lessons:", "", list(mod.topics), "", renderLab(mod), "");
     }
-    if (m.projects.length) lines.push(m.projects.length === 1 ? "**Milestone project:**" : "**Milestone projects:**", "", list(m.projects), "");
-    if (m.capstone) lines.push("**Capstone project:**", "", p.capstone, "");
+    if (m.projects.length) {
+      lines.push(m.projects.length === 1 ? "**Milestone project:**" : "**Milestone projects:**", "", list(m.projects.map((project) => `[${project.title}](projects/${projectId(project)}.md): ${project.summary}`)), "");
+    }
+    if (m.capstone) lines.push("**Capstone project:**", "", `[${p.capstoneBrief.title}](capstone/${capstoneId(p)}.md): ${p.capstone}`, "");
   });
   lines.push("## Outcomes", "", "When you finish, you will be able to:", "", list(p.outcomes), "");
   lines.push("## Skills you will build", "", list([...p.highlights, ...p.aiHighlights]), "");
   return lines.join("\n");
-}
-
-async function linkedPages(dir, folder) {
-  const folderPath = path.join(pathsDir, dir, folder);
-  const names = await readdir(folderPath).catch(() => []);
-  const pages = [];
-  for (const name of names.filter((n) => n.endsWith(".md")).sort()) {
-    const { data } = matter(await readFile(path.join(folderPath, name), "utf8"));
-    pages.push(`[${data.title || name}](${folder}/${name})`);
-  }
-  return pages;
 }
 
 async function renderIndex(p, dir) {
@@ -121,8 +120,8 @@ async function renderIndex(p, dir) {
       .join("\n");
     return `${i + 1}. [${m.title}](milestones/${ids(p, m).milestoneId}.md)${m.capstone ? " (capstone)" : ""}\n${modules}`;
   });
-  const projects = await linkedPages(dir, "projects");
-  const capstones = await linkedPages(dir, "capstone");
+  const projects = p.milestones.flatMap((m) => m.projects.map((project) => `[${project.title}](projects/${projectId(project)}.md)`));
+  const capstones = [`[${p.capstoneBrief.title}](capstone/${capstoneId(p)}.md)`];
   const body = [
     `# Path ${p.number}: ${p.title}`,
     "",
@@ -166,7 +165,7 @@ function renderMilestone(p, m, index) {
     goal: m.goal,
     completionSignals: [
       "Every module lab in this milestone meets all of its acceptance criteria.",
-      ...(m.projects.length ? m.projects.map((project) => `Mentor has reviewed and accepted: ${project}.`) : [`Mentor has reviewed and accepted the capstone: ${p.capstone}`]),
+      ...(m.projects.length ? m.projects.map((project) => `Mentor has reviewed and accepted the project: ${project.title}.`) : [`Mentor has reviewed and accepted the capstone: ${p.capstoneBrief.title}.`]),
     ],
     moduleRefs: m.modules.map((mod) => ids(p, m, mod).moduleId),
   };
@@ -179,8 +178,8 @@ function renderMilestone(p, m, index) {
     "",
     numbered(m.modules.map((mod) => `[${mod.title}](../modules/${ids(p, m, mod).moduleId}.md) with lab [${mod.lab.title}](../exercises/${ids(p, m, mod).exerciseId}.md)`)),
     "",
-    ...(m.projects.length ? ["## Milestone project" + (m.projects.length > 1 ? "s" : ""), "", list(m.projects), ""] : []),
-    ...(m.capstone ? ["## Capstone project", "", p.capstone, ""] : []),
+    ...(m.projects.length ? ["## Milestone project" + (m.projects.length > 1 ? "s" : ""), "", list(m.projects.map((project) => `[${project.title}](../projects/${projectId(project)}.md): ${project.summary}`)), ""] : []),
+    ...(m.capstone ? ["## Capstone project", "", `[${p.capstoneBrief.title}](../capstone/${capstoneId(p)}.md): ${p.capstone}`, ""] : []),
     `On the learning platform: <${learnUrl(p, `#${m.id}`)}>`,
   ].join("\n");
   return page(data, body);
@@ -204,7 +203,7 @@ function renderModule(p, m, mod) {
     "",
     "## Lessons",
     "",
-    numbered(mod.topics.map((topic) => `[${topic}](${learnUrl(p, `/lessons/${slugify(topic)}`)})`)),
+    numbered(mod.topics.map((topic) => `[${topic}](../lessons/${lessonId(topic)}.md)`)),
     "",
     "## Module lab",
     "",
@@ -256,6 +255,115 @@ function renderExercise(p, m, mod) {
   return page(data, body);
 }
 
+function renderLesson(p, m, mod, topic) {
+  const content = lessonContent[p.id][slugify(topic)];
+  const data = {
+    contentType: "lesson",
+    lessonId: lessonId(topic),
+    pathId: `path-${p.number}`,
+    moduleId: ids(p, m, mod).moduleId,
+    title: topic,
+    objectives: content.concepts,
+    estimatedEffort: "milestone-based",
+  };
+  const body = [
+    `# Lesson: ${topic}`,
+    "",
+    `Module: [${mod.title}](../modules/${ids(p, m, mod).moduleId}.md)`,
+    "",
+    content.overview,
+    "",
+    "## Key concepts",
+    "",
+    list(content.concepts),
+    "",
+    "## Try it",
+    "",
+    content.practice,
+    "",
+    "## Common mistakes",
+    "",
+    list(content.pitfalls),
+    "",
+    "## Check your understanding",
+    "",
+    numbered(content.check),
+    "",
+    "## Learn more from official sources",
+    "",
+    list(content.references.map(([title, url]) => `[${title}](${url})`)),
+    "",
+    `Next: the module lab, [${mod.lab.title}](../exercises/${ids(p, m, mod).exerciseId}.md). On the learning platform: <${learnUrl(p, `/lessons/${slugify(topic)}`)}>`,
+  ].join("\n");
+  return page(data, body);
+}
+
+function renderProject(p, m, project) {
+  const data = {
+    contentType: "project-brief",
+    projectId: projectId(project),
+    pathId: `path-${p.number}`,
+    title: project.title,
+    problemStatement: project.problem,
+    deliverables: project.deliverables,
+    evaluationCriteria: project.evaluation,
+    estimatedEffort: "milestone-based",
+  };
+  const body = [
+    `# Project brief: ${project.title}`,
+    "",
+    `Milestone project for [${m.title}](../milestones/${ids(p, m).milestoneId}.md), reviewed by a mentor before you move on.`,
+    "",
+    "## Problem",
+    "",
+    project.problem,
+    "",
+    "## Deliverables",
+    "",
+    list(project.deliverables),
+    "",
+    "## How it is assessed",
+    "",
+    list(project.evaluation),
+    "",
+    "## Modules that prepare you",
+    "",
+    list(m.modules.map((mod) => `[${mod.title}](../modules/${ids(p, m, mod).moduleId}.md), lab [${mod.lab.title}](../exercises/${ids(p, m, mod).exerciseId}.md)`)),
+  ].join("\n");
+  return page(data, body);
+}
+
+function renderCapstone(p) {
+  const cap = p.capstoneBrief;
+  const data = {
+    contentType: "capstone",
+    capstoneId: capstoneId(p),
+    pathId: `path-${p.number}`,
+    title: cap.title,
+    scenario: cap.scenario,
+    milestones: cap.phases,
+    rubric: cap.rubric,
+  };
+  const body = [
+    `# Capstone blueprint: ${cap.title}`,
+    "",
+    p.capstone,
+    "",
+    "## Scenario",
+    "",
+    cap.scenario,
+    "",
+    "## Phases",
+    "",
+    numbered(cap.phases),
+    "",
+    "## Rubric",
+    "",
+    list(cap.rubric),
+  ].join("\n");
+  return page(data, body);
+}
+
 /** Every file this generator owns, keyed by absolute path. */
 const outputs = new Map();
 const add = (dir, rel, content) => outputs.set(path.join(pathsDir, dir, rel), content);
@@ -265,12 +373,15 @@ for (const p of syllabus.paths) {
   if (!dir) throw new Error(`No docs/paths/path-${p.number}-* folder for ${p.id}`);
   add(dir, "syllabus.md", renderSyllabus(p));
   add(dir, "index.md", await renderIndex(p, dir));
+  add(dir, `capstone/${capstoneId(p)}.md`, renderCapstone(p));
   p.milestones.forEach((m, i) => {
     add(dir, `milestones/${ids(p, m).milestoneId}.md`, renderMilestone(p, m, i));
     for (const mod of m.modules) {
       add(dir, `modules/${ids(p, m, mod).moduleId}.md`, renderModule(p, m, mod));
       add(dir, `exercises/${ids(p, m, mod).exerciseId}.md`, renderExercise(p, m, mod));
+      for (const topic of mod.topics) add(dir, `lessons/${lessonId(topic)}.md`, renderLesson(p, m, mod, topic));
     }
+    for (const project of m.projects) add(dir, `projects/${projectId(project)}.md`, renderProject(p, m, project));
   });
 }
 
@@ -305,7 +416,6 @@ for (const dir of dirs) {
         console.log(`Removed ${rel(file)}`);
       }
     }
-    if (!check && folder === "lessons" && names.length) await rm(folderPath, { recursive: true, force: true });
   }
 }
 

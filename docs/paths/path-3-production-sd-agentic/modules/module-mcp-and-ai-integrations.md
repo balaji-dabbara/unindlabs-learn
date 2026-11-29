@@ -21,10 +21,10 @@ Part of [Build agentic AI](../milestones/milestone-agentic-ai.md).
 
 ## Lessons
 
-1. [Model Context Protocol (MCP)](https://learn.unindlabs.com/paths/production-agentic/lessons/model-context-protocol-mcp)
-2. [Building MCP servers](https://learn.unindlabs.com/paths/production-agentic/lessons/building-mcp-servers)
-3. [Connecting agents to tools & data](https://learn.unindlabs.com/paths/production-agentic/lessons/connecting-agents-to-tools-and-data)
-4. [Permissions & guardrails](https://learn.unindlabs.com/paths/production-agentic/lessons/permissions-and-guardrails)
+1. [Model Context Protocol (MCP)](../lessons/lesson-model-context-protocol-mcp.md)
+2. [Building MCP servers](../lessons/lesson-building-mcp-servers.md)
+3. [Connecting agents to tools & data](../lessons/lesson-connecting-agents-to-tools-and-data.md)
+4. [Permissions & guardrails](../lessons/lesson-permissions-and-guardrails.md)
 
 ## Module lab
 

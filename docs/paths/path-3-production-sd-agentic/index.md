@@ -102,8 +102,14 @@ Completed Path 2, or shown equivalent skills through our assessment and a review
 
 ## Project briefs
 
-1. [Production Rollout Plan for Agentic Service](projects/project-production-rollout-plan.md)
+1. [Multi-service system design review](projects/project-multi-service-system-design-review.md)
+2. [Containerised service with a safe pipeline](projects/project-containerised-service-with-a-safe-pipeline.md)
+3. [Observability for a live service](projects/project-observability-for-a-live-service.md)
+4. [Production simulations](projects/project-production-simulations.md)
+5. [Secure agent with MCP tools](projects/project-secure-agent-with-mcp-tools.md)
+6. [Monitored production RAG service](projects/project-monitored-production-rag-service.md)
+7. [Agent published on a platform](projects/project-agent-published-on-a-platform.md)
 
 ## Capstone blueprint
 
-1. [Production Command Centre Blueprint](capstone/capstone-production-command-centre.md)
+1. [Production system with an agentic AI component](capstone/capstone-production-system-with-an-agentic-ai-component.md)

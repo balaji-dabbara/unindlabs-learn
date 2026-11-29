@@ -22,11 +22,11 @@ Part of [Build agentic AI](../milestones/milestone-agentic-ai.md).
 
 ## Lessons
 
-1. [Agent architectures](https://learn.unindlabs.com/paths/production-agentic/lessons/agent-architectures)
-2. [Microsoft Agent Framework](https://learn.unindlabs.com/paths/production-agentic/lessons/microsoft-agent-framework)
-3. [Tool use & planning](https://learn.unindlabs.com/paths/production-agentic/lessons/tool-use-and-planning)
-4. [Multi-agent workflows](https://learn.unindlabs.com/paths/production-agentic/lessons/multi-agent-workflows)
-5. [Human-in-the-loop](https://learn.unindlabs.com/paths/production-agentic/lessons/human-in-the-loop)
+1. [Agent architectures](../lessons/lesson-agent-architectures.md)
+2. [Microsoft Agent Framework](../lessons/lesson-microsoft-agent-framework.md)
+3. [Tool use & planning](../lessons/lesson-tool-use-and-planning.md)
+4. [Multi-agent workflows](../lessons/lesson-multi-agent-workflows.md)
+5. [Human-in-the-loop](../lessons/lesson-human-in-the-loop.md)
 
 ## Module lab
 

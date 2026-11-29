@@ -6,7 +6,7 @@ title: Work with data
 goal: 'Model data in a relational database and expose it through a simple, tested API.'
 completionSignals:
   - Every module lab in this milestone meets all of its acceptance criteria.
-  - 'Mentor has reviewed and accepted: A basic task-tracker API with data saved in a relational database.'
+  - 'Mentor has reviewed and accepted the project: Task-tracker API.'
 moduleRefs:
   - module-data-fundamentals
   - module-api-basics
@@ -25,6 +25,6 @@ moduleRefs:
 
 ## Milestone project
 
-- A basic task-tracker API with data saved in a relational database
+- [Task-tracker API](../projects/project-task-tracker-api.md): A basic task-tracker API with data saved in a relational database
 
 On the learning platform: <https://learn.unindlabs.com/paths/foundations#basic-data-and-apis>

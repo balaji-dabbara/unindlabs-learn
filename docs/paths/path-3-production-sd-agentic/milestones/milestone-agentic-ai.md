@@ -6,8 +6,8 @@ title: Build agentic AI
 goal: 'Build, secure, evaluate and operate AI agents and RAG systems that are safe to run.'
 completionSignals:
   - Every module lab in this milestone meets all of its acceptance criteria.
-  - 'Mentor has reviewed and accepted: An AI agent that uses tools through MCP servers, with guardrails, red-team tests and evaluations.'
-  - 'Mentor has reviewed and accepted: A production RAG service with retrieval-quality, cost and latency monitoring.'
+  - 'Mentor has reviewed and accepted the project: Secure agent with MCP tools.'
+  - 'Mentor has reviewed and accepted the project: Monitored production RAG service.'
 moduleRefs:
   - module-agentic-ai-systems
   - module-mcp-and-ai-integrations
@@ -30,7 +30,7 @@ moduleRefs:
 
 ## Milestone projects
 
-- An AI agent that uses tools through MCP servers, with guardrails, red-team tests and evaluations
-- A production RAG service with retrieval-quality, cost and latency monitoring
+- [Secure agent with MCP tools](../projects/project-secure-agent-with-mcp-tools.md): An AI agent that uses tools through MCP servers, with guardrails, red-team tests and evaluations
+- [Monitored production RAG service](../projects/project-monitored-production-rag-service.md): A production RAG service with retrieval-quality, cost and latency monitoring
 
 On the learning platform: <https://learn.unindlabs.com/paths/production-agentic#agentic-ai>

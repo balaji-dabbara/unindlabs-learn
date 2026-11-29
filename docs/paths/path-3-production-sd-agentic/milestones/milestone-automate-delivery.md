@@ -6,7 +6,7 @@ title: Automate delivery on Azure
 goal: Provision infrastructure as code and ship every change through a safe pipeline.
 completionSignals:
   - Every module lab in this milestone meets all of its acceptance criteria.
-  - 'Mentor has reviewed and accepted: A containerised service with a CI/CD pipeline that tests and deploys automatically.'
+  - 'Mentor has reviewed and accepted the project: Containerised service with a safe pipeline.'
 moduleRefs:
   - module-cloud-infrastructure-on-azure
   - module-containers-and-orchestration
@@ -27,6 +27,6 @@ moduleRefs:
 
 ## Milestone project
 
-- A containerised service with a CI/CD pipeline that tests and deploys automatically
+- [Containerised service with a safe pipeline](../projects/project-containerised-service-with-a-safe-pipeline.md): A containerised service with a CI/CD pipeline that tests and deploys automatically
 
 On the learning platform: <https://learn.unindlabs.com/paths/production-agentic#automate-delivery>

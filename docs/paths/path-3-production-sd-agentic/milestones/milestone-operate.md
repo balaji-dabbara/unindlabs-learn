@@ -6,8 +6,8 @@ title: Operate in production
 goal: 'Keep a live service healthy under load, and respond calmly when something breaks.'
 completionSignals:
   - Every module lab in this milestone meets all of its acceptance criteria.
-  - 'Mentor has reviewed and accepted: Dashboards, alerts and runbooks for a service running in the cloud.'
-  - 'Mentor has reviewed and accepted: Production simulations: live incident drills, troubleshooting and on-call handovers.'
+  - 'Mentor has reviewed and accepted the project: Observability for a live service.'
+  - 'Mentor has reviewed and accepted the project: Production simulations.'
 moduleRefs:
   - module-observability
   - module-reliability-engineering
@@ -28,7 +28,7 @@ moduleRefs:
 
 ## Milestone projects
 
-- Dashboards, alerts and runbooks for a service running in the cloud
-- Production simulations: live incident drills, troubleshooting and on-call handovers
+- [Observability for a live service](../projects/project-observability-for-a-live-service.md): Dashboards, alerts and runbooks for a service running in the cloud
+- [Production simulations](../projects/project-production-simulations.md): Production simulations: live incident drills, troubleshooting and on-call handovers
 
 On the learning platform: <https://learn.unindlabs.com/paths/production-agentic#operate>

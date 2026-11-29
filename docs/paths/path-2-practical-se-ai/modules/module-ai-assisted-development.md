@@ -21,10 +21,10 @@ Part of [Code like a professional](../milestones/milestone-code-foundations.md).
 
 ## Lessons
 
-1. [AI coding assistants in the editor](https://learn.unindlabs.com/paths/practical-ai/lessons/ai-coding-assistants-in-the-editor)
-2. [Prompting and planning tasks](https://learn.unindlabs.com/paths/practical-ai/lessons/prompting-and-planning-tasks)
-3. [Reviewing AI-generated code](https://learn.unindlabs.com/paths/practical-ai/lessons/reviewing-ai-generated-code)
-4. [Responsible AI use](https://learn.unindlabs.com/paths/practical-ai/lessons/responsible-ai-use)
+1. [AI coding assistants in the editor](../lessons/lesson-ai-coding-assistants-in-the-editor.md)
+2. [Prompting and planning tasks](../lessons/lesson-prompting-and-planning-tasks.md)
+3. [Reviewing AI-generated code](../lessons/lesson-reviewing-ai-generated-code.md)
+4. [Responsible AI use](../lessons/lesson-responsible-ai-use.md)
 
 ## Module lab
 

@@ -6,7 +6,7 @@ title: 'Deliver as a team: capstone'
 goal: 'Plan, build and demo a real product with your team, and get ready to explain your work in interviews.'
 completionSignals:
   - Every module lab in this milestone meets all of its acceptance criteria.
-  - 'Mentor has reviewed and accepted the capstone: A deployed, tested full-stack application with an AI-powered feature, built by your team from a real brief: planned in sprints, reviewed through pull requests and demonstrated to mentors.'
+  - 'Mentor has reviewed and accepted the capstone: Deployed full-stack product with an AI feature.'
 moduleRefs:
   - module-project-execution
   - module-interview-readiness
@@ -25,6 +25,6 @@ moduleRefs:
 
 ## Capstone project
 
-A deployed, tested full-stack application with an AI-powered feature, built by your team from a real brief: planned in sprints, reviewed through pull requests and demonstrated to mentors.
+[Deployed full-stack product with an AI feature](../capstone/capstone-deployed-full-stack-product-with-an-ai-feature.md): A deployed, tested full-stack application with an AI-powered feature, built by your team from a real brief: planned in sprints, reviewed through pull requests and demonstrated to mentors.
 
 On the learning platform: <https://learn.unindlabs.com/paths/practical-ai#team-capstone>

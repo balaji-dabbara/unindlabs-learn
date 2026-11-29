@@ -6,7 +6,7 @@ title: Design systems
 goal: Turn requirements into a secure architecture and defend the trade-offs in a review.
 completionSignals:
   - Every module lab in this milestone meets all of its acceptance criteria.
-  - 'Mentor has reviewed and accepted: A design document and architecture review for a multi-service system.'
+  - 'Mentor has reviewed and accepted the project: Multi-service system design review.'
 moduleRefs:
   - module-system-design-and-architecture
   - module-security-in-production
@@ -25,6 +25,6 @@ moduleRefs:
 
 ## Milestone project
 
-- A design document and architecture review for a multi-service system
+- [Multi-service system design review](../projects/project-multi-service-system-design-review.md): A design document and architecture review for a multi-service system
 
 On the learning platform: <https://learn.unindlabs.com/paths/production-agentic#system-design>

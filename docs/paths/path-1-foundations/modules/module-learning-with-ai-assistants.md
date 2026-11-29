@@ -21,10 +21,10 @@ Part of [Think like a developer](../milestones/milestone-basic-thinking-and-code
 
 ## Lessons
 
-1. [Using AI to explain code](https://learn.unindlabs.com/paths/foundations/lessons/using-ai-to-explain-code)
-2. [AI-assisted debugging](https://learn.unindlabs.com/paths/foundations/lessons/ai-assisted-debugging)
-3. [Checking AI answers](https://learn.unindlabs.com/paths/foundations/lessons/checking-ai-answers)
-4. [Responsible and honest AI use](https://learn.unindlabs.com/paths/foundations/lessons/responsible-and-honest-ai-use)
+1. [Using AI to explain code](../lessons/lesson-using-ai-to-explain-code.md)
+2. [AI-assisted debugging](../lessons/lesson-ai-assisted-debugging.md)
+3. [Checking AI answers](../lessons/lesson-checking-ai-answers.md)
+4. [Responsible and honest AI use](../lessons/lesson-responsible-and-honest-ai-use.md)
 
 ## Module lab
 

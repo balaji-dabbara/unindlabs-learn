@@ -21,10 +21,10 @@ Part of [Design systems](../milestones/milestone-system-design.md).
 
 ## Lessons
 
-1. [Microsoft Entra ID & access control](https://learn.unindlabs.com/paths/production-agentic/lessons/microsoft-entra-id-and-access-control)
-2. [Secrets with Azure Key Vault](https://learn.unindlabs.com/paths/production-agentic/lessons/secrets-with-azure-key-vault)
-3. [Dependency hygiene](https://learn.unindlabs.com/paths/production-agentic/lessons/dependency-hygiene)
-4. [Secure defaults](https://learn.unindlabs.com/paths/production-agentic/lessons/secure-defaults)
+1. [Microsoft Entra ID & access control](../lessons/lesson-microsoft-entra-id-and-access-control.md)
+2. [Secrets with Azure Key Vault](../lessons/lesson-secrets-with-azure-key-vault.md)
+3. [Dependency hygiene](../lessons/lesson-dependency-hygiene.md)
+4. [Secure defaults](../lessons/lesson-secure-defaults.md)
 
 ## Module lab
 

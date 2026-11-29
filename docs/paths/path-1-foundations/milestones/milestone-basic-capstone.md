@@ -6,7 +6,7 @@ title: Ship your first capstone
 goal: Plan and ship a complete beginner-friendly software product.
 completionSignals:
   - Every module lab in this milestone meets all of its acceptance criteria.
-  - 'Mentor has reviewed and accepted the capstone: A complete beginner-to-builder capstone where your team ships a working software product with a front end, API, data model and version-controlled workflow.'
+  - 'Mentor has reviewed and accepted the capstone: Beginner-to-builder product.'
 moduleRefs:
   - module-capstone-execution
 ---
@@ -23,6 +23,6 @@ moduleRefs:
 
 ## Capstone project
 
-A complete beginner-to-builder capstone where your team ships a working software product with a front end, API, data model and version-controlled workflow.
+[Beginner-to-builder product](../capstone/capstone-beginner-to-builder-product.md): A complete beginner-to-builder capstone where your team ships a working software product with a front end, API, data model and version-controlled workflow.
 
 On the learning platform: <https://learn.unindlabs.com/paths/foundations#basic-capstone>

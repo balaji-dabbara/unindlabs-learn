@@ -20,9 +20,9 @@ Part of [Build complete web features](../milestones/milestone-basic-web-projects
 
 ## Lessons
 
-1. [Sketching client, API and database](https://learn.unindlabs.com/paths/foundations/lessons/sketching-client-api-and-database)
-2. [Deciding what goes where](https://learn.unindlabs.com/paths/foundations/lessons/deciding-what-goes-where)
-3. [Writing a simple design note](https://learn.unindlabs.com/paths/foundations/lessons/writing-a-simple-design-note)
+1. [Sketching client, API and database](../lessons/lesson-sketching-client-api-and-database.md)
+2. [Deciding what goes where](../lessons/lesson-deciding-what-goes-where.md)
+3. [Writing a simple design note](../lessons/lesson-writing-a-simple-design-note.md)
 
 ## Module lab
 

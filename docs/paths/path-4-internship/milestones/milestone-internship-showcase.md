@@ -6,7 +6,7 @@ title: Portfolio showcase capstone
 goal: Present real delivery impact with engineering evidence and reflections.
 completionSignals:
   - Every module lab in this milestone meets all of its acceptance criteria.
-  - 'Mentor has reviewed and accepted the capstone: A real-project showcase with merged pull requests, delivery outcomes, production reliability improvements and a mentor-reviewed engineering case study from live Product Lab work.'
+  - 'Mentor has reviewed and accepted the capstone: Real-project showcase.'
 moduleRefs:
   - module-professional-portfolio-and-handover
 ---
@@ -23,6 +23,6 @@ moduleRefs:
 
 ## Capstone project
 
-A real-project showcase with merged pull requests, delivery outcomes, production reliability improvements and a mentor-reviewed engineering case study from live Product Lab work.
+[Real-project showcase](../capstone/capstone-real-project-showcase.md): A real-project showcase with merged pull requests, delivery outcomes, production reliability improvements and a mentor-reviewed engineering case study from live Product Lab work.
 
 On the learning platform: <https://learn.unindlabs.com/paths/internship#internship-showcase>

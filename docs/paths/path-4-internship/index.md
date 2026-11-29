@@ -75,8 +75,10 @@ By selection after Path 3, based on capstone quality, technical interviews and t
 
 ## Project briefs
 
-1. [Internship Portfolio Dossier](projects/project-internship-portfolio-dossier.md)
+1. [First production ticket](projects/project-first-production-ticket.md)
+2. [Customer-facing feature in production](projects/project-customer-facing-feature-in-production.md)
+3. [Live reliability or AI-quality improvement](projects/project-live-reliability-or-ai-quality-improvement.md)
 
 ## Capstone blueprint
 
-1. [Internship Readiness Panel Blueprint](capstone/capstone-internship-readiness-panel.md)
+1. [Real-project showcase](capstone/capstone-real-project-showcase.md)

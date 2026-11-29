@@ -20,9 +20,9 @@ Part of [Build complete web features](../milestones/milestone-basic-web-projects
 
 ## Lessons
 
-1. [Branches and pull requests](https://learn.unindlabs.com/paths/foundations/lessons/branches-and-pull-requests)
-2. [Code review etiquette](https://learn.unindlabs.com/paths/foundations/lessons/code-review-etiquette)
-3. [Resolving simple merge conflicts](https://learn.unindlabs.com/paths/foundations/lessons/resolving-simple-merge-conflicts)
+1. [Branches and pull requests](../lessons/lesson-branches-and-pull-requests.md)
+2. [Code review etiquette](../lessons/lesson-code-review-etiquette.md)
+3. [Resolving simple merge conflicts](../lessons/lesson-resolving-simple-merge-conflicts.md)
 
 ## Module lab
 

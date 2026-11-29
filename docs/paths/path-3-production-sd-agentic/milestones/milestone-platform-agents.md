@@ -6,7 +6,7 @@ title: Ship agents on platforms
 goal: Publish agents and plugins where people already work.
 completionSignals:
   - Every module lab in this milestone meets all of its acceptance criteria.
-  - 'Mentor has reviewed and accepted: An agent or plugin published to a platform such as Microsoft Teams, ChatGPT, Claude or GitHub.'
+  - 'Mentor has reviewed and accepted the project: Agent published on a platform.'
 moduleRefs:
   - module-agents-and-apps-on-platforms
 ---
@@ -23,6 +23,6 @@ moduleRefs:
 
 ## Milestone project
 
-- An agent or plugin published to a platform such as Microsoft Teams, ChatGPT, Claude or GitHub
+- [Agent published on a platform](../projects/project-agent-published-on-a-platform.md): An agent or plugin published to a platform such as Microsoft Teams, ChatGPT, Claude or GitHub
 
 On the learning platform: <https://learn.unindlabs.com/paths/production-agentic#platform-agents>

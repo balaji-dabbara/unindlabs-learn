@@ -6,7 +6,7 @@ title: Build complete web features
 goal: 'Design a small web application, then connect its UI and API into a working whole.'
 completionSignals:
   - Every module lab in this milestone meets all of its acceptance criteria.
-  - 'Mentor has reviewed and accepted: A web app that creates, updates and tracks real tasks end to end.'
+  - 'Mentor has reviewed and accepted the project: Task tracker web app.'
 moduleRefs:
   - module-front-end-essentials
   - module-teamwork-on-github
@@ -27,6 +27,6 @@ moduleRefs:
 
 ## Milestone project
 
-- A web app that creates, updates and tracks real tasks end to end
+- [Task tracker web app](../projects/project-task-tracker-web-app.md): A web app that creates, updates and tracks real tasks end to end
 
 On the learning platform: <https://learn.unindlabs.com/paths/foundations#basic-web-projects>

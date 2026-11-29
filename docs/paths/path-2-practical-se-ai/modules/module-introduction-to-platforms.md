@@ -21,10 +21,10 @@ Part of [Explore platforms](../milestones/milestone-platforms-intro.md).
 
 ## Lessons
 
-1. [Track A: Android with Kotlin & Jetpack Compose](https://learn.unindlabs.com/paths/practical-ai/lessons/track-a-android-with-kotlin-and-jetpack-compose)
-2. [Track B: iOS with Swift & SwiftUI (needs a Mac)](https://learn.unindlabs.com/paths/practical-ai/lessons/track-b-ios-with-swift-and-swiftui-needs-a-mac)
-3. [Track C: Browser & VS Code extensions](https://learn.unindlabs.com/paths/practical-ai/lessons/track-c-browser-and-vs-code-extensions)
-4. [A first look at ChatGPT, Claude & Teams apps](https://learn.unindlabs.com/paths/practical-ai/lessons/a-first-look-at-chatgpt-claude-and-teams-apps)
+1. [Track A: Android with Kotlin & Jetpack Compose](../lessons/lesson-track-a-android-with-kotlin-and-jetpack-compose.md)
+2. [Track B: iOS with Swift & SwiftUI (needs a Mac)](../lessons/lesson-track-b-ios-with-swift-and-swiftui-needs-a-mac.md)
+3. [Track C: Browser & VS Code extensions](../lessons/lesson-track-c-browser-and-vs-code-extensions.md)
+4. [A first look at ChatGPT, Claude & Teams apps](../lessons/lesson-a-first-look-at-chatgpt-claude-and-teams-apps.md)
 
 ## Module lab
 

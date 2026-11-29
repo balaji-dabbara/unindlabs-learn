@@ -119,7 +119,22 @@
             }
           ],
           "projects": [
-            "A console app in C# that solves a real student workflow problem, kept in Git from the first commit"
+            {
+              "summary": "A console app in C# that solves a real student workflow problem, kept in Git from the first commit",
+              "title": "Student workflow console app",
+              "problem": "Students juggle deadlines, timetables and study tasks across scraps of paper and chat messages. Build a C# console app that solves one real student workflow problem you or your classmates actually have.",
+              "deliverables": [
+                "A C# console app in a GitHub repository with a README that explains the problem and how to run it",
+                "Input validation and clear error messages for every user input",
+                "A NOTES.md describing one bug you found with the debugger and how you fixed it"
+              ],
+              "evaluation": [
+                "Solves the stated problem for a real user, shown in a short demo",
+                "Code is split into small, well-named methods and uses collections appropriately",
+                "Git history shows small commits with clear messages from the first commit",
+                "Handles invalid input without crashing"
+              ]
+            }
           ]
         },
         {
@@ -181,7 +196,22 @@
             }
           ],
           "projects": [
-            "A basic task-tracker API with data saved in a relational database"
+            {
+              "summary": "A basic task-tracker API with data saved in a relational database",
+              "title": "Task-tracker API",
+              "problem": "A study group needs a shared list of tasks with owners and due dates. Build an HTTP API that stores tasks in a relational database so that other apps can create, read, update and delete them.",
+              "deliverables": [
+                "An ASP.NET Core minimal API with CRUD endpoints for tasks, backed by SQLite",
+                "The database schema script and sample data",
+                "A `.http` file that exercises every endpoint, including failure cases"
+              ],
+              "evaluation": [
+                "Every endpoint returns the right status code for success and failure",
+                "Data is stored in a well-designed table with keys and constraints",
+                "All queries are parameterised",
+                "Another learner can run the API from the README alone"
+              ]
+            }
           ]
         },
         {
@@ -267,7 +297,22 @@
             }
           ],
           "projects": [
-            "A web app that creates, updates and tracks real tasks end to end"
+            {
+              "summary": "A web app that creates, updates and tracks real tasks end to end",
+              "title": "Task tracker web app",
+              "problem": "The study group wants to use the task tracker in a browser on phones and laptops. Build a web front end for your API so that users can create, update and track tasks end to end.",
+              "deliverables": [
+                "An HTML, CSS and JavaScript front end that uses your task API",
+                "A one-page design note written before the build",
+                "At least two merged pull requests reviewed by a partner"
+              ],
+              "evaluation": [
+                "Create, update, complete and delete work end to end against the API",
+                "The page works on a phone and a laptop and scores 90 or above for accessibility in Lighthouse",
+                "Loading and error states are handled",
+                "The design note matches what was built, or explains what changed"
+              ]
+            }
           ]
         },
         {
@@ -313,7 +358,24 @@
         "Build accessible front-end pages that work with real backend data",
         "Use AI assistants to learn and debug, and check their answers",
         "Plan, design and ship a complete beginner-level project as a team"
-      ]
+      ],
+      "capstoneBrief": {
+        "title": "Beginner-to-builder product",
+        "scenario": "Your team picks a real problem from campus or community life and ships a working software product that solves it: a front end, an API, a data model and a version-controlled team workflow.",
+        "phases": [
+          "Plan the product, the must-have features and the issues",
+          "Design the app on one page and get mentor approval",
+          "Build and test the features through reviewed pull requests",
+          "Demo the product and act on feedback"
+        ],
+        "rubric": [
+          "The product solves the stated problem for real users",
+          "Front end, API and database work together end to end",
+          "Every feature reached `main` through a reviewed pull request",
+          "The demo shows working software, including an error case",
+          "Each team member can explain their own contribution"
+        ]
+      }
     },
     {
       "id": "practical-ai",
@@ -465,7 +527,22 @@
             }
           ],
           "projects": [
-            "A command-line tool, version-controlled and reviewed from the first commit"
+            {
+              "summary": "A command-line tool, version-controlled and reviewed from the first commit",
+              "title": "Developer command-line tool",
+              "problem": "Developers waste time on repetitive tasks such as tidying folders, renaming files or summarising logs. Build a C# command-line tool that automates one such task, version-controlled and reviewed from the first commit.",
+              "deliverables": [
+                "A .NET command-line tool with help text and clear exit codes",
+                "Unit tests for its core logic",
+                "A pull request history showing review comments and follow-ups"
+              ],
+              "evaluation": [
+                "Code is object-oriented where it helps, with no duplicated logic",
+                "Tests cover the core rules and edge cases",
+                "Every change reached `main` through a reviewed pull request",
+                "The README lets a new user install and run it"
+              ]
+            }
           ]
         },
         {
@@ -578,7 +655,22 @@
             }
           ],
           "projects": [
-            "A REST API backed by a relational database, with automated tests that run in CI on every pull request"
+            {
+              "summary": "A REST API backed by a relational database, with automated tests that run in CI on every pull request",
+              "title": "Tested REST API with CI",
+              "problem": "A campus events team needs a reliable booking back end. Build a REST API backed by a relational database, with automated tests that run in CI on every pull request.",
+              "deliverables": [
+                "An ASP.NET Core Web API with authentication and an OpenAPI document",
+                "An Entity Framework Core data model with migrations",
+                "Unit and integration tests and a GitHub Actions workflow that runs them on every pull request"
+              ],
+              "evaluation": [
+                "Booking rules hold under concurrent requests",
+                "The database builds from migrations alone and constraints reject invalid data",
+                "CI blocks merging when a test fails",
+                "Errors use problem details and the right status codes"
+              ]
+            }
           ]
         },
         {
@@ -640,7 +732,22 @@
             }
           ],
           "projects": [
-            "A full-stack web application deployed to Azure through a CI/CD pipeline"
+            {
+              "summary": "A full-stack web application deployed to Azure through a CI/CD pipeline",
+              "title": "Full-stack app on Azure",
+              "problem": "The events team wants a public website for students to browse and book events. Build a React front end for your API and deploy the whole app to Azure through a pipeline.",
+              "deliverables": [
+                "A React and TypeScript front end with loading, empty and error states",
+                "Staging and production environments on Azure App Service",
+                "A pipeline that deploys to staging on merge and to production after approval"
+              ],
+              "evaluation": [
+                "The live app works end to end in production",
+                "No manual steps between merge and staging",
+                "Telemetry in Application Insights shows real requests",
+                "Accessibility score of 90 or above"
+              ]
+            }
           ]
         },
         {
@@ -727,7 +834,22 @@
             }
           ],
           "projects": [
-            "A RAG assistant that answers questions over your own documents using Azure OpenAI"
+            {
+              "summary": "A RAG assistant that answers questions over your own documents using Azure OpenAI",
+              "title": "RAG assistant over your own documents",
+              "problem": "Students waste time searching course handbooks and policies. Build an assistant that answers questions over a set of documents using Azure OpenAI and Azure AI Search, citing its sources.",
+              "deliverables": [
+                "A RAG endpoint that answers questions with citations",
+                "An evaluation set of at least 20 questions with expected answers and a scored report",
+                "An AGENTS.md and at least one agent-delivered pull request in the repository"
+              ],
+              "evaluation": [
+                "Every answer cites its sources and the assistant refuses when evidence is missing",
+                "The evaluation score is recorded and failures are analysed",
+                "No keys or secrets in code",
+                "Agent-written code went through the same review as human code"
+              ]
+            }
           ]
         },
         {
@@ -763,7 +885,22 @@
             }
           ],
           "projects": [
-            "A first build on your chosen track: a browser or VS Code extension, or a simple Android or iOS app"
+            {
+              "summary": "A first build on your chosen track: a browser or VS Code extension, or a simple Android or iOS app",
+              "title": "First build on your platform track",
+              "problem": "Users want to reach the events service where they already are: on their phone, in their browser or in their editor. Ship a first build on the platform track you chose.",
+              "deliverables": [
+                "An Android app, iOS app, browser extension or VS Code extension that calls your API",
+                "Installation instructions a mentor can follow",
+                "A README comparing the platform with the web app"
+              ],
+              "evaluation": [
+                "A mentor installs and uses it from your instructions alone",
+                "Offline and error states are handled",
+                "It asks for only the permissions it needs",
+                "The README explains real platform differences"
+              ]
+            }
           ]
         },
         {
@@ -840,7 +977,24 @@
         "Add LLM and RAG features to an application and connect agents to tools with MCP",
         "Explain how mobile apps, extensions and AI plugins are built, and ship a first one",
         "Solve technical interview problems and explain your own projects clearly"
-      ]
+      ],
+      "capstoneBrief": {
+        "title": "Deployed full-stack product with an AI feature",
+        "scenario": "Your team builds a product from a real brief, planned in sprints, with a tested ASP.NET Core API, a React front end, CI/CD to Azure and at least one AI-powered feature that is evaluated, not just demoed.",
+        "phases": [
+          "Sprint zero: brief, backlog, definition of done, repository and CI",
+          "Build sprints delivering reviewed, tested slices to staging",
+          "Add and evaluate the AI feature",
+          "Release to production, demo and retrospective"
+        ],
+        "rubric": [
+          "The product is live in production and deployed through the pipeline",
+          "Automated tests run in CI and protect `main`",
+          "The AI feature has an evaluation set and a recorded score",
+          "Sprint artefacts show planning, review and retrospectives",
+          "Each learner can explain their work and one trade-off in interview style"
+        ]
+      }
     },
     {
       "id": "production-agentic",
@@ -937,7 +1091,22 @@
             }
           ],
           "projects": [
-            "A design document and architecture review for a multi-service system"
+            {
+              "summary": "A design document and architecture review for a multi-service system",
+              "title": "Multi-service system design review",
+              "problem": "A growing ticketing business needs to handle sudden demand when popular events go on sale. Design a multi-service system that meets explicit load, latency and availability targets, and defend it in a review.",
+              "deliverables": [
+                "A design document with requirements, a C4 container diagram, data stores, caching and messaging",
+                "At least two architecture decision records",
+                "A threat model with mitigations for the top five threats"
+              ],
+              "evaluation": [
+                "Every requirement maps to part of the design",
+                "Trade-offs and alternatives are explicit",
+                "Security is designed in, not added at the end",
+                "Reviewer questions are answered in the final document"
+              ]
+            }
           ]
         },
         {
@@ -1025,7 +1194,22 @@
             }
           ],
           "projects": [
-            "A containerised service with a CI/CD pipeline that tests and deploys automatically"
+            {
+              "summary": "A containerised service with a CI/CD pipeline that tests and deploys automatically",
+              "title": "Containerised service with a safe pipeline",
+              "problem": "The ticketing team wants every change to reach production safely and quickly. Containerise one service and build a pipeline that tests, scans and deploys it automatically, with a way back.",
+              "deliverables": [
+                "Bicep that creates the whole environment",
+                "A container image and deployment to Azure Container Apps",
+                "A pipeline with tests, scans, approval and a canary or blue-green release"
+              ],
+              "evaluation": [
+                "The environment can be recreated from code with one command",
+                "A failing test or scan stops the pipeline",
+                "A bad release is rolled back through the pipeline",
+                "Every production change traces back to a commit and an approval"
+              ]
+            }
           ]
         },
         {
@@ -1114,8 +1298,38 @@
             }
           ],
           "projects": [
-            "Dashboards, alerts and runbooks for a service running in the cloud",
-            "Production simulations: live incident drills, troubleshooting and on-call handovers"
+            {
+              "summary": "Dashboards, alerts and runbooks for a service running in the cloud",
+              "title": "Observability for a live service",
+              "problem": "The ticketing service is live, and the team needs to know it is healthy before customers complain. Give it dashboards, alerts and runbooks that make problems visible and fixable.",
+              "deliverables": [
+                "Structured logs, metrics and traces across services",
+                "A golden-signals dashboard and symptom-based alerts",
+                "Runbooks linked from every alert"
+              ],
+              "evaluation": [
+                "One request can be followed across services",
+                "Alerts fire on user-facing symptoms and link to runbooks",
+                "SLOs are measured from real telemetry",
+                "A teammate can follow each runbook without help"
+              ]
+            },
+            {
+              "summary": "Production simulations: live incident drills, troubleshooting and on-call handovers",
+              "title": "Production simulations",
+              "problem": "Teams only learn to handle incidents by practising. Take part in live incident drills on your service, troubleshoot under pressure and hand over on-call cleanly.",
+              "deliverables": [
+                "Incident timelines and status updates from at least two drills",
+                "A blameless postmortem with owned actions",
+                "An on-call handover note"
+              ],
+              "evaluation": [
+                "Service is restored using runbooks",
+                "Communication is clear and regular during the incident",
+                "The postmortem finds contributing factors, not a person to blame",
+                "Actions have owners and are tracked"
+              ]
+            }
           ]
         },
         {
@@ -1230,8 +1444,38 @@
             }
           ],
           "projects": [
-            "An AI agent that uses tools through MCP servers, with guardrails, red-team tests and evaluations",
-            "A production RAG service with retrieval-quality, cost and latency monitoring"
+            {
+              "summary": "An AI agent that uses tools through MCP servers, with guardrails, red-team tests and evaluations",
+              "title": "Secure agent with MCP tools",
+              "problem": "A support team wants an AI agent that can look up bookings and raise refunds without creating new risks. Build an agent that uses your own MCP server, with approvals, guardrails, red-team tests and evaluations.",
+              "deliverables": [
+                "An agent built with Microsoft Agent Framework and an MCP server over your API",
+                "Approval steps before every write action",
+                "An automated red-team suite and evaluation set running in CI"
+              ],
+              "evaluation": [
+                "No write action happens without approval",
+                "No attack in the red-team suite succeeds after fixes",
+                "Every step and tool call is logged",
+                "Tools enforce least privilege and validate input"
+              ]
+            },
+            {
+              "summary": "A production RAG service with retrieval-quality, cost and latency monitoring",
+              "title": "Monitored production RAG service",
+              "problem": "The support team’s knowledge assistant must stay accurate, fast and affordable as content changes. Run a production RAG service with continuous quality, cost and latency monitoring.",
+              "deliverables": [
+                "A RAG service with tuned retrieval in Azure AI Search",
+                "An evaluation set and a CI quality gate",
+                "A dashboard of quality, cost and latency per request"
+              ],
+              "evaluation": [
+                "A change that lowers quality is blocked by CI",
+                "Cost and latency per request are known and tracked",
+                "Answers are grounded and cite sources",
+                "Personal data is redacted from logs"
+              ]
+            }
           ]
         },
         {
@@ -1267,7 +1511,22 @@
             }
           ],
           "projects": [
-            "An agent or plugin published to a platform such as Microsoft Teams, ChatGPT, Claude or GitHub"
+            {
+              "summary": "An agent or plugin published to a platform such as Microsoft Teams, ChatGPT, Claude or GitHub",
+              "title": "Agent published on a platform",
+              "problem": "People will use the support agent only if it is where they already work. Publish your agent or plugin to Microsoft Teams, ChatGPT, Claude or GitHub and support real users.",
+              "deliverables": [
+                "A packaged agent or app for one platform",
+                "A privacy note and a justification for every permission",
+                "Feedback from real users and the fixes you made"
+              ],
+              "evaluation": [
+                "A mentor can install and use it from your instructions",
+                "Permissions are minimal and justified",
+                "The submission meets the platform’s review guidelines",
+                "User feedback led to at least one shipped improvement"
+              ]
+            }
           ]
         },
         {
@@ -1318,7 +1577,24 @@
         "Connect agents to real tools and data with MCP",
         "Ship agents and plugins on platforms like Microsoft Teams, ChatGPT, Claude and GitHub",
         "Join a client project and support a live system from day one"
-      ]
+      ],
+      "capstoneBrief": {
+        "title": "Production system with an agentic AI component",
+        "scenario": "Your team takes a production-grade system from design to live operation. It includes an agentic AI component using MCP tools, automated delivery, observability, evaluations and red-team tests, an on-call runbook and a postmortem from a simulated incident.",
+        "phases": [
+          "Design review with requirements, architecture, ADRs and a threat model",
+          "Build and release through a safe pipeline with infrastructure as code",
+          "Go-live readiness review with load testing and evaluations",
+          "Incident drill, postmortem and live demo"
+        ],
+        "rubric": [
+          "The design meets explicit requirements and its trade-offs are defended",
+          "Every production change goes through the pipeline with a way back",
+          "SLOs, alerts and runbooks are in place and tested",
+          "The agent is secured, evaluated and red-teamed",
+          "The postmortem is blameless and its actions are owned"
+        ]
+      }
     },
     {
       "id": "internship",
@@ -1410,7 +1686,22 @@
             }
           ],
           "projects": [
-            "A first production ticket delivered through full code review and release flow"
+            {
+              "summary": "A first production ticket delivered through full code review and release flow",
+              "title": "First production ticket",
+              "problem": "New squad members prove themselves by delivering safely through the real process. Deliver your first production ticket through full code review and the release flow.",
+              "deliverables": [
+                "A merged pull request for a real ticket",
+                "Evidence of release and verification in production",
+                "A short note on what you learned about the squad’s process"
+              ],
+              "evaluation": [
+                "The change follows the squad’s branch, review and release rules",
+                "Every review comment is resolved",
+                "The change is verified in production",
+                "The definition of done is met in full"
+              ]
+            }
           ]
         },
         {
@@ -1472,7 +1763,22 @@
             }
           ],
           "projects": [
-            "A customer-facing feature delivered, monitored and validated in production"
+            {
+              "summary": "A customer-facing feature delivered, monitored and validated in production",
+              "title": "Customer-facing feature in production",
+              "problem": "A real customer needs a new capability. Deliver a customer-facing feature in thin slices, monitor it and validate it in production.",
+              "deliverables": [
+                "Releasable slices with tests in CI",
+                "Instrumentation for the feature’s success metric",
+                "Rollout checklist, release notes and a post-release report"
+              ],
+              "evaluation": [
+                "Each slice was releasable on its own",
+                "The feature’s success metric is visible and reviewed after release",
+                "Release notes are clear to non-engineers",
+                "No regressions reached users, or they were caught and rolled back quickly"
+              ]
+            }
           ]
         },
         {
@@ -1534,7 +1840,22 @@
             }
           ],
           "projects": [
-            "A reliability or AI-quality improvement rolled out to a live system"
+            {
+              "summary": "A reliability or AI-quality improvement rolled out to a live system",
+              "title": "Live reliability or AI-quality improvement",
+              "problem": "Live systems always have a weakest point. Find one, in reliability or AI quality, and roll out an improvement that you can measure.",
+              "deliverables": [
+                "An analysis of the problem with data",
+                "The shipped improvement",
+                "Before and after measurements"
+              ],
+              "evaluation": [
+                "The problem is chosen by its effect on users or an SLO",
+                "The improvement is measured, not assumed",
+                "Runbooks or evaluation suites are updated",
+                "The on-call engineer or lead reviews and agrees the result"
+              ]
+            }
           ]
         },
         {
@@ -1580,7 +1901,24 @@
         "Ship and monitor real features with clear quality evidence",
         "Handle incidents and reliability improvements with ownership",
         "Build a portfolio based on real delivery impact and reviewed contributions"
-      ]
+      ],
+      "capstoneBrief": {
+        "title": "Real-project showcase",
+        "scenario": "You present the real delivery impact of your internship: merged pull requests, features in production, reliability or AI-quality improvements and a mentor-reviewed engineering case study from live Product Lab work.",
+        "phases": [
+          "Collect evidence of your contributions",
+          "Write the case study and architecture notes",
+          "Hand over open work",
+          "Present to mentors and leads"
+        ],
+        "rubric": [
+          "Every claim is backed by evidence such as pull requests, dashboards and reviews",
+          "Operational outcomes are measured honestly",
+          "Architecture and trade-off notes show understanding of why, not just what",
+          "Handover lets someone continue without asking you",
+          "Client confidentiality is respected"
+        ]
+      }
     }
   ],
   "skillsMatrix": [

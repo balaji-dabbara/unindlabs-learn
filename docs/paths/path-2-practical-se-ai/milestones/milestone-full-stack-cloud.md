@@ -6,7 +6,7 @@ title: Ship a full-stack app to Azure
 goal: Build a React front end for your API and deploy the whole app to Azure through a pipeline.
 completionSignals:
   - Every module lab in this milestone meets all of its acceptance criteria.
-  - 'Mentor has reviewed and accepted: A full-stack web application deployed to Azure through a CI/CD pipeline.'
+  - 'Mentor has reviewed and accepted the project: Full-stack app on Azure.'
 moduleRefs:
   - module-react-with-typescript
   - module-cloud-basics-on-azure
@@ -25,6 +25,6 @@ moduleRefs:
 
 ## Milestone project
 
-- A full-stack web application deployed to Azure through a CI/CD pipeline
+- [Full-stack app on Azure](../projects/project-full-stack-app-on-azure.md): A full-stack web application deployed to Azure through a CI/CD pipeline
 
 On the learning platform: <https://learn.unindlabs.com/paths/practical-ai#full-stack-cloud>

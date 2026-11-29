@@ -21,10 +21,10 @@ Part of [Engineer with AI](../milestones/milestone-ai-engineering.md).
 
 ## Lessons
 
-1. [How LLMs work](https://learn.unindlabs.com/paths/practical-ai/lessons/how-llms-work)
-2. [Azure OpenAI APIs & tool calling](https://learn.unindlabs.com/paths/practical-ai/lessons/azure-openai-apis-and-tool-calling)
-3. [Embeddings & Azure AI Search](https://learn.unindlabs.com/paths/practical-ai/lessons/embeddings-and-azure-ai-search)
-4. [Intro to RAG](https://learn.unindlabs.com/paths/practical-ai/lessons/intro-to-rag)
+1. [How LLMs work](../lessons/lesson-how-llms-work.md)
+2. [Azure OpenAI APIs & tool calling](../lessons/lesson-azure-openai-apis-and-tool-calling.md)
+3. [Embeddings & Azure AI Search](../lessons/lesson-embeddings-and-azure-ai-search.md)
+4. [Intro to RAG](../lessons/lesson-intro-to-rag.md)
 
 ## Module lab
 

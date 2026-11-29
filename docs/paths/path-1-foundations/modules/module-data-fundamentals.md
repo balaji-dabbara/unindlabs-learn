@@ -21,10 +21,10 @@ Part of [Work with data](../milestones/milestone-basic-data-and-apis.md).
 
 ## Lessons
 
-1. [Tables and records](https://learn.unindlabs.com/paths/foundations/lessons/tables-and-records)
-2. [Data modelling basics](https://learn.unindlabs.com/paths/foundations/lessons/data-modelling-basics)
-3. [SQL basics](https://learn.unindlabs.com/paths/foundations/lessons/sql-basics)
-4. [CRUD operations](https://learn.unindlabs.com/paths/foundations/lessons/crud-operations)
+1. [Tables and records](../lessons/lesson-tables-and-records.md)
+2. [Data modelling basics](../lessons/lesson-data-modelling-basics.md)
+3. [SQL basics](../lessons/lesson-sql-basics.md)
+4. [CRUD operations](../lessons/lesson-crud-operations.md)
 
 ## Module lab
 

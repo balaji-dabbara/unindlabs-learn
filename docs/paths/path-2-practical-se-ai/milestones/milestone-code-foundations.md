@@ -6,7 +6,7 @@ title: Code like a professional
 goal: 'Write well-structured C#, work in Git like a team engineer, and use AI assistants critically from the first day.'
 completionSignals:
   - Every module lab in this milestone meets all of its acceptance criteria.
-  - 'Mentor has reviewed and accepted: A command-line tool, version-controlled and reviewed from the first commit.'
+  - 'Mentor has reviewed and accepted the project: Developer command-line tool.'
 moduleRefs:
   - module-professional-csharp-and-net
   - module-developer-tooling
@@ -29,6 +29,6 @@ moduleRefs:
 
 ## Milestone project
 
-- A command-line tool, version-controlled and reviewed from the first commit
+- [Developer command-line tool](../projects/project-developer-command-line-tool.md): A command-line tool, version-controlled and reviewed from the first commit
 
 On the learning platform: <https://learn.unindlabs.com/paths/practical-ai#code-foundations>

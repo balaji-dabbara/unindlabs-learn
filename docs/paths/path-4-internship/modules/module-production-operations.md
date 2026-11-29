@@ -21,10 +21,10 @@ Part of [Operate and improve live systems](../milestones/milestone-internship-op
 
 ## Lessons
 
-1. [On-call shadowing](https://learn.unindlabs.com/paths/internship/lessons/on-call-shadowing)
-2. [Incident response playbooks](https://learn.unindlabs.com/paths/internship/lessons/incident-response-playbooks)
-3. [SLO-focused improvements](https://learn.unindlabs.com/paths/internship/lessons/slo-focused-improvements)
-4. [Root-cause analysis](https://learn.unindlabs.com/paths/internship/lessons/root-cause-analysis)
+1. [On-call shadowing](../lessons/lesson-on-call-shadowing.md)
+2. [Incident response playbooks](../lessons/lesson-incident-response-playbooks.md)
+3. [SLO-focused improvements](../lessons/lesson-slo-focused-improvements.md)
+4. [Root-cause analysis](../lessons/lesson-root-cause-analysis.md)
 
 ## Module lab
 

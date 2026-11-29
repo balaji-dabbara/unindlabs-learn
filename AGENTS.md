@@ -36,6 +36,12 @@ marketing site and should not be merged into the Launchpad repository.
 - `src/data/syllabus.json` is the single source for paths, milestones, modules, topics (lessons),
   module labs, milestone projects, capstones, outcomes and the skills matrix. Launchpad keeps only
   path, milestone and module names; see `docs/integration/academy-mapping.md`.
+- Every lesson has teaching content in `src/data/lessons/<path id>.json`, keyed by lesson id: an
+  overview, at least 3 key concepts, a practice step, at least 2 common mistakes, at least 2
+  check-your-understanding questions and official references as `[title, https URL]`. Summarise
+  and link to official sources; never copy them. Check that every reference URL resolves.
+- Every milestone project is a brief (`summary`, `title`, `problem`, `deliverables`, `evaluation`)
+  and every path has a `capstoneBrief` (`title`, `scenario`, `phases`, `rubric`).
 - Every module ends with a **lab** (`modules[].lab`): a title, a brief, at least 3 tasks, at least 3
   acceptance criteria, a submission type (`code`, `notes`, `report`, `demo`, `presentation`) and
   a stretch goal. `npm run validate:content` enforces this. Write tasks and criteria that a mentor
@@ -44,8 +50,8 @@ marketing site and should not be merged into the Launchpad repository.
   and each lab gets the id `lab-<module slug>`. Renaming a topic or module changes its id and resets
   stored progress. Learners can only mark a lab complete once its lessons are done and every task
   and criterion is ticked (`/paths/<id>/labs/<module id>`).
-- `docs/paths/<path>/` is generated, apart from `projects/` and `capstone/`: `index.md`,
-  `syllabus.md`, `milestones/`, `modules/` and `exercises/` (one lab page per module). Edit the
+- `docs/paths/<path>/` is fully generated: `index.md`, `syllabus.md`, `milestones/`, `modules/`,
+  `lessons/`, `exercises/` (one lab page per module), `projects/` and `capstone/`. Edit the
   JSON, then run `npm run generate:syllabus`; `npm run test` fails if any of it is out of date.
 - `/academy/<launchpadId>` redirects to the matching `/paths/<id>` for links from Launchpad.
 - `src/styles.css` contains the complete design system and responsive rules.
@@ -64,7 +70,9 @@ marketing site and should not be merged into the Launchpad repository.
   4. Internship in Product Lab (short title: Internship)
 - Use British/Indian English in learner-facing copy.
 - Prefer milestone-based pacing. Do not promise fixed weeks or months as completion guarantees.
-- Do not add fees, prices, currency amounts, stipends, or fee tables.
+- Do not add fees, prices, currency amounts, stipend amounts, or fee tables. Path 4 may say that
+  limited paid internship placements exist for selected learners (matching Launchpad), but never
+  state amounts, and the validator rejects the words "fee" and "stipend" in the syllabus.
 - External material must be attributed and linked to its official source.
 - Do not copy proprietary external content; summarise and link to the source.
 - Keep paths, modules, lessons, labs (exercises), project briefs, and capstones structurally distinct.

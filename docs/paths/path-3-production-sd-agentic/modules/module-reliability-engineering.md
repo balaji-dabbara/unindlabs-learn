@@ -22,11 +22,11 @@ Part of [Operate in production](../milestones/milestone-operate.md).
 
 ## Lessons
 
-1. [SLIs & SLOs](https://learn.unindlabs.com/paths/production-agentic/lessons/slis-and-slos)
-2. [Error budgets](https://learn.unindlabs.com/paths/production-agentic/lessons/error-budgets)
-3. [Load testing with Azure Load Testing](https://learn.unindlabs.com/paths/production-agentic/lessons/load-testing-with-azure-load-testing)
-4. [Capacity planning](https://learn.unindlabs.com/paths/production-agentic/lessons/capacity-planning)
-5. [Scalability](https://learn.unindlabs.com/paths/production-agentic/lessons/scalability)
+1. [SLIs & SLOs](../lessons/lesson-slis-and-slos.md)
+2. [Error budgets](../lessons/lesson-error-budgets.md)
+3. [Load testing with Azure Load Testing](../lessons/lesson-load-testing-with-azure-load-testing.md)
+4. [Capacity planning](../lessons/lesson-capacity-planning.md)
+5. [Scalability](../lessons/lesson-scalability.md)
 
 ## Module lab
 

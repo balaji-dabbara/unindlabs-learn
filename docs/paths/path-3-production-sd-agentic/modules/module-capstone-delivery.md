@@ -22,11 +22,11 @@ Part of [Run it live: capstone](../milestones/milestone-production-capstone.md).
 
 ## Lessons
 
-1. [Design review](https://learn.unindlabs.com/paths/production-agentic/lessons/design-review)
-2. [Build & release](https://learn.unindlabs.com/paths/production-agentic/lessons/build-and-release)
-3. [Go-live checklist](https://learn.unindlabs.com/paths/production-agentic/lessons/go-live-checklist)
-4. [Incident drill](https://learn.unindlabs.com/paths/production-agentic/lessons/incident-drill)
-5. [Postmortem & demo](https://learn.unindlabs.com/paths/production-agentic/lessons/postmortem-and-demo)
+1. [Design review](../lessons/lesson-design-review.md)
+2. [Build & release](../lessons/lesson-build-and-release.md)
+3. [Go-live checklist](../lessons/lesson-go-live-checklist.md)
+4. [Incident drill](../lessons/lesson-incident-drill.md)
+5. [Postmortem & demo](../lessons/lesson-postmortem-and-demo.md)
 
 ## Module lab
 

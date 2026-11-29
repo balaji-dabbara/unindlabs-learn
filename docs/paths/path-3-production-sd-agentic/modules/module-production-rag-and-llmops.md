@@ -21,10 +21,10 @@ Part of [Build agentic AI](../milestones/milestone-agentic-ai.md).
 
 ## Lessons
 
-1. [Retrieval with Azure AI Search](https://learn.unindlabs.com/paths/production-agentic/lessons/retrieval-with-azure-ai-search)
-2. [Evaluations](https://learn.unindlabs.com/paths/production-agentic/lessons/evaluations)
-3. [LLM observability](https://learn.unindlabs.com/paths/production-agentic/lessons/llm-observability)
-4. [Cost, latency & safety](https://learn.unindlabs.com/paths/production-agentic/lessons/cost-latency-and-safety)
+1. [Retrieval with Azure AI Search](../lessons/lesson-retrieval-with-azure-ai-search.md)
+2. [Evaluations](../lessons/lesson-evaluations.md)
+3. [LLM observability](../lessons/lesson-llm-observability.md)
+4. [Cost, latency & safety](../lessons/lesson-cost-latency-and-safety.md)
 
 ## Module lab
 

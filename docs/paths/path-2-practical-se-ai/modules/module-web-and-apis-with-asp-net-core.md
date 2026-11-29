@@ -22,11 +22,11 @@ Part of [Build APIs and data](../milestones/milestone-apis-and-data.md).
 
 ## Lessons
 
-1. [How the web works](https://learn.unindlabs.com/paths/practical-ai/lessons/how-the-web-works)
-2. [HTTP & REST](https://learn.unindlabs.com/paths/practical-ai/lessons/http-and-rest)
-3. [ASP.NET Core Web APIs](https://learn.unindlabs.com/paths/practical-ai/lessons/asp-net-core-web-apis)
-4. [Real-time with SignalR](https://learn.unindlabs.com/paths/practical-ai/lessons/real-time-with-signalr)
-5. [Authentication basics](https://learn.unindlabs.com/paths/practical-ai/lessons/authentication-basics)
+1. [How the web works](../lessons/lesson-how-the-web-works.md)
+2. [HTTP & REST](../lessons/lesson-http-and-rest.md)
+3. [ASP.NET Core Web APIs](../lessons/lesson-asp-net-core-web-apis.md)
+4. [Real-time with SignalR](../lessons/lesson-real-time-with-signalr.md)
+5. [Authentication basics](../lessons/lesson-authentication-basics.md)
 
 ## Module lab
 

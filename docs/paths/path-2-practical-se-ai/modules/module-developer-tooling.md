@@ -21,10 +21,10 @@ Part of [Code like a professional](../milestones/milestone-code-foundations.md).
 
 ## Lessons
 
-1. [Terminal & PowerShell](https://learn.unindlabs.com/paths/practical-ai/lessons/terminal-and-powershell)
-2. [Visual Studio & VS Code debugging](https://learn.unindlabs.com/paths/practical-ai/lessons/visual-studio-and-vs-code-debugging)
-3. [NuGet & npm](https://learn.unindlabs.com/paths/practical-ai/lessons/nuget-and-npm)
-4. [Environment setup & configuration](https://learn.unindlabs.com/paths/practical-ai/lessons/environment-setup-and-configuration)
+1. [Terminal & PowerShell](../lessons/lesson-terminal-and-powershell.md)
+2. [Visual Studio & VS Code debugging](../lessons/lesson-visual-studio-and-vs-code-debugging.md)
+3. [NuGet & npm](../lessons/lesson-nuget-and-npm.md)
+4. [Environment setup & configuration](../lessons/lesson-environment-setup-and-configuration.md)
 
 ## Module lab
 

@@ -21,10 +21,10 @@ Part of [Build agentic AI](../milestones/milestone-agentic-ai.md).
 
 ## Lessons
 
-1. [Prompt injection & jailbreaks](https://learn.unindlabs.com/paths/production-agentic/lessons/prompt-injection-and-jailbreaks)
-2. [Tool permissions & least privilege](https://learn.unindlabs.com/paths/production-agentic/lessons/tool-permissions-and-least-privilege)
-3. [Data leakage & exfiltration](https://learn.unindlabs.com/paths/production-agentic/lessons/data-leakage-and-exfiltration)
-4. [Red-teaming agents](https://learn.unindlabs.com/paths/production-agentic/lessons/red-teaming-agents)
+1. [Prompt injection & jailbreaks](../lessons/lesson-prompt-injection-and-jailbreaks.md)
+2. [Tool permissions & least privilege](../lessons/lesson-tool-permissions-and-least-privilege.md)
+3. [Data leakage & exfiltration](../lessons/lesson-data-leakage-and-exfiltration.md)
+4. [Red-teaming agents](../lessons/lesson-red-teaming-agents.md)
 
 ## Module lab
 

@@ -144,7 +144,7 @@ Submit: Code in your repository. Stretch: Compare two assistants on the same tas
 
 **Milestone project:**
 
-- A command-line tool, version-controlled and reviewed from the first commit
+- [Developer command-line tool](projects/project-developer-command-line-tool.md): A command-line tool, version-controlled and reviewed from the first commit
 
 ### Milestone 2: Build APIs and data
 
@@ -263,7 +263,7 @@ Submit: Code in your repository. Stretch: Publish test results as a summary on t
 
 **Milestone project:**
 
-- A REST API backed by a relational database, with automated tests that run in CI on every pull request
+- [Tested REST API with CI](projects/project-tested-rest-api-with-ci.md): A REST API backed by a relational database, with automated tests that run in CI on every pull request
 
 ### Milestone 3: Ship a full-stack app to Azure
 
@@ -327,7 +327,7 @@ Submit: Live demo. Stretch: Add a health-check endpoint and an alert when it fai
 
 **Milestone project:**
 
-- A full-stack web application deployed to Azure through a CI/CD pipeline
+- [Full-stack app on Azure](projects/project-full-stack-app-on-azure.md): A full-stack web application deployed to Azure through a CI/CD pipeline
 
 ### Milestone 4: Engineer with AI
 
@@ -418,7 +418,7 @@ Submit: Written notes. Stretch: Write a small MCP server with one read-only tool
 
 **Milestone project:**
 
-- A RAG assistant that answers questions over your own documents using Azure OpenAI
+- [RAG assistant over your own documents](projects/project-rag-assistant-over-your-own-documents.md): A RAG assistant that answers questions over your own documents using Azure OpenAI
 
 ### Milestone 5: Explore platforms
 
@@ -454,7 +454,7 @@ Submit: Live demo. Stretch: Publish to a test channel, such as internal testing,
 
 **Milestone project:**
 
-- A first build on your chosen track: a browser or VS Code extension, or a simple Android or iOS app
+- [First build on your platform track](projects/project-first-build-on-your-platform-track.md): A first build on your chosen track: a browser or VS Code extension, or a simple Android or iOS app
 
 ### Milestone 6: Deliver as a team: capstone (capstone)
 
@@ -519,7 +519,7 @@ Submit: Presentation. Stretch: Do a second mock interview with a different mento
 
 **Capstone project:**
 
-A deployed, tested full-stack application with an AI-powered feature, built by your team from a real brief: planned in sprints, reviewed through pull requests and demonstrated to mentors.
+[Deployed full-stack product with an AI feature](capstone/capstone-deployed-full-stack-product-with-an-ai-feature.md): A deployed, tested full-stack application with an AI-powered feature, built by your team from a real brief: planned in sprints, reviewed through pull requests and demonstrated to mentors.
 
 ## Outcomes
 

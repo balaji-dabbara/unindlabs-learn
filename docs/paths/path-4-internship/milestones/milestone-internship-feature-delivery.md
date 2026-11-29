@@ -6,7 +6,7 @@ title: Deliver customer-facing features
 goal: Ship features end-to-end with production-quality testing and observability.
 completionSignals:
   - Every module lab in this milestone meets all of its acceptance criteria.
-  - 'Mentor has reviewed and accepted: A customer-facing feature delivered, monitored and validated in production.'
+  - 'Mentor has reviewed and accepted the project: Customer-facing feature in production.'
 moduleRefs:
   - module-feature-engineering
   - module-quality-and-release-readiness
@@ -25,6 +25,6 @@ moduleRefs:
 
 ## Milestone project
 
-- A customer-facing feature delivered, monitored and validated in production
+- [Customer-facing feature in production](../projects/project-customer-facing-feature-in-production.md): A customer-facing feature delivered, monitored and validated in production
 
 On the learning platform: <https://learn.unindlabs.com/paths/internship#internship-feature-delivery>

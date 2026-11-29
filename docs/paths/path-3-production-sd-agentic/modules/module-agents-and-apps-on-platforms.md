@@ -21,10 +21,10 @@ Part of [Ship agents on platforms](../milestones/milestone-platform-agents.md).
 
 ## Lessons
 
-1. [Microsoft Teams agents](https://learn.unindlabs.com/paths/production-agentic/lessons/microsoft-teams-agents)
-2. [ChatGPT apps & Claude connectors](https://learn.unindlabs.com/paths/production-agentic/lessons/chatgpt-apps-and-claude-connectors)
-3. [GitHub Apps & Actions](https://learn.unindlabs.com/paths/production-agentic/lessons/github-apps-and-actions)
-4. [Publishing, store review & distribution](https://learn.unindlabs.com/paths/production-agentic/lessons/publishing-store-review-and-distribution)
+1. [Microsoft Teams agents](../lessons/lesson-microsoft-teams-agents.md)
+2. [ChatGPT apps & Claude connectors](../lessons/lesson-chatgpt-apps-and-claude-connectors.md)
+3. [GitHub Apps & Actions](../lessons/lesson-github-apps-and-actions.md)
+4. [Publishing, store review & distribution](../lessons/lesson-publishing-store-review-and-distribution.md)
 
 ## Module lab
 

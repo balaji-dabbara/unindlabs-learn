@@ -6,7 +6,7 @@ title: Think like a developer
 goal: 'Break down problems, write clear C# programs that solve them, and keep every change in Git.'
 completionSignals:
   - Every module lab in this milestone meets all of its acceptance criteria.
-  - 'Mentor has reviewed and accepted: A console app in C# that solves a real student workflow problem, kept in Git from the first commit.'
+  - 'Mentor has reviewed and accepted the project: Student workflow console app.'
 moduleRefs:
   - module-developer-setup-and-git
   - module-programming-foundations-with-csharp
@@ -27,6 +27,6 @@ moduleRefs:
 
 ## Milestone project
 
-- A console app in C# that solves a real student workflow problem, kept in Git from the first commit
+- [Student workflow console app](../projects/project-student-workflow-console-app.md): A console app in C# that solves a real student workflow problem, kept in Git from the first commit
 
 On the learning platform: <https://learn.unindlabs.com/paths/foundations#basic-thinking-and-code>

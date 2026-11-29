@@ -21,10 +21,10 @@ Part of [Portfolio showcase capstone](../milestones/milestone-internship-showcas
 
 ## Lessons
 
-1. [Delivery case study](https://learn.unindlabs.com/paths/internship/lessons/delivery-case-study)
-2. [Architecture and trade-off notes](https://learn.unindlabs.com/paths/internship/lessons/architecture-and-trade-off-notes)
-3. [Operational outcomes](https://learn.unindlabs.com/paths/internship/lessons/operational-outcomes)
-4. [Career readiness review](https://learn.unindlabs.com/paths/internship/lessons/career-readiness-review)
+1. [Delivery case study](../lessons/lesson-delivery-case-study.md)
+2. [Architecture and trade-off notes](../lessons/lesson-architecture-and-trade-off-notes.md)
+3. [Operational outcomes](../lessons/lesson-operational-outcomes.md)
+4. [Career readiness review](../lessons/lesson-career-readiness-review.md)
 
 ## Module lab
 

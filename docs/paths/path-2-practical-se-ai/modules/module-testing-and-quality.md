@@ -20,9 +20,9 @@ Part of [Build APIs and data](../milestones/milestone-apis-and-data.md).
 
 ## Lessons
 
-1. [Unit & integration tests with xUnit](https://learn.unindlabs.com/paths/practical-ai/lessons/unit-and-integration-tests-with-xunit)
-2. [Linting & formatting](https://learn.unindlabs.com/paths/practical-ai/lessons/linting-and-formatting)
-3. [Test-driven habits](https://learn.unindlabs.com/paths/practical-ai/lessons/test-driven-habits)
+1. [Unit & integration tests with xUnit](../lessons/lesson-unit-and-integration-tests-with-xunit.md)
+2. [Linting & formatting](../lessons/lesson-linting-and-formatting.md)
+3. [Test-driven habits](../lessons/lesson-test-driven-habits.md)
 
 ## Module lab
 

@@ -21,10 +21,10 @@ Part of [Join a delivery squad](../milestones/milestone-internship-onboarding.md
 
 ## Lessons
 
-1. [Branch strategy](https://learn.unindlabs.com/paths/internship/lessons/branch-strategy)
-2. [Review expectations](https://learn.unindlabs.com/paths/internship/lessons/review-expectations)
-3. [Release workflow](https://learn.unindlabs.com/paths/internship/lessons/release-workflow)
-4. [Runbook usage](https://learn.unindlabs.com/paths/internship/lessons/runbook-usage)
+1. [Branch strategy](../lessons/lesson-branch-strategy.md)
+2. [Review expectations](../lessons/lesson-review-expectations.md)
+3. [Release workflow](../lessons/lesson-release-workflow.md)
+4. [Runbook usage](../lessons/lesson-runbook-usage.md)
 
 ## Module lab
 

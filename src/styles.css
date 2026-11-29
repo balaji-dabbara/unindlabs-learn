@@ -229,3 +229,17 @@ ul, ol { margin: 0; }
 .button:disabled { background: #9aa6bd; cursor: not-allowed; }
 .text-link { display: inline-block; margin-top: 10px; font-weight: 800; }
 @media (max-width: 560px) { .lab-facts { grid-template-columns: 1fr; } }
+
+.lesson-context { margin-top: 10px; color: var(--muted); font-size: 14px; }
+.lesson-content code, .lab-checklist code, .activity-card code { padding: 1px 5px; border-radius: 4px; background: var(--surface); font-size: .92em; }
+.check-questions { margin: 12px 0 0; padding-left: 22px; display: grid; gap: 6px; }
+.reference-list { list-style: none; margin: 12px 0 0; padding: 0; display: grid; gap: 8px; }
+.reference-list a { font-weight: 700; }
+.brief { margin-top: 12px; }
+.brief summary { cursor: pointer; display: grid; gap: 4px; list-style: none; }
+.brief summary::-webkit-details-marker { display: none; }
+.brief summary strong { font-size: 17px; }
+.brief summary em { font-style: normal; color: var(--muted); }
+.brief h5 { margin-top: 14px; font-size: 13px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); }
+.brief ul, .brief ol { margin-top: 6px; padding-left: 20px; }
+.brief > p { margin-top: 12px; }

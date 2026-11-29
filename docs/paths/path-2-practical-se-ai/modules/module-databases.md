@@ -21,10 +21,10 @@ Part of [Build APIs and data](../milestones/milestone-apis-and-data.md).
 
 ## Lessons
 
-1. [SQL & Azure SQL](https://learn.unindlabs.com/paths/practical-ai/lessons/sql-and-azure-sql)
-2. [Data modelling](https://learn.unindlabs.com/paths/practical-ai/lessons/data-modelling)
-3. [Entity Framework Core](https://learn.unindlabs.com/paths/practical-ai/lessons/entity-framework-core)
-4. [Migrations](https://learn.unindlabs.com/paths/practical-ai/lessons/migrations)
+1. [SQL & Azure SQL](../lessons/lesson-sql-and-azure-sql.md)
+2. [Data modelling](../lessons/lesson-data-modelling.md)
+3. [Entity Framework Core](../lessons/lesson-entity-framework-core.md)
+4. [Migrations](../lessons/lesson-migrations.md)
 
 ## Module lab
 

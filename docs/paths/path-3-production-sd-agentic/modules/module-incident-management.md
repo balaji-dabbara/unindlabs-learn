@@ -21,10 +21,10 @@ Part of [Operate in production](../milestones/milestone-operate.md).
 
 ## Lessons
 
-1. [On-call practice](https://learn.unindlabs.com/paths/production-agentic/lessons/on-call-practice)
-2. [Runbooks](https://learn.unindlabs.com/paths/production-agentic/lessons/runbooks)
-3. [Troubleshooting](https://learn.unindlabs.com/paths/production-agentic/lessons/troubleshooting)
-4. [Blameless postmortems](https://learn.unindlabs.com/paths/production-agentic/lessons/blameless-postmortems)
+1. [On-call practice](../lessons/lesson-on-call-practice.md)
+2. [Runbooks](../lessons/lesson-runbooks.md)
+3. [Troubleshooting](../lessons/lesson-troubleshooting.md)
+4. [Blameless postmortems](../lessons/lesson-blameless-postmortems.md)
 
 ## Module lab
 

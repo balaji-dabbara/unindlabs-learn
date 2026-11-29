@@ -21,10 +21,10 @@ Part of [Automate delivery on Azure](../milestones/milestone-automate-delivery.m
 
 ## Lessons
 
-1. [Networking](https://learn.unindlabs.com/paths/production-agentic/lessons/networking)
-2. [Compute & storage](https://learn.unindlabs.com/paths/production-agentic/lessons/compute-and-storage)
-3. [Infrastructure as code with Bicep](https://learn.unindlabs.com/paths/production-agentic/lessons/infrastructure-as-code-with-bicep)
-4. [Cost awareness](https://learn.unindlabs.com/paths/production-agentic/lessons/cost-awareness)
+1. [Networking](../lessons/lesson-networking.md)
+2. [Compute & storage](../lessons/lesson-compute-and-storage.md)
+3. [Infrastructure as code with Bicep](../lessons/lesson-infrastructure-as-code-with-bicep.md)
+4. [Cost awareness](../lessons/lesson-cost-awareness.md)
 
 ## Module lab
 

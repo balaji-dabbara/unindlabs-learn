@@ -125,6 +125,49 @@ for (const p of syllabus.paths) {
   if (moduleDupes.length) fail(`${p.id} has duplicate module ids: ${[...new Set(moduleDupes)].join(", ")}`);
   const dupes = lessonIds.filter((id, i) => lessonIds.indexOf(id) !== i);
   if (dupes.length) fail(`${p.id} has duplicate lesson ids: ${[...new Set(dupes)].join(", ")}`);
+
+  // Milestone project briefs and the capstone blueprint.
+  for (const m of p.milestones) {
+    for (const project of m.projects) {
+      const where = `${p.id}/${m.id} project "${project.title ?? project}"`;
+      if (typeof project !== "object" || !project.summary || !project.title) {
+        fail(`${where} must be a brief with a summary and a title`);
+        continue;
+      }
+      if (!project.problem || project.problem.length < 60) fail(`${where} needs a problem statement of at least 60 characters`);
+      if (!Array.isArray(project.deliverables) || project.deliverables.length < 3) fail(`${where} needs at least 3 deliverables`);
+      if (!Array.isArray(project.evaluation) || project.evaluation.length < 4) fail(`${where} needs at least 4 evaluation criteria`);
+    }
+  }
+  const cap = p.capstoneBrief;
+  if (!cap?.title || !cap.scenario || cap.scenario.length < 60) fail(`${p.id} needs a capstone brief with a title and a scenario`);
+  if (!Array.isArray(cap?.phases) || cap.phases.length < 3) fail(`${p.id} capstone brief needs at least 3 phases`);
+  if (!Array.isArray(cap?.rubric) || cap.rubric.length < 4) fail(`${p.id} capstone brief needs at least 4 rubric items`);
+
+  // Lesson content: every lesson has teaching content with official references, and no orphans.
+  const lessons = JSON.parse(await readFile(path.join(rootDir, "src", "data", "lessons", `${p.id}.json`), "utf8").catch(() => "{}"));
+  for (const id of lessonIds) {
+    const lesson = lessons[id];
+    const where = `${p.id} lesson ${id}`;
+    if (!lesson) {
+      fail(`${where} has no content in src/data/lessons/${p.id}.json`);
+      continue;
+    }
+    if (!lesson.overview || lesson.overview.length < 80) fail(`${where} needs an overview of at least 80 characters`);
+    if (!Array.isArray(lesson.concepts) || lesson.concepts.length < 3) fail(`${where} needs at least 3 key concepts`);
+    if (!lesson.practice || lesson.practice.length < 60) fail(`${where} needs a concrete practice step`);
+    if (!Array.isArray(lesson.pitfalls) || lesson.pitfalls.length < 2) fail(`${where} needs at least 2 common mistakes`);
+    if (!Array.isArray(lesson.check) || lesson.check.length < 2 || !lesson.check.every((q) => q.trim().endsWith("?") || q.trim().endsWith("."))) {
+      fail(`${where} needs at least 2 check-your-understanding questions`);
+    }
+    if (!Array.isArray(lesson.references) || !lesson.references.length) fail(`${where} needs at least one official reference`);
+    for (const ref of lesson.references || []) {
+      if (!Array.isArray(ref) || ref.length !== 2 || !ref[0] || !/^https:\/\//.test(ref[1])) fail(`${where} references must be [title, https URL]`);
+    }
+  }
+  for (const id of Object.keys(lessons)) {
+    if (!lessonIds.includes(id)) fail(`${p.id} lesson content "${id}" does not match any syllabus topic`);
+  }
 }
 const milestoneText = JSON.stringify(syllabus.paths.map((p) => p.milestones));
 if (/\b\d+\s*(hours?|hrs?|days?|weeks?|months?)\b/i.test(milestoneText)) fail("milestones and modules must not state durations");

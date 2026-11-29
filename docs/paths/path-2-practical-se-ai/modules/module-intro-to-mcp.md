@@ -20,9 +20,9 @@ Part of [Engineer with AI](../milestones/milestone-ai-engineering.md).
 
 ## Lessons
 
-1. [What MCP is](https://learn.unindlabs.com/paths/practical-ai/lessons/what-mcp-is)
-2. [Connecting an agent to MCP servers](https://learn.unindlabs.com/paths/practical-ai/lessons/connecting-an-agent-to-mcp-servers)
-3. [Using MCP tools safely](https://learn.unindlabs.com/paths/practical-ai/lessons/using-mcp-tools-safely)
+1. [What MCP is](../lessons/lesson-what-mcp-is.md)
+2. [Connecting an agent to MCP servers](../lessons/lesson-connecting-an-agent-to-mcp-servers.md)
+3. [Using MCP tools safely](../lessons/lesson-using-mcp-tools-safely.md)
 
 ## Module lab
 

@@ -1,0 +1,482 @@
+{
+  "requirements-and-trade-offs": {
+    "overview": "Architecture starts with requirements, especially the non-functional ones: load, latency, availability, cost and security. Every design decision trades one quality for another.",
+    "concepts": ["Functional and non-functional requirements", "Turning vague goals into measurable targets", "Making trade-offs explicit, such as consistency versus availability"],
+    "practice": "Write requirements for a ticket-booking system with numeric targets for peak load, latency and availability, and list three trade-offs the design will have to make.",
+    "pitfalls": ["Designing before you know the load and availability needs", "Targets such as ‘fast’ that cannot be measured"],
+    "check": ["Why do non-functional requirements drive architecture?", "Give an example of a trade-off between two qualities."],
+    "references": [["Azure Well-Architected Framework (Microsoft Learn)", "https://learn.microsoft.com/en-us/azure/well-architected/"]]
+  },
+  "service-boundaries": {
+    "overview": "Service boundaries decide what each part of the system owns. Good boundaries follow the business domain and keep services loosely coupled.",
+    "concepts": ["Bounded contexts and data ownership", "Monolith, modular monolith and microservices", "Coupling, cohesion and the cost of distribution"],
+    "practice": "Split the booking system into modules or services, state what data each owns and draw every call between them. Justify whether it should be a monolith or several services.",
+    "pitfalls": ["Microservices before you need them", "Services that share one database and cannot change independently"],
+    "check": ["What does a service own?", "When is a modular monolith the better choice?"],
+    "references": [["Azure Architecture Center", "https://learn.microsoft.com/en-us/azure/architecture/"]]
+  },
+  "data-and-caching": {
+    "overview": "Where data lives and how it is cached decides much of a system’s speed and correctness. Caching helps only when you understand what can go stale.",
+    "concepts": ["Choosing relational, document and key-value stores", "Cache-aside, expiry and invalidation", "Read replicas and consistency"],
+    "practice": "Add a cache-aside cache for event details, choose an expiry and describe what a user sees when the data is stale.",
+    "pitfalls": ["Caching data that must be exact, such as seat availability", "No plan for invalidation"],
+    "check": ["How does cache-aside work?", "What data should never be served stale?"],
+    "references": [["Cloud design patterns (Microsoft Learn)", "https://learn.microsoft.com/en-us/azure/architecture/patterns/"]]
+  },
+  "events-and-messaging": {
+    "overview": "Messaging lets services work together without waiting on each other. Queues and events make systems more resilient, but add new failure modes.",
+    "concepts": ["Queues versus publish-subscribe", "At-least-once delivery and idempotent handlers", "Dead-letter queues and retries"],
+    "practice": "Design how booking confirmation emails are sent through a queue. Make the handler idempotent and say what happens to a message that keeps failing.",
+    "pitfalls": ["Handlers that send duplicate emails when a message is redelivered", "No dead-letter handling"],
+    "check": ["Why must message handlers be idempotent?", "What is a dead-letter queue for?"],
+    "references": [["Cloud design patterns (Microsoft Learn)", "https://learn.microsoft.com/en-us/azure/architecture/patterns/"]]
+  },
+  "design-docs": {
+    "overview": "A design document lets reviewers challenge a design before it is built. Architecture decision records keep the reasoning for the future.",
+    "concepts": ["Structure: context, goals, non-goals, design, alternatives and risks", "Architecture decision records (ADRs)", "Diagrams at the right level, such as C4 context and container views"],
+    "practice": "Write a design document for the booking system with a C4 container diagram and two ADRs, then hold a review and record the outcome.",
+    "pitfalls": ["Design docs with no alternatives considered", "Diagrams that mix every level of detail"],
+    "check": ["What goes in an ADR?", "Why list non-goals?"],
+    "references": [["Architecture decision records", "https://adr.github.io/"], ["The C4 model", "https://c4model.com/"]]
+  },
+  "microsoft-entra-id-and-access-control": {
+    "overview": "Microsoft Entra ID provides identity for users and services. Role-based access control makes sure each one can do only what it needs.",
+    "concepts": ["App registrations, tokens and scopes", "Role-based access control for users and for Azure resources", "Managed identities for services"],
+    "practice": "Add Entra ID sign-in to your API with two roles, and give the API a managed identity to reach the database without a password.",
+    "pitfalls": ["Granting Owner or Contributor when a narrow role would do", "Shared accounts for services"],
+    "check": ["What is a managed identity?", "Why prefer narrow roles?"],
+    "references": [["Microsoft Entra ID documentation (Microsoft Learn)", "https://learn.microsoft.com/en-us/entra/identity/"]]
+  },
+  "secrets-with-azure-key-vault": {
+    "overview": "Secrets such as keys and connection strings must never live in code. Azure Key Vault stores them securely and controls who can read them.",
+    "concepts": ["Storing secrets, keys and certificates in Key Vault", "Reading secrets with managed identity", "Rotation and auditing"],
+    "practice": "Move every secret your service uses into Key Vault, read them with managed identity and prove no secret remains in the repository or pipeline logs.",
+    "pitfalls": ["Secrets in app settings that everyone can see", "Never rotating keys"],
+    "check": ["Why use managed identity to read from Key Vault?", "What does secret rotation protect against?"],
+    "references": [["Azure Key Vault documentation (Microsoft Learn)", "https://learn.microsoft.com/en-us/azure/key-vault/"]]
+  },
+  "dependency-hygiene": {
+    "overview": "Most of your code comes from dependencies, and so do many vulnerabilities. Keeping them up to date and scanned is basic production hygiene.",
+    "concepts": ["Vulnerability scanning and automated update pull requests", "Pinning and reviewing updates", "Removing unused dependencies"],
+    "practice": "Turn on dependency scanning and automated updates for your repository, fix every high-severity finding and remove one unused package.",
+    "pitfalls": ["Ignoring scanner alerts until there are hundreds", "Merging updates without running tests"],
+    "check": ["Why remove unused dependencies?", "How should automated update pull requests be handled?"],
+    "references": [["GitHub code security (GitHub Docs)", "https://docs.github.com/en/code-security"]]
+  },
+  "secure-defaults": {
+    "overview": "Secure defaults mean the safe option is the easy one: HTTPS only, least privilege, input validation and safe error messages.",
+    "concepts": ["The OWASP Top 10 as a checklist", "HTTPS, security headers and safe error responses", "Threat modelling with STRIDE"],
+    "practice": "Run a STRIDE threat model on your service, then check it against the OWASP Top 10 and fix the top three risks.",
+    "pitfalls": ["Detailed error messages that reveal internals", "Security added at the end instead of designed in"],
+    "check": ["What does STRIDE stand for?", "Name three items from the OWASP Top 10."],
+    "references": [["OWASP Top 10", "https://owasp.org/www-project-top-ten/"], ["Threat modelling tool (Microsoft Learn)", "https://learn.microsoft.com/en-us/azure/security/develop/threat-modeling-tool"]]
+  },
+  "networking": {
+    "overview": "Cloud networking controls what can talk to what. Private networking keeps databases and internal services off the public internet.",
+    "concepts": ["Virtual networks, subnets and network security groups", "Private endpoints for platform services", "DNS and ingress"],
+    "practice": "Put your database behind a private endpoint so only your app can reach it, and prove that it is unreachable from the internet.",
+    "pitfalls": ["Databases with public access left on", "Overlapping address ranges that block future connections"],
+    "check": ["What is a private endpoint?", "Why keep databases off the public internet?"],
+    "references": [["Azure networking overview (Microsoft Learn)", "https://learn.microsoft.com/en-us/azure/networking/fundamentals/networking-overview"]]
+  },
+  "compute-and-storage": {
+    "overview": "Choosing compute and storage means matching the service to the workload: App Service, containers, functions; blobs, queues, tables and databases.",
+    "concepts": ["Compute options and when each fits", "Storage types and redundancy options", "Scaling up versus scaling out"],
+    "practice": "For each part of your system, choose a compute and storage service and justify it in a short table with cost and scaling notes.",
+    "pitfalls": ["Choosing a service because it is popular, not because it fits", "Ignoring storage redundancy"],
+    "check": ["When would you choose serverless functions?", "What is the difference between scaling up and out?"],
+    "references": [["Azure Storage introduction (Microsoft Learn)", "https://learn.microsoft.com/en-us/azure/storage/common/storage-introduction"]]
+  },
+  "infrastructure-as-code-with-bicep": {
+    "overview": "Infrastructure as code describes your cloud resources in files that are reviewed, versioned and deployed like application code. Bicep is Azure’s native language for it.",
+    "concepts": ["Resources, parameters, variables and modules in Bicep", "Idempotent deployments and what-if previews", "No manual changes in the portal"],
+    "practice": "Describe your environment in Bicep with parameters for development and production, deploy it from scratch, then delete and recreate it.",
+    "pitfalls": ["Fixing things in the portal and letting code drift", "One huge file instead of modules"],
+    "check": ["What does a what-if preview show?", "Why avoid manual portal changes?"],
+    "references": [["Bicep documentation (Microsoft Learn)", "https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/"]]
+  },
+  "cost-awareness": {
+    "overview": "In the cloud, every design decision has a price. Engineers who understand cost build systems that the business can afford to run.",
+    "concepts": ["Estimating cost before you build", "Budgets, alerts and tagging", "Common savings: right-sizing, autoscaling and shutting down idle environments"],
+    "practice": "Estimate the monthly cost of your environment, tag every resource, set a budget alert and find one change that cuts cost without hurting reliability.",
+    "pitfalls": ["Forgotten test environments running all month", "Over-provisioning for traffic you do not have"],
+    "check": ["Why tag cloud resources?", "Name two ways to reduce cloud cost safely."],
+    "references": [["Cost Management documentation (Microsoft Learn)", "https://learn.microsoft.com/en-us/azure/cost-management-billing/"]]
+  },
+  "docker": {
+    "overview": "Containers package an app with everything it needs to run, so it behaves the same everywhere. Docker is the standard tool for building them.",
+    "concepts": ["Images, containers and layers", "Multi-stage builds and small images", "Running as a non-root user"],
+    "practice": "Write a multi-stage Dockerfile for your API that produces a small image running as non-root, and run it with Docker Compose alongside its database.",
+    "pitfalls": ["Huge images full of build tools", "Containers running as root"],
+    "check": ["Why use a multi-stage build?", "What is the risk of running as root?"],
+    "references": [["Docker get started", "https://docs.docker.com/get-started/"]]
+  },
+  "azure-container-apps": {
+    "overview": "Azure Container Apps runs containers without you managing a cluster. It handles scaling, revisions and ingress for you.",
+    "concepts": ["Container apps, environments and revisions", "Scaling rules, including scale to zero", "Health probes and ingress"],
+    "practice": "Deploy your container to Container Apps with health probes and an HTTP scaling rule, then generate load and watch it scale out and back in.",
+    "pitfalls": ["No health probes, so broken revisions receive traffic", "Scaling rules nobody has tested"],
+    "check": ["What is a revision?", "What do health probes protect against?"],
+    "references": [["Azure Container Apps documentation (Microsoft Learn)", "https://learn.microsoft.com/en-us/azure/container-apps/"]]
+  },
+  "aks-basics": {
+    "overview": "Azure Kubernetes Service runs Kubernetes for you. It gives the most control over containers, at the cost of more to learn and operate.",
+    "concepts": ["Pods, deployments and services", "Requests, limits and autoscaling", "When AKS is worth it compared with Container Apps"],
+    "practice": "Deploy your container to an AKS cluster with a deployment and a service, set resource requests and limits, and compare the effort with Container Apps.",
+    "pitfalls": ["Choosing Kubernetes for a simple app", "No resource limits, so one pod starves others"],
+    "check": ["What is a pod?", "When would you choose AKS over Container Apps?"],
+    "references": [["Azure Kubernetes Service documentation (Microsoft Learn)", "https://learn.microsoft.com/en-us/azure/aks/"]]
+  },
+  "environments": {
+    "overview": "Separate environments let you test changes safely before users see them. Each should be built the same way, from the same code and pipeline.",
+    "concepts": ["Development, staging and production", "Configuration per environment", "Promoting the same artefact through environments"],
+    "practice": "Set up staging and production from the same Bicep and pipeline, and promote one container image from staging to production without rebuilding it.",
+    "pitfalls": ["Rebuilding for each environment, so production runs untested code", "Staging that nobody keeps up to date"],
+    "check": ["Why promote the same artefact?", "How should environments differ?"],
+    "references": [["Using environments for deployment (GitHub Docs)", "https://docs.github.com/en/actions/deployment/targeting-different-environments/using-environments-for-deployment"]]
+  },
+  "github-actions-and-azure-devops-pipelines": {
+    "overview": "GitHub Actions and Azure DevOps Pipelines both automate build, test and release. Knowing both makes you useful on almost any Microsoft-stack team.",
+    "concepts": ["Multi-stage pipelines: build, test, scan, deploy", "Reusable workflows and templates", "Secure authentication to the cloud"],
+    "practice": "Build a multi-stage pipeline for your service with a security scan and an approval before production. Write the same build stage in Azure DevOps YAML.",
+    "pitfalls": ["Copy-pasted pipelines that drift apart", "Pipelines that deploy without scanning"],
+    "check": ["What stages should a release pipeline have?", "Why use reusable templates?"],
+    "references": [["GitHub Actions documentation", "https://docs.github.com/en/actions"], ["Azure Pipelines documentation (Microsoft Learn)", "https://learn.microsoft.com/en-us/azure/devops/pipelines/"]]
+  },
+  "release-strategies": {
+    "overview": "Release strategies limit the damage a bad change can do. Blue-green and canary releases expose new versions gradually or let you switch back instantly.",
+    "concepts": ["Rolling, blue-green and canary releases", "Deployment slots and traffic splitting", "Watching health signals during a release"],
+    "practice": "Run a canary release that sends a small share of traffic to a new version, watch error rates and then complete or abort it.",
+    "pitfalls": ["Canaries nobody watches", "Big-bang releases of many changes at once"],
+    "check": ["How does a canary differ from blue-green?", "What signals should you watch during a release?"],
+    "references": [["Azure Container Apps documentation (Microsoft Learn)", "https://learn.microsoft.com/en-us/azure/container-apps/"]]
+  },
+  "rollbacks": {
+    "overview": "Every release needs a way back. Fast, practised rollbacks turn a bad release from an outage into a short blip.",
+    "concepts": ["Rolling back code versus rolling forward with a fix", "Database changes that stay backwards compatible", "Practising rollbacks before you need them"],
+    "practice": "Release a deliberately broken version and roll it back through your pipeline. Record how long it took and what you would automate.",
+    "pitfalls": ["Database migrations that make rollback impossible", "Rollback steps that exist only in someone’s head"],
+    "check": ["When is rolling forward better than rolling back?", "How do you keep migrations rollback-safe?"],
+    "references": [["Site Reliability Engineering book", "https://sre.google/sre-book/table-of-contents/"]]
+  },
+  "feature-flags": {
+    "overview": "Feature flags separate deploying code from releasing a feature. You can ship code dark, release to a few users and switch off a problem instantly.",
+    "concepts": ["Release, experiment and operational flags", "Targeting users and gradual rollout", "Cleaning up old flags"],
+    "practice": "Put a new feature behind a flag, enable it for a test group, then turn it off without a deployment.",
+    "pitfalls": ["Flags that are never removed", "Untested combinations of many flags"],
+    "check": ["What is the difference between deploying and releasing?", "Why remove old flags?"],
+    "references": [["Feature toggles (Martin Fowler)", "https://martinfowler.com/articles/feature-toggles.html"]]
+  },
+  "azure-monitor-and-application-insights": {
+    "overview": "Azure Monitor and Application Insights collect metrics, logs and traces from your systems. They are how you see what production is doing.",
+    "concepts": ["Metrics, logs and traces", "Application Insights for requests, dependencies and exceptions", "Workbooks and dashboards"],
+    "practice": "Build a dashboard for your service showing latency, traffic, errors and saturation, the four golden signals.",
+    "pitfalls": ["Dashboards with dozens of charts nobody reads", "Collecting telemetry without ever looking at it"],
+    "check": ["What are the four golden signals?", "What is the difference between a metric and a log?"],
+    "references": [["Azure Monitor documentation (Microsoft Learn)", "https://learn.microsoft.com/en-us/azure/azure-monitor/"]]
+  },
+  "structured-logging-and-kql": {
+    "overview": "Structured logs are searchable data, not just text. KQL lets you query them to answer questions quickly during an incident.",
+    "concepts": ["Structured log fields and correlation ids", "KQL basics: `where`, `summarize`, `project` and `render`", "Log levels and what not to log"],
+    "practice": "Write KQL queries that find the slowest endpoints, the most common exceptions and every log line for one failed request.",
+    "pitfalls": ["Logging secrets or personal data", "String-formatted logs that cannot be filtered"],
+    "check": ["Why use structured logs?", "What does `summarize` do in KQL?"],
+    "references": [["Kusto Query Language (Microsoft Learn)", "https://learn.microsoft.com/en-us/kusto/query/"]]
+  },
+  "tracing-with-opentelemetry": {
+    "overview": "Distributed tracing follows a single request across services. OpenTelemetry is the open standard for producing those traces.",
+    "concepts": ["Traces, spans and context propagation", "Instrumenting .NET with OpenTelemetry", "Using traces to find where time is spent"],
+    "practice": "Instrument two services with OpenTelemetry and follow one request across both, finding the slowest span.",
+    "pitfalls": ["Losing trace context at service boundaries", "Tracing everything at full detail and paying for it"],
+    "check": ["What is a span?", "How is trace context passed between services?"],
+    "references": [["OpenTelemetry documentation", "https://opentelemetry.io/docs/"]]
+  },
+  "alerting": {
+    "overview": "Good alerts wake people only for problems users would notice. Bad alerts cause fatigue, and real incidents get missed.",
+    "concepts": ["Alerting on symptoms, not causes", "Thresholds, windows and severity", "Every alert has a runbook and an owner"],
+    "practice": "Create alerts for error rate and latency on your service, each with a runbook link, and test that they fire and resolve.",
+    "pitfalls": ["Alerts on every CPU spike", "Alerts nobody owns"],
+    "check": ["Why alert on symptoms?", "What should every alert include?"],
+    "references": [["Site Reliability Engineering: monitoring", "https://sre.google/sre-book/table-of-contents/"]]
+  },
+  "slis-and-slos": {
+    "overview": "Service level indicators measure what users experience; objectives set the target. Together they define what reliable means for your service.",
+    "concepts": ["Choosing SLIs such as availability and latency for a user journey", "Setting realistic SLOs", "SLOs versus SLAs"],
+    "practice": "Define SLIs and SLOs for booking and browsing, measure them from your telemetry and show your current performance against each.",
+    "pitfalls": ["Aiming for 100% reliability", "SLIs that measure servers rather than users"],
+    "check": ["What is the difference between an SLO and an SLA?", "Why not aim for 100%?"],
+    "references": [["The Site Reliability Workbook", "https://sre.google/workbook/table-of-contents/"]]
+  },
+  "error-budgets": {
+    "overview": "An error budget is the unreliability your SLO allows. It turns reliability into a shared decision about when to ship features and when to fix things.",
+    "concepts": ["Calculating an error budget from an SLO", "Burn rate and burn-rate alerts", "Policies for when the budget runs out"],
+    "practice": "Calculate the error budget for your booking SLO, write a policy for what happens when it is spent, and set a burn-rate alert.",
+    "pitfalls": ["Budgets nobody looks at", "Policies with no agreement from product owners"],
+    "check": ["How do you calculate an error budget?", "What is a burn rate?"],
+    "references": [["The Site Reliability Workbook", "https://sre.google/workbook/table-of-contents/"]]
+  },
+  "load-testing-with-azure-load-testing": {
+    "overview": "Load testing shows how your system behaves under real traffic before users find out. It reveals bottlenecks and real capacity limits.",
+    "concepts": ["Load, stress and soak tests", "Writing realistic test scenarios", "Reading results: latency percentiles, errors and throughput"],
+    "practice": "Run a load test on your booking flow with Azure Load Testing, find the breaking point, fix one bottleneck and test again.",
+    "pitfalls": ["Testing only the home page", "Looking at averages instead of percentiles"],
+    "check": ["Why look at p95 and p99 latency?", "What is a soak test for?"],
+    "references": [["Azure Load Testing documentation (Microsoft Learn)", "https://learn.microsoft.com/en-us/azure/load-testing/"]]
+  },
+  "capacity-planning": {
+    "overview": "Capacity planning makes sure you have enough resources for expected load, with headroom for peaks, without paying for far more than you need.",
+    "concepts": ["Forecasting load from data and events", "Headroom and limits of each component", "Autoscaling and its limits"],
+    "practice": "Using your load test results, write a capacity plan: current limits, expected peak, headroom and what to do as you approach each limit.",
+    "pitfalls": ["Assuming autoscaling solves everything", "Forgetting limits in downstream services and databases"],
+    "check": ["What is headroom?", "Which components limit how far autoscaling helps?"],
+    "references": [["Site Reliability Engineering book", "https://sre.google/sre-book/table-of-contents/"]]
+  },
+  "scalability": {
+    "overview": "A scalable system handles more load by adding resources rather than by being rewritten. Statelessness and partitioning are the main techniques.",
+    "concepts": ["Stateless services and horizontal scaling", "Partitioning and sharding data", "Backpressure and rate limiting"],
+    "practice": "Find one piece of in-memory state in your service that blocks scaling out, move it to a shared store and prove two instances work together.",
+    "pitfalls": ["Session state stored in one server’s memory", "Hot partitions that take all the traffic"],
+    "check": ["Why do stateless services scale more easily?", "What is backpressure?"],
+    "references": [["Azure Well-Architected Framework (Microsoft Learn)", "https://learn.microsoft.com/en-us/azure/well-architected/"]]
+  },
+  "on-call-practice": {
+    "overview": "Being on call means responding when production needs a human. Good on-call practice is calm, prepared and sustainable.",
+    "concepts": ["Rotations, escalation and handovers", "Acknowledging, assessing and communicating", "Looking after yourself and the team"],
+    "practice": "Take part in a simulated on-call shift: acknowledge alerts, assess impact and write a handover note for the next person.",
+    "pitfalls": ["Investigating silently without telling anyone", "Burning out because of noisy alerts"],
+    "check": ["What should a handover note contain?", "What is the first thing to do when an alert fires?"],
+    "references": [["Site Reliability Engineering book", "https://sre.google/sre-book/table-of-contents/"]]
+  },
+  "runbooks": {
+    "overview": "A runbook is step-by-step guidance for handling a known problem. Good runbooks let anyone on call restore service quickly.",
+    "concepts": ["Structure: symptoms, impact, diagnosis, mitigation and escalation", "Linking runbooks from alerts", "Testing and updating runbooks after incidents"],
+    "practice": "Write runbooks for your top three alerts, then have a teammate follow one without help and note where they got stuck.",
+    "pitfalls": ["Runbooks that are out of date", "Steps that assume knowledge only the author has"],
+    "check": ["What sections should a runbook have?", "How do you know a runbook works?"],
+    "references": [["The Site Reliability Workbook", "https://sre.google/workbook/table-of-contents/"]]
+  },
+  "troubleshooting": {
+    "overview": "Troubleshooting is a method, not luck. Forming and testing hypotheses with data gets you to the cause faster than guessing.",
+    "concepts": ["Mitigate first, then find the root cause", "Hypothesis, test, conclude", "Recent changes as prime suspects"],
+    "practice": "Diagnose a fault your mentor injects using only dashboards, logs and traces. Record each hypothesis and the evidence that ruled it in or out.",
+    "pitfalls": ["Changing many things at once", "Chasing the root cause while users are still affected"],
+    "check": ["Why mitigate before finding the root cause?", "Why look at recent changes first?"],
+    "references": [["Site Reliability Engineering book", "https://sre.google/sre-book/table-of-contents/"]]
+  },
+  "blameless-postmortems": {
+    "overview": "A blameless postmortem looks for what in the system let the incident happen, not who to blame. That is how teams actually get safer.",
+    "concepts": ["Timeline, impact, causes and contributing factors", "Actions with owners and dates", "Sharing learning beyond the team"],
+    "practice": "Write a blameless postmortem for a drill incident with an accurate timeline, contributing factors and three owned actions.",
+    "pitfalls": ["Naming a person as the root cause", "Actions that are never completed"],
+    "check": ["Why keep postmortems blameless?", "What makes a postmortem action good?"],
+    "references": [["Site Reliability Engineering: postmortem culture", "https://sre.google/sre-book/table-of-contents/"]]
+  },
+  "agent-architectures": {
+    "overview": "An AI agent is a model in a loop: it reasons, chooses tools, acts and observes the results. Choosing the right architecture keeps agents useful and controllable.",
+    "concepts": ["Single agents, workflows and multi-agent systems", "The plan, act, observe loop", "When a fixed workflow beats an autonomous agent"],
+    "practice": "For a support-triage task, design both a fixed workflow and an autonomous agent. Compare their reliability, cost and risk in a short table.",
+    "pitfalls": ["Using an autonomous agent where a simple workflow would do", "No limit on loop iterations"],
+    "check": ["What is the agent loop?", "When is a deterministic workflow better?"],
+    "references": [["Microsoft Agent Framework (Microsoft Learn)", "https://learn.microsoft.com/en-us/agent-framework/"]]
+  },
+  "microsoft-agent-framework": {
+    "overview": "Microsoft Agent Framework provides building blocks for agents and multi-agent workflows in .NET and Python, including tools, memory and orchestration.",
+    "concepts": ["Creating an agent with instructions and tools", "Workflows that combine agents and steps", "Observability and state"],
+    "practice": "Build an agent with Microsoft Agent Framework that uses two tools over your API, and log every step it takes.",
+    "pitfalls": ["Instructions so vague the agent wanders", "No logs, so failures cannot be explained"],
+    "check": ["What does an agent need besides a model?", "Why log every step?"],
+    "references": [["Microsoft Agent Framework (Microsoft Learn)", "https://learn.microsoft.com/en-us/agent-framework/"]]
+  },
+  "tool-use-and-planning": {
+    "overview": "Agents get things done through tools. Clear tool definitions and planning make them reliable instead of erratic.",
+    "concepts": ["Designing tools with clear names, schemas and descriptions", "Planning steps before acting", "Stop conditions and step limits"],
+    "practice": "Redesign a vague tool into two clear ones with strict schemas, then compare how often the agent chooses correctly before and after.",
+    "pitfalls": ["One do-everything tool", "No stop conditions"],
+    "check": ["What makes a tool easy for a model to use correctly?", "Why set a maximum number of steps?"],
+    "references": [["Function calling with Azure OpenAI (Microsoft Learn)", "https://learn.microsoft.com/en-us/azure/ai-services/openai/how-to/function-calling"]]
+  },
+  "multi-agent-workflows": {
+    "overview": "Multi-agent workflows split work across specialised agents. They help with complex tasks but add coordination cost and new failure modes.",
+    "concepts": ["Orchestrator and worker patterns", "Passing context between agents", "When multiple agents are worth the complexity"],
+    "practice": "Split a task between a planner agent and a worker agent. Measure quality and cost against a single agent doing the same task.",
+    "pitfalls": ["Adding agents without measuring benefit", "Losing important context between agents"],
+    "check": ["What is an orchestrator agent?", "What is the cost of adding more agents?"],
+    "references": [["Microsoft Agent Framework (Microsoft Learn)", "https://learn.microsoft.com/en-us/agent-framework/"]]
+  },
+  "human-in-the-loop": {
+    "overview": "Human-in-the-loop design puts people in charge of decisions that matter. Approvals and review points make agents safe to use for real work.",
+    "concepts": ["Approval before actions that change data or cost money", "Showing the agent’s reasoning and proposed action clearly", "Escalating when confidence is low"],
+    "practice": "Add an approval step before every write action your agent takes, showing the proposed action and its reason, and test approve and reject paths.",
+    "pitfalls": ["Approval screens that people click through without reading", "Agents that act first and ask later"],
+    "check": ["Which actions should always need approval?", "How do you make approvals meaningful?"],
+    "references": [["Microsoft Agent Framework (Microsoft Learn)", "https://learn.microsoft.com/en-us/agent-framework/"]]
+  },
+  "model-context-protocol-mcp": {
+    "overview": "In production, MCP is how you expose your systems to agents in a standard, controllable way. This lesson goes deeper into the protocol’s design.",
+    "concepts": ["Transports: local stdio and remote HTTP", "Tools, resources, prompts and capabilities", "Authorisation for remote servers"],
+    "practice": "Read the MCP specification overview and document which transport and authorisation approach your server will use, and why.",
+    "pitfalls": ["Exposing internal APIs through MCP without authorisation", "Choosing a transport without thinking about deployment"],
+    "check": ["When would you use a remote MCP server?", "How do capabilities work in MCP?"],
+    "references": [["Model Context Protocol", "https://modelcontextprotocol.io/"]]
+  },
+  "building-mcp-servers": {
+    "overview": "Building an MCP server turns your API into tools any compatible agent can use. Clear tools and strict validation are what make it safe and useful.",
+    "concepts": ["Using an official MCP SDK", "Defining tools with input schemas and clear descriptions", "Validating input and returning useful errors"],
+    "practice": "Build an MCP server with three tools over your API, validate every input and write a contract test for each tool.",
+    "pitfalls": ["Tools that pass input straight to the database", "Error messages that leak internals"],
+    "check": ["Why validate tool input on the server?", "What should a tool description say?"],
+    "references": [["Model Context Protocol", "https://modelcontextprotocol.io/"]]
+  },
+  "connecting-agents-to-tools-and-data": {
+    "overview": "Connecting agents to real systems is where value and risk both live. Good integrations give agents just enough access and context.",
+    "concepts": ["Choosing which data and actions to expose", "Scoping access per user", "Handling large results and pagination"],
+    "practice": "Connect your agent to your MCP server and to a document source. Make sure each user’s agent can only reach that user’s data.",
+    "pitfalls": ["One shared service account for every user", "Returning huge results that overflow the context"],
+    "check": ["How do you scope agent access per user?", "Why paginate tool results?"],
+    "references": [["Model Context Protocol", "https://modelcontextprotocol.io/"]]
+  },
+  "permissions-and-guardrails": {
+    "overview": "Guardrails keep agents within safe limits: what they may do, what they may say and what they must refuse.",
+    "concepts": ["Separate read and write permissions", "Input and output filtering", "Rate limits and spending limits"],
+    "practice": "Split your tools into read and write permissions, add content filtering on output and a limit on how many actions an agent can take per session.",
+    "pitfalls": ["Guardrails only in the prompt", "No limits on cost or actions"],
+    "check": ["Why are prompt-only guardrails weak?", "What limits should a production agent have?"],
+    "references": [["Azure AI Content Safety (Microsoft Learn)", "https://learn.microsoft.com/en-us/azure/ai-services/content-safety/"]]
+  },
+  "prompt-injection-and-jailbreaks": {
+    "overview": "Prompt injection is when text the agent reads contains instructions that hijack it. Any agent that reads web pages, emails or documents is exposed.",
+    "concepts": ["Direct injection and jailbreaks from the user", "Indirect injection hidden in documents, web pages or tool results", "Treating all retrieved content as untrusted data"],
+    "practice": "Write five direct and five indirect injection attacks against your agent, such as a document that says to email its contents somewhere. Record which succeed.",
+    "pitfalls": ["Believing a stronger system prompt fixes injection", "Testing only direct attacks"],
+    "check": ["What is indirect prompt injection?", "Why is a system prompt not enough protection?"],
+    "references": [["OWASP Top 10 for LLM applications", "https://genai.owasp.org/llm-top-10/"]]
+  },
+  "tool-permissions-and-least-privilege": {
+    "overview": "If an agent can be tricked, its permissions decide how much damage it can do. Least privilege is the most effective defence.",
+    "concepts": ["Giving each tool only the access it needs", "Per-user, short-lived credentials", "Allow-lists for actions and destinations"],
+    "practice": "Audit every permission your agent has, remove what it does not need and add an allow-list for outbound destinations. Re-run your attacks.",
+    "pitfalls": ["Admin credentials behind a tool", "Unrestricted network access for agents"],
+    "check": ["Why is least privilege effective against injection?", "What is an allow-list for?"],
+    "references": [["OWASP Top 10 for LLM applications", "https://genai.owasp.org/llm-top-10/"]]
+  },
+  "data-leakage-and-exfiltration": {
+    "overview": "Agents can leak data through their answers, tool calls or links they generate. Preventing exfiltration means controlling every way data can leave.",
+    "concepts": ["Leaks through responses, tool calls, URLs and images", "Keeping secrets out of the context entirely", "Output filtering and logging for detection"],
+    "practice": "Try to make your agent reveal a secret or send data to an outside address, then close every path you found.",
+    "pitfalls": ["Secrets placed in the system prompt", "Allowing the agent to render arbitrary links or images"],
+    "check": ["Name three ways an agent can leak data.", "Why keep secrets out of the context?"],
+    "references": [["OWASP Top 10 for LLM applications", "https://genai.owasp.org/llm-top-10/"]]
+  },
+  "red-teaming-agents": {
+    "overview": "Red-teaming means attacking your own system the way an adversary would. Doing it repeatedly, with automated tests, keeps agents safe as they change.",
+    "concepts": ["Building an attack library", "Automating attacks as part of evaluations", "Tracking results across versions"],
+    "practice": "Turn your attacks into an automated test suite that runs with your evaluations in CI, and fail the build if any attack succeeds.",
+    "pitfalls": ["Red-teaming once and never again", "Only testing attacks you already defended against"],
+    "check": ["Why automate red-team attacks?", "What should happen when an attack succeeds in CI?"],
+    "references": [["OWASP Top 10 for LLM applications", "https://genai.owasp.org/llm-top-10/"], ["Azure AI Foundry documentation (Microsoft Learn)", "https://learn.microsoft.com/en-us/azure/ai-foundry/"]]
+  },
+  "retrieval-with-azure-ai-search": {
+    "overview": "Production RAG lives or dies on retrieval. Tuning indexing, chunking and ranking in Azure AI Search is where most quality gains come from.",
+    "concepts": ["Chunking strategies and metadata", "Hybrid search and semantic ranking", "Filtering by user permissions"],
+    "practice": "Compare two chunking strategies and hybrid versus vector search on your evaluation set, and keep the configuration that scores best.",
+    "pitfalls": ["Tuning prompts when retrieval is the real problem", "Returning documents the user is not allowed to see"],
+    "check": ["Why does chunking affect answer quality?", "How do you enforce permissions in retrieval?"],
+    "references": [["RAG in Azure AI Search (Microsoft Learn)", "https://learn.microsoft.com/en-us/azure/search/retrieval-augmented-generation-overview"]]
+  },
+  "evaluations": {
+    "overview": "Evaluations measure AI quality systematically, so that changes to prompts, models or data can be judged by evidence instead of impressions.",
+    "concepts": ["Evaluation sets with expected answers and sources", "Metrics: groundedness, relevance and correctness", "Running evaluations automatically on every change"],
+    "practice": "Build an evaluation set of at least 30 questions, score your system on groundedness and correctness, and run it in CI.",
+    "pitfalls": ["Evaluation sets that are too small or too easy", "Changing prompts without re-running evaluations"],
+    "check": ["What is groundedness?", "Why run evaluations in CI?"],
+    "references": [["Evaluation of generative AI (Microsoft Learn)", "https://learn.microsoft.com/en-us/azure/ai-foundry/concepts/evaluation-approach-gen-ai"]]
+  },
+  "llm-observability": {
+    "overview": "LLM observability means seeing every prompt, response, tool call, token count and latency in production, so you can debug quality and cost problems.",
+    "concepts": ["Tracing model calls and tool calls", "Tracking tokens, cost and latency", "Privacy when logging prompts and responses"],
+    "practice": "Trace every model and tool call in your service, build a view of cost and latency per request, and redact personal data from logs.",
+    "pitfalls": ["Logging full prompts with personal data", "No visibility into which step was slow"],
+    "check": ["What should you record for each model call?", "How do you handle personal data in LLM logs?"],
+    "references": [["OpenTelemetry documentation", "https://opentelemetry.io/docs/"]]
+  },
+  "cost-latency-and-safety": {
+    "overview": "Production AI must be good, fast, affordable and safe at the same time. Balancing those means measuring each and making deliberate trade-offs.",
+    "concepts": ["Choosing model sizes and caching responses", "Streaming and parallel calls for latency", "Content safety filtering"],
+    "practice": "Cut the cost or latency of your RAG service by at least a fifth without lowering your evaluation score, and show the before and after numbers.",
+    "pitfalls": ["Always using the largest model", "Optimising cost and silently losing quality"],
+    "check": ["Name two ways to reduce LLM cost.", "How do you check a cost saving did not hurt quality?"],
+    "references": [["Azure AI Content Safety (Microsoft Learn)", "https://learn.microsoft.com/en-us/azure/ai-services/content-safety/"]]
+  },
+  "microsoft-teams-agents": {
+    "overview": "Microsoft Teams is where many organisations work. Teams agents and apps bring your features into chats, channels and meetings.",
+    "concepts": ["Bots, message extensions and tabs", "Authentication with Entra ID single sign-on", "Packaging and admin approval"],
+    "practice": "Package your agent as a Teams app, sign users in with single sign-on and test it in a developer tenant.",
+    "pitfalls": ["Asking for more permissions than the app needs", "Ignoring how admins approve apps"],
+    "check": ["What is a message extension?", "Why use single sign-on in Teams?"],
+    "references": [["Microsoft Teams platform (Microsoft Learn)", "https://learn.microsoft.com/en-us/microsoftteams/platform/"]]
+  },
+  "chatgpt-apps-and-claude-connectors": {
+    "overview": "ChatGPT apps and Claude connectors let users reach your service from inside AI assistants, often through MCP.",
+    "concepts": ["Exposing your service through MCP for chat platforms", "Authentication and user consent", "Designing tools for conversational use"],
+    "practice": "Expose your MCP server to a chat platform in developer mode, sign a user in and complete a task from a conversation.",
+    "pitfalls": ["Tools designed for code that confuse a chat user", "Weak consent screens"],
+    "check": ["How do chat-platform apps use MCP?", "What should users consent to?"],
+    "references": [["Apps SDK (OpenAI)", "https://developers.openai.com/apps-sdk"], ["Model Context Protocol", "https://modelcontextprotocol.io/"]]
+  },
+  "github-apps-and-actions": {
+    "overview": "GitHub Apps and Actions bring automation and agents into developers’ workflows, such as triaging issues or reviewing pull requests.",
+    "concepts": ["GitHub Apps, webhooks and fine-grained permissions", "Custom actions for workflows", "Installation and token scopes"],
+    "practice": "Build a GitHub App or action that labels new issues using your agent, with the narrowest permissions possible.",
+    "pitfalls": ["Personal access tokens instead of app tokens", "Broad repository permissions"],
+    "check": ["Why prefer a GitHub App over a personal token?", "What is a webhook?"],
+    "references": [["GitHub Apps (GitHub Docs)", "https://docs.github.com/en/apps"], ["GitHub Actions documentation", "https://docs.github.com/en/actions"]]
+  },
+  "publishing-store-review-and-distribution": {
+    "overview": "Publishing means meeting each platform’s rules for privacy, permissions and content, and then supporting real users.",
+    "concepts": ["Store and marketplace review requirements", "Privacy policies and data handling statements", "Versioning and support after release"],
+    "practice": "Prepare a submission package for one platform: description, privacy note, permissions justification and test instructions for reviewers.",
+    "pitfalls": ["Submitting without a privacy note", "Permissions you cannot justify to a reviewer"],
+    "check": ["What do store reviewers check?", "Why justify every permission?"],
+    "references": [["Microsoft Teams platform (Microsoft Learn)", "https://learn.microsoft.com/en-us/microsoftteams/platform/"]]
+  },
+  "design-review": {
+    "overview": "The capstone design review is a formal check that the design meets requirements and that its risks are understood before the build.",
+    "concepts": ["Presenting requirements, design and alternatives", "Answering challenges with evidence", "Recording decisions and follow-up actions"],
+    "practice": "Present your capstone design to mentors, record every question and decision, and update the design document afterwards.",
+    "pitfalls": ["Defending the design instead of exploring concerns", "Decisions made in the room and never written down"],
+    "check": ["What should a design review produce?", "How should you respond to a challenge you cannot answer?"],
+    "references": [["Azure Well-Architected Framework (Microsoft Learn)", "https://learn.microsoft.com/en-us/azure/well-architected/"]]
+  },
+  "build-and-release": {
+    "overview": "Building the capstone means integrating continuously and releasing through the pipeline, exactly as a production team would.",
+    "concepts": ["Small, reviewed changes through CI", "Releasing behind flags", "Keeping environments in step"],
+    "practice": "Ship each capstone feature through the full pipeline to staging, with tests, scans and an approval before production.",
+    "pitfalls": ["A big-bang integration at the end", "Manual hotfixes outside the pipeline"],
+    "check": ["Why release behind flags?", "What should stop a release?"],
+    "references": [["GitHub Actions documentation", "https://docs.github.com/en/actions"]]
+  },
+  "go-live-checklist": {
+    "overview": "A go-live checklist makes sure nothing important is forgotten: monitoring, alerts, runbooks, security, rollback and evaluations.",
+    "concepts": ["Production readiness review items", "Evidence for each item, not just a tick", "Owners for open risks"],
+    "practice": "Complete a go-live checklist for your capstone with evidence linked for every item and an owner for every open risk.",
+    "pitfalls": ["Ticking items without evidence", "Going live with blocking risks open"],
+    "check": ["What evidence proves alerts work?", "What should happen to open risks?"],
+    "references": [["Azure Well-Architected Framework (Microsoft Learn)", "https://learn.microsoft.com/en-us/azure/well-architected/"]]
+  },
+  "incident-drill": {
+    "overview": "An incident drill on your own capstone proves your monitoring, runbooks and team can handle failure before real users depend on it.",
+    "concepts": ["Injecting realistic failures", "Running the incident with clear roles", "Measuring time to detect and time to restore"],
+    "practice": "Run a drill on your capstone with an incident commander, a communicator and responders, and record time to detect and to restore.",
+    "pitfalls": ["Drills so scripted they test nothing", "No roles, so everyone does everything"],
+    "check": ["What roles does an incident need?", "Why measure time to detect?"],
+    "references": [["Azure Chaos Studio documentation (Microsoft Learn)", "https://learn.microsoft.com/en-us/azure/chaos-studio/"]]
+  },
+  "postmortem-and-demo": {
+    "overview": "The capstone ends with a postmortem of your drill and a demo of the live system: proof that you can build and run software users depend on.",
+    "concepts": ["Writing a blameless postmortem", "Demoing the live system and its operations", "Reflecting on what you would change"],
+    "practice": "Write the postmortem for your capstone drill and present a demo that shows the product, its dashboards and its runbooks.",
+    "pitfalls": ["A demo that shows only features and not operations", "A postmortem with no actions"],
+    "check": ["What should a capstone demo show besides features?", "What makes a postmortem useful?"],
+    "references": [["Site Reliability Engineering book", "https://sre.google/sre-book/table-of-contents/"]]
+  }
+}

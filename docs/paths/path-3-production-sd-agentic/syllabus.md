@@ -88,7 +88,7 @@ Submit: Code in your repository. Stretch: Add secret scanning to CI.
 
 **Milestone project:**
 
-- A design document and architecture review for a multi-service system
+- [Multi-service system design review](projects/project-multi-service-system-design-review.md): A design document and architecture review for a multi-service system
 
 ### Milestone 2: Automate delivery on Azure
 
@@ -180,7 +180,7 @@ Submit: Code in your repository. Stretch: Roll back automatically when health ch
 
 **Milestone project:**
 
-- A containerised service with a CI/CD pipeline that tests and deploys automatically
+- [Containerised service with a safe pipeline](projects/project-containerised-service-with-a-safe-pipeline.md): A containerised service with a CI/CD pipeline that tests and deploys automatically
 
 ### Milestone 3: Operate in production
 
@@ -273,8 +273,8 @@ Submit: Written report. Stretch: Run the next drill as incident commander.
 
 **Milestone projects:**
 
-- Dashboards, alerts and runbooks for a service running in the cloud
-- Production simulations: live incident drills, troubleshooting and on-call handovers
+- [Observability for a live service](projects/project-observability-for-a-live-service.md): Dashboards, alerts and runbooks for a service running in the cloud
+- [Production simulations](projects/project-production-simulations.md): Production simulations: live incident drills, troubleshooting and on-call handovers
 
 ### Milestone 4: Build agentic AI
 
@@ -395,8 +395,8 @@ Submit: Code in your repository. Stretch: A/B test two retrieval settings.
 
 **Milestone projects:**
 
-- An AI agent that uses tools through MCP servers, with guardrails, red-team tests and evaluations
-- A production RAG service with retrieval-quality, cost and latency monitoring
+- [Secure agent with MCP tools](projects/project-secure-agent-with-mcp-tools.md): An AI agent that uses tools through MCP servers, with guardrails, red-team tests and evaluations
+- [Monitored production RAG service](projects/project-monitored-production-rag-service.md): A production RAG service with retrieval-quality, cost and latency monitoring
 
 ### Milestone 5: Ship agents on platforms
 
@@ -432,7 +432,7 @@ Submit: Live demo. Stretch: Ship the agent to a second platform.
 
 **Milestone project:**
 
-- An agent or plugin published to a platform such as Microsoft Teams, ChatGPT, Claude or GitHub
+- [Agent published on a platform](projects/project-agent-published-on-a-platform.md): An agent or plugin published to a platform such as Microsoft Teams, ChatGPT, Claude or GitHub
 
 ### Milestone 6: Run it live: capstone (capstone)
 
@@ -469,7 +469,7 @@ Submit: Presentation. Stretch: Invite a reviewer from outside your team.
 
 **Capstone project:**
 
-A production-grade system with an agentic AI component, taken from design to live operation, with automated delivery, observability, evaluations, an on-call runbook and a postmortem from a simulated incident.
+[Production system with an agentic AI component](capstone/capstone-production-system-with-an-agentic-ai-component.md): A production-grade system with an agentic AI component, taken from design to live operation, with automated delivery, observability, evaluations, an on-call runbook and a postmortem from a simulated incident.
 
 ## Outcomes
 

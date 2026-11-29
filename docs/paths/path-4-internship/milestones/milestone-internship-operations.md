@@ -6,7 +6,7 @@ title: Operate and improve live systems
 goal: 'Handle incidents, reduce risk and improve reliability under real constraints.'
 completionSignals:
   - Every module lab in this milestone meets all of its acceptance criteria.
-  - 'Mentor has reviewed and accepted: A reliability or AI-quality improvement rolled out to a live system.'
+  - 'Mentor has reviewed and accepted the project: Live reliability or AI-quality improvement.'
 moduleRefs:
   - module-production-operations
   - module-ai-production-quality
@@ -25,6 +25,6 @@ moduleRefs:
 
 ## Milestone project
 
-- A reliability or AI-quality improvement rolled out to a live system
+- [Live reliability or AI-quality improvement](../projects/project-live-reliability-or-ai-quality-improvement.md): A reliability or AI-quality improvement rolled out to a live system
 
 On the learning platform: <https://learn.unindlabs.com/paths/internship#internship-operations>

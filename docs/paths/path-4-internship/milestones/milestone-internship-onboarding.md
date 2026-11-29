@@ -6,7 +6,7 @@ title: Join a delivery squad
 goal: 'Understand the product, codebase and engineering workflow of a live team.'
 completionSignals:
   - Every module lab in this milestone meets all of its acceptance criteria.
-  - 'Mentor has reviewed and accepted: A first production ticket delivered through full code review and release flow.'
+  - 'Mentor has reviewed and accepted the project: First production ticket.'
 moduleRefs:
   - module-project-onboarding-and-context
   - module-engineering-baseline-in-the-squad
@@ -25,6 +25,6 @@ moduleRefs:
 
 ## Milestone project
 
-- A first production ticket delivered through full code review and release flow
+- [First production ticket](../projects/project-first-production-ticket.md): A first production ticket delivered through full code review and release flow
 
 On the learning platform: <https://learn.unindlabs.com/paths/internship#internship-onboarding>
