@@ -7,6 +7,7 @@ import { LessonPage } from './pages/LessonPage';
 import { PathPage } from './pages/PathPage';
 import { SetupPage } from './pages/SetupPage';
 import { ResourcesPage } from './pages/ResourcesPage';
+import { SpecialisationsPage } from './pages/SpecialisationsPage';
 
 /** Launchpad links to `/academy/<launchpadId>`; send them to the matching LMS path. */
 function AcademyRedirect() {
@@ -31,6 +32,7 @@ export default function App() {
       <Routes>
         <Route path="/" element={<HomePage />} />
         <Route path="/resources" element={<ResourcesPage />} />
+        <Route path="/specialisations" element={<SpecialisationsPage />} />
         <Route path="/academy" element={<Navigate to="/" replace />} />
         <Route path="/academy/:launchpadId" element={<AcademyRedirect />} />
         {paths.map((path) => (

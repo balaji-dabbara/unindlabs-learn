@@ -13,7 +13,7 @@ marketing site and should not be merged into the Launchpad repository.
 - The canonical detailed syllabus is `src/data/syllabus.json`; `src/data/curriculum.ts` types it for the app
 - Reusable UI is in `src/components/`
 - Shared visual styles are in `src/styles.css`
-- Authored curriculum and policy content remain in `docs/paths/`, `docs/resources/`, and `schemas/`
+- Canonical authored curriculum and policy content remain in `docs/paths/`, `docs/resources/`, and `schemas/`; optional specialist-track outlines live in `src/data/specialisations.ts` and do not alter the four-path syllabus
 - External resources include Microsoft Learn, OpenAI API documentation, and Claude Academy
 
 ## Setup and commands
@@ -31,7 +31,7 @@ marketing site and should not be merged into the Launchpad repository.
 ## Architecture
 
 - `src/main.tsx` creates the React application and BrowserRouter.
-- `src/App.tsx` owns the route table. Pages are in `src/pages/` (home, path, lesson, lab, resources).
+- `src/App.tsx` owns the route table. Pages are in `src/pages/` (home, path, lesson, lab, resources and optional specialisations).
 - `src/lib/progress.ts` owns learner progress: each path is an ordered route of steps (each
   module's lessons, then its lab) stored in localStorage; `summarise` gives the next step to resume.
 - `src/components/` contains the header (official Unind Labs logo from `public/brand/`, shared with
@@ -93,6 +93,7 @@ marketing site and should not be merged into the Launchpad repository.
   JSON, then run `npm run generate:syllabus`; `npm run test` fails if any of it is out of date,
   or if a Mermaid diagram does not parse (`npm run check:diagrams`).
 - `/academy/<launchpadId>` redirects to the matching `/paths/<id>` for links from Launchpad.
+- `/specialisations` presents independent, optional Azure Architecture & Solutions and AI & Agent Security tracks. Their local progress is separate from the four canonical paths and saved per track in browser storage.
 - `src/styles.css` contains the complete design system and responsive rules.
 - `public/` contains Launchpad-shared favicon and app icon assets.
 - `docs/` contains structured curriculum source pages and mapping/policy documents.

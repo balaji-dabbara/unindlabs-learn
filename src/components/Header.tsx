@@ -12,7 +12,8 @@ export function Header({ search, onSearch }: { search?: string; onSearch?: (valu
 
         <nav className="topnav" aria-label="Primary navigation">
           <NavLink to="/" end>Learning paths</NavLink>
-          <NavLink to="/resources">Resources</NavLink>
+            <NavLink to="/resources">Resources</NavLink>
+            <NavLink to="/specialisations">Specialisations</NavLink>
           <a href="https://unindlabs.com/" target="_blank" rel="noreferrer">unindlabs.com <span aria-hidden="true">↗</span></a>
         </nav>
 

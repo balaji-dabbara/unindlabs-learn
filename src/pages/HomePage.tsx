@@ -104,6 +104,14 @@ export function HomePage() {
               <button type="button" onClick={() => setSearch('')}>Clear search</button>
             </div>
           )}
+          <section className="specialisations-callout" aria-labelledby="specialisations-callout-title">
+            <div>
+              <p className="eyebrow">Optional deep dives</p>
+              <h2 id="specialisations-callout-title">Choose a specialist focus</h2>
+              <p>Explore Azure Architecture &amp; Solutions or AI &amp; Agent Security alongside the four core learning paths. Switch focus whenever your goals change.</p>
+            </div>
+            <Link className="button" to="/specialisations">Explore specialisations <span aria-hidden="true">→</span></Link>
+          </section>
         </div>
       </main>
     </>
