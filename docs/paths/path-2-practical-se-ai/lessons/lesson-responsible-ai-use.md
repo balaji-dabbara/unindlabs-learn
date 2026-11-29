@@ -17,6 +17,8 @@ estimatedEffort: about 40 min
 
 Module: [AI-assisted development](../modules/module-ai-assisted-development.md)
 
+_Where this fits: After reviewing ai-generated code, this lesson moves to responsible ai use so you can apply the previous concept with more depth and better engineering judgment._
+
 Responsible AI use protects users, clients and your team. It covers privacy, licensing, honesty and accountability for what you ship.
 
 ## Key concepts
@@ -24,6 +26,47 @@ Responsible AI use protects users, clients and your team. It covers privacy, lic
 - Keeping secrets and personal data out of prompts
 - Licence and attribution risks in generated code
 - Being transparent about AI use in your work
+
+## Diagram
+
+**Responsible AI Use.** Visual map for Responsible AI Use: from core concept to implementation checks and production-ready outcomes.
+
+```mermaid
+flowchart LR
+  user[Learner goal]
+  concept[Core concept\nResponsible AI Use]
+  design[Design and reasoning]
+  build[Implementation steps]
+  check[Validation and quality checks]
+  outcome[Production-ready outcome]
+
+  user --> concept
+  concept --> design
+  design --> build
+  build --> check
+  check --> outcome
+
+  class user user
+  class concept,design,build service
+  class check data
+  class outcome external
+%% Shared Unind styles, appended to every diagram. Use them with `class <node ids> <style>`.
+  classDef user fill:#fff4ec,stroke:#f26a21,color:#7a3410
+  classDef client fill:#eef2fa,stroke:#142b5c,color:#142b5c
+  classDef service fill:#142b5c,stroke:#142b5c,color:#ffffff
+  classDef data fill:#e8f5ee,stroke:#257f55,color:#174f35
+  classDef queue fill:#f5f7fb,stroke:#68738b,color:#2b3550
+  classDef agent fill:#fde7d9,stroke:#c2500f,color:#7a3410
+  classDef external fill:#ffffff,stroke:#68738b,color:#2b3550,stroke-dasharray:6 4
+```
+
+## In the real world
+
+_Real products are simplified here to show the idea._
+
+### Real-world example: Responsible AI use
+
+In ai-assisted development, teams use responsible ai use to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes.
 
 ## Try it
 
@@ -42,5 +85,16 @@ Write an AI usage policy for your team project: approved tools, data you must ne
 ## Learn more from official sources
 
 - [Azure AI Content Safety (Microsoft Learn)](https://learn.microsoft.com/en-us/azure/ai-services/content-safety/)
+- [Model Context Protocol](https://modelcontextprotocol.io/)
+
+## Explore further
+
+**Words to search for:** responsible ai use, ai-assisted development, responsible ai use best practices, responsible ai use design patterns, responsible ai use trade-offs, responsible ai use implementation checklist.
+
+**Further reading:**
+
+- [Azure Key Vault documentation](https://learn.microsoft.com/en-us/azure/key-vault/)
+- [OpenAI API documentation](https://platform.openai.com/docs/overview)
+- [OWASP Top 10](https://owasp.org/www-project-top-ten/)
 
 Next: the module lab, [Pair with an assistant](../exercises/exercise-ai-assisted-development.md). On the learning platform: <https://learn.unindlabs.com/paths/practical-ai/lessons/responsible-ai-use>

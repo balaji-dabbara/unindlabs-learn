@@ -20,6 +20,8 @@ exerciseRefs:
 
 Part of [Design systems](../milestones/milestone-system-design.md).
 
+This module builds practical confidence in system design & architecture through focused lessons and hands-on implementation. You will connect the core ideas to production decisions, learn to communicate your reasoning clearly, and practise with realistic scenarios that mirror modern engineering teams. By the end, you will complete the module lab, "Architecture review", as evidence that you can apply these concepts with discipline and consistency.
+
 
 ## Lessons
 

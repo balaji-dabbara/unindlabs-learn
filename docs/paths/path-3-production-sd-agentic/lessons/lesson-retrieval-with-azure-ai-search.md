@@ -17,6 +17,8 @@ estimatedEffort: about 25 min
 
 Module: [Production RAG & LLMOps](../modules/module-production-rag-and-llmops.md)
 
+_Where this fits: This module begins with retrieval with azure ai search, setting the foundation for everything that follows in production rag & llmops. Focus on understanding the reasoning first, then map each idea to your project work._
+
 Production RAG lives or dies on retrieval. Tuning indexing, chunking and ranking in Azure AI Search is where most quality gains come from.
 
 ## Key concepts
@@ -60,6 +62,14 @@ flowchart LR
   classDef external fill:#ffffff,stroke:#68738b,color:#2b3550,stroke-dasharray:6 4
 ```
 
+## In the real world
+
+_Real products are simplified here to show the idea._
+
+### Real-world example: Retrieval with Azure AI Search
+
+In production rag & llmops, teams use retrieval with azure ai search to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes.
+
 ## Try it
 
 Compare two chunking strategies and hybrid versus vector search on your evaluation set, and keep the configuration that scores best.
@@ -77,5 +87,16 @@ Compare two chunking strategies and hybrid versus vector search on your evaluati
 ## Learn more from official sources
 
 - [RAG in Azure AI Search (Microsoft Learn)](https://learn.microsoft.com/en-us/azure/search/retrieval-augmented-generation-overview)
+- [Azure App Service documentation](https://learn.microsoft.com/en-us/azure/app-service/)
+
+## Explore further
+
+**Words to search for:** retrieval with azure ai search, production rag & llmops, retrieval with azure ai search best practices, retrieval with azure ai search design patterns, retrieval with azure ai search trade-offs, retrieval with azure ai search implementation checklist.
+
+**Further reading:**
+
+- [Azure OpenAI Service docs](https://learn.microsoft.com/en-us/azure/ai-services/openai/)
+- [OpenAI API documentation](https://platform.openai.com/docs/overview)
+- [Azure Architecture Center](https://learn.microsoft.com/en-us/azure/architecture/)
 
 Next: the module lab, [Evaluate and monitor RAG](../exercises/exercise-production-rag-and-llmops.md). On the learning platform: <https://learn.unindlabs.com/paths/production-agentic/lessons/retrieval-with-azure-ai-search>

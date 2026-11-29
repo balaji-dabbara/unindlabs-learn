@@ -103,7 +103,7 @@ marketing site and should not be merged into the Launchpad repository.
 
 - Learning paths, not generic courses, are the primary unit of learner navigation.
 - The four path names and sequence must remain stable:
-  1. Foundations of Software Engineering
+  1. Foundations of Software Engineering & AI
   2. Practical Software Engineering & AI
   3. Production Engineering, System Design & Agentic AI
   4. Internship in Product Lab (short title: Internship)

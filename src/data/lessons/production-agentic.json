@@ -19,9 +19,44 @@
       [
         "Azure Well-Architected Framework (Microsoft Learn)",
         "https://learn.microsoft.com/en-us/azure/well-architected/"
+      ],
+      [
+        "Architecture Decision Records",
+        "https://adr.github.io/"
       ]
     ],
-    "minutes": 40
+    "minutes": 40,
+    "leadIn": "This module begins with requirements & trade-offs, setting the foundation for everything that follows in system design & architecture. Focus on understanding the reasoning first, then map each idea to your project work.",
+    "examples": [
+      {
+        "title": "Real-world example: Requirements & trade-offs",
+        "text": "In system design & architecture, teams use requirements & trade-offs to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "requirements & trade-offs",
+        "system design & architecture",
+        "requirements & trade-offs best practices",
+        "requirements & trade-offs design patterns",
+        "requirements & trade-offs trade-offs",
+        "requirements & trade-offs implementation checklist"
+      ],
+      "links": [
+        [
+          "Google Cloud Architecture Framework",
+          "https://cloud.google.com/architecture/framework"
+        ],
+        [
+          "Martin Fowler",
+          "https://martinfowler.com/"
+        ],
+        [
+          "The C4 model",
+          "https://c4model.com/"
+        ]
+      ]
+    }
   },
   "service-boundaries": {
     "overview": "Service boundaries decide what each part of the system owns. Good boundaries follow the business domain and keep services loosely coupled.",
@@ -43,9 +78,44 @@
       [
         "Azure Architecture Center",
         "https://learn.microsoft.com/en-us/azure/architecture/"
+      ],
+      [
+        "Entity Framework Core",
+        "https://learn.microsoft.com/en-us/ef/core/"
       ]
     ],
-    "minutes": 50
+    "minutes": 50,
+    "leadIn": "After requirements & trade-offs, this lesson moves to service boundaries so you can apply the previous concept with more depth and better engineering judgment.",
+    "examples": [
+      {
+        "title": "Real-world example: Service boundaries",
+        "text": "In system design & architecture, teams use service boundaries to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "service boundaries",
+        "system design & architecture",
+        "service boundaries best practices",
+        "service boundaries design patterns",
+        "service boundaries trade-offs",
+        "service boundaries implementation checklist"
+      ],
+      "links": [
+        [
+          "AWS Architecture Center",
+          "https://aws.amazon.com/architecture/"
+        ],
+        [
+          "Google Cloud Architecture Framework",
+          "https://cloud.google.com/architecture/framework"
+        ],
+        [
+          "The C4 model",
+          "https://c4model.com/"
+        ]
+      ]
+    }
   },
   "data-and-caching": {
     "overview": "Where data lives and how it is cached decides much of a system’s speed and correctness. Caching helps only when you understand what can go stale.",
@@ -67,9 +137,44 @@
       [
         "Cloud design patterns (Microsoft Learn)",
         "https://learn.microsoft.com/en-us/azure/architecture/patterns/"
+      ],
+      [
+        "GitHub Actions documentation",
+        "https://docs.github.com/en/actions"
       ]
     ],
-    "minutes": 45
+    "minutes": 45,
+    "leadIn": "After service boundaries, this lesson moves to data & caching so you can apply the previous concept with more depth and better engineering judgment.",
+    "examples": [
+      {
+        "title": "Real-world example: Data & caching",
+        "text": "In system design & architecture, teams use data & caching to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "data & caching",
+        "system design & architecture",
+        "data & caching best practices",
+        "data & caching design patterns",
+        "data & caching trade-offs",
+        "data & caching implementation checklist"
+      ],
+      "links": [
+        [
+          "AWS Architecture Center",
+          "https://aws.amazon.com/architecture/"
+        ],
+        [
+          "Azure Architecture Center",
+          "https://learn.microsoft.com/en-us/azure/architecture/"
+        ],
+        [
+          "Google Cloud Architecture Framework",
+          "https://cloud.google.com/architecture/framework"
+        ]
+      ]
+    }
   },
   "events-and-messaging": {
     "overview": "Messaging lets services work together without waiting on each other. Queues and events make systems more resilient, but add new failure modes.",
@@ -91,9 +196,44 @@
       [
         "Cloud design patterns (Microsoft Learn)",
         "https://learn.microsoft.com/en-us/azure/architecture/patterns/"
+      ],
+      [
+        "Docker Docs",
+        "https://docs.docker.com/"
       ]
     ],
-    "minutes": 45
+    "minutes": 45,
+    "leadIn": "After data & caching, this lesson moves to events & messaging so you can apply the previous concept with more depth and better engineering judgment.",
+    "examples": [
+      {
+        "title": "Real-world example: Events & messaging",
+        "text": "In system design & architecture, teams use events & messaging to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "events & messaging",
+        "system design & architecture",
+        "events & messaging best practices",
+        "events & messaging design patterns",
+        "events & messaging trade-offs",
+        "events & messaging implementation checklist"
+      ],
+      "links": [
+        [
+          "AWS Architecture Center",
+          "https://aws.amazon.com/architecture/"
+        ],
+        [
+          "Google Cloud Architecture Framework",
+          "https://cloud.google.com/architecture/framework"
+        ],
+        [
+          "Martin Fowler",
+          "https://martinfowler.com/"
+        ]
+      ]
+    }
   },
   "design-docs": {
     "overview": "A design document lets reviewers challenge a design before it is built. Architecture decision records keep the reasoning for the future.",
@@ -121,7 +261,38 @@
         "https://c4model.com/"
       ]
     ],
-    "minutes": 45
+    "minutes": 45,
+    "leadIn": "After events & messaging, this lesson moves to design docs so you can apply the previous concept with more depth and better engineering judgment.",
+    "examples": [
+      {
+        "title": "Real-world example: Design docs",
+        "text": "In system design & architecture, teams use design docs to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "design docs",
+        "system design & architecture",
+        "design docs best practices",
+        "design docs design patterns",
+        "design docs trade-offs",
+        "design docs implementation checklist"
+      ],
+      "links": [
+        [
+          "AWS Architecture Center",
+          "https://aws.amazon.com/architecture/"
+        ],
+        [
+          "Azure Architecture Center",
+          "https://learn.microsoft.com/en-us/azure/architecture/"
+        ],
+        [
+          "Cloud Native Computing Foundation",
+          "https://www.cncf.io/"
+        ]
+      ]
+    }
   },
   "microsoft-entra-id-and-access-control": {
     "overview": "Microsoft Entra ID provides identity for users and services. Role-based access control makes sure each one can do only what it needs.",
@@ -143,9 +314,44 @@
       [
         "Microsoft Entra ID documentation (Microsoft Learn)",
         "https://learn.microsoft.com/en-us/entra/identity/"
+      ],
+      [
+        "Azure App Service documentation",
+        "https://learn.microsoft.com/en-us/azure/app-service/"
       ]
     ],
-    "minutes": 40
+    "minutes": 40,
+    "leadIn": "This module begins with microsoft entra id & access control, setting the foundation for everything that follows in security in production. Focus on understanding the reasoning first, then map each idea to your project work.",
+    "examples": [
+      {
+        "title": "Real-world example: Microsoft Entra ID & access control",
+        "text": "In security in production, teams use microsoft entra id & access control to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "microsoft entra id & access control",
+        "security in production",
+        "microsoft entra id & access control best practices",
+        "microsoft entra id & access control design patterns",
+        "microsoft entra id & access control trade-offs",
+        "microsoft entra id & access control implementation checklist"
+      ],
+      "links": [
+        [
+          "Azure Key Vault documentation",
+          "https://learn.microsoft.com/en-us/azure/key-vault/"
+        ],
+        [
+          "Microsoft Learn",
+          "https://learn.microsoft.com/"
+        ],
+        [
+          "Azure Architecture Center",
+          "https://learn.microsoft.com/en-us/azure/architecture/"
+        ]
+      ]
+    }
   },
   "secrets-with-azure-key-vault": {
     "overview": "Secrets such as keys and connection strings must never live in code. Azure Key Vault stores them securely and controls who can read them.",
@@ -167,9 +373,44 @@
       [
         "Azure Key Vault documentation (Microsoft Learn)",
         "https://learn.microsoft.com/en-us/azure/key-vault/"
+      ],
+      [
+        "Azure Kubernetes Service docs",
+        "https://learn.microsoft.com/en-us/azure/aks/"
       ]
     ],
-    "minutes": 40
+    "minutes": 40,
+    "leadIn": "After microsoft entra id & access control, this lesson moves to secrets with azure key vault so you can apply the previous concept with more depth and better engineering judgment.",
+    "examples": [
+      {
+        "title": "Real-world example: Secrets with Azure Key Vault",
+        "text": "In security in production, teams use secrets with azure key vault to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "secrets with azure key vault",
+        "security in production",
+        "secrets with azure key vault best practices",
+        "secrets with azure key vault design patterns",
+        "secrets with azure key vault trade-offs",
+        "secrets with azure key vault implementation checklist"
+      ],
+      "links": [
+        [
+          "OWASP",
+          "https://owasp.org/"
+        ],
+        [
+          "OWASP Top 10",
+          "https://owasp.org/www-project-top-ten/"
+        ],
+        [
+          "Azure Architecture Center",
+          "https://learn.microsoft.com/en-us/azure/architecture/"
+        ]
+      ]
+    }
   },
   "dependency-hygiene": {
     "overview": "Most of your code comes from dependencies, and so do many vulnerabilities. Keeping them up to date and scanned is basic production hygiene.",
@@ -191,9 +432,44 @@
       [
         "GitHub code security (GitHub Docs)",
         "https://docs.github.com/en/code-security"
+      ],
+      [
+        "Azure Monitor documentation",
+        "https://learn.microsoft.com/en-us/azure/azure-monitor/"
       ]
     ],
-    "minutes": 45
+    "minutes": 45,
+    "leadIn": "After secrets with azure key vault, this lesson moves to dependency hygiene so you can apply the previous concept with more depth and better engineering judgment.",
+    "examples": [
+      {
+        "title": "Real-world example: Dependency hygiene",
+        "text": "In security in production, teams use dependency hygiene to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "dependency hygiene",
+        "security in production",
+        "dependency hygiene best practices",
+        "dependency hygiene design patterns",
+        "dependency hygiene trade-offs",
+        "dependency hygiene implementation checklist"
+      ],
+      "links": [
+        [
+          "GitHub Docs",
+          "https://docs.github.com/"
+        ],
+        [
+          "OWASP",
+          "https://owasp.org/"
+        ],
+        [
+          "OWASP Top 10",
+          "https://owasp.org/www-project-top-ten/"
+        ]
+      ]
+    }
   },
   "secure-defaults": {
     "overview": "Secure defaults mean the safe option is the easy one: HTTPS only, least privilege, input validation and safe error messages.",
@@ -221,7 +497,38 @@
         "https://learn.microsoft.com/en-us/azure/security/develop/threat-modeling-tool"
       ]
     ],
-    "minutes": 45
+    "minutes": 45,
+    "leadIn": "After dependency hygiene, this lesson moves to secure defaults so you can apply the previous concept with more depth and better engineering judgment.",
+    "examples": [
+      {
+        "title": "Real-world example: Secure defaults",
+        "text": "In security in production, teams use secure defaults to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "secure defaults",
+        "security in production",
+        "secure defaults best practices",
+        "secure defaults design patterns",
+        "secure defaults trade-offs",
+        "secure defaults implementation checklist"
+      ],
+      "links": [
+        [
+          "OWASP",
+          "https://owasp.org/"
+        ],
+        [
+          "Architecture Decision Records",
+          "https://adr.github.io/"
+        ],
+        [
+          "AWS Architecture Center",
+          "https://aws.amazon.com/architecture/"
+        ]
+      ]
+    }
   },
   "networking": {
     "overview": "Cloud networking controls what can talk to what. Private networking keeps databases and internal services off the public internet.",
@@ -243,9 +550,44 @@
       [
         "Azure networking overview (Microsoft Learn)",
         "https://learn.microsoft.com/en-us/azure/networking/fundamentals/networking-overview"
+      ],
+      [
+        "Entity Framework Core",
+        "https://learn.microsoft.com/en-us/ef/core/"
       ]
     ],
-    "minutes": 20
+    "minutes": 20,
+    "leadIn": "This module begins with networking, setting the foundation for everything that follows in cloud infrastructure on azure. Focus on understanding the reasoning first, then map each idea to your project work.",
+    "examples": [
+      {
+        "title": "Real-world example: Networking",
+        "text": "In cloud infrastructure on azure, teams use networking to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "networking",
+        "cloud infrastructure on azure",
+        "networking best practices",
+        "networking design patterns",
+        "networking trade-offs",
+        "networking implementation checklist"
+      ],
+      "links": [
+        [
+          "Azure App Service documentation",
+          "https://learn.microsoft.com/en-us/azure/app-service/"
+        ],
+        [
+          "Azure Bicep documentation",
+          "https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/"
+        ],
+        [
+          "Azure Container Apps docs",
+          "https://learn.microsoft.com/en-us/azure/container-apps/"
+        ]
+      ]
+    }
   },
   "compute-and-storage": {
     "overview": "Choosing compute and storage means matching the service to the workload: App Service, containers, functions; blobs, queues, tables and databases.",
@@ -267,9 +609,44 @@
       [
         "Azure Storage introduction (Microsoft Learn)",
         "https://learn.microsoft.com/en-us/azure/storage/common/storage-introduction"
+      ],
+      [
+        "Kubernetes documentation",
+        "https://kubernetes.io/docs/home/"
       ]
     ],
-    "minutes": 30
+    "minutes": 30,
+    "leadIn": "After networking, this lesson moves to compute & storage so you can apply the previous concept with more depth and better engineering judgment.",
+    "examples": [
+      {
+        "title": "Real-world example: Compute & storage",
+        "text": "In cloud infrastructure on azure, teams use compute & storage to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "compute & storage",
+        "cloud infrastructure on azure",
+        "compute & storage best practices",
+        "compute & storage design patterns",
+        "compute & storage trade-offs",
+        "compute & storage implementation checklist"
+      ],
+      "links": [
+        [
+          "Azure App Service documentation",
+          "https://learn.microsoft.com/en-us/azure/app-service/"
+        ],
+        [
+          "Azure Container Apps docs",
+          "https://learn.microsoft.com/en-us/azure/container-apps/"
+        ],
+        [
+          "Azure Kubernetes Service docs",
+          "https://learn.microsoft.com/en-us/azure/aks/"
+        ]
+      ]
+    }
   },
   "infrastructure-as-code-with-bicep": {
     "overview": "Infrastructure as code describes your cloud resources in files that are reviewed, versioned and deployed like application code. Bicep is Azure’s native language for it.",
@@ -291,9 +668,44 @@
       [
         "Bicep documentation (Microsoft Learn)",
         "https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/"
+      ],
+      [
+        "Azure Kubernetes Service docs",
+        "https://learn.microsoft.com/en-us/azure/aks/"
       ]
     ],
-    "minutes": 45
+    "minutes": 45,
+    "leadIn": "After compute & storage, this lesson moves to infrastructure as code with bicep so you can apply the previous concept with more depth and better engineering judgment.",
+    "examples": [
+      {
+        "title": "Real-world example: Infrastructure as code with Bicep",
+        "text": "In cloud infrastructure on azure, teams use infrastructure as code with bicep to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "infrastructure as code with bicep",
+        "cloud infrastructure on azure",
+        "infrastructure as code with bicep best practices",
+        "infrastructure as code with bicep design patterns",
+        "infrastructure as code with bicep trade-offs",
+        "infrastructure as code with bicep implementation checklist"
+      ],
+      "links": [
+        [
+          "Azure App Service documentation",
+          "https://learn.microsoft.com/en-us/azure/app-service/"
+        ],
+        [
+          "Azure Container Apps docs",
+          "https://learn.microsoft.com/en-us/azure/container-apps/"
+        ],
+        [
+          "Cloud Native Computing Foundation",
+          "https://www.cncf.io/"
+        ]
+      ]
+    }
   },
   "cost-awareness": {
     "overview": "In the cloud, every design decision has a price. Engineers who understand cost build systems that the business can afford to run.",
@@ -315,9 +727,44 @@
       [
         "Cost Management documentation (Microsoft Learn)",
         "https://learn.microsoft.com/en-us/azure/cost-management-billing/"
+      ],
+      [
+        "xUnit documentation",
+        "https://xunit.net/docs/getting-started/v2/getting-started"
       ]
     ],
-    "minutes": 25
+    "minutes": 25,
+    "leadIn": "After infrastructure as code with bicep, this lesson moves to cost awareness so you can apply the previous concept with more depth and better engineering judgment.",
+    "examples": [
+      {
+        "title": "Real-world example: Cost awareness",
+        "text": "In cloud infrastructure on azure, teams use cost awareness to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "cost awareness",
+        "cloud infrastructure on azure",
+        "cost awareness best practices",
+        "cost awareness design patterns",
+        "cost awareness trade-offs",
+        "cost awareness implementation checklist"
+      ],
+      "links": [
+        [
+          "Azure Architecture Center",
+          "https://learn.microsoft.com/en-us/azure/architecture/"
+        ],
+        [
+          "Architecture Decision Records",
+          "https://adr.github.io/"
+        ],
+        [
+          "Google Cloud Architecture Framework",
+          "https://cloud.google.com/architecture/framework"
+        ]
+      ]
+    }
   },
   "docker": {
     "overview": "Containers package an app with everything it needs to run, so it behaves the same everywhere. Docker is the standard tool for building them.",
@@ -339,9 +786,44 @@
       [
         "Docker get started",
         "https://docs.docker.com/get-started/"
+      ],
+      [
+        "React documentation",
+        "https://react.dev/"
       ]
     ],
-    "minutes": 40
+    "minutes": 40,
+    "leadIn": "This module begins with docker, setting the foundation for everything that follows in containers & orchestration. Focus on understanding the reasoning first, then map each idea to your project work.",
+    "examples": [
+      {
+        "title": "Real-world example: Docker",
+        "text": "In containers & orchestration, teams use docker to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "docker",
+        "containers & orchestration",
+        "docker best practices",
+        "docker design patterns",
+        "docker trade-offs",
+        "docker implementation checklist"
+      ],
+      "links": [
+        [
+          "Docker Docs",
+          "https://docs.docker.com/"
+        ],
+        [
+          "Kubernetes documentation",
+          "https://kubernetes.io/docs/home/"
+        ],
+        [
+          "Azure Container Apps docs",
+          "https://learn.microsoft.com/en-us/azure/container-apps/"
+        ]
+      ]
+    }
   },
   "azure-container-apps": {
     "overview": "Azure Container Apps runs containers without you managing a cluster. It handles scaling, revisions and ingress for you.",
@@ -363,9 +845,44 @@
       [
         "Azure Container Apps documentation (Microsoft Learn)",
         "https://learn.microsoft.com/en-us/azure/container-apps/"
+      ],
+      [
+        "Azure Kubernetes Service docs",
+        "https://learn.microsoft.com/en-us/azure/aks/"
       ]
     ],
-    "minutes": 45
+    "minutes": 45,
+    "leadIn": "After docker, this lesson moves to azure container apps so you can apply the previous concept with more depth and better engineering judgment.",
+    "examples": [
+      {
+        "title": "Real-world example: Azure Container Apps",
+        "text": "In containers & orchestration, teams use azure container apps to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "azure container apps",
+        "containers & orchestration",
+        "azure container apps best practices",
+        "azure container apps design patterns",
+        "azure container apps trade-offs",
+        "azure container apps implementation checklist"
+      ],
+      "links": [
+        [
+          "Azure App Service documentation",
+          "https://learn.microsoft.com/en-us/azure/app-service/"
+        ],
+        [
+          "Azure Architecture Center",
+          "https://learn.microsoft.com/en-us/azure/architecture/"
+        ],
+        [
+          "Azure OpenAI Service docs",
+          "https://learn.microsoft.com/en-us/azure/ai-services/openai/"
+        ]
+      ]
+    }
   },
   "aks-basics": {
     "overview": "Azure Kubernetes Service runs Kubernetes for you. It gives the most control over containers, at the cost of more to learn and operate.",
@@ -387,9 +904,44 @@
       [
         "Azure Kubernetes Service documentation (Microsoft Learn)",
         "https://learn.microsoft.com/en-us/azure/aks/"
+      ],
+      [
+        "Kubernetes documentation",
+        "https://kubernetes.io/docs/home/"
       ]
     ],
-    "minutes": 45
+    "minutes": 45,
+    "leadIn": "After azure container apps, this lesson moves to aks basics so you can apply the previous concept with more depth and better engineering judgment.",
+    "examples": [
+      {
+        "title": "Real-world example: AKS basics",
+        "text": "In containers & orchestration, teams use aks basics to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "aks basics",
+        "containers & orchestration",
+        "aks basics best practices",
+        "aks basics design patterns",
+        "aks basics trade-offs",
+        "aks basics implementation checklist"
+      ],
+      "links": [
+        [
+          "Azure App Service documentation",
+          "https://learn.microsoft.com/en-us/azure/app-service/"
+        ],
+        [
+          "Azure Bicep documentation",
+          "https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/"
+        ],
+        [
+          "Cloud Native Computing Foundation",
+          "https://www.cncf.io/"
+        ]
+      ]
+    }
   },
   "environments": {
     "overview": "Separate environments let you test changes safely before users see them. Each should be built the same way, from the same code and pipeline.",
@@ -411,9 +963,44 @@
       [
         "Using environments for deployment (GitHub Docs)",
         "https://docs.github.com/en/actions/deployment/targeting-different-environments/using-environments-for-deployment"
+      ],
+      [
+        "Entity Framework Core",
+        "https://learn.microsoft.com/en-us/ef/core/"
       ]
     ],
-    "minutes": 40
+    "minutes": 40,
+    "leadIn": "After aks basics, this lesson moves to environments so you can apply the previous concept with more depth and better engineering judgment.",
+    "examples": [
+      {
+        "title": "Real-world example: Environments",
+        "text": "In containers & orchestration, teams use environments to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "environments",
+        "containers & orchestration",
+        "environments best practices",
+        "environments design patterns",
+        "environments trade-offs",
+        "environments implementation checklist"
+      ],
+      "links": [
+        [
+          "Kubernetes documentation",
+          "https://kubernetes.io/docs/home/"
+        ],
+        [
+          "Azure Container Apps docs",
+          "https://learn.microsoft.com/en-us/azure/container-apps/"
+        ],
+        [
+          "Cloud Native Computing Foundation",
+          "https://www.cncf.io/"
+        ]
+      ]
+    }
   },
   "github-actions-and-azure-devops-pipelines": {
     "overview": "GitHub Actions and Azure DevOps Pipelines both automate build, test and release. Knowing both makes you useful on almost any Microsoft-stack team.",
@@ -441,7 +1028,38 @@
         "https://learn.microsoft.com/en-us/azure/devops/pipelines/"
       ]
     ],
-    "minutes": 45
+    "minutes": 45,
+    "leadIn": "This module begins with github actions & azure devops pipelines, setting the foundation for everything that follows in ci/cd pipelines. Focus on understanding the reasoning first, then map each idea to your project work.",
+    "examples": [
+      {
+        "title": "Real-world example: GitHub Actions & Azure DevOps Pipelines",
+        "text": "In ci/cd pipelines, teams use github actions & azure devops pipelines to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "github actions & azure devops pipelines",
+        "ci/cd pipelines",
+        "github actions & azure devops pipelines best practices",
+        "github actions & azure devops pipelines design patterns",
+        "github actions & azure devops pipelines trade-offs",
+        "github actions & azure devops pipelines implementation checklist"
+      ],
+      "links": [
+        [
+          "Git documentation",
+          "https://git-scm.com/doc"
+        ],
+        [
+          "Microsoft Learn",
+          "https://learn.microsoft.com/"
+        ],
+        [
+          "Azure App Service documentation",
+          "https://learn.microsoft.com/en-us/azure/app-service/"
+        ]
+      ]
+    }
   },
   "release-strategies": {
     "overview": "Release strategies limit the damage a bad change can do. Blue-green and canary releases expose new versions gradually or let you switch back instantly.",
@@ -463,9 +1081,44 @@
       [
         "Azure Container Apps documentation (Microsoft Learn)",
         "https://learn.microsoft.com/en-us/azure/container-apps/"
+      ],
+      [
+        "SRE Book",
+        "https://sre.google/sre-book/table-of-contents/"
       ]
     ],
-    "minutes": 45
+    "minutes": 45,
+    "leadIn": "After github actions & azure devops pipelines, this lesson moves to release strategies so you can apply the previous concept with more depth and better engineering judgment.",
+    "examples": [
+      {
+        "title": "Real-world example: Release strategies",
+        "text": "In ci/cd pipelines, teams use release strategies to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "release strategies",
+        "ci/cd pipelines",
+        "release strategies best practices",
+        "release strategies design patterns",
+        "release strategies trade-offs",
+        "release strategies implementation checklist"
+      ],
+      "links": [
+        [
+          "Azure App Service documentation",
+          "https://learn.microsoft.com/en-us/azure/app-service/"
+        ],
+        [
+          "Azure Bicep documentation",
+          "https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/"
+        ],
+        [
+          "Docker Docs",
+          "https://docs.docker.com/"
+        ]
+      ]
+    }
   },
   "rollbacks": {
     "overview": "Every release needs a way back. Fast, practised rollbacks turn a bad release from an outage into a short blip.",
@@ -487,9 +1140,44 @@
       [
         "Site Reliability Engineering book",
         "https://sre.google/sre-book/table-of-contents/"
+      ],
+      [
+        "Entity Framework Core",
+        "https://learn.microsoft.com/en-us/ef/core/"
       ]
     ],
-    "minutes": 25
+    "minutes": 25,
+    "leadIn": "After release strategies, this lesson moves to rollbacks so you can apply the previous concept with more depth and better engineering judgment.",
+    "examples": [
+      {
+        "title": "Real-world example: Rollbacks",
+        "text": "In ci/cd pipelines, teams use rollbacks to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "rollbacks",
+        "ci/cd pipelines",
+        "rollbacks best practices",
+        "rollbacks design patterns",
+        "rollbacks trade-offs",
+        "rollbacks implementation checklist"
+      ],
+      "links": [
+        [
+          "GitHub Actions documentation",
+          "https://docs.github.com/en/actions"
+        ],
+        [
+          "GitHub Docs",
+          "https://docs.github.com/"
+        ],
+        [
+          "Martin Fowler",
+          "https://martinfowler.com/"
+        ]
+      ]
+    }
   },
   "feature-flags": {
     "overview": "Feature flags separate deploying code from releasing a feature. You can ship code dark, release to a few users and switch off a problem instantly.",
@@ -511,9 +1199,44 @@
       [
         "Feature toggles (Martin Fowler)",
         "https://martinfowler.com/articles/feature-toggles.html"
+      ],
+      [
+        "Azure App Service documentation",
+        "https://learn.microsoft.com/en-us/azure/app-service/"
       ]
     ],
-    "minutes": 20
+    "minutes": 20,
+    "leadIn": "After rollbacks, this lesson moves to feature flags so you can apply the previous concept with more depth and better engineering judgment.",
+    "examples": [
+      {
+        "title": "Real-world example: Feature flags",
+        "text": "In ci/cd pipelines, teams use feature flags to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "feature flags",
+        "ci/cd pipelines",
+        "feature flags best practices",
+        "feature flags design patterns",
+        "feature flags trade-offs",
+        "feature flags implementation checklist"
+      ],
+      "links": [
+        [
+          "GitHub Actions documentation",
+          "https://docs.github.com/en/actions"
+        ],
+        [
+          "GitHub Docs",
+          "https://docs.github.com/"
+        ],
+        [
+          "Azure Monitor documentation",
+          "https://learn.microsoft.com/en-us/azure/azure-monitor/"
+        ]
+      ]
+    }
   },
   "azure-monitor-and-application-insights": {
     "overview": "Azure Monitor and Application Insights collect metrics, logs and traces from your systems. They are how you see what production is doing.",
@@ -535,9 +1258,44 @@
       [
         "Azure Monitor documentation (Microsoft Learn)",
         "https://learn.microsoft.com/en-us/azure/azure-monitor/"
+      ],
+      [
+        "GitHub Actions documentation",
+        "https://docs.github.com/en/actions"
       ]
     ],
-    "minutes": 40
+    "minutes": 40,
+    "leadIn": "This module begins with azure monitor & application insights, setting the foundation for everything that follows in observability. Focus on understanding the reasoning first, then map each idea to your project work.",
+    "examples": [
+      {
+        "title": "Real-world example: Azure Monitor & Application Insights",
+        "text": "In observability, teams use azure monitor & application insights to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "azure monitor & application insights",
+        "observability",
+        "azure monitor & application insights best practices",
+        "azure monitor & application insights design patterns",
+        "azure monitor & application insights trade-offs",
+        "azure monitor & application insights implementation checklist"
+      ],
+      "links": [
+        [
+          "Azure Architecture Center",
+          "https://learn.microsoft.com/en-us/azure/architecture/"
+        ],
+        [
+          "GitHub Docs",
+          "https://docs.github.com/"
+        ],
+        [
+          "AWS Architecture Center",
+          "https://aws.amazon.com/architecture/"
+        ]
+      ]
+    }
   },
   "structured-logging-and-kql": {
     "overview": "Structured logs are searchable data, not just text. KQL lets you query them to answer questions quickly during an incident.",
@@ -559,9 +1317,44 @@
       [
         "Kusto Query Language (Microsoft Learn)",
         "https://learn.microsoft.com/en-us/kusto/query/"
+      ],
+      [
+        "Azure Monitor documentation",
+        "https://learn.microsoft.com/en-us/azure/azure-monitor/"
       ]
     ],
-    "minutes": 40
+    "minutes": 40,
+    "leadIn": "After azure monitor & application insights, this lesson moves to structured logging & kql so you can apply the previous concept with more depth and better engineering judgment.",
+    "examples": [
+      {
+        "title": "Real-world example: Structured logging & KQL",
+        "text": "In observability, teams use structured logging & kql to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "structured logging & kql",
+        "observability",
+        "structured logging & kql best practices",
+        "structured logging & kql design patterns",
+        "structured logging & kql trade-offs",
+        "structured logging & kql implementation checklist"
+      ],
+      "links": [
+        [
+          "Azure AI Search documentation",
+          "https://learn.microsoft.com/en-us/azure/search/"
+        ],
+        [
+          "GitHub Docs",
+          "https://docs.github.com/"
+        ],
+        [
+          "OpenTelemetry documentation",
+          "https://opentelemetry.io/docs/"
+        ]
+      ]
+    }
   },
   "tracing-with-opentelemetry": {
     "overview": "Distributed tracing follows a single request across services. OpenTelemetry is the open standard for producing those traces.",
@@ -583,9 +1376,44 @@
       [
         "OpenTelemetry documentation",
         "https://opentelemetry.io/docs/"
+      ],
+      [
+        "GitHub Docs",
+        "https://docs.github.com/"
       ]
     ],
-    "minutes": 45
+    "minutes": 45,
+    "leadIn": "After structured logging & kql, this lesson moves to tracing with opentelemetry so you can apply the previous concept with more depth and better engineering judgment.",
+    "examples": [
+      {
+        "title": "Real-world example: Tracing with OpenTelemetry",
+        "text": "In observability, teams use tracing with opentelemetry to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "tracing with opentelemetry",
+        "observability",
+        "tracing with opentelemetry best practices",
+        "tracing with opentelemetry design patterns",
+        "tracing with opentelemetry trade-offs",
+        "tracing with opentelemetry implementation checklist"
+      ],
+      "links": [
+        [
+          "Azure App Service documentation",
+          "https://learn.microsoft.com/en-us/azure/app-service/"
+        ],
+        [
+          "Azure Monitor documentation",
+          "https://learn.microsoft.com/en-us/azure/azure-monitor/"
+        ],
+        [
+          "MDN Web Docs",
+          "https://developer.mozilla.org/en-US/"
+        ]
+      ]
+    }
   },
   "alerting": {
     "overview": "Good alerts wake people only for problems users would notice. Bad alerts cause fatigue, and real incidents get missed.",
@@ -607,9 +1435,44 @@
       [
         "Site Reliability Engineering: monitoring",
         "https://sre.google/sre-book/table-of-contents/"
+      ],
+      [
+        "GitHub Docs",
+        "https://docs.github.com/"
       ]
     ],
-    "minutes": 45
+    "minutes": 45,
+    "leadIn": "After tracing with opentelemetry, this lesson moves to alerting so you can apply the previous concept with more depth and better engineering judgment.",
+    "examples": [
+      {
+        "title": "Real-world example: Alerting",
+        "text": "In observability, teams use alerting to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "alerting",
+        "observability",
+        "alerting best practices",
+        "alerting design patterns",
+        "alerting trade-offs",
+        "alerting implementation checklist"
+      ],
+      "links": [
+        [
+          "GitHub Actions documentation",
+          "https://docs.github.com/en/actions"
+        ],
+        [
+          "Azure Architecture Center",
+          "https://learn.microsoft.com/en-us/azure/architecture/"
+        ],
+        [
+          "Azure Bicep documentation",
+          "https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/"
+        ]
+      ]
+    }
   },
   "slis-and-slos": {
     "overview": "Service level indicators measure what users experience; objectives set the target. Together they define what reliable means for your service.",
@@ -631,9 +1494,44 @@
       [
         "The Site Reliability Workbook",
         "https://sre.google/workbook/table-of-contents/"
+      ],
+      [
+        "Entity Framework Core",
+        "https://learn.microsoft.com/en-us/ef/core/"
       ]
     ],
-    "minutes": 25
+    "minutes": 25,
+    "leadIn": "This module begins with slis & slos, setting the foundation for everything that follows in reliability engineering. Focus on understanding the reasoning first, then map each idea to your project work.",
+    "examples": [
+      {
+        "title": "Real-world example: SLIs & SLOs",
+        "text": "In reliability engineering, teams use slis & slos to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "slis & slos",
+        "reliability engineering",
+        "slis & slos best practices",
+        "slis & slos design patterns",
+        "slis & slos trade-offs",
+        "slis & slos implementation checklist"
+      ],
+      "links": [
+        [
+          "Azure App Service documentation",
+          "https://learn.microsoft.com/en-us/azure/app-service/"
+        ],
+        [
+          "Model Context Protocol",
+          "https://modelcontextprotocol.io/"
+        ],
+        [
+          "MDN Web Docs",
+          "https://developer.mozilla.org/en-US/"
+        ]
+      ]
+    }
   },
   "error-budgets": {
     "overview": "An error budget is the unreliability your SLO allows. It turns reliability into a shared decision about when to ship features and when to fix things.",
@@ -655,9 +1553,44 @@
       [
         "The Site Reliability Workbook",
         "https://sre.google/workbook/table-of-contents/"
+      ],
+      [
+        "Architecture Decision Records",
+        "https://adr.github.io/"
       ]
     ],
-    "minutes": 40
+    "minutes": 40,
+    "leadIn": "After slis & slos, this lesson moves to error budgets so you can apply the previous concept with more depth and better engineering judgment.",
+    "examples": [
+      {
+        "title": "Real-world example: Error budgets",
+        "text": "In reliability engineering, teams use error budgets to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "error budgets",
+        "reliability engineering",
+        "error budgets best practices",
+        "error budgets design patterns",
+        "error budgets trade-offs",
+        "error budgets implementation checklist"
+      ],
+      "links": [
+        [
+          "Azure Monitor documentation",
+          "https://learn.microsoft.com/en-us/azure/azure-monitor/"
+        ],
+        [
+          "GitHub Docs",
+          "https://docs.github.com/"
+        ],
+        [
+          "Azure Kubernetes Service docs",
+          "https://learn.microsoft.com/en-us/azure/aks/"
+        ]
+      ]
+    }
   },
   "load-testing-with-azure-load-testing": {
     "overview": "Load testing shows how your system behaves under real traffic before users find out. It reveals bottlenecks and real capacity limits.",
@@ -679,9 +1612,44 @@
       [
         "Azure Load Testing documentation (Microsoft Learn)",
         "https://learn.microsoft.com/en-us/azure/load-testing/"
+      ],
+      [
+        "xUnit documentation",
+        "https://xunit.net/docs/getting-started/v2/getting-started"
       ]
     ],
-    "minutes": 45
+    "minutes": 45,
+    "leadIn": "After error budgets, this lesson moves to load testing with azure load testing so you can apply the previous concept with more depth and better engineering judgment.",
+    "examples": [
+      {
+        "title": "Real-world example: Load testing with Azure Load Testing",
+        "text": "In reliability engineering, teams use load testing with azure load testing to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "load testing with azure load testing",
+        "reliability engineering",
+        "load testing with azure load testing best practices",
+        "load testing with azure load testing design patterns",
+        "load testing with azure load testing trade-offs",
+        "load testing with azure load testing implementation checklist"
+      ],
+      "links": [
+        [
+          "Azure Architecture Center",
+          "https://learn.microsoft.com/en-us/azure/architecture/"
+        ],
+        [
+          "Azure OpenAI Service docs",
+          "https://learn.microsoft.com/en-us/azure/ai-services/openai/"
+        ],
+        [
+          "AWS Architecture Center",
+          "https://aws.amazon.com/architecture/"
+        ]
+      ]
+    }
   },
   "capacity-planning": {
     "overview": "Capacity planning makes sure you have enough resources for expected load, with headroom for peaks, without paying for far more than you need.",
@@ -703,9 +1671,44 @@
       [
         "Site Reliability Engineering book",
         "https://sre.google/sre-book/table-of-contents/"
+      ],
+      [
+        "Azure Kubernetes Service docs",
+        "https://learn.microsoft.com/en-us/azure/aks/"
       ]
     ],
-    "minutes": 45
+    "minutes": 45,
+    "leadIn": "After load testing with azure load testing, this lesson moves to capacity planning so you can apply the previous concept with more depth and better engineering judgment.",
+    "examples": [
+      {
+        "title": "Real-world example: Capacity planning",
+        "text": "In reliability engineering, teams use capacity planning to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "capacity planning",
+        "reliability engineering",
+        "capacity planning best practices",
+        "capacity planning design patterns",
+        "capacity planning trade-offs",
+        "capacity planning implementation checklist"
+      ],
+      "links": [
+        [
+          "Azure Load Testing docs",
+          "https://learn.microsoft.com/en-us/azure/load-testing/"
+        ],
+        [
+          "Architecture Decision Records",
+          "https://adr.github.io/"
+        ],
+        [
+          "GitHub Actions documentation",
+          "https://docs.github.com/en/actions"
+        ]
+      ]
+    }
   },
   "scalability": {
     "overview": "A scalable system handles more load by adding resources rather than by being rewritten. Statelessness and partitioning are the main techniques.",
@@ -727,9 +1730,44 @@
       [
         "Azure Well-Architected Framework (Microsoft Learn)",
         "https://learn.microsoft.com/en-us/azure/well-architected/"
+      ],
+      [
+        "React documentation",
+        "https://react.dev/"
       ]
     ],
-    "minutes": 40
+    "minutes": 40,
+    "leadIn": "After capacity planning, this lesson moves to scalability so you can apply the previous concept with more depth and better engineering judgment.",
+    "examples": [
+      {
+        "title": "Real-world example: Scalability",
+        "text": "In reliability engineering, teams use scalability to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "scalability",
+        "reliability engineering",
+        "scalability best practices",
+        "scalability design patterns",
+        "scalability trade-offs",
+        "scalability implementation checklist"
+      ],
+      "links": [
+        [
+          "AWS Architecture Center",
+          "https://aws.amazon.com/architecture/"
+        ],
+        [
+          "Azure Architecture Center",
+          "https://learn.microsoft.com/en-us/azure/architecture/"
+        ],
+        [
+          "Azure Load Testing docs",
+          "https://learn.microsoft.com/en-us/azure/load-testing/"
+        ]
+      ]
+    }
   },
   "on-call-practice": {
     "overview": "Being on call means responding when production needs a human. Good on-call practice is calm, prepared and sustainable.",
@@ -751,9 +1789,44 @@
       [
         "Site Reliability Engineering book",
         "https://sre.google/sre-book/table-of-contents/"
+      ],
+      [
+        "Azure Monitor documentation",
+        "https://learn.microsoft.com/en-us/azure/azure-monitor/"
       ]
     ],
-    "minutes": 40
+    "minutes": 40,
+    "leadIn": "This module begins with on-call practice, setting the foundation for everything that follows in incident management. Focus on understanding the reasoning first, then map each idea to your project work.",
+    "examples": [
+      {
+        "title": "Real-world example: On-call practice",
+        "text": "In incident management, teams use on-call practice to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "on-call practice",
+        "incident management",
+        "on-call practice best practices",
+        "on-call practice design patterns",
+        "on-call practice trade-offs",
+        "on-call practice implementation checklist"
+      ],
+      "links": [
+        [
+          "GitHub Actions documentation",
+          "https://docs.github.com/en/actions"
+        ],
+        [
+          "OWASP",
+          "https://owasp.org/"
+        ],
+        [
+          "OWASP Top 10",
+          "https://owasp.org/www-project-top-ten/"
+        ]
+      ]
+    }
   },
   "runbooks": {
     "overview": "A runbook is step-by-step guidance for handling a known problem. Good runbooks let anyone on call restore service quickly.",
@@ -775,9 +1848,44 @@
       [
         "The Site Reliability Workbook",
         "https://sre.google/workbook/table-of-contents/"
+      ],
+      [
+        "GitHub Actions documentation",
+        "https://docs.github.com/en/actions"
       ]
     ],
-    "minutes": 40
+    "minutes": 40,
+    "leadIn": "After on-call practice, this lesson moves to runbooks so you can apply the previous concept with more depth and better engineering judgment.",
+    "examples": [
+      {
+        "title": "Real-world example: Runbooks",
+        "text": "In incident management, teams use runbooks to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "runbooks",
+        "incident management",
+        "runbooks best practices",
+        "runbooks design patterns",
+        "runbooks trade-offs",
+        "runbooks implementation checklist"
+      ],
+      "links": [
+        [
+          "Azure Load Testing docs",
+          "https://learn.microsoft.com/en-us/azure/load-testing/"
+        ],
+        [
+          "Azure Monitor documentation",
+          "https://learn.microsoft.com/en-us/azure/azure-monitor/"
+        ],
+        [
+          "GitHub Docs",
+          "https://docs.github.com/"
+        ]
+      ]
+    }
   },
   "troubleshooting": {
     "overview": "Troubleshooting is a method, not luck. Forming and testing hypotheses with data gets you to the cause faster than guessing.",
@@ -799,9 +1907,44 @@
       [
         "Site Reliability Engineering book",
         "https://sre.google/sre-book/table-of-contents/"
+      ],
+      [
+        "Azure Load Testing docs",
+        "https://learn.microsoft.com/en-us/azure/load-testing/"
       ]
     ],
-    "minutes": 20
+    "minutes": 20,
+    "leadIn": "After runbooks, this lesson moves to troubleshooting so you can apply the previous concept with more depth and better engineering judgment.",
+    "examples": [
+      {
+        "title": "Real-world example: Troubleshooting",
+        "text": "In incident management, teams use troubleshooting to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "troubleshooting",
+        "incident management",
+        "troubleshooting best practices",
+        "troubleshooting design patterns",
+        "troubleshooting trade-offs",
+        "troubleshooting implementation checklist"
+      ],
+      "links": [
+        [
+          "GitHub Actions documentation",
+          "https://docs.github.com/en/actions"
+        ],
+        [
+          "GitHub Docs",
+          "https://docs.github.com/"
+        ],
+        [
+          "OWASP",
+          "https://owasp.org/"
+        ]
+      ]
+    }
   },
   "blameless-postmortems": {
     "overview": "A blameless postmortem looks for what in the system let the incident happen, not who to blame. That is how teams actually get safer.",
@@ -823,9 +1966,44 @@
       [
         "Site Reliability Engineering: postmortem culture",
         "https://sre.google/sre-book/table-of-contents/"
+      ],
+      [
+        "GitHub Docs",
+        "https://docs.github.com/"
       ]
     ],
-    "minutes": 40
+    "minutes": 40,
+    "leadIn": "After troubleshooting, this lesson moves to blameless postmortems so you can apply the previous concept with more depth and better engineering judgment.",
+    "examples": [
+      {
+        "title": "Real-world example: Blameless postmortems",
+        "text": "In incident management, teams use blameless postmortems to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "blameless postmortems",
+        "incident management",
+        "blameless postmortems best practices",
+        "blameless postmortems design patterns",
+        "blameless postmortems trade-offs",
+        "blameless postmortems implementation checklist"
+      ],
+      "links": [
+        [
+          "GitHub Actions documentation",
+          "https://docs.github.com/en/actions"
+        ],
+        [
+          "Azure Architecture Center",
+          "https://learn.microsoft.com/en-us/azure/architecture/"
+        ],
+        [
+          "Google Cloud Architecture Framework",
+          "https://cloud.google.com/architecture/framework"
+        ]
+      ]
+    }
   },
   "agent-architectures": {
     "overview": "An AI agent is a model in a loop: it reasons, chooses tools, acts and observes the results. Choosing the right architecture keeps agents useful and controllable.",
@@ -847,9 +2025,44 @@
       [
         "Microsoft Agent Framework (Microsoft Learn)",
         "https://learn.microsoft.com/en-us/agent-framework/"
+      ],
+      [
+        "Azure OpenAI Service docs",
+        "https://learn.microsoft.com/en-us/azure/ai-services/openai/"
       ]
     ],
-    "minutes": 30
+    "minutes": 30,
+    "leadIn": "This module begins with agent architectures, setting the foundation for everything that follows in agentic ai systems. Focus on understanding the reasoning first, then map each idea to your project work.",
+    "examples": [
+      {
+        "title": "Real-world example: Agent architectures",
+        "text": "In agentic ai systems, teams use agent architectures to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "agent architectures",
+        "agentic ai systems",
+        "agent architectures best practices",
+        "agent architectures design patterns",
+        "agent architectures trade-offs",
+        "agent architectures implementation checklist"
+      ],
+      "links": [
+        [
+          "Azure Architecture Center",
+          "https://learn.microsoft.com/en-us/azure/architecture/"
+        ],
+        [
+          "Google Cloud Architecture Framework",
+          "https://cloud.google.com/architecture/framework"
+        ],
+        [
+          "OpenAI API documentation",
+          "https://platform.openai.com/docs/overview"
+        ]
+      ]
+    }
   },
   "microsoft-agent-framework": {
     "overview": "Microsoft Agent Framework provides building blocks for agents and multi-agent workflows in .NET and Python, including tools, memory and orchestration.",
@@ -871,9 +2084,44 @@
       [
         "Microsoft Agent Framework (Microsoft Learn)",
         "https://learn.microsoft.com/en-us/agent-framework/"
+      ],
+      [
+        "OpenTelemetry documentation",
+        "https://opentelemetry.io/docs/"
       ]
     ],
-    "minutes": 40
+    "minutes": 40,
+    "leadIn": "After agent architectures, this lesson moves to microsoft agent framework so you can apply the previous concept with more depth and better engineering judgment.",
+    "examples": [
+      {
+        "title": "Real-world example: Microsoft Agent Framework",
+        "text": "In agentic ai systems, teams use microsoft agent framework to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "microsoft agent framework",
+        "agentic ai systems",
+        "microsoft agent framework best practices",
+        "microsoft agent framework design patterns",
+        "microsoft agent framework trade-offs",
+        "microsoft agent framework implementation checklist"
+      ],
+      "links": [
+        [
+          "Model Context Protocol",
+          "https://modelcontextprotocol.io/"
+        ],
+        [
+          "OpenAI API documentation",
+          "https://platform.openai.com/docs/overview"
+        ],
+        [
+          "AWS Architecture Center",
+          "https://aws.amazon.com/architecture/"
+        ]
+      ]
+    }
   },
   "tool-use-and-planning": {
     "overview": "Agents get things done through tools. Clear tool definitions and planning make them reliable instead of erratic.",
@@ -895,9 +2143,44 @@
       [
         "Function calling with Azure OpenAI (Microsoft Learn)",
         "https://learn.microsoft.com/en-us/azure/ai-services/openai/how-to/function-calling"
+      ],
+      [
+        "Model Context Protocol",
+        "https://modelcontextprotocol.io/"
       ]
     ],
-    "minutes": 20
+    "minutes": 20,
+    "leadIn": "After microsoft agent framework, this lesson moves to tool use & planning so you can apply the previous concept with more depth and better engineering judgment.",
+    "examples": [
+      {
+        "title": "Real-world example: Tool use & planning",
+        "text": "In agentic ai systems, teams use tool use & planning to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "tool use & planning",
+        "agentic ai systems",
+        "tool use & planning best practices",
+        "tool use & planning design patterns",
+        "tool use & planning trade-offs",
+        "tool use & planning implementation checklist"
+      ],
+      "links": [
+        [
+          "AWS Architecture Center",
+          "https://aws.amazon.com/architecture/"
+        ],
+        [
+          "Google Cloud Architecture Framework",
+          "https://cloud.google.com/architecture/framework"
+        ],
+        [
+          "Architecture Decision Records",
+          "https://adr.github.io/"
+        ]
+      ]
+    }
   },
   "multi-agent-workflows": {
     "overview": "Multi-agent workflows split work across specialised agents. They help with complex tasks but add coordination cost and new failure modes.",
@@ -919,9 +2202,44 @@
       [
         "Microsoft Agent Framework (Microsoft Learn)",
         "https://learn.microsoft.com/en-us/agent-framework/"
+      ],
+      [
+        "Azure OpenAI Service docs",
+        "https://learn.microsoft.com/en-us/azure/ai-services/openai/"
       ]
     ],
-    "minutes": 45
+    "minutes": 45,
+    "leadIn": "After tool use & planning, this lesson moves to multi-agent workflows so you can apply the previous concept with more depth and better engineering judgment.",
+    "examples": [
+      {
+        "title": "Real-world example: Multi-agent workflows",
+        "text": "In agentic ai systems, teams use multi-agent workflows to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "multi-agent workflows",
+        "agentic ai systems",
+        "multi-agent workflows best practices",
+        "multi-agent workflows design patterns",
+        "multi-agent workflows trade-offs",
+        "multi-agent workflows implementation checklist"
+      ],
+      "links": [
+        [
+          "AWS Architecture Center",
+          "https://aws.amazon.com/architecture/"
+        ],
+        [
+          "Azure Architecture Center",
+          "https://learn.microsoft.com/en-us/azure/architecture/"
+        ],
+        [
+          "Git documentation",
+          "https://git-scm.com/doc"
+        ]
+      ]
+    }
   },
   "human-in-the-loop": {
     "overview": "Human-in-the-loop design puts people in charge of decisions that matter. Approvals and review points make agents safe to use for real work.",
@@ -943,9 +2261,44 @@
       [
         "Microsoft Agent Framework (Microsoft Learn)",
         "https://learn.microsoft.com/en-us/agent-framework/"
+      ],
+      [
+        "Azure OpenAI Service docs",
+        "https://learn.microsoft.com/en-us/azure/ai-services/openai/"
       ]
     ],
-    "minutes": 50
+    "minutes": 50,
+    "leadIn": "After multi-agent workflows, this lesson moves to human-in-the-loop so you can apply the previous concept with more depth and better engineering judgment.",
+    "examples": [
+      {
+        "title": "Real-world example: Human-in-the-loop",
+        "text": "In agentic ai systems, teams use human-in-the-loop to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "human-in-the-loop",
+        "agentic ai systems",
+        "human-in-the-loop best practices",
+        "human-in-the-loop design patterns",
+        "human-in-the-loop trade-offs",
+        "human-in-the-loop implementation checklist"
+      ],
+      "links": [
+        [
+          "Architecture Decision Records",
+          "https://adr.github.io/"
+        ],
+        [
+          "Azure Architecture Center",
+          "https://learn.microsoft.com/en-us/azure/architecture/"
+        ],
+        [
+          "GitHub Actions documentation",
+          "https://docs.github.com/en/actions"
+        ]
+      ]
+    }
   },
   "model-context-protocol-mcp": {
     "overview": "In production, MCP is how you expose your systems to agents in a standard, controllable way. This lesson goes deeper into the protocol’s design.",
@@ -967,9 +2320,44 @@
       [
         "Model Context Protocol",
         "https://modelcontextprotocol.io/"
+      ],
+      [
+        "The C4 model",
+        "https://c4model.com/"
       ]
     ],
-    "minutes": 20
+    "minutes": 20,
+    "leadIn": "This module begins with model context protocol (mcp), setting the foundation for everything that follows in mcp & ai integrations. Focus on understanding the reasoning first, then map each idea to your project work.",
+    "examples": [
+      {
+        "title": "Real-world example: Model Context Protocol (MCP)",
+        "text": "In mcp & ai integrations, teams use model context protocol (mcp) to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "model context protocol (mcp)",
+        "mcp & ai integrations",
+        "model context protocol (mcp) best practices",
+        "model context protocol (mcp) design patterns",
+        "model context protocol (mcp) trade-offs",
+        "model context protocol (mcp) implementation checklist"
+      ],
+      "links": [
+        [
+          "OpenAI API documentation",
+          "https://platform.openai.com/docs/overview"
+        ],
+        [
+          "Azure Architecture Center",
+          "https://learn.microsoft.com/en-us/azure/architecture/"
+        ],
+        [
+          "MDN Web Docs",
+          "https://developer.mozilla.org/en-US/"
+        ]
+      ]
+    }
   },
   "building-mcp-servers": {
     "overview": "Building an MCP server turns your API into tools any compatible agent can use. Clear tools and strict validation are what make it safe and useful.",
@@ -991,9 +2379,44 @@
       [
         "Model Context Protocol",
         "https://modelcontextprotocol.io/"
+      ],
+      [
+        "React documentation",
+        "https://react.dev/"
       ]
     ],
-    "minutes": 40
+    "minutes": 40,
+    "leadIn": "After model context protocol (mcp), this lesson moves to building mcp servers so you can apply the previous concept with more depth and better engineering judgment.",
+    "examples": [
+      {
+        "title": "Real-world example: Building MCP servers",
+        "text": "In mcp & ai integrations, teams use building mcp servers to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "building mcp servers",
+        "mcp & ai integrations",
+        "building mcp servers best practices",
+        "building mcp servers design patterns",
+        "building mcp servers trade-offs",
+        "building mcp servers implementation checklist"
+      ],
+      "links": [
+        [
+          ".NET documentation",
+          "https://learn.microsoft.com/en-us/dotnet/"
+        ],
+        [
+          "ASP.NET Core documentation",
+          "https://learn.microsoft.com/en-us/aspnet/core/"
+        ],
+        [
+          "Azure OpenAI Service docs",
+          "https://learn.microsoft.com/en-us/azure/ai-services/openai/"
+        ]
+      ]
+    }
   },
   "connecting-agents-to-tools-and-data": {
     "overview": "Connecting agents to real systems is where value and risk both live. Good integrations give agents just enough access and context.",
@@ -1015,9 +2438,44 @@
       [
         "Model Context Protocol",
         "https://modelcontextprotocol.io/"
+      ],
+      [
+        "Azure OpenAI Service docs",
+        "https://learn.microsoft.com/en-us/azure/ai-services/openai/"
       ]
     ],
-    "minutes": 40
+    "minutes": 40,
+    "leadIn": "After building mcp servers, this lesson moves to connecting agents to tools & data so you can apply the previous concept with more depth and better engineering judgment.",
+    "examples": [
+      {
+        "title": "Real-world example: Connecting agents to tools & data",
+        "text": "In mcp & ai integrations, teams use connecting agents to tools & data to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "connecting agents to tools & data",
+        "mcp & ai integrations",
+        "connecting agents to tools & data best practices",
+        "connecting agents to tools & data design patterns",
+        "connecting agents to tools & data trade-offs",
+        "connecting agents to tools & data implementation checklist"
+      ],
+      "links": [
+        [
+          "OpenAI API documentation",
+          "https://platform.openai.com/docs/overview"
+        ],
+        [
+          "AWS Architecture Center",
+          "https://aws.amazon.com/architecture/"
+        ],
+        [
+          "GitHub Actions documentation",
+          "https://docs.github.com/en/actions"
+        ]
+      ]
+    }
   },
   "permissions-and-guardrails": {
     "overview": "Guardrails keep agents within safe limits: what they may do, what they may say and what they must refuse.",
@@ -1039,9 +2497,44 @@
       [
         "Azure AI Content Safety (Microsoft Learn)",
         "https://learn.microsoft.com/en-us/azure/ai-services/content-safety/"
+      ],
+      [
+        "Model Context Protocol",
+        "https://modelcontextprotocol.io/"
       ]
     ],
-    "minutes": 45
+    "minutes": 45,
+    "leadIn": "After connecting agents to tools & data, this lesson moves to permissions & guardrails so you can apply the previous concept with more depth and better engineering judgment.",
+    "examples": [
+      {
+        "title": "Real-world example: Permissions & guardrails",
+        "text": "In mcp & ai integrations, teams use permissions & guardrails to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "permissions & guardrails",
+        "mcp & ai integrations",
+        "permissions & guardrails best practices",
+        "permissions & guardrails design patterns",
+        "permissions & guardrails trade-offs",
+        "permissions & guardrails implementation checklist"
+      ],
+      "links": [
+        [
+          "Azure OpenAI Service docs",
+          "https://learn.microsoft.com/en-us/azure/ai-services/openai/"
+        ],
+        [
+          "GitHub Docs",
+          "https://docs.github.com/"
+        ],
+        [
+          "OpenAI API documentation",
+          "https://platform.openai.com/docs/overview"
+        ]
+      ]
+    }
   },
   "prompt-injection-and-jailbreaks": {
     "overview": "Prompt injection is when text the agent reads contains instructions that hijack it. Any agent that reads web pages, emails or documents is exposed.",
@@ -1063,9 +2556,44 @@
       [
         "OWASP Top 10 for LLM applications",
         "https://genai.owasp.org/llm-top-10/"
+      ],
+      [
+        "xUnit documentation",
+        "https://xunit.net/docs/getting-started/v2/getting-started"
       ]
     ],
-    "minutes": 50
+    "minutes": 50,
+    "leadIn": "This module begins with prompt injection & jailbreaks, setting the foundation for everything that follows in ai security. Focus on understanding the reasoning first, then map each idea to your project work.",
+    "examples": [
+      {
+        "title": "Real-world example: Prompt injection & jailbreaks",
+        "text": "In ai security, teams use prompt injection & jailbreaks to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "prompt injection & jailbreaks",
+        "ai security",
+        "prompt injection & jailbreaks best practices",
+        "prompt injection & jailbreaks design patterns",
+        "prompt injection & jailbreaks trade-offs",
+        "prompt injection & jailbreaks implementation checklist"
+      ],
+      "links": [
+        [
+          "Model Context Protocol",
+          "https://modelcontextprotocol.io/"
+        ],
+        [
+          "OpenAI API documentation",
+          "https://platform.openai.com/docs/overview"
+        ],
+        [
+          "ASP.NET Core documentation",
+          "https://learn.microsoft.com/en-us/aspnet/core/"
+        ]
+      ]
+    }
   },
   "tool-permissions-and-least-privilege": {
     "overview": "If an agent can be tricked, its permissions decide how much damage it can do. Least privilege is the most effective defence.",
@@ -1087,9 +2615,44 @@
       [
         "OWASP Top 10 for LLM applications",
         "https://genai.owasp.org/llm-top-10/"
+      ],
+      [
+        "Entity Framework Core",
+        "https://learn.microsoft.com/en-us/ef/core/"
       ]
     ],
-    "minutes": 45
+    "minutes": 45,
+    "leadIn": "After prompt injection & jailbreaks, this lesson moves to tool permissions & least privilege so you can apply the previous concept with more depth and better engineering judgment.",
+    "examples": [
+      {
+        "title": "Real-world example: Tool permissions & least privilege",
+        "text": "In ai security, teams use tool permissions & least privilege to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "tool permissions & least privilege",
+        "ai security",
+        "tool permissions & least privilege best practices",
+        "tool permissions & least privilege design patterns",
+        "tool permissions & least privilege trade-offs",
+        "tool permissions & least privilege implementation checklist"
+      ],
+      "links": [
+        [
+          "Model Context Protocol",
+          "https://modelcontextprotocol.io/"
+        ],
+        [
+          "OpenAI API documentation",
+          "https://platform.openai.com/docs/overview"
+        ],
+        [
+          "Azure Key Vault documentation",
+          "https://learn.microsoft.com/en-us/azure/key-vault/"
+        ]
+      ]
+    }
   },
   "data-leakage-and-exfiltration": {
     "overview": "Agents can leak data through their answers, tool calls or links they generate. Preventing exfiltration means controlling every way data can leave.",
@@ -1111,9 +2674,44 @@
       [
         "OWASP Top 10 for LLM applications",
         "https://genai.owasp.org/llm-top-10/"
+      ],
+      [
+        "Azure Key Vault documentation",
+        "https://learn.microsoft.com/en-us/azure/key-vault/"
       ]
     ],
-    "minutes": 40
+    "minutes": 40,
+    "leadIn": "After tool permissions & least privilege, this lesson moves to data leakage & exfiltration so you can apply the previous concept with more depth and better engineering judgment.",
+    "examples": [
+      {
+        "title": "Real-world example: Data leakage & exfiltration",
+        "text": "In ai security, teams use data leakage & exfiltration to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "data leakage & exfiltration",
+        "ai security",
+        "data leakage & exfiltration best practices",
+        "data leakage & exfiltration design patterns",
+        "data leakage & exfiltration trade-offs",
+        "data leakage & exfiltration implementation checklist"
+      ],
+      "links": [
+        [
+          "Model Context Protocol",
+          "https://modelcontextprotocol.io/"
+        ],
+        [
+          "AWS Architecture Center",
+          "https://aws.amazon.com/architecture/"
+        ],
+        [
+          "Azure Kubernetes Service docs",
+          "https://learn.microsoft.com/en-us/azure/aks/"
+        ]
+      ]
+    }
   },
   "red-teaming-agents": {
     "overview": "Red-teaming means attacking your own system the way an adversary would. Doing it repeatedly, with automated tests, keeps agents safe as they change.",
@@ -1141,7 +2739,38 @@
         "https://learn.microsoft.com/en-us/azure/ai-foundry/"
       ]
     ],
-    "minutes": 40
+    "minutes": 40,
+    "leadIn": "After data leakage & exfiltration, this lesson moves to red-teaming agents so you can apply the previous concept with more depth and better engineering judgment.",
+    "examples": [
+      {
+        "title": "Real-world example: Red-teaming agents",
+        "text": "In ai security, teams use red-teaming agents to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "red-teaming agents",
+        "ai security",
+        "red-teaming agents best practices",
+        "red-teaming agents design patterns",
+        "red-teaming agents trade-offs",
+        "red-teaming agents implementation checklist"
+      ],
+      "links": [
+        [
+          "xUnit documentation",
+          "https://xunit.net/docs/getting-started/v2/getting-started"
+        ],
+        [
+          "AWS Architecture Center",
+          "https://aws.amazon.com/architecture/"
+        ],
+        [
+          "Azure Load Testing docs",
+          "https://learn.microsoft.com/en-us/azure/load-testing/"
+        ]
+      ]
+    }
   },
   "retrieval-with-azure-ai-search": {
     "overview": "Production RAG lives or dies on retrieval. Tuning indexing, chunking and ranking in Azure AI Search is where most quality gains come from.",
@@ -1163,9 +2792,44 @@
       [
         "RAG in Azure AI Search (Microsoft Learn)",
         "https://learn.microsoft.com/en-us/azure/search/retrieval-augmented-generation-overview"
+      ],
+      [
+        "Azure App Service documentation",
+        "https://learn.microsoft.com/en-us/azure/app-service/"
       ]
     ],
-    "minutes": 25
+    "minutes": 25,
+    "leadIn": "This module begins with retrieval with azure ai search, setting the foundation for everything that follows in production rag & llmops. Focus on understanding the reasoning first, then map each idea to your project work.",
+    "examples": [
+      {
+        "title": "Real-world example: Retrieval with Azure AI Search",
+        "text": "In production rag & llmops, teams use retrieval with azure ai search to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "retrieval with azure ai search",
+        "production rag & llmops",
+        "retrieval with azure ai search best practices",
+        "retrieval with azure ai search design patterns",
+        "retrieval with azure ai search trade-offs",
+        "retrieval with azure ai search implementation checklist"
+      ],
+      "links": [
+        [
+          "Azure OpenAI Service docs",
+          "https://learn.microsoft.com/en-us/azure/ai-services/openai/"
+        ],
+        [
+          "OpenAI API documentation",
+          "https://platform.openai.com/docs/overview"
+        ],
+        [
+          "Azure Architecture Center",
+          "https://learn.microsoft.com/en-us/azure/architecture/"
+        ]
+      ]
+    }
   },
   "evaluations": {
     "overview": "Evaluations measure AI quality systematically, so that changes to prompts, models or data can be judged by evidence instead of impressions.",
@@ -1187,9 +2851,44 @@
       [
         "Evaluation of generative AI (Microsoft Learn)",
         "https://learn.microsoft.com/en-us/azure/ai-foundry/concepts/evaluation-approach-gen-ai"
+      ],
+      [
+        "GitHub Actions documentation",
+        "https://docs.github.com/en/actions"
       ]
     ],
-    "minutes": 45
+    "minutes": 45,
+    "leadIn": "After retrieval with azure ai search, this lesson moves to evaluations so you can apply the previous concept with more depth and better engineering judgment.",
+    "examples": [
+      {
+        "title": "Real-world example: Evaluations",
+        "text": "In production rag & llmops, teams use evaluations to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "evaluations",
+        "production rag & llmops",
+        "evaluations best practices",
+        "evaluations design patterns",
+        "evaluations trade-offs",
+        "evaluations implementation checklist"
+      ],
+      "links": [
+        [
+          "Azure OpenAI Service docs",
+          "https://learn.microsoft.com/en-us/azure/ai-services/openai/"
+        ],
+        [
+          "AWS Architecture Center",
+          "https://aws.amazon.com/architecture/"
+        ],
+        [
+          "Azure Architecture Center",
+          "https://learn.microsoft.com/en-us/azure/architecture/"
+        ]
+      ]
+    }
   },
   "llm-observability": {
     "overview": "LLM observability means seeing every prompt, response, tool call, token count and latency in production, so you can debug quality and cost problems.",
@@ -1211,9 +2910,44 @@
       [
         "OpenTelemetry documentation",
         "https://opentelemetry.io/docs/"
+      ],
+      [
+        "GitHub Docs",
+        "https://docs.github.com/"
       ]
     ],
-    "minutes": 50
+    "minutes": 50,
+    "leadIn": "After evaluations, this lesson moves to llm observability so you can apply the previous concept with more depth and better engineering judgment.",
+    "examples": [
+      {
+        "title": "Real-world example: LLM observability",
+        "text": "In production rag & llmops, teams use llm observability to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "llm observability",
+        "production rag & llmops",
+        "llm observability best practices",
+        "llm observability design patterns",
+        "llm observability trade-offs",
+        "llm observability implementation checklist"
+      ],
+      "links": [
+        [
+          "OpenAI API documentation",
+          "https://platform.openai.com/docs/overview"
+        ],
+        [
+          "Azure Monitor documentation",
+          "https://learn.microsoft.com/en-us/azure/azure-monitor/"
+        ],
+        [
+          "Azure OpenAI Service docs",
+          "https://learn.microsoft.com/en-us/azure/ai-services/openai/"
+        ]
+      ]
+    }
   },
   "cost-latency-and-safety": {
     "overview": "Production AI must be good, fast, affordable and safe at the same time. Balancing those means measuring each and making deliberate trade-offs.",
@@ -1235,9 +2969,44 @@
       [
         "Azure AI Content Safety (Microsoft Learn)",
         "https://learn.microsoft.com/en-us/azure/ai-services/content-safety/"
+      ],
+      [
+        "GitHub Docs",
+        "https://docs.github.com/"
       ]
     ],
-    "minutes": 20
+    "minutes": 20,
+    "leadIn": "After llm observability, this lesson moves to cost, latency & safety so you can apply the previous concept with more depth and better engineering judgment.",
+    "examples": [
+      {
+        "title": "Real-world example: Cost, latency & safety",
+        "text": "In production rag & llmops, teams use cost, latency & safety to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "cost, latency & safety",
+        "production rag & llmops",
+        "cost, latency & safety best practices",
+        "cost, latency & safety design patterns",
+        "cost, latency & safety trade-offs",
+        "cost, latency & safety implementation checklist"
+      ],
+      "links": [
+        [
+          "OpenAI API documentation",
+          "https://platform.openai.com/docs/overview"
+        ],
+        [
+          "GitHub Actions documentation",
+          "https://docs.github.com/en/actions"
+        ],
+        [
+          "Model Context Protocol",
+          "https://modelcontextprotocol.io/"
+        ]
+      ]
+    }
   },
   "microsoft-teams-agents": {
     "overview": "Microsoft Teams is where many organisations work. Teams agents and apps bring your features into chats, channels and meetings.",
@@ -1259,9 +3028,44 @@
       [
         "Microsoft Teams platform (Microsoft Learn)",
         "https://learn.microsoft.com/en-us/microsoftteams/platform/"
+      ],
+      [
+        "Model Context Protocol",
+        "https://modelcontextprotocol.io/"
       ]
     ],
-    "minutes": 20
+    "minutes": 20,
+    "leadIn": "This module begins with microsoft teams agents, setting the foundation for everything that follows in agents & apps on platforms. Focus on understanding the reasoning first, then map each idea to your project work.",
+    "examples": [
+      {
+        "title": "Real-world example: Microsoft Teams agents",
+        "text": "In agents & apps on platforms, teams use microsoft teams agents to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "microsoft teams agents",
+        "agents & apps on platforms",
+        "microsoft teams agents best practices",
+        "microsoft teams agents design patterns",
+        "microsoft teams agents trade-offs",
+        "microsoft teams agents implementation checklist"
+      ],
+      "links": [
+        [
+          "Microsoft Entra ID documentation",
+          "https://learn.microsoft.com/en-us/entra/identity/"
+        ],
+        [
+          "Azure App Service documentation",
+          "https://learn.microsoft.com/en-us/azure/app-service/"
+        ],
+        [
+          "Azure Container Apps docs",
+          "https://learn.microsoft.com/en-us/azure/container-apps/"
+        ]
+      ]
+    }
   },
   "chatgpt-apps-and-claude-connectors": {
     "overview": "ChatGPT apps and Claude connectors let users reach your service from inside AI assistants, often through MCP.",
@@ -1289,7 +3093,38 @@
         "https://modelcontextprotocol.io/"
       ]
     ],
-    "minutes": 25
+    "minutes": 25,
+    "leadIn": "After microsoft teams agents, this lesson moves to chatgpt apps & claude connectors so you can apply the previous concept with more depth and better engineering judgment.",
+    "examples": [
+      {
+        "title": "Real-world example: ChatGPT apps & Claude connectors",
+        "text": "In agents & apps on platforms, teams use chatgpt apps & claude connectors to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "chatgpt apps & claude connectors",
+        "agents & apps on platforms",
+        "chatgpt apps & claude connectors best practices",
+        "chatgpt apps & claude connectors design patterns",
+        "chatgpt apps & claude connectors trade-offs",
+        "chatgpt apps & claude connectors implementation checklist"
+      ],
+      "links": [
+        [
+          "OpenAI API documentation",
+          "https://platform.openai.com/docs/overview"
+        ],
+        [
+          "Architecture Decision Records",
+          "https://adr.github.io/"
+        ],
+        [
+          "ASP.NET Core documentation",
+          "https://learn.microsoft.com/en-us/aspnet/core/"
+        ]
+      ]
+    }
   },
   "github-apps-and-actions": {
     "overview": "GitHub Apps and Actions bring automation and agents into developers’ workflows, such as triaging issues or reviewing pull requests.",
@@ -1317,7 +3152,38 @@
         "https://docs.github.com/en/actions"
       ]
     ],
-    "minutes": 40
+    "minutes": 40,
+    "leadIn": "After chatgpt apps & claude connectors, this lesson moves to github apps & actions so you can apply the previous concept with more depth and better engineering judgment.",
+    "examples": [
+      {
+        "title": "Real-world example: GitHub Apps & Actions",
+        "text": "In agents & apps on platforms, teams use github apps & actions to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "github apps & actions",
+        "agents & apps on platforms",
+        "github apps & actions best practices",
+        "github apps & actions design patterns",
+        "github apps & actions trade-offs",
+        "github apps & actions implementation checklist"
+      ],
+      "links": [
+        [
+          "Git documentation",
+          "https://git-scm.com/doc"
+        ],
+        [
+          "ASP.NET Core documentation",
+          "https://learn.microsoft.com/en-us/aspnet/core/"
+        ],
+        [
+          "Azure Container Apps docs",
+          "https://learn.microsoft.com/en-us/azure/container-apps/"
+        ]
+      ]
+    }
   },
   "publishing-store-review-and-distribution": {
     "overview": "Publishing means meeting each platform’s rules for privacy, permissions and content, and then supporting real users.",
@@ -1339,9 +3205,44 @@
       [
         "Microsoft Teams platform (Microsoft Learn)",
         "https://learn.microsoft.com/en-us/microsoftteams/platform/"
+      ],
+      [
+        "GitHub Actions documentation",
+        "https://docs.github.com/en/actions"
       ]
     ],
-    "minutes": 25
+    "minutes": 25,
+    "leadIn": "After github apps & actions, this lesson moves to publishing, store review & distribution so you can apply the previous concept with more depth and better engineering judgment.",
+    "examples": [
+      {
+        "title": "Real-world example: Publishing, store review & distribution",
+        "text": "In agents & apps on platforms, teams use publishing, store review & distribution to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "publishing, store review & distribution",
+        "agents & apps on platforms",
+        "publishing, store review & distribution best practices",
+        "publishing, store review & distribution design patterns",
+        "publishing, store review & distribution trade-offs",
+        "publishing, store review & distribution implementation checklist"
+      ],
+      "links": [
+        [
+          "GitHub Docs",
+          "https://docs.github.com/"
+        ],
+        [
+          "React documentation",
+          "https://react.dev/"
+        ],
+        [
+          "Azure Container Apps docs",
+          "https://learn.microsoft.com/en-us/azure/container-apps/"
+        ]
+      ]
+    }
   },
   "design-review": {
     "overview": "The capstone design review is a formal check that the design meets requirements and that its risks are understood before the build.",
@@ -1363,9 +3264,44 @@
       [
         "Azure Well-Architected Framework (Microsoft Learn)",
         "https://learn.microsoft.com/en-us/azure/well-architected/"
+      ],
+      [
+        "GitHub Actions documentation",
+        "https://docs.github.com/en/actions"
       ]
     ],
-    "minutes": 20
+    "minutes": 20,
+    "leadIn": "This module begins with design review, setting the foundation for everything that follows in capstone delivery. Focus on understanding the reasoning first, then map each idea to your project work.",
+    "examples": [
+      {
+        "title": "Real-world example: Design review",
+        "text": "In capstone delivery, teams use design review to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "design review",
+        "capstone delivery",
+        "design review best practices",
+        "design review design patterns",
+        "design review trade-offs",
+        "design review implementation checklist"
+      ],
+      "links": [
+        [
+          "GitHub Docs",
+          "https://docs.github.com/"
+        ],
+        [
+          "Azure Architecture Center",
+          "https://learn.microsoft.com/en-us/azure/architecture/"
+        ],
+        [
+          "Cloud Native Computing Foundation",
+          "https://www.cncf.io/"
+        ]
+      ]
+    }
   },
   "build-and-release": {
     "overview": "Building the capstone means integrating continuously and releasing through the pipeline, exactly as a production team would.",
@@ -1387,9 +3323,44 @@
       [
         "GitHub Actions documentation",
         "https://docs.github.com/en/actions"
+      ],
+      [
+        "React documentation",
+        "https://react.dev/"
       ]
     ],
-    "minutes": 20
+    "minutes": 20,
+    "leadIn": "After design review, this lesson moves to build & release so you can apply the previous concept with more depth and better engineering judgment.",
+    "examples": [
+      {
+        "title": "Real-world example: Build & release",
+        "text": "In capstone delivery, teams use build & release to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "build & release",
+        "capstone delivery",
+        "build & release best practices",
+        "build & release design patterns",
+        "build & release trade-offs",
+        "build & release implementation checklist"
+      ],
+      "links": [
+        [
+          "Model Context Protocol",
+          "https://modelcontextprotocol.io/"
+        ],
+        [
+          "Git documentation",
+          "https://git-scm.com/doc"
+        ],
+        [
+          "Google Cloud Architecture Framework",
+          "https://cloud.google.com/architecture/framework"
+        ]
+      ]
+    }
   },
   "go-live-checklist": {
     "overview": "A go-live checklist makes sure nothing important is forgotten: monitoring, alerts, runbooks, security, rollback and evaluations.",
@@ -1411,9 +3382,44 @@
       [
         "Azure Well-Architected Framework (Microsoft Learn)",
         "https://learn.microsoft.com/en-us/azure/well-architected/"
+      ],
+      [
+        "Azure Monitor documentation",
+        "https://learn.microsoft.com/en-us/azure/azure-monitor/"
       ]
     ],
-    "minutes": 20
+    "minutes": 20,
+    "leadIn": "After build & release, this lesson moves to go-live checklist so you can apply the previous concept with more depth and better engineering judgment.",
+    "examples": [
+      {
+        "title": "Real-world example: Go-live checklist",
+        "text": "In capstone delivery, teams use go-live checklist to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "go-live checklist",
+        "capstone delivery",
+        "go-live checklist best practices",
+        "go-live checklist design patterns",
+        "go-live checklist trade-offs",
+        "go-live checklist implementation checklist"
+      ],
+      "links": [
+        [
+          "GitHub Docs",
+          "https://docs.github.com/"
+        ],
+        [
+          "OpenTelemetry documentation",
+          "https://opentelemetry.io/docs/"
+        ],
+        [
+          "OWASP",
+          "https://owasp.org/"
+        ]
+      ]
+    }
   },
   "incident-drill": {
     "overview": "An incident drill on your own capstone proves your monitoring, runbooks and team can handle failure before real users depend on it.",
@@ -1435,9 +3441,44 @@
       [
         "Azure Chaos Studio documentation (Microsoft Learn)",
         "https://learn.microsoft.com/en-us/azure/chaos-studio/"
+      ],
+      [
+        "GitHub Actions documentation",
+        "https://docs.github.com/en/actions"
       ]
     ],
-    "minutes": 50
+    "minutes": 50,
+    "leadIn": "After go-live checklist, this lesson moves to incident drill so you can apply the previous concept with more depth and better engineering judgment.",
+    "examples": [
+      {
+        "title": "Real-world example: Incident drill",
+        "text": "In capstone delivery, teams use incident drill to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "incident drill",
+        "capstone delivery",
+        "incident drill best practices",
+        "incident drill design patterns",
+        "incident drill trade-offs",
+        "incident drill implementation checklist"
+      ],
+      "links": [
+        [
+          "Entity Framework Core",
+          "https://learn.microsoft.com/en-us/ef/core/"
+        ],
+        [
+          "GitHub Docs",
+          "https://docs.github.com/"
+        ],
+        [
+          "SRE Book",
+          "https://sre.google/sre-book/table-of-contents/"
+        ]
+      ]
+    }
   },
   "postmortem-and-demo": {
     "overview": "The capstone ends with a postmortem of your drill and a demo of the live system: proof that you can build and run software users depend on.",
@@ -1459,8 +3500,43 @@
       [
         "Site Reliability Engineering book",
         "https://sre.google/sre-book/table-of-contents/"
+      ],
+      [
+        "Entity Framework Core",
+        "https://learn.microsoft.com/en-us/ef/core/"
       ]
     ],
-    "minutes": 45
+    "minutes": 45,
+    "leadIn": "After incident drill, this lesson moves to postmortem & demo so you can apply the previous concept with more depth and better engineering judgment.",
+    "examples": [
+      {
+        "title": "Real-world example: Postmortem & demo",
+        "text": "In capstone delivery, teams use postmortem & demo to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "postmortem & demo",
+        "capstone delivery",
+        "postmortem & demo best practices",
+        "postmortem & demo design patterns",
+        "postmortem & demo trade-offs",
+        "postmortem & demo implementation checklist"
+      ],
+      "links": [
+        [
+          "AWS Architecture Center",
+          "https://aws.amazon.com/architecture/"
+        ],
+        [
+          "GitHub Docs",
+          "https://docs.github.com/"
+        ],
+        [
+          "Google Cloud Architecture Framework",
+          "https://cloud.google.com/architecture/framework"
+        ]
+      ]
+    }
   }
 }

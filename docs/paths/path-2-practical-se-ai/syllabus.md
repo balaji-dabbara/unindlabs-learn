@@ -33,6 +33,8 @@ Work through the lessons, then finish the module lab. A lab is complete only whe
 
 #### Professional C# and .NET (about 5 h 35 min)
 
+This module builds practical confidence in professional c# and .net through focused lessons and hands-on implementation. You will connect the core ideas to production decisions, learn to communicate your reasoning clearly, and practise with realistic scenarios that mirror modern engineering teams. By the end, you will complete the module lab, "Library domain model", as evidence that you can apply these concepts with discipline and consistency.
+
 Lessons:
 
 - Object-oriented design (40 min)
@@ -62,6 +64,8 @@ Estimated time: about 2 h 45 min. Submit: Code in your repository. Stretch: Load
 
 #### Developer tooling (about 5 h 45 min)
 
+This module builds practical confidence in developer tooling through focused lessons and hands-on implementation. You will connect the core ideas to production decisions, learn to communicate your reasoning clearly, and practise with realistic scenarios that mirror modern engineering teams. By the end, you will complete the module lab, "Script your setup", as evidence that you can apply these concepts with discipline and consistency.
+
 Lessons:
 
 - Terminal & PowerShell (40 min)
@@ -90,6 +94,8 @@ Estimated time: about 3 h 15 min. Submit: Code in your repository. Stretch: Add 
 
 #### Git & collaboration (about 4 h 45 min)
 
+This module builds practical confidence in git & collaboration through focused lessons and hands-on implementation. You will connect the core ideas to production decisions, learn to communicate your reasoning clearly, and practise with realistic scenarios that mirror modern engineering teams. By the end, you will complete the module lab, "Team feature branches", as evidence that you can apply these concepts with discipline and consistency.
+
 Lessons:
 
 - Branching strategies (35 min)
@@ -117,6 +123,8 @@ Done when:
 Estimated time: about 2 h 45 min. Submit: Code in your repository. Stretch: Add a CODEOWNERS file.
 
 #### AI-assisted development (about 5 h 55 min)
+
+This module builds practical confidence in ai-assisted development through focused lessons and hands-on implementation. You will connect the core ideas to production decisions, learn to communicate your reasoning clearly, and practise with realistic scenarios that mirror modern engineering teams. By the end, you will complete the module lab, "Pair with an assistant", as evidence that you can apply these concepts with discipline and consistency.
 
 Lessons:
 
@@ -156,6 +164,8 @@ Estimated time: about 3 h 15 min. Submit: Code in your repository. Stretch: Comp
 
 #### Web & APIs with ASP.NET Core (about 5 h 40 min)
 
+This module builds practical confidence in web & apis with asp.net core through focused lessons and hands-on implementation. You will connect the core ideas to production decisions, learn to communicate your reasoning clearly, and practise with realistic scenarios that mirror modern engineering teams. By the end, you will complete the module lab, "Event booking API", as evidence that you can apply these concepts with discipline and consistency.
+
 Lessons:
 
 - How the web works (25 min)
@@ -185,6 +195,8 @@ Estimated time: about 3 h. Submit: Code in your repository. Stretch: Add rate li
 
 #### Databases (about 5 h 30 min)
 
+This module builds practical confidence in databases through focused lessons and hands-on implementation. You will connect the core ideas to production decisions, learn to communicate your reasoning clearly, and practise with realistic scenarios that mirror modern engineering teams. By the end, you will complete the module lab, "Schema and migrations", as evidence that you can apply these concepts with discipline and consistency.
+
 Lessons:
 
 - SQL & Azure SQL (35 min)
@@ -213,6 +225,8 @@ Estimated time: about 3 h. Submit: Code in your repository. Stretch: Write a mig
 
 #### Testing & quality (about 5 h 20 min)
 
+This module builds practical confidence in testing & quality through focused lessons and hands-on implementation. You will connect the core ideas to production decisions, learn to communicate your reasoning clearly, and practise with realistic scenarios that mirror modern engineering teams. By the end, you will complete the module lab, "Test the API", as evidence that you can apply these concepts with discipline and consistency.
+
 Lessons:
 
 - Unit & integration tests with xUnit (35 min)
@@ -239,6 +253,8 @@ Done when:
 Estimated time: about 3 h 30 min. Submit: Code in your repository. Stretch: Measure coverage and add tests for the weakest area.
 
 #### Continuous integration (about 4 h 45 min)
+
+This module builds practical confidence in continuous integration through focused lessons and hands-on implementation. You will connect the core ideas to production decisions, learn to communicate your reasoning clearly, and practise with realistic scenarios that mirror modern engineering teams. By the end, you will complete the module lab, "CI pipeline", as evidence that you can apply these concepts with discipline and consistency.
 
 Lessons:
 
@@ -277,6 +293,8 @@ Estimated time: about 3 h. Submit: Code in your repository. Stretch: Publish tes
 
 #### React with TypeScript (about 5 h 25 min)
 
+This module builds practical confidence in react with typescript through focused lessons and hands-on implementation. You will connect the core ideas to production decisions, learn to communicate your reasoning clearly, and practise with realistic scenarios that mirror modern engineering teams. By the end, you will complete the module lab, "Booking front end", as evidence that you can apply these concepts with discipline and consistency.
+
 Lessons:
 
 - TypeScript essentials (20 min)
@@ -304,6 +322,8 @@ Done when:
 Estimated time: about 3 h. Submit: Code in your repository. Stretch: Add component tests for the booking form.
 
 #### Cloud basics on Azure (about 5 h 30 min)
+
+This module builds practical confidence in cloud basics on azure through focused lessons and hands-on implementation. You will connect the core ideas to production decisions, learn to communicate your reasoning clearly, and practise with realistic scenarios that mirror modern engineering teams. By the end, you will complete the module lab, "Deploy through a pipeline", as evidence that you can apply these concepts with discipline and consistency.
 
 Lessons:
 
@@ -343,6 +363,8 @@ Estimated time: about 3 h. Submit: Live demo. Stretch: Add a health-check endpoi
 
 #### Coding agents (about 3 h 55 min)
 
+This module builds practical confidence in coding agents through focused lessons and hands-on implementation. You will connect the core ideas to production decisions, learn to communicate your reasoning clearly, and practise with realistic scenarios that mirror modern engineering teams. By the end, you will complete the module lab, "Agent sprint", as evidence that you can apply these concepts with discipline and consistency.
+
 Lessons:
 
 - Coding agents: GitHub Copilot, Claude Code, OpenAI Codex & Cursor (35 min)
@@ -371,6 +393,8 @@ Estimated time: about 2 h. Submit: Written report. Stretch: Give the same issue 
 
 #### Building with LLMs (about 5 h 10 min)
 
+This module builds practical confidence in building with llms through focused lessons and hands-on implementation. You will connect the core ideas to production decisions, learn to communicate your reasoning clearly, and practise with realistic scenarios that mirror modern engineering teams. By the end, you will complete the module lab, "Ask your documents", as evidence that you can apply these concepts with discipline and consistency.
+
 Lessons:
 
 - How LLMs work (20 min)
@@ -398,6 +422,8 @@ Done when:
 Estimated time: about 3 h 15 min. Submit: Code in your repository. Stretch: Compare two chunking strategies on your test set.
 
 #### Intro to MCP (about 3 h 45 min)
+
+This module builds practical confidence in intro to mcp through focused lessons and hands-on implementation. You will connect the core ideas to production decisions, learn to communicate your reasoning clearly, and practise with realistic scenarios that mirror modern engineering teams. By the end, you will complete the module lab, "Connect an MCP server", as evidence that you can apply these concepts with discipline and consistency.
 
 Lessons:
 
@@ -435,6 +461,8 @@ Estimated time: about 1 h 45 min. Submit: Written notes. Stretch: Write a small 
 **Estimated effort:** about 5 h 20 min of lessons and labs, plus the milestone project.
 
 #### Introduction to platforms (about 5 h 20 min)
+
+This module builds practical confidence in introduction to platforms through focused lessons and hands-on implementation. You will connect the core ideas to production decisions, learn to communicate your reasoning clearly, and practise with realistic scenarios that mirror modern engineering teams. By the end, you will complete the module lab, "First build on your track", as evidence that you can apply these concepts with discipline and consistency.
 
 Lessons:
 
@@ -474,6 +502,8 @@ Estimated time: about 2 h 45 min. Submit: Live demo. Stretch: Publish to a test 
 
 #### Project execution (about 4 h 35 min)
 
+This module builds practical confidence in project execution through focused lessons and hands-on implementation. You will connect the core ideas to production decisions, learn to communicate your reasoning clearly, and practise with realistic scenarios that mirror modern engineering teams. By the end, you will complete the module lab, "Sprint zero", as evidence that you can apply these concepts with discipline and consistency.
+
 Lessons:
 
 - Agile sprints (40 min)
@@ -501,6 +531,8 @@ Done when:
 Estimated time: about 2 h 15 min. Submit: Written report. Stretch: Set up a project board with automation for issue status.
 
 #### Interview readiness (about 4 h 5 min)
+
+This module builds practical confidence in interview readiness through focused lessons and hands-on implementation. You will connect the core ideas to production decisions, learn to communicate your reasoning clearly, and practise with realistic scenarios that mirror modern engineering teams. By the end, you will complete the module lab, "Mock interview loop", as evidence that you can apply these concepts with discipline and consistency.
 
 Lessons:
 

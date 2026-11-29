@@ -3,7 +3,7 @@
 The curriculum is organised by the four academy-aligned paths. Everything in each path folder is
 generated from `src/data/syllabus.json` and `src/data/lessons/`.
 
-- [Path 1: Foundations of Software Engineering](path-1-foundations/index.md)
+- [Path 1: Foundations of Software Engineering & AI](path-1-foundations/index.md)
 - [Path 2: Practical Software Engineering & AI](path-2-practical-se-ai/index.md)
 - [Path 3: Production Engineering, System Design & Agentic AI](path-3-production-sd-agentic/index.md)
 - [Path 4: Internship in Product Lab](path-4-internship/index.md)

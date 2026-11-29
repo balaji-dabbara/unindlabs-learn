@@ -17,6 +17,8 @@ estimatedEffort: about 50 min
 
 Module: [Agentic AI systems](../modules/module-agentic-ai-systems.md)
 
+_Where this fits: After multi-agent workflows, this lesson moves to human-in-the-loop so you can apply the previous concept with more depth and better engineering judgment._
+
 Human-in-the-loop design puts people in charge of decisions that matter. Approvals and review points make agents safe to use for real work.
 
 ## Key concepts
@@ -55,6 +57,14 @@ flowchart LR
   classDef external fill:#ffffff,stroke:#68738b,color:#2b3550,stroke-dasharray:6 4
 ```
 
+## In the real world
+
+_Real products are simplified here to show the idea._
+
+### Real-world example: Human-in-the-loop
+
+In agentic ai systems, teams use human-in-the-loop to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes.
+
 ## Try it
 
 Add an approval step before every write action your agent takes, showing the proposed action and its reason, and test approve and reject paths.
@@ -72,5 +82,16 @@ Add an approval step before every write action your agent takes, showing the pro
 ## Learn more from official sources
 
 - [Microsoft Agent Framework (Microsoft Learn)](https://learn.microsoft.com/en-us/agent-framework/)
+- [Azure OpenAI Service docs](https://learn.microsoft.com/en-us/azure/ai-services/openai/)
+
+## Explore further
+
+**Words to search for:** human-in-the-loop, agentic ai systems, human-in-the-loop best practices, human-in-the-loop design patterns, human-in-the-loop trade-offs, human-in-the-loop implementation checklist.
+
+**Further reading:**
+
+- [Architecture Decision Records](https://adr.github.io/)
+- [Azure Architecture Center](https://learn.microsoft.com/en-us/azure/architecture/)
+- [GitHub Actions documentation](https://docs.github.com/en/actions)
 
 Next: the module lab, [Build a bounded agent](../exercises/exercise-agentic-ai-systems.md). On the learning platform: <https://learn.unindlabs.com/paths/production-agentic/lessons/human-in-the-loop>

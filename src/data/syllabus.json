@@ -5,7 +5,7 @@
       "id": "foundations",
       "launchpadId": "basic",
       "number": 1,
-      "title": "Foundations of Software Engineering",
+      "title": "Foundations of Software Engineering & AI",
       "shortTitle": "Foundations",
       "tagline": "Start from zero and deliver a complete software application.",
       "audience": "School students, first-year learners and complete beginners",
@@ -1181,7 +1181,8 @@
                 "submission": "code",
                 "stretch": "Load the data asynchronously from a JSON file.",
                 "minutes": 165
-              }
+              },
+              "intro": "This module builds practical confidence in professional c# and .net through focused lessons and hands-on implementation. You will connect the core ideas to production decisions, learn to communicate your reasoning clearly, and practise with realistic scenarios that mirror modern engineering teams. By the end, you will complete the module lab, \"Library domain model\", as evidence that you can apply these concepts with discipline and consistency."
             },
             {
               "title": "Developer tooling",
@@ -1208,7 +1209,8 @@
                 "submission": "code",
                 "stretch": "Add a dev container definition so the project opens ready to run.",
                 "minutes": 195
-              }
+              },
+              "intro": "This module builds practical confidence in developer tooling through focused lessons and hands-on implementation. You will connect the core ideas to production decisions, learn to communicate your reasoning clearly, and practise with realistic scenarios that mirror modern engineering teams. By the end, you will complete the module lab, \"Script your setup\", as evidence that you can apply these concepts with discipline and consistency."
             },
             {
               "title": "Git & collaboration",
@@ -1235,7 +1237,8 @@
                 "submission": "code",
                 "stretch": "Add a CODEOWNERS file.",
                 "minutes": 165
-              }
+              },
+              "intro": "This module builds practical confidence in git & collaboration through focused lessons and hands-on implementation. You will connect the core ideas to production decisions, learn to communicate your reasoning clearly, and practise with realistic scenarios that mirror modern engineering teams. By the end, you will complete the module lab, \"Team feature branches\", as evidence that you can apply these concepts with discipline and consistency."
             },
             {
               "title": "AI-assisted development",
@@ -1262,7 +1265,8 @@
                 "submission": "code",
                 "stretch": "Compare two assistants on the same task and record the differences.",
                 "minutes": 195
-              }
+              },
+              "intro": "This module builds practical confidence in ai-assisted development through focused lessons and hands-on implementation. You will connect the core ideas to production decisions, learn to communicate your reasoning clearly, and practise with realistic scenarios that mirror modern engineering teams. By the end, you will complete the module lab, \"Pair with an assistant\", as evidence that you can apply these concepts with discipline and consistency."
             }
           ],
           "projects": [
@@ -1315,7 +1319,8 @@
                 "submission": "code",
                 "stretch": "Add rate limiting to the booking endpoint.",
                 "minutes": 180
-              }
+              },
+              "intro": "This module builds practical confidence in web & apis with asp.net core through focused lessons and hands-on implementation. You will connect the core ideas to production decisions, learn to communicate your reasoning clearly, and practise with realistic scenarios that mirror modern engineering teams. By the end, you will complete the module lab, \"Event booking API\", as evidence that you can apply these concepts with discipline and consistency."
             },
             {
               "title": "Databases",
@@ -1342,7 +1347,8 @@
                 "submission": "code",
                 "stretch": "Write a migration that changes a column without losing data.",
                 "minutes": 180
-              }
+              },
+              "intro": "This module builds practical confidence in databases through focused lessons and hands-on implementation. You will connect the core ideas to production decisions, learn to communicate your reasoning clearly, and practise with realistic scenarios that mirror modern engineering teams. By the end, you will complete the module lab, \"Schema and migrations\", as evidence that you can apply these concepts with discipline and consistency."
             },
             {
               "title": "Testing & quality",
@@ -1368,7 +1374,8 @@
                 "submission": "code",
                 "stretch": "Measure coverage and add tests for the weakest area.",
                 "minutes": 210
-              }
+              },
+              "intro": "This module builds practical confidence in testing & quality through focused lessons and hands-on implementation. You will connect the core ideas to production decisions, learn to communicate your reasoning clearly, and practise with realistic scenarios that mirror modern engineering teams. By the end, you will complete the module lab, \"Test the API\", as evidence that you can apply these concepts with discipline and consistency."
             },
             {
               "title": "Continuous integration",
@@ -1394,7 +1401,8 @@
                 "submission": "code",
                 "stretch": "Publish test results as a summary on the pull request.",
                 "minutes": 180
-              }
+              },
+              "intro": "This module builds practical confidence in continuous integration through focused lessons and hands-on implementation. You will connect the core ideas to production decisions, learn to communicate your reasoning clearly, and practise with realistic scenarios that mirror modern engineering teams. By the end, you will complete the module lab, \"CI pipeline\", as evidence that you can apply these concepts with discipline and consistency."
             }
           ],
           "projects": [
@@ -1446,7 +1454,8 @@
                 "submission": "code",
                 "stretch": "Add component tests for the booking form.",
                 "minutes": 180
-              }
+              },
+              "intro": "This module builds practical confidence in react with typescript through focused lessons and hands-on implementation. You will connect the core ideas to production decisions, learn to communicate your reasoning clearly, and practise with realistic scenarios that mirror modern engineering teams. By the end, you will complete the module lab, \"Booking front end\", as evidence that you can apply these concepts with discipline and consistency."
             },
             {
               "title": "Cloud basics on Azure",
@@ -1473,7 +1482,8 @@
                 "submission": "demo",
                 "stretch": "Add a health-check endpoint and an alert when it fails.",
                 "minutes": 180
-              }
+              },
+              "intro": "This module builds practical confidence in cloud basics on azure through focused lessons and hands-on implementation. You will connect the core ideas to production decisions, learn to communicate your reasoning clearly, and practise with realistic scenarios that mirror modern engineering teams. By the end, you will complete the module lab, \"Deploy through a pipeline\", as evidence that you can apply these concepts with discipline and consistency."
             }
           ],
           "projects": [
@@ -1525,7 +1535,8 @@
                 "submission": "report",
                 "stretch": "Give the same issue to a second agent and compare the results.",
                 "minutes": 120
-              }
+              },
+              "intro": "This module builds practical confidence in coding agents through focused lessons and hands-on implementation. You will connect the core ideas to production decisions, learn to communicate your reasoning clearly, and practise with realistic scenarios that mirror modern engineering teams. By the end, you will complete the module lab, \"Agent sprint\", as evidence that you can apply these concepts with discipline and consistency."
             },
             {
               "title": "Building with LLMs",
@@ -1552,7 +1563,8 @@
                 "submission": "code",
                 "stretch": "Compare two chunking strategies on your test set.",
                 "minutes": 195
-              }
+              },
+              "intro": "This module builds practical confidence in building with llms through focused lessons and hands-on implementation. You will connect the core ideas to production decisions, learn to communicate your reasoning clearly, and practise with realistic scenarios that mirror modern engineering teams. By the end, you will complete the module lab, \"Ask your documents\", as evidence that you can apply these concepts with discipline and consistency."
             },
             {
               "title": "Intro to MCP",
@@ -1578,7 +1590,8 @@
                 "submission": "notes",
                 "stretch": "Write a small MCP server with one read-only tool.",
                 "minutes": 105
-              }
+              },
+              "intro": "This module builds practical confidence in intro to mcp through focused lessons and hands-on implementation. You will connect the core ideas to production decisions, learn to communicate your reasoning clearly, and practise with realistic scenarios that mirror modern engineering teams. By the end, you will complete the module lab, \"Connect an MCP server\", as evidence that you can apply these concepts with discipline and consistency."
             }
           ],
           "projects": [
@@ -1630,7 +1643,8 @@
                 "submission": "demo",
                 "stretch": "Publish to a test channel, such as internal testing, TestFlight or an unlisted store listing.",
                 "minutes": 165
-              }
+              },
+              "intro": "This module builds practical confidence in introduction to platforms through focused lessons and hands-on implementation. You will connect the core ideas to production decisions, learn to communicate your reasoning clearly, and practise with realistic scenarios that mirror modern engineering teams. By the end, you will complete the module lab, \"First build on your track\", as evidence that you can apply these concepts with discipline and consistency."
             }
           ],
           "projects": [
@@ -1682,7 +1696,8 @@
                 "submission": "report",
                 "stretch": "Set up a project board with automation for issue status.",
                 "minutes": 135
-              }
+              },
+              "intro": "This module builds practical confidence in project execution through focused lessons and hands-on implementation. You will connect the core ideas to production decisions, learn to communicate your reasoning clearly, and practise with realistic scenarios that mirror modern engineering teams. By the end, you will complete the module lab, \"Sprint zero\", as evidence that you can apply these concepts with discipline and consistency."
             },
             {
               "title": "Interview readiness",
@@ -1710,7 +1725,8 @@
                 "submission": "presentation",
                 "stretch": "Do a second mock interview with a different mentor.",
                 "minutes": 120
-              }
+              },
+              "intro": "This module builds practical confidence in interview readiness through focused lessons and hands-on implementation. You will connect the core ideas to production decisions, learn to communicate your reasoning clearly, and practise with realistic scenarios that mirror modern engineering teams. By the end, you will complete the module lab, \"Mock interview loop\", as evidence that you can apply these concepts with discipline and consistency."
             }
           ],
           "projects": [],
@@ -1745,7 +1761,147 @@
           "Sprint artefacts show planning, review and retrospectives",
           "Each learner can explain their work and one trade-off in interview style"
         ]
-      }
+      },
+      "moduleIntrosRequired": true,
+      "leadInsRequired": true,
+      "examplesRequired": true,
+      "exploreRequired": true,
+      "setup": {
+        "intro": "Set up these tools before Path 2 starts. This ensures your machine can build full-stack applications, run tests and deploy to Azure without setup blockers during labs.",
+        "items": [
+          {
+            "id": "nodejs",
+            "title": "Node.js 20 LTS",
+            "why": "Path 2 uses React, TypeScript and npm scripts for frontend and automation work.",
+            "required": true,
+            "links": [
+              [
+                "Download Node.js",
+                "https://nodejs.org/en/download"
+              ],
+              [
+                "Install Node.js on Windows/macOS/Linux",
+                "https://nodejs.org/en/about/previous-releases"
+              ],
+              [
+                "npm documentation",
+                "https://docs.npmjs.com/"
+              ]
+            ],
+            "steps": [
+              "Install Node.js 20 LTS from nodejs.org.",
+              "On Windows you can use `winget install OpenJS.NodeJS.LTS`; on macOS you can use `brew install node@20`.",
+              "Reopen the terminal and confirm npm is available."
+            ],
+            "verify": "node --version"
+          },
+          {
+            "id": "dotnet-10-sdk",
+            "title": ".NET SDK 10",
+            "why": "Path 2 backend labs and API projects run on modern .NET and C#.",
+            "required": true,
+            "links": [
+              [
+                "Download .NET",
+                "https://dotnet.microsoft.com/en-us/download"
+              ],
+              [
+                "Install .NET on Windows",
+                "https://learn.microsoft.com/en-us/dotnet/core/install/windows"
+              ],
+              [
+                "Install .NET on macOS",
+                "https://learn.microsoft.com/en-us/dotnet/core/install/macos"
+              ]
+            ],
+            "steps": [
+              "Install the .NET 10 SDK (SDK, not runtime-only).",
+              "Close and reopen the terminal.",
+              "Run a quick check by creating and running a console app."
+            ],
+            "verify": "dotnet --version"
+          },
+          {
+            "id": "azure-cli",
+            "title": "Azure CLI",
+            "why": "Path 2 includes cloud deployment, configuration and monitoring on Azure.",
+            "required": true,
+            "links": [
+              [
+                "Install Azure CLI",
+                "https://learn.microsoft.com/en-us/cli/azure/install-azure-cli"
+              ],
+              [
+                "Azure CLI overview",
+                "https://learn.microsoft.com/en-us/cli/azure/what-is-azure-cli"
+              ],
+              [
+                "Create an Azure free account",
+                "https://azure.microsoft.com/en-us/free/"
+              ]
+            ],
+            "steps": [
+              "Install Azure CLI using the official install guide.",
+              "Sign in with `az login`.",
+              "Select the right subscription if you have more than one."
+            ],
+            "verify": "az --version"
+          },
+          {
+            "id": "sql-server-tools",
+            "title": "SQL tooling",
+            "why": "Path 2 database modules require querying relational databases and validating schema changes.",
+            "required": true,
+            "links": [
+              [
+                "Azure Data Studio",
+                "https://learn.microsoft.com/en-us/azure-data-studio/download-azure-data-studio"
+              ],
+              [
+                "SQL Server tools",
+                "https://learn.microsoft.com/en-us/sql/tools/overview-sql-tools"
+              ],
+              [
+                "SQL basics on Microsoft Learn",
+                "https://learn.microsoft.com/en-us/training/paths/get-started-querying-with-transact-sql/"
+              ]
+            ],
+            "steps": [
+              "Install Azure Data Studio or your preferred SQL client.",
+              "Install SQL extensions if prompted.",
+              "Connect to a sample SQL database and run a basic SELECT query."
+            ],
+            "verify": "Open your SQL client and run: SELECT 1;"
+          },
+          {
+            "id": "github-copilot-or-agent",
+            "title": "AI coding assistant",
+            "why": "Path 2 includes AI-assisted development, coding-agent workflows and MCP basics.",
+            "required": true,
+            "links": [
+              [
+                "GitHub Copilot",
+                "https://github.com/features/copilot"
+              ],
+              [
+                "Set up GitHub Copilot",
+                "https://docs.github.com/en/copilot/how-tos/set-up/set-up-for-self"
+              ],
+              [
+                "Model Context Protocol",
+                "https://modelcontextprotocol.io/"
+              ]
+            ],
+            "steps": [
+              "Choose an assistant you will use consistently during Path 2 (for example GitHub Copilot).",
+              "Sign in and complete setup in your editor.",
+              "Ask a test prompt about your current project and verify response quality."
+            ],
+            "verify": "Ask one coding question in your assistant and confirm you receive a response."
+          }
+        ]
+      },
+      "diagramsRequired": true
     },
     {
       "id": "production-agentic",
@@ -1813,7 +1969,8 @@
                 "submission": "report",
                 "stretch": "Estimate the monthly Azure cost of the design.",
                 "minutes": 150
-              }
+              },
+              "intro": "This module builds practical confidence in system design & architecture through focused lessons and hands-on implementation. You will connect the core ideas to production decisions, learn to communicate your reasoning clearly, and practise with realistic scenarios that mirror modern engineering teams. By the end, you will complete the module lab, \"Architecture review\", as evidence that you can apply these concepts with discipline and consistency."
             },
             {
               "title": "Security in production",
@@ -1840,7 +1997,8 @@
                 "submission": "code",
                 "stretch": "Add secret scanning to CI.",
                 "minutes": 285
-              }
+              },
+              "intro": "This module builds practical confidence in security in production through focused lessons and hands-on implementation. You will connect the core ideas to production decisions, learn to communicate your reasoning clearly, and practise with realistic scenarios that mirror modern engineering teams. By the end, you will complete the module lab, \"Threat model and secrets\", as evidence that you can apply these concepts with discipline and consistency."
             }
           ],
           "projects": [
@@ -1892,7 +2050,8 @@
                 "submission": "code",
                 "stretch": "Show what-if previews of infrastructure changes on pull requests.",
                 "minutes": 225
-              }
+              },
+              "intro": "This module builds practical confidence in cloud infrastructure on azure through focused lessons and hands-on implementation. You will connect the core ideas to production decisions, learn to communicate your reasoning clearly, and practise with realistic scenarios that mirror modern engineering teams. By the end, you will complete the module lab, \"Infrastructure as code\", as evidence that you can apply these concepts with discipline and consistency."
             },
             {
               "title": "Containers & orchestration",
@@ -1919,7 +2078,8 @@
                 "submission": "code",
                 "stretch": "Deploy the same image to AKS.",
                 "minutes": 285
-              }
+              },
+              "intro": "This module builds practical confidence in containers & orchestration through focused lessons and hands-on implementation. You will connect the core ideas to production decisions, learn to communicate your reasoning clearly, and practise with realistic scenarios that mirror modern engineering teams. By the end, you will complete the module lab, \"Containerise and run\", as evidence that you can apply these concepts with discipline and consistency."
             },
             {
               "title": "CI/CD pipelines",
@@ -1946,7 +2106,8 @@
                 "submission": "code",
                 "stretch": "Roll back automatically when health checks fail after a release.",
                 "minutes": 240
-              }
+              },
+              "intro": "This module builds practical confidence in ci/cd pipelines through focused lessons and hands-on implementation. You will connect the core ideas to production decisions, learn to communicate your reasoning clearly, and practise with realistic scenarios that mirror modern engineering teams. By the end, you will complete the module lab, \"Safe release pipeline\", as evidence that you can apply these concepts with discipline and consistency."
             }
           ],
           "projects": [
@@ -1998,7 +2159,8 @@
                 "submission": "code",
                 "stretch": "Add synthetic availability tests.",
                 "minutes": 285
-              }
+              },
+              "intro": "This module builds practical confidence in observability through focused lessons and hands-on implementation. You will connect the core ideas to production decisions, learn to communicate your reasoning clearly, and practise with realistic scenarios that mirror modern engineering teams. By the end, you will complete the module lab, \"Instrument the service\", as evidence that you can apply these concepts with discipline and consistency."
             },
             {
               "title": "Reliability engineering",
@@ -2026,7 +2188,8 @@
                 "submission": "report",
                 "stretch": "Test what happens when a dependency fails, with a chaos experiment.",
                 "minutes": 180
-              }
+              },
+              "intro": "This module builds practical confidence in reliability engineering through focused lessons and hands-on implementation. You will connect the core ideas to production decisions, learn to communicate your reasoning clearly, and practise with realistic scenarios that mirror modern engineering teams. By the end, you will complete the module lab, \"SLOs and load testing\", as evidence that you can apply these concepts with discipline and consistency."
             },
             {
               "title": "Incident management",
@@ -2053,7 +2216,8 @@
                 "submission": "report",
                 "stretch": "Run the next drill as incident commander.",
                 "minutes": 180
-              }
+              },
+              "intro": "This module builds practical confidence in incident management through focused lessons and hands-on implementation. You will connect the core ideas to production decisions, learn to communicate your reasoning clearly, and practise with realistic scenarios that mirror modern engineering teams. By the end, you will complete the module lab, \"Incident drill\", as evidence that you can apply these concepts with discipline and consistency."
             }
           ],
           "projects": [
@@ -2122,7 +2286,8 @@
                 "submission": "code",
                 "stretch": "Split the work across two cooperating agents.",
                 "minutes": 240
-              }
+              },
+              "intro": "This module builds practical confidence in agentic ai systems through focused lessons and hands-on implementation. You will connect the core ideas to production decisions, learn to communicate your reasoning clearly, and practise with realistic scenarios that mirror modern engineering teams. By the end, you will complete the module lab, \"Build a bounded agent\", as evidence that you can apply these concepts with discipline and consistency."
             },
             {
               "title": "MCP & AI integrations",
@@ -2149,7 +2314,8 @@
                 "submission": "code",
                 "stretch": "Add OAuth so each user only reaches their own data.",
                 "minutes": 285
-              }
+              },
+              "intro": "This module builds practical confidence in mcp & ai integrations through focused lessons and hands-on implementation. You will connect the core ideas to production decisions, learn to communicate your reasoning clearly, and practise with realistic scenarios that mirror modern engineering teams. By the end, you will complete the module lab, \"Ship an MCP server\", as evidence that you can apply these concepts with discipline and consistency."
             },
             {
               "title": "AI security",
@@ -2176,7 +2342,8 @@
                 "submission": "report",
                 "stretch": "Swap attack sets with another team and test each other’s agents.",
                 "minutes": 210
-              }
+              },
+              "intro": "This module builds practical confidence in ai security through focused lessons and hands-on implementation. You will connect the core ideas to production decisions, learn to communicate your reasoning clearly, and practise with realistic scenarios that mirror modern engineering teams. By the end, you will complete the module lab, \"Red-team your agent\", as evidence that you can apply these concepts with discipline and consistency."
             },
             {
               "title": "Production RAG & LLMOps",
@@ -2203,7 +2370,8 @@
                 "submission": "code",
                 "stretch": "A/B test two retrieval settings.",
                 "minutes": 240
-              }
+              },
+              "intro": "This module builds practical confidence in production rag & llmops through focused lessons and hands-on implementation. You will connect the core ideas to production decisions, learn to communicate your reasoning clearly, and practise with realistic scenarios that mirror modern engineering teams. By the end, you will complete the module lab, \"Evaluate and monitor RAG\", as evidence that you can apply these concepts with discipline and consistency."
             }
           ],
           "projects": [
@@ -2271,7 +2439,8 @@
                 "submission": "demo",
                 "stretch": "Ship the agent to a second platform.",
                 "minutes": 225
-              }
+              },
+              "intro": "This module builds practical confidence in agents & apps on platforms through focused lessons and hands-on implementation. You will connect the core ideas to production decisions, learn to communicate your reasoning clearly, and practise with realistic scenarios that mirror modern engineering teams. By the end, you will complete the module lab, \"Publish an agent\", as evidence that you can apply these concepts with discipline and consistency."
             }
           ],
           "projects": [
@@ -2324,7 +2493,8 @@
                 "submission": "presentation",
                 "stretch": "Invite a reviewer from outside your team.",
                 "minutes": 210
-              }
+              },
+              "intro": "This module builds practical confidence in capstone delivery through focused lessons and hands-on implementation. You will connect the core ideas to production decisions, learn to communicate your reasoning clearly, and practise with realistic scenarios that mirror modern engineering teams. By the end, you will complete the module lab, \"Go-live readiness review\", as evidence that you can apply these concepts with discipline and consistency."
             }
           ],
           "projects": [],
@@ -2359,7 +2529,147 @@
           "The agent is secured, evaluated and red-teamed",
           "The postmortem is blameless and its actions are owned"
         ]
-      }
+      },
+      "moduleIntrosRequired": true,
+      "leadInsRequired": true,
+      "examplesRequired": true,
+      "exploreRequired": true,
+      "setup": {
+        "intro": "Set up these tools before Path 3 starts so you can focus on architecture, reliability and production operations instead of environment troubleshooting.",
+        "items": [
+          {
+            "id": "docker-desktop",
+            "title": "Docker Desktop",
+            "why": "Path 3 covers containers, packaging, local environment parity and deployment workflows.",
+            "required": true,
+            "links": [
+              [
+                "Docker Desktop download",
+                "https://www.docker.com/products/docker-desktop/"
+              ],
+              [
+                "Install Docker Desktop",
+                "https://docs.docker.com/desktop/setup/install/windows-install/"
+              ],
+              [
+                "Docker getting started",
+                "https://docs.docker.com/get-started/"
+              ]
+            ],
+            "steps": [
+              "Install Docker Desktop for your operating system.",
+              "Enable virtualization/WSL integration if prompted.",
+              "Start Docker Desktop and confirm daemon is running."
+            ],
+            "verify": "docker --version"
+          },
+          {
+            "id": "kubectl",
+            "title": "kubectl",
+            "why": "Path 3 includes Kubernetes and AKS basics, so kubectl must be available locally.",
+            "required": true,
+            "links": [
+              [
+                "Install kubectl",
+                "https://kubernetes.io/docs/tasks/tools/"
+              ],
+              [
+                "AKS documentation",
+                "https://learn.microsoft.com/en-us/azure/aks/"
+              ],
+              [
+                "Kubernetes documentation",
+                "https://kubernetes.io/docs/home/"
+              ]
+            ],
+            "steps": [
+              "Install kubectl using the official Kubernetes install instructions.",
+              "Add kubectl to PATH if needed.",
+              "Run a client version check in your terminal."
+            ],
+            "verify": "kubectl version --client"
+          },
+          {
+            "id": "azure-cli-and-bicep",
+            "title": "Azure CLI with Bicep",
+            "why": "Path 3 uses infrastructure-as-code, production deployment patterns and cloud diagnostics on Azure.",
+            "required": true,
+            "links": [
+              [
+                "Install Azure CLI",
+                "https://learn.microsoft.com/en-us/cli/azure/install-azure-cli"
+              ],
+              [
+                "Azure Bicep documentation",
+                "https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/"
+              ],
+              [
+                "Install Azure Developer CLI",
+                "https://learn.microsoft.com/en-us/azure/developer/azure-developer-cli/install-azd"
+              ]
+            ],
+            "steps": [
+              "Install Azure CLI and sign in using `az login`.",
+              "Install Bicep support by running `az bicep install`.",
+              "Install Azure Developer CLI (azd) for end-to-end environment workflows."
+            ],
+            "verify": "az bicep version"
+          },
+          {
+            "id": "observability-stack",
+            "title": "Observability tooling basics",
+            "why": "Path 3 lessons on monitoring, tracing and incident response require log and trace visibility.",
+            "required": true,
+            "links": [
+              [
+                "Azure Monitor docs",
+                "https://learn.microsoft.com/en-us/azure/azure-monitor/"
+              ],
+              [
+                "OpenTelemetry docs",
+                "https://opentelemetry.io/docs/"
+              ],
+              [
+                "Application Insights docs",
+                "https://learn.microsoft.com/en-us/azure/azure-monitor/app/app-insights-overview"
+              ]
+            ],
+            "steps": [
+              "Install any local viewer/tooling you plan to use for logs and traces.",
+              "Read the Azure Monitor and OpenTelemetry quickstarts.",
+              "Capture one sample trace from a test app or tutorial."
+            ],
+            "verify": "Open the OpenTelemetry docs quickstart and complete one instrumentation step."
+          },
+          {
+            "id": "security-and-testing-tooling",
+            "title": "Security and load-testing readiness",
+            "why": "Path 3 includes secure defaults, threat awareness and load/performance testing in production-like conditions.",
+            "required": true,
+            "links": [
+              [
+                "OWASP Top 10",
+                "https://owasp.org/www-project-top-ten/"
+              ],
+              [
+                "Azure Load Testing",
+                "https://learn.microsoft.com/en-us/azure/load-testing/"
+              ],
+              [
+                "SRE Book",
+                "https://sre.google/sre-book/table-of-contents/"
+              ]
+            ],
+            "steps": [
+              "Review OWASP Top 10 categories relevant to APIs and web apps.",
+              "Read Azure Load Testing docs and identify one scenario to benchmark.",
+              "Document one reliability target (for example availability or latency) before implementation."
+            ],
+            "verify": "Write a short note with one threat category and one load-test hypothesis for your current project."
+          }
+        ]
+      },
+      "diagramsRequired": true
     },
     {
       "id": "internship",

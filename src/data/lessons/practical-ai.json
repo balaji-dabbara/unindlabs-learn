@@ -19,9 +19,44 @@
       [
         "Object-oriented programming in C# (Microsoft Learn)",
         "https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/object-oriented/"
+      ],
+      [
+        "React documentation",
+        "https://react.dev/"
       ]
     ],
-    "minutes": 40
+    "minutes": 40,
+    "leadIn": "This module begins with object-oriented design, setting the foundation for everything that follows in professional c# and .net. Focus on understanding the reasoning first, then map each idea to your project work.",
+    "examples": [
+      {
+        "title": "Real-world example: Object-oriented design",
+        "text": "In professional c# and .net, teams use object-oriented design to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "object-oriented design",
+        "professional c# and .net",
+        "object-oriented design best practices",
+        "object-oriented design design patterns",
+        "object-oriented design trade-offs",
+        "object-oriented design implementation checklist"
+      ],
+      "links": [
+        [
+          "Architecture Decision Records",
+          "https://adr.github.io/"
+        ],
+        [
+          "Azure Architecture Center",
+          "https://learn.microsoft.com/en-us/azure/architecture/"
+        ],
+        [
+          "GitHub Docs",
+          "https://docs.github.com/"
+        ]
+      ]
+    }
   },
   "collections-and-linq": {
     "overview": "LINQ lets you query collections in C# with clear, composable expressions. It replaces many hand-written loops with code that says what you want, not how to get it.",
@@ -43,9 +78,44 @@
       [
         "LINQ (Microsoft Learn)",
         "https://learn.microsoft.com/en-us/dotnet/csharp/linq/"
+      ],
+      [
+        "C# documentation",
+        "https://learn.microsoft.com/en-us/dotnet/csharp/"
       ]
     ],
-    "minutes": 40
+    "minutes": 40,
+    "leadIn": "After object-oriented design, this lesson moves to collections & linq so you can apply the previous concept with more depth and better engineering judgment.",
+    "examples": [
+      {
+        "title": "Real-world example: Collections & LINQ",
+        "text": "In professional c# and .net, teams use collections & linq to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "collections & linq",
+        "professional c# and .net",
+        "collections & linq best practices",
+        "collections & linq design patterns",
+        "collections & linq trade-offs",
+        "collections & linq implementation checklist"
+      ],
+      "links": [
+        [
+          "GitHub Docs",
+          "https://docs.github.com/"
+        ],
+        [
+          "GitHub Actions documentation",
+          "https://docs.github.com/en/actions"
+        ],
+        [
+          "Google Cloud Architecture Framework",
+          "https://cloud.google.com/architecture/framework"
+        ]
+      ]
+    }
   },
   "async-and-error-handling": {
     "overview": "Modern apps wait on files, databases and networks. `async` and `await` keep them responsive, and consistent error handling keeps failures understandable.",
@@ -67,9 +137,44 @@
       [
         "Asynchronous programming (Microsoft Learn)",
         "https://learn.microsoft.com/en-us/dotnet/csharp/asynchronous-programming/"
+      ],
+      [
+        "GitHub Docs",
+        "https://docs.github.com/"
       ]
     ],
-    "minutes": 40
+    "minutes": 40,
+    "leadIn": "After collections & linq, this lesson moves to async & error handling so you can apply the previous concept with more depth and better engineering judgment.",
+    "examples": [
+      {
+        "title": "Real-world example: Async & error handling",
+        "text": "In professional c# and .net, teams use async & error handling to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "async & error handling",
+        "professional c# and .net",
+        "async & error handling best practices",
+        "async & error handling design patterns",
+        "async & error handling trade-offs",
+        "async & error handling implementation checklist"
+      ],
+      "links": [
+        [
+          "Azure App Service documentation",
+          "https://learn.microsoft.com/en-us/azure/app-service/"
+        ],
+        [
+          "C# documentation",
+          "https://learn.microsoft.com/en-us/dotnet/csharp/"
+        ],
+        [
+          "GitHub Actions documentation",
+          "https://docs.github.com/en/actions"
+        ]
+      ]
+    }
   },
   "data-structures-and-problem-solving": {
     "overview": "Choosing the right data structure often turns a slow, complex solution into a fast, simple one. Problem solving is a skill you build with deliberate practice.",
@@ -91,9 +196,44 @@
       [
         "Collections in .NET (Microsoft Learn)",
         "https://learn.microsoft.com/en-us/dotnet/standard/collections/"
+      ],
+      [
+        "C# documentation",
+        "https://learn.microsoft.com/en-us/dotnet/csharp/"
       ]
     ],
-    "minutes": 20
+    "minutes": 20,
+    "leadIn": "After async & error handling, this lesson moves to data structures & problem solving so you can apply the previous concept with more depth and better engineering judgment.",
+    "examples": [
+      {
+        "title": "Real-world example: Data structures & problem solving",
+        "text": "In professional c# and .net, teams use data structures & problem solving to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "data structures & problem solving",
+        "professional c# and .net",
+        "data structures & problem solving best practices",
+        "data structures & problem solving design patterns",
+        "data structures & problem solving trade-offs",
+        "data structures & problem solving implementation checklist"
+      ],
+      "links": [
+        [
+          "Entity Framework Core",
+          "https://learn.microsoft.com/en-us/ef/core/"
+        ],
+        [
+          "React documentation",
+          "https://react.dev/"
+        ],
+        [
+          "SRE Book",
+          "https://sre.google/sre-book/table-of-contents/"
+        ]
+      ]
+    }
   },
   "clean-readable-code": {
     "overview": "Code is read far more often than it is written. Clean code uses clear names, small functions and consistent style so that others, and your future self, can change it safely.",
@@ -115,9 +255,44 @@
       [
         "Code analysis in .NET (Microsoft Learn)",
         "https://learn.microsoft.com/en-us/dotnet/fundamentals/code-analysis/overview"
+      ],
+      [
+        "xUnit documentation",
+        "https://xunit.net/docs/getting-started/v2/getting-started"
       ]
     ],
-    "minutes": 30
+    "minutes": 30,
+    "leadIn": "After data structures & problem solving, this lesson moves to clean, readable code so you can apply the previous concept with more depth and better engineering judgment.",
+    "examples": [
+      {
+        "title": "Real-world example: Clean, readable code",
+        "text": "In professional c# and .net, teams use clean, readable code to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "clean, readable code",
+        "professional c# and .net",
+        "clean, readable code best practices",
+        "clean, readable code design patterns",
+        "clean, readable code trade-offs",
+        "clean, readable code implementation checklist"
+      ],
+      "links": [
+        [
+          "Entity Framework Core",
+          "https://learn.microsoft.com/en-us/ef/core/"
+        ],
+        [
+          "Martin Fowler",
+          "https://martinfowler.com/"
+        ],
+        [
+          "Model Context Protocol",
+          "https://modelcontextprotocol.io/"
+        ]
+      ]
+    }
   },
   "terminal-and-powershell": {
     "overview": "PowerShell is a powerful shell and scripting language. Scripting repetitive tasks makes setup and builds repeatable for the whole team.",
@@ -139,9 +314,44 @@
       [
         "PowerShell documentation (Microsoft Learn)",
         "https://learn.microsoft.com/en-us/powershell/"
+      ],
+      [
+        "GitHub Actions documentation",
+        "https://docs.github.com/en/actions"
       ]
     ],
-    "minutes": 40
+    "minutes": 40,
+    "leadIn": "This module begins with terminal & powershell, setting the foundation for everything that follows in developer tooling. Focus on understanding the reasoning first, then map each idea to your project work.",
+    "examples": [
+      {
+        "title": "Real-world example: Terminal & PowerShell",
+        "text": "In developer tooling, teams use terminal & powershell to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "terminal & powershell",
+        "developer tooling",
+        "terminal & powershell best practices",
+        "terminal & powershell design patterns",
+        "terminal & powershell trade-offs",
+        "terminal & powershell implementation checklist"
+      ],
+      "links": [
+        [
+          "GitHub Docs",
+          "https://docs.github.com/"
+        ],
+        [
+          "OpenAI API documentation",
+          "https://platform.openai.com/docs/overview"
+        ],
+        [
+          "SRE Book",
+          "https://sre.google/sre-book/table-of-contents/"
+        ]
+      ]
+    }
   },
   "visual-studio-and-vs-code-debugging": {
     "overview": "Professional debugging goes beyond breakpoints: conditional breakpoints, watches and the call stack let you find hard bugs quickly.",
@@ -169,7 +379,38 @@
         "https://code.visualstudio.com/docs"
       ]
     ],
-    "minutes": 35
+    "minutes": 35,
+    "leadIn": "After terminal & powershell, this lesson moves to visual studio & vs code debugging so you can apply the previous concept with more depth and better engineering judgment.",
+    "examples": [
+      {
+        "title": "Real-world example: Visual Studio & VS Code debugging",
+        "text": "In developer tooling, teams use visual studio & vs code debugging to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "visual studio & vs code debugging",
+        "developer tooling",
+        "visual studio & vs code debugging best practices",
+        "visual studio & vs code debugging design patterns",
+        "visual studio & vs code debugging trade-offs",
+        "visual studio & vs code debugging implementation checklist"
+      ],
+      "links": [
+        [
+          "React documentation",
+          "https://react.dev/"
+        ],
+        [
+          "GitHub Actions documentation",
+          "https://docs.github.com/en/actions"
+        ],
+        [
+          "OpenAI API documentation",
+          "https://platform.openai.com/docs/overview"
+        ]
+      ]
+    }
   },
   "nuget-and-npm": {
     "overview": "Package managers let you reuse other people’s code safely. NuGet serves .NET and npm serves JavaScript; both need care to keep projects secure and reproducible.",
@@ -191,9 +432,44 @@
       [
         "NuGet documentation (Microsoft Learn)",
         "https://learn.microsoft.com/en-us/nuget/"
+      ],
+      [
+        "React documentation",
+        "https://react.dev/"
       ]
     ],
-    "minutes": 40
+    "minutes": 40,
+    "leadIn": "After visual studio & vs code debugging, this lesson moves to nuget & npm so you can apply the previous concept with more depth and better engineering judgment.",
+    "examples": [
+      {
+        "title": "Real-world example: NuGet & npm",
+        "text": "In developer tooling, teams use nuget & npm to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "nuget & npm",
+        "developer tooling",
+        "nuget & npm best practices",
+        "nuget & npm design patterns",
+        "nuget & npm trade-offs",
+        "nuget & npm implementation checklist"
+      ],
+      "links": [
+        [
+          "GitHub Docs",
+          "https://docs.github.com/"
+        ],
+        [
+          "OWASP",
+          "https://owasp.org/"
+        ],
+        [
+          "OWASP Top 10",
+          "https://owasp.org/www-project-top-ten/"
+        ]
+      ]
+    }
   },
   "environment-setup-and-configuration": {
     "overview": "The same code runs in development, test and production with different settings. Configuration keeps those differences out of the code and keeps secrets safe.",
@@ -215,9 +491,44 @@
       [
         "Configuration in ASP.NET Core (Microsoft Learn)",
         "https://learn.microsoft.com/en-us/aspnet/core/fundamentals/configuration/"
+      ],
+      [
+        ".NET documentation",
+        "https://learn.microsoft.com/en-us/dotnet/"
       ]
     ],
-    "minutes": 35
+    "minutes": 35,
+    "leadIn": "After nuget & npm, this lesson moves to environment setup & configuration so you can apply the previous concept with more depth and better engineering judgment.",
+    "examples": [
+      {
+        "title": "Real-world example: Environment setup & configuration",
+        "text": "In developer tooling, teams use environment setup & configuration to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "environment setup & configuration",
+        "developer tooling",
+        "environment setup & configuration best practices",
+        "environment setup & configuration design patterns",
+        "environment setup & configuration trade-offs",
+        "environment setup & configuration implementation checklist"
+      ],
+      "links": [
+        [
+          "GitHub Docs",
+          "https://docs.github.com/"
+        ],
+        [
+          "Azure Container Apps docs",
+          "https://learn.microsoft.com/en-us/azure/container-apps/"
+        ],
+        [
+          "Azure Key Vault documentation",
+          "https://learn.microsoft.com/en-us/azure/key-vault/"
+        ]
+      ]
+    }
   },
   "branching-strategies": {
     "overview": "A branching strategy is the team’s agreement on how changes flow into `main`. Simple trunk-based development with short branches suits most teams.",
@@ -239,9 +550,44 @@
       [
         "Pro Git: branching workflows",
         "https://git-scm.com/book/en/v2"
+      ],
+      [
+        "Git documentation",
+        "https://git-scm.com/doc"
       ]
     ],
-    "minutes": 35
+    "minutes": 35,
+    "leadIn": "This module begins with branching strategies, setting the foundation for everything that follows in git & collaboration. Focus on understanding the reasoning first, then map each idea to your project work.",
+    "examples": [
+      {
+        "title": "Real-world example: Branching strategies",
+        "text": "In git & collaboration, teams use branching strategies to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "branching strategies",
+        "git & collaboration",
+        "branching strategies best practices",
+        "branching strategies design patterns",
+        "branching strategies trade-offs",
+        "branching strategies implementation checklist"
+      ],
+      "links": [
+        [
+          "React documentation",
+          "https://react.dev/"
+        ],
+        [
+          "C# documentation",
+          "https://learn.microsoft.com/en-us/dotnet/csharp/"
+        ],
+        [
+          "Cloud Native Computing Foundation",
+          "https://www.cncf.io/"
+        ]
+      ]
+    }
   },
   "pull-requests-on-github": {
     "overview": "A good pull request makes review easy: it is small, explains the why and shows how it was tested.",
@@ -263,9 +609,44 @@
       [
         "Pull requests (GitHub Docs)",
         "https://docs.github.com/en/pull-requests"
+      ],
+      [
+        "Git documentation",
+        "https://git-scm.com/doc"
       ]
     ],
-    "minutes": 25
+    "minutes": 25,
+    "leadIn": "After branching strategies, this lesson moves to pull requests on github so you can apply the previous concept with more depth and better engineering judgment.",
+    "examples": [
+      {
+        "title": "Real-world example: Pull requests on GitHub",
+        "text": "In git & collaboration, teams use pull requests on github to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "pull requests on github",
+        "git & collaboration",
+        "pull requests on github best practices",
+        "pull requests on github design patterns",
+        "pull requests on github trade-offs",
+        "pull requests on github implementation checklist"
+      ],
+      "links": [
+        [
+          "GitHub Docs",
+          "https://docs.github.com/"
+        ],
+        [
+          "GitHub Actions documentation",
+          "https://docs.github.com/en/actions"
+        ],
+        [
+          "xUnit documentation",
+          "https://xunit.net/docs/getting-started/v2/getting-started"
+        ]
+      ]
+    }
   },
   "code-review": {
     "overview": "Reviewing code is a core engineering skill. A good reviewer finds real problems, explains them clearly and helps the author improve.",
@@ -287,9 +668,44 @@
       [
         "Reviewing changes in pull requests (GitHub Docs)",
         "https://docs.github.com/en/pull-requests"
+      ],
+      [
+        "xUnit documentation",
+        "https://xunit.net/docs/getting-started/v2/getting-started"
       ]
     ],
-    "minutes": 20
+    "minutes": 20,
+    "leadIn": "After pull requests on github, this lesson moves to code review so you can apply the previous concept with more depth and better engineering judgment.",
+    "examples": [
+      {
+        "title": "Real-world example: Code review",
+        "text": "In git & collaboration, teams use code review to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "code review",
+        "git & collaboration",
+        "code review best practices",
+        "code review design patterns",
+        "code review trade-offs",
+        "code review implementation checklist"
+      ],
+      "links": [
+        [
+          "Architecture Decision Records",
+          "https://adr.github.io/"
+        ],
+        [
+          "AWS Architecture Center",
+          "https://aws.amazon.com/architecture/"
+        ],
+        [
+          "Azure App Service documentation",
+          "https://learn.microsoft.com/en-us/azure/app-service/"
+        ]
+      ]
+    }
   },
   "resolving-conflicts": {
     "overview": "In a busy team, conflicts are normal. Resolving them with rebase or merge while keeping history readable is part of the job.",
@@ -311,9 +727,44 @@
       [
         "Pro Git: rebasing",
         "https://git-scm.com/book/en/v2"
+      ],
+      [
+        "xUnit documentation",
+        "https://xunit.net/docs/getting-started/v2/getting-started"
       ]
     ],
-    "minutes": 40
+    "minutes": 40,
+    "leadIn": "After code review, this lesson moves to resolving conflicts so you can apply the previous concept with more depth and better engineering judgment.",
+    "examples": [
+      {
+        "title": "Real-world example: Resolving conflicts",
+        "text": "In git & collaboration, teams use resolving conflicts to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "resolving conflicts",
+        "git & collaboration",
+        "resolving conflicts best practices",
+        "resolving conflicts design patterns",
+        "resolving conflicts trade-offs",
+        "resolving conflicts implementation checklist"
+      ],
+      "links": [
+        [
+          "Git documentation",
+          "https://git-scm.com/doc"
+        ],
+        [
+          "Architecture Decision Records",
+          "https://adr.github.io/"
+        ],
+        [
+          "AWS Architecture Center",
+          "https://aws.amazon.com/architecture/"
+        ]
+      ]
+    }
   },
   "ai-coding-assistants-in-the-editor": {
     "overview": "AI assistants in the editor complete code, explain it and answer questions in context. They can make you much faster, as long as you stay in charge.",
@@ -335,9 +786,44 @@
       [
         "GitHub Copilot documentation",
         "https://docs.github.com/en/copilot"
+      ],
+      [
+        "Entity Framework Core",
+        "https://learn.microsoft.com/en-us/ef/core/"
       ]
     ],
-    "minutes": 40
+    "minutes": 40,
+    "leadIn": "This module begins with ai coding assistants in the editor, setting the foundation for everything that follows in ai-assisted development. Focus on understanding the reasoning first, then map each idea to your project work.",
+    "examples": [
+      {
+        "title": "Real-world example: AI coding assistants in the editor",
+        "text": "In ai-assisted development, teams use ai coding assistants in the editor to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "ai coding assistants in the editor",
+        "ai-assisted development",
+        "ai coding assistants in the editor best practices",
+        "ai coding assistants in the editor design patterns",
+        "ai coding assistants in the editor trade-offs",
+        "ai coding assistants in the editor implementation checklist"
+      ],
+      "links": [
+        [
+          "Architecture Decision Records",
+          "https://adr.github.io/"
+        ],
+        [
+          "GitHub Docs",
+          "https://docs.github.com/"
+        ],
+        [
+          "Google Cloud Architecture Framework",
+          "https://cloud.google.com/architecture/framework"
+        ]
+      ]
+    }
   },
   "prompting-and-planning-tasks": {
     "overview": "Clear prompts get better results. Writing a short plan first, with the goal, constraints and acceptance criteria, works for AI tools and for people.",
@@ -359,9 +845,44 @@
       [
         "GitHub Copilot documentation",
         "https://docs.github.com/en/copilot"
+      ],
+      [
+        "Model Context Protocol",
+        "https://modelcontextprotocol.io/"
       ]
     ],
-    "minutes": 40
+    "minutes": 40,
+    "leadIn": "After ai coding assistants in the editor, this lesson moves to prompting and planning tasks so you can apply the previous concept with more depth and better engineering judgment.",
+    "examples": [
+      {
+        "title": "Real-world example: Prompting and planning tasks",
+        "text": "In ai-assisted development, teams use prompting and planning tasks to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "prompting and planning tasks",
+        "ai-assisted development",
+        "prompting and planning tasks best practices",
+        "prompting and planning tasks design patterns",
+        "prompting and planning tasks trade-offs",
+        "prompting and planning tasks implementation checklist"
+      ],
+      "links": [
+        [
+          "OpenAI API documentation",
+          "https://platform.openai.com/docs/overview"
+        ],
+        [
+          "OWASP",
+          "https://owasp.org/"
+        ],
+        [
+          "OWASP Top 10",
+          "https://owasp.org/www-project-top-ten/"
+        ]
+      ]
+    }
   },
   "reviewing-ai-generated-code": {
     "overview": "AI-generated code must meet the same bar as any other code. Reviewing it carefully, with tests, is how you catch subtle bugs and security problems.",
@@ -383,9 +904,44 @@
       [
         "OWASP Top 10",
         "https://owasp.org/www-project-top-ten/"
+      ],
+      [
+        "Entity Framework Core",
+        "https://learn.microsoft.com/en-us/ef/core/"
       ]
     ],
-    "minutes": 40
+    "minutes": 40,
+    "leadIn": "After prompting and planning tasks, this lesson moves to reviewing ai-generated code so you can apply the previous concept with more depth and better engineering judgment.",
+    "examples": [
+      {
+        "title": "Real-world example: Reviewing AI-generated code",
+        "text": "In ai-assisted development, teams use reviewing ai-generated code to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "reviewing ai-generated code",
+        "ai-assisted development",
+        "reviewing ai-generated code best practices",
+        "reviewing ai-generated code design patterns",
+        "reviewing ai-generated code trade-offs",
+        "reviewing ai-generated code implementation checklist"
+      ],
+      "links": [
+        [
+          "GitHub Docs",
+          "https://docs.github.com/"
+        ],
+        [
+          ".NET documentation",
+          "https://learn.microsoft.com/en-us/dotnet/"
+        ],
+        [
+          "Azure Key Vault documentation",
+          "https://learn.microsoft.com/en-us/azure/key-vault/"
+        ]
+      ]
+    }
   },
   "responsible-ai-use": {
     "overview": "Responsible AI use protects users, clients and your team. It covers privacy, licensing, honesty and accountability for what you ship.",
@@ -407,9 +963,44 @@
       [
         "Azure AI Content Safety (Microsoft Learn)",
         "https://learn.microsoft.com/en-us/azure/ai-services/content-safety/"
+      ],
+      [
+        "Model Context Protocol",
+        "https://modelcontextprotocol.io/"
       ]
     ],
-    "minutes": 40
+    "minutes": 40,
+    "leadIn": "After reviewing ai-generated code, this lesson moves to responsible ai use so you can apply the previous concept with more depth and better engineering judgment.",
+    "examples": [
+      {
+        "title": "Real-world example: Responsible AI use",
+        "text": "In ai-assisted development, teams use responsible ai use to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "responsible ai use",
+        "ai-assisted development",
+        "responsible ai use best practices",
+        "responsible ai use design patterns",
+        "responsible ai use trade-offs",
+        "responsible ai use implementation checklist"
+      ],
+      "links": [
+        [
+          "Azure Key Vault documentation",
+          "https://learn.microsoft.com/en-us/azure/key-vault/"
+        ],
+        [
+          "OpenAI API documentation",
+          "https://platform.openai.com/docs/overview"
+        ],
+        [
+          "OWASP Top 10",
+          "https://owasp.org/www-project-top-ten/"
+        ]
+      ]
+    }
   },
   "how-the-web-works": {
     "overview": "Knowing what happens between typing a URL and seeing a page helps you debug slow, broken and insecure web apps.",
@@ -431,9 +1022,44 @@
       [
         "HTTP (MDN Web Docs)",
         "https://developer.mozilla.org/en-US/docs/Web/HTTP"
+      ],
+      [
+        "ASP.NET Core documentation",
+        "https://learn.microsoft.com/en-us/aspnet/core/"
       ]
     ],
-    "minutes": 25
+    "minutes": 25,
+    "leadIn": "This module begins with how the web works, setting the foundation for everything that follows in web & apis with asp.net core. Focus on understanding the reasoning first, then map each idea to your project work.",
+    "examples": [
+      {
+        "title": "Real-world example: How the web works",
+        "text": "In web & apis with asp.net core, teams use how the web works to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "how the web works",
+        "web & apis with asp.net core",
+        "how the web works best practices",
+        "how the web works design patterns",
+        "how the web works trade-offs",
+        "how the web works implementation checklist"
+      ],
+      "links": [
+        [
+          "Azure App Service documentation",
+          "https://learn.microsoft.com/en-us/azure/app-service/"
+        ],
+        [
+          "OWASP Top 10",
+          "https://owasp.org/www-project-top-ten/"
+        ],
+        [
+          "Azure Container Apps docs",
+          "https://learn.microsoft.com/en-us/azure/container-apps/"
+        ]
+      ]
+    }
   },
   "http-and-rest": {
     "overview": "REST is a common style for designing HTTP APIs around resources. Consistent design makes APIs easy to learn and hard to misuse.",
@@ -455,9 +1081,44 @@
       [
         "Create web APIs with ASP.NET Core (Microsoft Learn)",
         "https://learn.microsoft.com/en-us/aspnet/core/web-api/"
+      ],
+      [
+        "The C4 model",
+        "https://c4model.com/"
       ]
     ],
-    "minutes": 20
+    "minutes": 20,
+    "leadIn": "After how the web works, this lesson moves to http & rest so you can apply the previous concept with more depth and better engineering judgment.",
+    "examples": [
+      {
+        "title": "Real-world example: HTTP & REST",
+        "text": "In web & apis with asp.net core, teams use http & rest to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "http & rest",
+        "web & apis with asp.net core",
+        "http & rest best practices",
+        "http & rest design patterns",
+        "http & rest trade-offs",
+        "http & rest implementation checklist"
+      ],
+      "links": [
+        [
+          "ASP.NET Core documentation",
+          "https://learn.microsoft.com/en-us/aspnet/core/"
+        ],
+        [
+          ".NET documentation",
+          "https://learn.microsoft.com/en-us/dotnet/"
+        ],
+        [
+          "Architecture Decision Records",
+          "https://adr.github.io/"
+        ]
+      ]
+    }
   },
   "asp-net-core-web-apis": {
     "overview": "ASP.NET Core is a fast, production-grade framework for web APIs. Its built-in dependency injection, validation and OpenAPI support help you build APIs properly.",
@@ -485,7 +1146,38 @@
         "https://learn.microsoft.com/en-us/aspnet/core/fundamentals/error-handling"
       ]
     ],
-    "minutes": 45
+    "minutes": 45,
+    "leadIn": "After http & rest, this lesson moves to asp.net core web apis so you can apply the previous concept with more depth and better engineering judgment.",
+    "examples": [
+      {
+        "title": "Real-world example: ASP.NET Core Web APIs",
+        "text": "In web & apis with asp.net core, teams use asp.net core web apis to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "asp.net core web apis",
+        "web & apis with asp.net core",
+        "asp.net core web apis best practices",
+        "asp.net core web apis design patterns",
+        "asp.net core web apis trade-offs",
+        "asp.net core web apis implementation checklist"
+      ],
+      "links": [
+        [
+          "ASP.NET Core documentation",
+          "https://learn.microsoft.com/en-us/aspnet/core/"
+        ],
+        [
+          "Entity Framework Core",
+          "https://learn.microsoft.com/en-us/ef/core/"
+        ],
+        [
+          "MDN Web Docs",
+          "https://developer.mozilla.org/en-US/"
+        ]
+      ]
+    }
   },
   "real-time-with-signalr": {
     "overview": "SignalR pushes updates from the server to clients instantly, for features such as live seat counts, chat and notifications.",
@@ -507,9 +1199,44 @@
       [
         "Introduction to SignalR (Microsoft Learn)",
         "https://learn.microsoft.com/en-us/aspnet/core/signalr/introduction"
+      ],
+      [
+        "ASP.NET Core documentation",
+        "https://learn.microsoft.com/en-us/aspnet/core/"
       ]
     ],
-    "minutes": 35
+    "minutes": 35,
+    "leadIn": "After asp.net core web apis, this lesson moves to real-time with signalr so you can apply the previous concept with more depth and better engineering judgment.",
+    "examples": [
+      {
+        "title": "Real-world example: Real-time with SignalR",
+        "text": "In web & apis with asp.net core, teams use real-time with signalr to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "real-time with signalr",
+        "web & apis with asp.net core",
+        "real-time with signalr best practices",
+        "real-time with signalr design patterns",
+        "real-time with signalr trade-offs",
+        "real-time with signalr implementation checklist"
+      ],
+      "links": [
+        [
+          ".NET documentation",
+          "https://learn.microsoft.com/en-us/dotnet/"
+        ],
+        [
+          "Azure App Service documentation",
+          "https://learn.microsoft.com/en-us/azure/app-service/"
+        ],
+        [
+          "OpenAI API documentation",
+          "https://platform.openai.com/docs/overview"
+        ]
+      ]
+    }
   },
   "authentication-basics": {
     "overview": "Authentication proves who a user is; authorisation decides what they can do. Getting both right protects your users and your data.",
@@ -531,9 +1258,44 @@
       [
         "Authentication in ASP.NET Core (Microsoft Learn)",
         "https://learn.microsoft.com/en-us/aspnet/core/security/authentication/"
+      ],
+      [
+        "ASP.NET Core documentation",
+        "https://learn.microsoft.com/en-us/aspnet/core/"
       ]
     ],
-    "minutes": 35
+    "minutes": 35,
+    "leadIn": "After real-time with signalr, this lesson moves to authentication basics so you can apply the previous concept with more depth and better engineering judgment.",
+    "examples": [
+      {
+        "title": "Real-world example: Authentication basics",
+        "text": "In web & apis with asp.net core, teams use authentication basics to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "authentication basics",
+        "web & apis with asp.net core",
+        "authentication basics best practices",
+        "authentication basics design patterns",
+        "authentication basics trade-offs",
+        "authentication basics implementation checklist"
+      ],
+      "links": [
+        [
+          "MDN Web Docs",
+          "https://developer.mozilla.org/en-US/"
+        ],
+        [
+          "OpenAI API documentation",
+          "https://platform.openai.com/docs/overview"
+        ],
+        [
+          "Azure AI Search documentation",
+          "https://learn.microsoft.com/en-us/azure/search/"
+        ]
+      ]
+    }
   },
   "sql-and-azure-sql": {
     "overview": "Azure SQL is a managed SQL Server database in the cloud. Writing good SQL and understanding indexes matters even when an ORM writes most queries for you.",
@@ -555,9 +1317,44 @@
       [
         "Azure SQL documentation (Microsoft Learn)",
         "https://learn.microsoft.com/en-us/azure/azure-sql/"
+      ],
+      [
+        "Azure AI Search documentation",
+        "https://learn.microsoft.com/en-us/azure/search/"
       ]
     ],
-    "minutes": 35
+    "minutes": 35,
+    "leadIn": "This module begins with sql & azure sql, setting the foundation for everything that follows in databases. Focus on understanding the reasoning first, then map each idea to your project work.",
+    "examples": [
+      {
+        "title": "Real-world example: SQL & Azure SQL",
+        "text": "In databases, teams use sql & azure sql to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "sql & azure sql",
+        "databases",
+        "sql & azure sql best practices",
+        "sql & azure sql design patterns",
+        "sql & azure sql trade-offs",
+        "sql & azure sql implementation checklist"
+      ],
+      "links": [
+        [
+          "Azure Architecture Center",
+          "https://learn.microsoft.com/en-us/azure/architecture/"
+        ],
+        [
+          "Azure Bicep documentation",
+          "https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/"
+        ],
+        [
+          "Azure Container Apps docs",
+          "https://learn.microsoft.com/en-us/azure/container-apps/"
+        ]
+      ]
+    }
   },
   "data-modelling": {
     "overview": "A strong data model reflects the real domain and protects data integrity. It is much harder to change once the app has users.",
@@ -579,9 +1376,44 @@
       [
         "SQL tutorial (PostgreSQL documentation)",
         "https://www.postgresql.org/docs/current/tutorial-sql.html"
+      ],
+      [
+        "Entity Framework Core",
+        "https://learn.microsoft.com/en-us/ef/core/"
       ]
     ],
-    "minutes": 40
+    "minutes": 40,
+    "leadIn": "After sql & azure sql, this lesson moves to data modelling so you can apply the previous concept with more depth and better engineering judgment.",
+    "examples": [
+      {
+        "title": "Real-world example: Data modelling",
+        "text": "In databases, teams use data modelling to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "data modelling",
+        "databases",
+        "data modelling best practices",
+        "data modelling design patterns",
+        "data modelling trade-offs",
+        "data modelling implementation checklist"
+      ],
+      "links": [
+        [
+          "Azure Key Vault documentation",
+          "https://learn.microsoft.com/en-us/azure/key-vault/"
+        ],
+        [
+          "GitHub Docs",
+          "https://docs.github.com/"
+        ],
+        [
+          "Architecture Decision Records",
+          "https://adr.github.io/"
+        ]
+      ]
+    }
   },
   "entity-framework-core": {
     "overview": "Entity Framework Core maps C# classes to database tables so that you can query with LINQ. It is productive, but you must understand the SQL it generates.",
@@ -603,9 +1435,44 @@
       [
         "Entity Framework Core (Microsoft Learn)",
         "https://learn.microsoft.com/en-us/ef/core/"
+      ],
+      [
+        ".NET documentation",
+        "https://learn.microsoft.com/en-us/dotnet/"
       ]
     ],
-    "minutes": 35
+    "minutes": 35,
+    "leadIn": "After data modelling, this lesson moves to entity framework core so you can apply the previous concept with more depth and better engineering judgment.",
+    "examples": [
+      {
+        "title": "Real-world example: Entity Framework Core",
+        "text": "In databases, teams use entity framework core to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "entity framework core",
+        "databases",
+        "entity framework core best practices",
+        "entity framework core design patterns",
+        "entity framework core trade-offs",
+        "entity framework core implementation checklist"
+      ],
+      "links": [
+        [
+          "C# documentation",
+          "https://learn.microsoft.com/en-us/dotnet/csharp/"
+        ],
+        [
+          "Docker Docs",
+          "https://docs.docker.com/"
+        ],
+        [
+          "Git documentation",
+          "https://git-scm.com/doc"
+        ]
+      ]
+    }
   },
   "migrations": {
     "overview": "Migrations version your database schema alongside your code, so that every environment can be built and upgraded the same way.",
@@ -627,9 +1494,44 @@
       [
         "Migrations overview (Microsoft Learn)",
         "https://learn.microsoft.com/en-us/ef/core/managing-schemas/migrations/"
+      ],
+      [
+        "React documentation",
+        "https://react.dev/"
       ]
     ],
-    "minutes": 40
+    "minutes": 40,
+    "leadIn": "After entity framework core, this lesson moves to migrations so you can apply the previous concept with more depth and better engineering judgment.",
+    "examples": [
+      {
+        "title": "Real-world example: Migrations",
+        "text": "In databases, teams use migrations to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "migrations",
+        "databases",
+        "migrations best practices",
+        "migrations design patterns",
+        "migrations trade-offs",
+        "migrations implementation checklist"
+      ],
+      "links": [
+        [
+          "Entity Framework Core",
+          "https://learn.microsoft.com/en-us/ef/core/"
+        ],
+        [
+          "Kubernetes documentation",
+          "https://kubernetes.io/docs/home/"
+        ],
+        [
+          "Martin Fowler",
+          "https://martinfowler.com/"
+        ]
+      ]
+    }
   },
   "unit-and-integration-tests-with-xunit": {
     "overview": "Unit tests check small pieces of logic quickly; integration tests check that pieces work together. You need both to change code with confidence.",
@@ -657,7 +1559,38 @@
         "https://learn.microsoft.com/en-us/aspnet/core/test/integration-tests"
       ]
     ],
-    "minutes": 35
+    "minutes": 35,
+    "leadIn": "This module begins with unit & integration tests with xunit, setting the foundation for everything that follows in testing & quality. Focus on understanding the reasoning first, then map each idea to your project work.",
+    "examples": [
+      {
+        "title": "Real-world example: Unit & integration tests with xUnit",
+        "text": "In testing & quality, teams use unit & integration tests with xunit to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "unit & integration tests with xunit",
+        "testing & quality",
+        "unit & integration tests with xunit best practices",
+        "unit & integration tests with xunit design patterns",
+        "unit & integration tests with xunit trade-offs",
+        "unit & integration tests with xunit implementation checklist"
+      ],
+      "links": [
+        [
+          "xUnit documentation",
+          "https://xunit.net/docs/getting-started/v2/getting-started"
+        ],
+        [
+          "ASP.NET Core documentation",
+          "https://learn.microsoft.com/en-us/aspnet/core/"
+        ],
+        [
+          "Entity Framework Core",
+          "https://learn.microsoft.com/en-us/ef/core/"
+        ]
+      ]
+    }
   },
   "linting-and-formatting": {
     "overview": "Linters and formatters catch mistakes and end style debates automatically, so reviews can focus on what matters.",
@@ -679,9 +1612,44 @@
       [
         "Code analysis in .NET (Microsoft Learn)",
         "https://learn.microsoft.com/en-us/dotnet/fundamentals/code-analysis/overview"
+      ],
+      [
+        "GitHub Docs",
+        "https://docs.github.com/"
       ]
     ],
-    "minutes": 40
+    "minutes": 40,
+    "leadIn": "After unit & integration tests with xunit, this lesson moves to linting & formatting so you can apply the previous concept with more depth and better engineering judgment.",
+    "examples": [
+      {
+        "title": "Real-world example: Linting & formatting",
+        "text": "In testing & quality, teams use linting & formatting to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "linting & formatting",
+        "testing & quality",
+        "linting & formatting best practices",
+        "linting & formatting design patterns",
+        "linting & formatting trade-offs",
+        "linting & formatting implementation checklist"
+      ],
+      "links": [
+        [
+          "xUnit documentation",
+          "https://xunit.net/docs/getting-started/v2/getting-started"
+        ],
+        [
+          ".NET documentation",
+          "https://learn.microsoft.com/en-us/dotnet/"
+        ],
+        [
+          "Azure Load Testing docs",
+          "https://learn.microsoft.com/en-us/azure/load-testing/"
+        ]
+      ]
+    }
   },
   "test-driven-habits": {
     "overview": "Writing a failing test first clarifies what you are building and gives you a safety net as you go. Even if you do not always work test-first, the habit improves design.",
@@ -703,9 +1671,44 @@
       [
         "Testing in .NET (Microsoft Learn)",
         "https://learn.microsoft.com/en-us/dotnet/core/testing/"
+      ],
+      [
+        "The C4 model",
+        "https://c4model.com/"
       ]
     ],
-    "minutes": 35
+    "minutes": 35,
+    "leadIn": "After linting & formatting, this lesson moves to test-driven habits so you can apply the previous concept with more depth and better engineering judgment.",
+    "examples": [
+      {
+        "title": "Real-world example: Test-driven habits",
+        "text": "In testing & quality, teams use test-driven habits to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "test-driven habits",
+        "testing & quality",
+        "test-driven habits best practices",
+        "test-driven habits design patterns",
+        "test-driven habits trade-offs",
+        "test-driven habits implementation checklist"
+      ],
+      "links": [
+        [
+          "xUnit documentation",
+          "https://xunit.net/docs/getting-started/v2/getting-started"
+        ],
+        [
+          "Architecture Decision Records",
+          "https://adr.github.io/"
+        ],
+        [
+          "Azure Architecture Center",
+          "https://learn.microsoft.com/en-us/azure/architecture/"
+        ]
+      ]
+    }
   },
   "github-actions-basics": {
     "overview": "GitHub Actions runs automated workflows when things happen in your repository, such as a push or a pull request. It is the foundation of CI.",
@@ -727,9 +1730,44 @@
       [
         "GitHub Actions documentation",
         "https://docs.github.com/en/actions"
+      ],
+      [
+        "Git documentation",
+        "https://git-scm.com/doc"
       ]
     ],
-    "minutes": 40
+    "minutes": 40,
+    "leadIn": "This module begins with github actions basics, setting the foundation for everything that follows in continuous integration. Focus on understanding the reasoning first, then map each idea to your project work.",
+    "examples": [
+      {
+        "title": "Real-world example: GitHub Actions basics",
+        "text": "In continuous integration, teams use github actions basics to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "github actions basics",
+        "continuous integration",
+        "github actions basics best practices",
+        "github actions basics design patterns",
+        "github actions basics trade-offs",
+        "github actions basics implementation checklist"
+      ],
+      "links": [
+        [
+          "Model Context Protocol",
+          "https://modelcontextprotocol.io/"
+        ],
+        [
+          "xUnit documentation",
+          "https://xunit.net/docs/getting-started/v2/getting-started"
+        ],
+        [
+          "Azure OpenAI Service docs",
+          "https://learn.microsoft.com/en-us/azure/ai-services/openai/"
+        ]
+      ]
+    }
   },
   "running-tests-on-every-pull-request": {
     "overview": "Running tests on every pull request means problems are caught before merge, not after. Fast, reliable CI is what lets teams move quickly.",
@@ -751,9 +1789,44 @@
       [
         "GitHub Actions documentation",
         "https://docs.github.com/en/actions"
+      ],
+      [
+        "xUnit documentation",
+        "https://xunit.net/docs/getting-started/v2/getting-started"
       ]
     ],
-    "minutes": 45
+    "minutes": 45,
+    "leadIn": "After github actions basics, this lesson moves to running tests on every pull request so you can apply the previous concept with more depth and better engineering judgment.",
+    "examples": [
+      {
+        "title": "Real-world example: Running tests on every pull request",
+        "text": "In continuous integration, teams use running tests on every pull request to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "running tests on every pull request",
+        "continuous integration",
+        "running tests on every pull request best practices",
+        "running tests on every pull request design patterns",
+        "running tests on every pull request trade-offs",
+        "running tests on every pull request implementation checklist"
+      ],
+      "links": [
+        [
+          "Entity Framework Core",
+          "https://learn.microsoft.com/en-us/ef/core/"
+        ],
+        [
+          "Model Context Protocol",
+          "https://modelcontextprotocol.io/"
+        ],
+        [
+          "React documentation",
+          "https://react.dev/"
+        ]
+      ]
+    }
   },
   "branch-protection-and-required-checks": {
     "overview": "Branch protection makes the rules real: no merging without passing checks and a review. It turns good intentions into a guarantee.",
@@ -775,9 +1848,44 @@
       [
         "Pull requests (GitHub Docs)",
         "https://docs.github.com/en/pull-requests"
+      ],
+      [
+        "Git documentation",
+        "https://git-scm.com/doc"
       ]
     ],
-    "minutes": 20
+    "minutes": 20,
+    "leadIn": "After running tests on every pull request, this lesson moves to branch protection & required checks so you can apply the previous concept with more depth and better engineering judgment.",
+    "examples": [
+      {
+        "title": "Real-world example: Branch protection & required checks",
+        "text": "In continuous integration, teams use branch protection & required checks to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "branch protection & required checks",
+        "continuous integration",
+        "branch protection & required checks best practices",
+        "branch protection & required checks design patterns",
+        "branch protection & required checks trade-offs",
+        "branch protection & required checks implementation checklist"
+      ],
+      "links": [
+        [
+          "GitHub Docs",
+          "https://docs.github.com/"
+        ],
+        [
+          "React documentation",
+          "https://react.dev/"
+        ],
+        [
+          "xUnit documentation",
+          "https://xunit.net/docs/getting-started/v2/getting-started"
+        ]
+      ]
+    }
   },
   "typescript-essentials": {
     "overview": "TypeScript adds types to JavaScript, catching mistakes before the code runs. It makes large front ends safer to change.",
@@ -799,9 +1907,44 @@
       [
         "TypeScript documentation",
         "https://www.typescriptlang.org/docs/"
+      ],
+      [
+        ".NET documentation",
+        "https://learn.microsoft.com/en-us/dotnet/"
       ]
     ],
-    "minutes": 20
+    "minutes": 20,
+    "leadIn": "This module begins with typescript essentials, setting the foundation for everything that follows in react with typescript. Focus on understanding the reasoning first, then map each idea to your project work.",
+    "examples": [
+      {
+        "title": "Real-world example: TypeScript essentials",
+        "text": "In react with typescript, teams use typescript essentials to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "typescript essentials",
+        "react with typescript",
+        "typescript essentials best practices",
+        "typescript essentials design patterns",
+        "typescript essentials trade-offs",
+        "typescript essentials implementation checklist"
+      ],
+      "links": [
+        [
+          "MDN Web Docs",
+          "https://developer.mozilla.org/en-US/"
+        ],
+        [
+          "Entity Framework Core",
+          "https://learn.microsoft.com/en-us/ef/core/"
+        ],
+        [
+          "OpenAI API documentation",
+          "https://platform.openai.com/docs/overview"
+        ]
+      ]
+    }
   },
   "components-props-and-state": {
     "overview": "React builds interfaces from components that receive props and manage state. Thinking in components keeps complex screens manageable.",
@@ -823,9 +1966,44 @@
       [
         "Learn React (react.dev)",
         "https://react.dev/learn"
+      ],
+      [
+        "TypeScript Handbook",
+        "https://www.typescriptlang.org/docs/"
       ]
     ],
-    "minutes": 40
+    "minutes": 40,
+    "leadIn": "After typescript essentials, this lesson moves to components, props & state so you can apply the previous concept with more depth and better engineering judgment.",
+    "examples": [
+      {
+        "title": "Real-world example: Components, props & state",
+        "text": "In react with typescript, teams use components, props & state to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "components, props & state",
+        "react with typescript",
+        "components, props & state best practices",
+        "components, props & state design patterns",
+        "components, props & state trade-offs",
+        "components, props & state implementation checklist"
+      ],
+      "links": [
+        [
+          "React documentation",
+          "https://react.dev/"
+        ],
+        [
+          "Azure AI Search documentation",
+          "https://learn.microsoft.com/en-us/azure/search/"
+        ],
+        [
+          "Azure Kubernetes Service docs",
+          "https://learn.microsoft.com/en-us/azure/aks/"
+        ]
+      ]
+    }
   },
   "calling-apis-and-handling-errors": {
     "overview": "Front ends must handle slow, failed and empty responses gracefully. Users judge your app by how it behaves when things go wrong.",
@@ -853,7 +2031,38 @@
         "https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch"
       ]
     ],
-    "minutes": 45
+    "minutes": 45,
+    "leadIn": "After components, props & state, this lesson moves to calling apis & handling errors so you can apply the previous concept with more depth and better engineering judgment.",
+    "examples": [
+      {
+        "title": "Real-world example: Calling APIs & handling errors",
+        "text": "In react with typescript, teams use calling apis & handling errors to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "calling apis & handling errors",
+        "react with typescript",
+        "calling apis & handling errors best practices",
+        "calling apis & handling errors design patterns",
+        "calling apis & handling errors trade-offs",
+        "calling apis & handling errors implementation checklist"
+      ],
+      "links": [
+        [
+          "React documentation",
+          "https://react.dev/"
+        ],
+        [
+          "TypeScript Handbook",
+          "https://www.typescriptlang.org/docs/"
+        ],
+        [
+          "ASP.NET Core documentation",
+          "https://learn.microsoft.com/en-us/aspnet/core/"
+        ]
+      ]
+    }
   },
   "accessibility-in-practice": {
     "overview": "Accessibility in a real app means forms, dialogs and dynamic updates work for keyboard and screen-reader users. It is also often a legal requirement.",
@@ -881,7 +2090,38 @@
         "https://www.w3.org/WAI/fundamentals/"
       ]
     ],
-    "minutes": 40
+    "minutes": 40,
+    "leadIn": "After calling apis & handling errors, this lesson moves to accessibility in practice so you can apply the previous concept with more depth and better engineering judgment.",
+    "examples": [
+      {
+        "title": "Real-world example: Accessibility in practice",
+        "text": "In react with typescript, teams use accessibility in practice to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "accessibility in practice",
+        "react with typescript",
+        "accessibility in practice best practices",
+        "accessibility in practice design patterns",
+        "accessibility in practice trade-offs",
+        "accessibility in practice implementation checklist"
+      ],
+      "links": [
+        [
+          "Azure App Service documentation",
+          "https://learn.microsoft.com/en-us/azure/app-service/"
+        ],
+        [
+          "Azure Key Vault documentation",
+          "https://learn.microsoft.com/en-us/azure/key-vault/"
+        ],
+        [
+          "GitHub Actions documentation",
+          "https://docs.github.com/en/actions"
+        ]
+      ]
+    }
   },
   "deploying-to-azure-app-service": {
     "overview": "Azure App Service runs web apps without you managing servers. It is a simple, production-ready first home for an API and front end.",
@@ -903,9 +2143,44 @@
       [
         "Azure App Service documentation (Microsoft Learn)",
         "https://learn.microsoft.com/en-us/azure/app-service/"
+      ],
+      [
+        ".NET documentation",
+        "https://learn.microsoft.com/en-us/dotnet/"
       ]
     ],
-    "minutes": 35
+    "minutes": 35,
+    "leadIn": "This module begins with deploying to azure app service, setting the foundation for everything that follows in cloud basics on azure. Focus on understanding the reasoning first, then map each idea to your project work.",
+    "examples": [
+      {
+        "title": "Real-world example: Deploying to Azure App Service",
+        "text": "In cloud basics on azure, teams use deploying to azure app service to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "deploying to azure app service",
+        "cloud basics on azure",
+        "deploying to azure app service best practices",
+        "deploying to azure app service design patterns",
+        "deploying to azure app service trade-offs",
+        "deploying to azure app service implementation checklist"
+      ],
+      "links": [
+        [
+          "Azure Container Apps docs",
+          "https://learn.microsoft.com/en-us/azure/container-apps/"
+        ],
+        [
+          "MDN Web Docs",
+          "https://developer.mozilla.org/en-US/"
+        ],
+        [
+          "Azure Architecture Center",
+          "https://learn.microsoft.com/en-us/azure/architecture/"
+        ]
+      ]
+    }
   },
   "environments-and-configuration": {
     "overview": "Staging and production should run the same code with different configuration. Keeping configuration outside the code makes releases predictable.",
@@ -927,9 +2202,44 @@
       [
         "Configuration in ASP.NET Core (Microsoft Learn)",
         "https://learn.microsoft.com/en-us/aspnet/core/fundamentals/configuration/"
+      ],
+      [
+        "GitHub Actions documentation",
+        "https://docs.github.com/en/actions"
       ]
     ],
-    "minutes": 40
+    "minutes": 40,
+    "leadIn": "After deploying to azure app service, this lesson moves to environments & configuration so you can apply the previous concept with more depth and better engineering judgment.",
+    "examples": [
+      {
+        "title": "Real-world example: Environments & configuration",
+        "text": "In cloud basics on azure, teams use environments & configuration to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "environments & configuration",
+        "cloud basics on azure",
+        "environments & configuration best practices",
+        "environments & configuration design patterns",
+        "environments & configuration trade-offs",
+        "environments & configuration implementation checklist"
+      ],
+      "links": [
+        [
+          "Azure Architecture Center",
+          "https://learn.microsoft.com/en-us/azure/architecture/"
+        ],
+        [
+          "Azure Bicep documentation",
+          "https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/"
+        ],
+        [
+          "Azure Key Vault documentation",
+          "https://learn.microsoft.com/en-us/azure/key-vault/"
+        ]
+      ]
+    }
   },
   "deploying-from-github-actions": {
     "overview": "Deploying from a pipeline makes every release repeatable and traceable. Nobody should need to deploy from their own machine.",
@@ -951,9 +2261,44 @@
       [
         "Using environments for deployment (GitHub Docs)",
         "https://docs.github.com/en/actions/deployment/targeting-different-environments/using-environments-for-deployment"
+      ],
+      [
+        "ASP.NET Core documentation",
+        "https://learn.microsoft.com/en-us/aspnet/core/"
       ]
     ],
-    "minutes": 35
+    "minutes": 35,
+    "leadIn": "After environments & configuration, this lesson moves to deploying from github actions so you can apply the previous concept with more depth and better engineering judgment.",
+    "examples": [
+      {
+        "title": "Real-world example: Deploying from GitHub Actions",
+        "text": "In cloud basics on azure, teams use deploying from github actions to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "deploying from github actions",
+        "cloud basics on azure",
+        "deploying from github actions best practices",
+        "deploying from github actions design patterns",
+        "deploying from github actions trade-offs",
+        "deploying from github actions implementation checklist"
+      ],
+      "links": [
+        [
+          "GitHub Actions documentation",
+          "https://docs.github.com/en/actions"
+        ],
+        [
+          "GitHub Docs",
+          "https://docs.github.com/"
+        ],
+        [
+          "Azure Bicep documentation",
+          "https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/"
+        ]
+      ]
+    }
   },
   "logs-and-application-insights": {
     "overview": "Once your app is live, logs and telemetry are how you know what it is doing. Application Insights collects requests, errors and dependencies for you.",
@@ -975,9 +2320,44 @@
       [
         "Application Insights overview (Microsoft Learn)",
         "https://learn.microsoft.com/en-us/azure/azure-monitor/app/app-insights-overview"
+      ],
+      [
+        "Azure Monitor documentation",
+        "https://learn.microsoft.com/en-us/azure/azure-monitor/"
       ]
     ],
-    "minutes": 40
+    "minutes": 40,
+    "leadIn": "After deploying from github actions, this lesson moves to logs & application insights so you can apply the previous concept with more depth and better engineering judgment.",
+    "examples": [
+      {
+        "title": "Real-world example: Logs & Application Insights",
+        "text": "In cloud basics on azure, teams use logs & application insights to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "logs & application insights",
+        "cloud basics on azure",
+        "logs & application insights best practices",
+        "logs & application insights design patterns",
+        "logs & application insights trade-offs",
+        "logs & application insights implementation checklist"
+      ],
+      "links": [
+        [
+          "Azure App Service documentation",
+          "https://learn.microsoft.com/en-us/azure/app-service/"
+        ],
+        [
+          "Azure Architecture Center",
+          "https://learn.microsoft.com/en-us/azure/architecture/"
+        ],
+        [
+          "Azure Bicep documentation",
+          "https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/"
+        ]
+      ]
+    }
   },
   "coding-agents-github-copilot-claude-code-openai-codex-and-cursor": {
     "overview": "Coding agents go beyond completions: they read a codebase, plan, edit many files and run commands. Knowing what each tool does well helps you choose the right one.",
@@ -1013,7 +2393,38 @@
         "https://docs.cursor.com/"
       ]
     ],
-    "minutes": 35
+    "minutes": 35,
+    "leadIn": "This module begins with coding agents: github copilot, claude code, openai codex & cursor, setting the foundation for everything that follows in coding agents. Focus on understanding the reasoning first, then map each idea to your project work.",
+    "examples": [
+      {
+        "title": "Real-world example: Coding agents: GitHub Copilot, Claude Code, OpenAI Codex & Cursor",
+        "text": "In coding agents, teams use coding agents: github copilot, claude code, openai codex & cursor to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "coding agents: github copilot, claude code, openai codex & cursor",
+        "coding agents",
+        "coding agents: github copilot, claude code, openai codex & cursor best practices",
+        "coding agents: github copilot, claude code, openai codex & cursor design patterns",
+        "coding agents: github copilot, claude code, openai codex & cursor trade-offs",
+        "coding agents: github copilot, claude code, openai codex & cursor implementation checklist"
+      ],
+      "links": [
+        [
+          "GitHub Docs",
+          "https://docs.github.com/"
+        ],
+        [
+          "Azure OpenAI Service docs",
+          "https://learn.microsoft.com/en-us/azure/ai-services/openai/"
+        ],
+        [
+          "Model Context Protocol",
+          "https://modelcontextprotocol.io/"
+        ]
+      ]
+    }
   },
   "delegating-a-ticket-to-an-agent": {
     "overview": "Delegating to an agent works like delegating to a new teammate: clear scope, acceptance criteria and a way to check the result.",
@@ -1035,9 +2446,44 @@
       [
         "GitHub Issues (GitHub Docs)",
         "https://docs.github.com/en/issues"
+      ],
+      [
+        "xUnit documentation",
+        "https://xunit.net/docs/getting-started/v2/getting-started"
       ]
     ],
-    "minutes": 20
+    "minutes": 20,
+    "leadIn": "After coding agents: github copilot, claude code, openai codex & cursor, this lesson moves to delegating a ticket to an agent so you can apply the previous concept with more depth and better engineering judgment.",
+    "examples": [
+      {
+        "title": "Real-world example: Delegating a ticket to an agent",
+        "text": "In coding agents, teams use delegating a ticket to an agent to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "delegating a ticket to an agent",
+        "coding agents",
+        "delegating a ticket to an agent best practices",
+        "delegating a ticket to an agent design patterns",
+        "delegating a ticket to an agent trade-offs",
+        "delegating a ticket to an agent implementation checklist"
+      ],
+      "links": [
+        [
+          "GitHub Docs",
+          "https://docs.github.com/"
+        ],
+        [
+          "Model Context Protocol",
+          "https://modelcontextprotocol.io/"
+        ],
+        [
+          "OpenAI API documentation",
+          "https://platform.openai.com/docs/overview"
+        ]
+      ]
+    }
   },
   "agent-instruction-files-and-context": {
     "overview": "Instruction files such as AGENTS.md tell coding agents how to build, test and style your project. Good instructions make every agent run better.",
@@ -1059,9 +2505,44 @@
       [
         "AGENTS.md",
         "https://agents.md/"
+      ],
+      [
+        "React documentation",
+        "https://react.dev/"
       ]
     ],
-    "minutes": 40
+    "minutes": 40,
+    "leadIn": "After delegating a ticket to an agent, this lesson moves to agent instruction files & context so you can apply the previous concept with more depth and better engineering judgment.",
+    "examples": [
+      {
+        "title": "Real-world example: Agent instruction files & context",
+        "text": "In coding agents, teams use agent instruction files & context to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "agent instruction files & context",
+        "coding agents",
+        "agent instruction files & context best practices",
+        "agent instruction files & context design patterns",
+        "agent instruction files & context trade-offs",
+        "agent instruction files & context implementation checklist"
+      ],
+      "links": [
+        [
+          "Azure OpenAI Service docs",
+          "https://learn.microsoft.com/en-us/azure/ai-services/openai/"
+        ],
+        [
+          "GitHub Docs",
+          "https://docs.github.com/"
+        ],
+        [
+          "Model Context Protocol",
+          "https://modelcontextprotocol.io/"
+        ]
+      ]
+    }
   },
   "reviewing-agent-pull-requests": {
     "overview": "Agent pull requests need the same review as any other. Because agents change many files quickly, a structured review matters even more.",
@@ -1083,9 +2564,44 @@
       [
         "Reviewing changes in pull requests (GitHub Docs)",
         "https://docs.github.com/en/pull-requests"
+      ],
+      [
+        "Azure OpenAI Service docs",
+        "https://learn.microsoft.com/en-us/azure/ai-services/openai/"
       ]
     ],
-    "minutes": 20
+    "minutes": 20,
+    "leadIn": "After agent instruction files & context, this lesson moves to reviewing agent pull requests so you can apply the previous concept with more depth and better engineering judgment.",
+    "examples": [
+      {
+        "title": "Real-world example: Reviewing agent pull requests",
+        "text": "In coding agents, teams use reviewing agent pull requests to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "reviewing agent pull requests",
+        "coding agents",
+        "reviewing agent pull requests best practices",
+        "reviewing agent pull requests design patterns",
+        "reviewing agent pull requests trade-offs",
+        "reviewing agent pull requests implementation checklist"
+      ],
+      "links": [
+        [
+          "GitHub Docs",
+          "https://docs.github.com/"
+        ],
+        [
+          "OpenAI API documentation",
+          "https://platform.openai.com/docs/overview"
+        ],
+        [
+          "React documentation",
+          "https://react.dev/"
+        ]
+      ]
+    }
   },
   "how-llms-work": {
     "overview": "Large language models predict the next token based on patterns learned from huge amounts of text. Understanding this explains both their strengths and their failures.",
@@ -1107,9 +2623,44 @@
       [
         "Azure OpenAI documentation (Microsoft Learn)",
         "https://learn.microsoft.com/en-us/azure/ai-services/openai/"
+      ],
+      [
+        "Entity Framework Core",
+        "https://learn.microsoft.com/en-us/ef/core/"
       ]
     ],
-    "minutes": 20
+    "minutes": 20,
+    "leadIn": "This module begins with how llms work, setting the foundation for everything that follows in building with llms. Focus on understanding the reasoning first, then map each idea to your project work.",
+    "examples": [
+      {
+        "title": "Real-world example: How LLMs work",
+        "text": "In building with llms, teams use how llms work to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "how llms work",
+        "building with llms",
+        "how llms work best practices",
+        "how llms work design patterns",
+        "how llms work trade-offs",
+        "how llms work implementation checklist"
+      ],
+      "links": [
+        [
+          "AWS Architecture Center",
+          "https://aws.amazon.com/architecture/"
+        ],
+        [
+          "OpenAI API documentation",
+          "https://platform.openai.com/docs/overview"
+        ],
+        [
+          "React documentation",
+          "https://react.dev/"
+        ]
+      ]
+    }
   },
   "azure-openai-apis-and-tool-calling": {
     "overview": "The Azure OpenAI APIs let your app call models securely. Tool calling lets the model ask your code to look things up or take actions.",
@@ -1131,9 +2682,44 @@
       [
         "Function calling with Azure OpenAI (Microsoft Learn)",
         "https://learn.microsoft.com/en-us/azure/ai-services/openai/how-to/function-calling"
+      ],
+      [
+        "Entity Framework Core",
+        "https://learn.microsoft.com/en-us/ef/core/"
       ]
     ],
-    "minutes": 35
+    "minutes": 35,
+    "leadIn": "After how llms work, this lesson moves to azure openai apis & tool calling so you can apply the previous concept with more depth and better engineering judgment.",
+    "examples": [
+      {
+        "title": "Real-world example: Azure OpenAI APIs & tool calling",
+        "text": "In building with llms, teams use azure openai apis & tool calling to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "azure openai apis & tool calling",
+        "building with llms",
+        "azure openai apis & tool calling best practices",
+        "azure openai apis & tool calling design patterns",
+        "azure openai apis & tool calling trade-offs",
+        "azure openai apis & tool calling implementation checklist"
+      ],
+      "links": [
+        [
+          "Azure OpenAI Service docs",
+          "https://learn.microsoft.com/en-us/azure/ai-services/openai/"
+        ],
+        [
+          "GitHub Docs",
+          "https://docs.github.com/"
+        ],
+        [
+          ".NET documentation",
+          "https://learn.microsoft.com/en-us/dotnet/"
+        ]
+      ]
+    }
   },
   "embeddings-and-azure-ai-search": {
     "overview": "Embeddings turn text into vectors so that you can find passages by meaning, not just keywords. Azure AI Search stores and searches them at scale.",
@@ -1161,7 +2747,38 @@
         "https://learn.microsoft.com/en-us/azure/search/"
       ]
     ],
-    "minutes": 20
+    "minutes": 20,
+    "leadIn": "After azure openai apis & tool calling, this lesson moves to embeddings & azure ai search so you can apply the previous concept with more depth and better engineering judgment.",
+    "examples": [
+      {
+        "title": "Real-world example: Embeddings & Azure AI Search",
+        "text": "In building with llms, teams use embeddings & azure ai search to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "embeddings & azure ai search",
+        "building with llms",
+        "embeddings & azure ai search best practices",
+        "embeddings & azure ai search design patterns",
+        "embeddings & azure ai search trade-offs",
+        "embeddings & azure ai search implementation checklist"
+      ],
+      "links": [
+        [
+          "Azure OpenAI Service docs",
+          "https://learn.microsoft.com/en-us/azure/ai-services/openai/"
+        ],
+        [
+          "Azure App Service documentation",
+          "https://learn.microsoft.com/en-us/azure/app-service/"
+        ],
+        [
+          "Azure Architecture Center",
+          "https://learn.microsoft.com/en-us/azure/architecture/"
+        ]
+      ]
+    }
   },
   "intro-to-rag": {
     "overview": "Retrieval-augmented generation (RAG) gives the model relevant passages from your own data so that answers are grounded and can cite sources.",
@@ -1183,9 +2800,44 @@
       [
         "RAG in Azure AI Search (Microsoft Learn)",
         "https://learn.microsoft.com/en-us/azure/search/retrieval-augmented-generation-overview"
+      ],
+      [
+        "xUnit documentation",
+        "https://xunit.net/docs/getting-started/v2/getting-started"
       ]
     ],
-    "minutes": 40
+    "minutes": 40,
+    "leadIn": "After embeddings & azure ai search, this lesson moves to intro to rag so you can apply the previous concept with more depth and better engineering judgment.",
+    "examples": [
+      {
+        "title": "Real-world example: Intro to RAG",
+        "text": "In building with llms, teams use intro to rag to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "intro to rag",
+        "building with llms",
+        "intro to rag best practices",
+        "intro to rag design patterns",
+        "intro to rag trade-offs",
+        "intro to rag implementation checklist"
+      ],
+      "links": [
+        [
+          "Azure OpenAI Service docs",
+          "https://learn.microsoft.com/en-us/azure/ai-services/openai/"
+        ],
+        [
+          "OpenAI API documentation",
+          "https://platform.openai.com/docs/overview"
+        ],
+        [
+          "GitHub Actions documentation",
+          "https://docs.github.com/en/actions"
+        ]
+      ]
+    }
   },
   "what-mcp-is": {
     "overview": "The Model Context Protocol (MCP) is an open standard for connecting AI applications to tools and data. One MCP server can serve many different agents.",
@@ -1207,9 +2859,44 @@
       [
         "Model Context Protocol",
         "https://modelcontextprotocol.io/"
+      ],
+      [
+        "GitHub Docs",
+        "https://docs.github.com/"
       ]
     ],
-    "minutes": 45
+    "minutes": 45,
+    "leadIn": "This module begins with what mcp is, setting the foundation for everything that follows in intro to mcp. Focus on understanding the reasoning first, then map each idea to your project work.",
+    "examples": [
+      {
+        "title": "Real-world example: What MCP is",
+        "text": "In intro to mcp, teams use what mcp is to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "what mcp is",
+        "intro to mcp",
+        "what mcp is best practices",
+        "what mcp is design patterns",
+        "what mcp is trade-offs",
+        "what mcp is implementation checklist"
+      ],
+      "links": [
+        [
+          "Azure App Service documentation",
+          "https://learn.microsoft.com/en-us/azure/app-service/"
+        ],
+        [
+          "Azure OpenAI Service docs",
+          "https://learn.microsoft.com/en-us/azure/ai-services/openai/"
+        ],
+        [
+          "GitHub Actions documentation",
+          "https://docs.github.com/en/actions"
+        ]
+      ]
+    }
   },
   "connecting-an-agent-to-mcp-servers": {
     "overview": "Connecting an agent to MCP servers gives it real abilities, such as reading issues or querying a database. Configuration and trust are the key decisions.",
@@ -1231,9 +2918,44 @@
       [
         "Model Context Protocol",
         "https://modelcontextprotocol.io/"
+      ],
+      [
+        "Microsoft Entra ID documentation",
+        "https://learn.microsoft.com/en-us/entra/identity/"
       ]
     ],
-    "minutes": 35
+    "minutes": 35,
+    "leadIn": "After what mcp is, this lesson moves to connecting an agent to mcp servers so you can apply the previous concept with more depth and better engineering judgment.",
+    "examples": [
+      {
+        "title": "Real-world example: Connecting an agent to MCP servers",
+        "text": "In intro to mcp, teams use connecting an agent to mcp servers to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "connecting an agent to mcp servers",
+        "intro to mcp",
+        "connecting an agent to mcp servers best practices",
+        "connecting an agent to mcp servers design patterns",
+        "connecting an agent to mcp servers trade-offs",
+        "connecting an agent to mcp servers implementation checklist"
+      ],
+      "links": [
+        [
+          "Azure Key Vault documentation",
+          "https://learn.microsoft.com/en-us/azure/key-vault/"
+        ],
+        [
+          "Azure OpenAI Service docs",
+          "https://learn.microsoft.com/en-us/azure/ai-services/openai/"
+        ],
+        [
+          "Entity Framework Core",
+          "https://learn.microsoft.com/en-us/ef/core/"
+        ]
+      ]
+    }
   },
   "using-mcp-tools-safely": {
     "overview": "Tools give agents power, and power needs limits. Safe MCP use means least privilege, human approval for risky actions and awareness of injected instructions.",
@@ -1255,9 +2977,44 @@
       [
         "OWASP Top 10 for LLM applications",
         "https://genai.owasp.org/llm-top-10/"
+      ],
+      [
+        "GitHub Docs",
+        "https://docs.github.com/"
       ]
     ],
-    "minutes": 40
+    "minutes": 40,
+    "leadIn": "After connecting an agent to mcp servers, this lesson moves to using mcp tools safely so you can apply the previous concept with more depth and better engineering judgment.",
+    "examples": [
+      {
+        "title": "Real-world example: Using MCP tools safely",
+        "text": "In intro to mcp, teams use using mcp tools safely to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "using mcp tools safely",
+        "intro to mcp",
+        "using mcp tools safely best practices",
+        "using mcp tools safely design patterns",
+        "using mcp tools safely trade-offs",
+        "using mcp tools safely implementation checklist"
+      ],
+      "links": [
+        [
+          "Model Context Protocol",
+          "https://modelcontextprotocol.io/"
+        ],
+        [
+          "OpenAI API documentation",
+          "https://platform.openai.com/docs/overview"
+        ],
+        [
+          "GitHub Actions documentation",
+          "https://docs.github.com/en/actions"
+        ]
+      ]
+    }
   },
   "track-a-android-with-kotlin-and-jetpack-compose": {
     "overview": "Android apps are built in Kotlin, and Jetpack Compose is the modern way to build their interfaces. This track gives you a first real Android build.",
@@ -1279,9 +3036,44 @@
       [
         "Jetpack Compose (Android Developers)",
         "https://developer.android.com/compose"
+      ],
+      [
+        "C# documentation",
+        "https://learn.microsoft.com/en-us/dotnet/csharp/"
       ]
     ],
-    "minutes": 40
+    "minutes": 40,
+    "leadIn": "This module begins with track a: android with kotlin & jetpack compose, setting the foundation for everything that follows in introduction to platforms. Focus on understanding the reasoning first, then map each idea to your project work.",
+    "examples": [
+      {
+        "title": "Real-world example: Track A: Android with Kotlin & Jetpack Compose",
+        "text": "In introduction to platforms, teams use track a: android with kotlin & jetpack compose to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "track a: android with kotlin & jetpack compose",
+        "introduction to platforms",
+        "track a: android with kotlin & jetpack compose best practices",
+        "track a: android with kotlin & jetpack compose design patterns",
+        "track a: android with kotlin & jetpack compose trade-offs",
+        "track a: android with kotlin & jetpack compose implementation checklist"
+      ],
+      "links": [
+        [
+          "React documentation",
+          "https://react.dev/"
+        ],
+        [
+          ".NET documentation",
+          "https://learn.microsoft.com/en-us/dotnet/"
+        ],
+        [
+          "Azure App Service documentation",
+          "https://learn.microsoft.com/en-us/azure/app-service/"
+        ]
+      ]
+    }
   },
   "track-b-ios-with-swift-and-swiftui-needs-a-mac": {
     "overview": "iOS apps are built in Swift, and SwiftUI builds their interfaces declaratively. This track needs a Mac with Xcode.",
@@ -1303,9 +3095,44 @@
       [
         "SwiftUI (Apple Developer)",
         "https://developer.apple.com/swiftui/"
+      ],
+      [
+        "ASP.NET Core documentation",
+        "https://learn.microsoft.com/en-us/aspnet/core/"
       ]
     ],
-    "minutes": 40
+    "minutes": 40,
+    "leadIn": "After track a: android with kotlin & jetpack compose, this lesson moves to track b: ios with swift & swiftui (needs a mac) so you can apply the previous concept with more depth and better engineering judgment.",
+    "examples": [
+      {
+        "title": "Real-world example: Track B: iOS with Swift & SwiftUI (needs a Mac)",
+        "text": "In introduction to platforms, teams use track b: ios with swift & swiftui (needs a mac) to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "track b: ios with swift & swiftui (needs a mac)",
+        "introduction to platforms",
+        "track b: ios with swift & swiftui (needs a mac) best practices",
+        "track b: ios with swift & swiftui (needs a mac) design patterns",
+        "track b: ios with swift & swiftui (needs a mac) trade-offs",
+        "track b: ios with swift & swiftui (needs a mac) implementation checklist"
+      ],
+      "links": [
+        [
+          "React documentation",
+          "https://react.dev/"
+        ],
+        [
+          ".NET documentation",
+          "https://learn.microsoft.com/en-us/dotnet/"
+        ],
+        [
+          "Azure Container Apps docs",
+          "https://learn.microsoft.com/en-us/azure/container-apps/"
+        ]
+      ]
+    }
   },
   "track-c-browser-and-vs-code-extensions": {
     "overview": "Browser and VS Code extensions add features to tools people already use every day. They are small, shippable products.",
@@ -1333,7 +3160,38 @@
         "https://code.visualstudio.com/api"
       ]
     ],
-    "minutes": 35
+    "minutes": 35,
+    "leadIn": "After track b: ios with swift & swiftui (needs a mac), this lesson moves to track c: browser & vs code extensions so you can apply the previous concept with more depth and better engineering judgment.",
+    "examples": [
+      {
+        "title": "Real-world example: Track C: Browser & VS Code extensions",
+        "text": "In introduction to platforms, teams use track c: browser & vs code extensions to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "track c: browser & vs code extensions",
+        "introduction to platforms",
+        "track c: browser & vs code extensions best practices",
+        "track c: browser & vs code extensions design patterns",
+        "track c: browser & vs code extensions trade-offs",
+        "track c: browser & vs code extensions implementation checklist"
+      ],
+      "links": [
+        [
+          "Azure App Service documentation",
+          "https://learn.microsoft.com/en-us/azure/app-service/"
+        ],
+        [
+          "Cloud Native Computing Foundation",
+          "https://www.cncf.io/"
+        ],
+        [
+          "Microsoft Entra ID documentation",
+          "https://learn.microsoft.com/en-us/entra/identity/"
+        ]
+      ]
+    }
   },
   "a-first-look-at-chatgpt-claude-and-teams-apps": {
     "overview": "AI chat platforms and Microsoft Teams let you put your features where people already work. This lesson surveys how those apps are built.",
@@ -1361,7 +3219,38 @@
         "https://learn.microsoft.com/en-us/microsoftteams/platform/"
       ]
     ],
-    "minutes": 40
+    "minutes": 40,
+    "leadIn": "After track c: browser & vs code extensions, this lesson moves to a first look at chatgpt, claude & teams apps so you can apply the previous concept with more depth and better engineering judgment.",
+    "examples": [
+      {
+        "title": "Real-world example: A first look at ChatGPT, Claude & Teams apps",
+        "text": "In introduction to platforms, teams use a first look at chatgpt, claude & teams apps to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "a first look at chatgpt, claude & teams apps",
+        "introduction to platforms",
+        "a first look at chatgpt, claude & teams apps best practices",
+        "a first look at chatgpt, claude & teams apps design patterns",
+        "a first look at chatgpt, claude & teams apps trade-offs",
+        "a first look at chatgpt, claude & teams apps implementation checklist"
+      ],
+      "links": [
+        [
+          "Azure App Service documentation",
+          "https://learn.microsoft.com/en-us/azure/app-service/"
+        ],
+        [
+          "Cloud Native Computing Foundation",
+          "https://www.cncf.io/"
+        ],
+        [
+          "Microsoft Learn",
+          "https://learn.microsoft.com/"
+        ]
+      ]
+    }
   },
   "agile-sprints": {
     "overview": "Sprints are short, fixed cycles in which a team plans, builds and reviews a slice of work. They create a steady rhythm of delivery and feedback.",
@@ -1383,9 +3272,44 @@
       [
         "The Scrum Guide",
         "https://scrumguides.org/scrum-guide.html"
+      ],
+      [
+        "Entity Framework Core",
+        "https://learn.microsoft.com/en-us/ef/core/"
       ]
     ],
-    "minutes": 40
+    "minutes": 40,
+    "leadIn": "This module begins with agile sprints, setting the foundation for everything that follows in project execution. Focus on understanding the reasoning first, then map each idea to your project work.",
+    "examples": [
+      {
+        "title": "Real-world example: Agile sprints",
+        "text": "In project execution, teams use agile sprints to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "agile sprints",
+        "project execution",
+        "agile sprints best practices",
+        "agile sprints design patterns",
+        "agile sprints trade-offs",
+        "agile sprints implementation checklist"
+      ],
+      "links": [
+        [
+          "GitHub Docs",
+          "https://docs.github.com/"
+        ],
+        [
+          "Martin Fowler",
+          "https://martinfowler.com/"
+        ],
+        [
+          "The C4 model",
+          "https://c4model.com/"
+        ]
+      ]
+    }
   },
   "issue-tracking": {
     "overview": "Issues are how a team knows what to do, who is doing it and what done means. Clear issues prevent wasted work.",
@@ -1407,9 +3331,44 @@
       [
         "GitHub Issues (GitHub Docs)",
         "https://docs.github.com/en/issues"
+      ],
+      [
+        "GitHub Docs",
+        "https://docs.github.com/"
       ]
     ],
-    "minutes": 30
+    "minutes": 30,
+    "leadIn": "After agile sprints, this lesson moves to issue tracking so you can apply the previous concept with more depth and better engineering judgment.",
+    "examples": [
+      {
+        "title": "Real-world example: Issue tracking",
+        "text": "In project execution, teams use issue tracking to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "issue tracking",
+        "project execution",
+        "issue tracking best practices",
+        "issue tracking design patterns",
+        "issue tracking trade-offs",
+        "issue tracking implementation checklist"
+      ],
+      "links": [
+        [
+          "Azure App Service documentation",
+          "https://learn.microsoft.com/en-us/azure/app-service/"
+        ],
+        [
+          "OpenAI API documentation",
+          "https://platform.openai.com/docs/overview"
+        ],
+        [
+          "OWASP",
+          "https://owasp.org/"
+        ]
+      ]
+    }
   },
   "estimation": {
     "overview": "Estimates help a team decide what fits and spot risky work early. Relative sizing is usually more reliable than guessing hours.",
@@ -1431,9 +3390,44 @@
       [
         "The Scrum Guide",
         "https://scrumguides.org/scrum-guide.html"
+      ],
+      [
+        "GitHub Actions documentation",
+        "https://docs.github.com/en/actions"
       ]
     ],
-    "minutes": 35
+    "minutes": 35,
+    "leadIn": "After issue tracking, this lesson moves to estimation so you can apply the previous concept with more depth and better engineering judgment.",
+    "examples": [
+      {
+        "title": "Real-world example: Estimation",
+        "text": "In project execution, teams use estimation to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "estimation",
+        "project execution",
+        "estimation best practices",
+        "estimation design patterns",
+        "estimation trade-offs",
+        "estimation implementation checklist"
+      ],
+      "links": [
+        [
+          "OWASP Top 10",
+          "https://owasp.org/www-project-top-ten/"
+        ],
+        [
+          "Architecture Decision Records",
+          "https://adr.github.io/"
+        ],
+        [
+          "AWS Architecture Center",
+          "https://aws.amazon.com/architecture/"
+        ]
+      ]
+    }
   },
   "demos-and-retrospectives": {
     "overview": "Demos show stakeholders working software; retrospectives help the team improve how it works. Both close the feedback loop.",
@@ -1455,9 +3449,44 @@
       [
         "The Scrum Guide",
         "https://scrumguides.org/scrum-guide.html"
+      ],
+      [
+        "GitHub Docs",
+        "https://docs.github.com/"
       ]
     ],
-    "minutes": 35
+    "minutes": 35,
+    "leadIn": "After estimation, this lesson moves to demos & retrospectives so you can apply the previous concept with more depth and better engineering judgment.",
+    "examples": [
+      {
+        "title": "Real-world example: Demos & retrospectives",
+        "text": "In project execution, teams use demos & retrospectives to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "demos & retrospectives",
+        "project execution",
+        "demos & retrospectives best practices",
+        "demos & retrospectives design patterns",
+        "demos & retrospectives trade-offs",
+        "demos & retrospectives implementation checklist"
+      ],
+      "links": [
+        [
+          "C# documentation",
+          "https://learn.microsoft.com/en-us/dotnet/csharp/"
+        ],
+        [
+          "React documentation",
+          "https://react.dev/"
+        ],
+        [
+          "SRE Book",
+          "https://sre.google/sre-book/table-of-contents/"
+        ]
+      ]
+    }
   },
   "data-structures-and-algorithms-practice": {
     "overview": "Technical interviews often test data structures and algorithms. Regular practice on common patterns builds the speed and confidence you need.",
@@ -1479,9 +3508,44 @@
       [
         "Collections in .NET (Microsoft Learn)",
         "https://learn.microsoft.com/en-us/dotnet/standard/collections/"
+      ],
+      [
+        "Entity Framework Core",
+        "https://learn.microsoft.com/en-us/ef/core/"
       ]
     ],
-    "minutes": 20
+    "minutes": 20,
+    "leadIn": "This module begins with data structures & algorithms practice, setting the foundation for everything that follows in interview readiness. Focus on understanding the reasoning first, then map each idea to your project work.",
+    "examples": [
+      {
+        "title": "Real-world example: Data structures & algorithms practice",
+        "text": "In interview readiness, teams use data structures & algorithms practice to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "data structures & algorithms practice",
+        "interview readiness",
+        "data structures & algorithms practice best practices",
+        "data structures & algorithms practice design patterns",
+        "data structures & algorithms practice trade-offs",
+        "data structures & algorithms practice implementation checklist"
+      ],
+      "links": [
+        [
+          "Azure App Service documentation",
+          "https://learn.microsoft.com/en-us/azure/app-service/"
+        ],
+        [
+          "Azure Load Testing docs",
+          "https://learn.microsoft.com/en-us/azure/load-testing/"
+        ],
+        [
+          "Azure AI Search documentation",
+          "https://learn.microsoft.com/en-us/azure/search/"
+        ]
+      ]
+    }
   },
   "complexity-analysis-big-o": {
     "overview": "Big O notation describes how the time or memory a solution needs grows with input size. It lets you compare solutions before you run them.",
@@ -1503,9 +3567,44 @@
       [
         "Big O notation (Wikipedia)",
         "https://en.wikipedia.org/wiki/Big_O_notation"
+      ],
+      [
+        "C# documentation",
+        "https://learn.microsoft.com/en-us/dotnet/csharp/"
       ]
     ],
-    "minutes": 20
+    "minutes": 20,
+    "leadIn": "After data structures & algorithms practice, this lesson moves to complexity analysis (big o) so you can apply the previous concept with more depth and better engineering judgment.",
+    "examples": [
+      {
+        "title": "Real-world example: Complexity analysis (Big O)",
+        "text": "In interview readiness, teams use complexity analysis (big o) to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "complexity analysis (big o)",
+        "interview readiness",
+        "complexity analysis (big o) best practices",
+        "complexity analysis (big o) design patterns",
+        "complexity analysis (big o) trade-offs",
+        "complexity analysis (big o) implementation checklist"
+      ],
+      "links": [
+        [
+          "The C4 model",
+          "https://c4model.com/"
+        ],
+        [
+          "xUnit documentation",
+          "https://xunit.net/docs/getting-started/v2/getting-started"
+        ],
+        [
+          ".NET documentation",
+          "https://learn.microsoft.com/en-us/dotnet/"
+        ]
+      ]
+    }
   },
   "system-design-basics-for-interviews": {
     "overview": "Junior interviews increasingly include simple system design. A clear structure shows you can think beyond a single function.",
@@ -1527,9 +3626,44 @@
       [
         "Azure Architecture Center",
         "https://learn.microsoft.com/en-us/azure/architecture/"
+      ],
+      [
+        "ASP.NET Core documentation",
+        "https://learn.microsoft.com/en-us/aspnet/core/"
       ]
     ],
-    "minutes": 20
+    "minutes": 20,
+    "leadIn": "After complexity analysis (big o), this lesson moves to system design basics for interviews so you can apply the previous concept with more depth and better engineering judgment.",
+    "examples": [
+      {
+        "title": "Real-world example: System design basics for interviews",
+        "text": "In interview readiness, teams use system design basics for interviews to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "system design basics for interviews",
+        "interview readiness",
+        "system design basics for interviews best practices",
+        "system design basics for interviews design patterns",
+        "system design basics for interviews trade-offs",
+        "system design basics for interviews implementation checklist"
+      ],
+      "links": [
+        [
+          "Entity Framework Core",
+          "https://learn.microsoft.com/en-us/ef/core/"
+        ],
+        [
+          "Google Cloud Architecture Framework",
+          "https://cloud.google.com/architecture/framework"
+        ],
+        [
+          "Architecture Decision Records",
+          "https://adr.github.io/"
+        ]
+      ]
+    }
   },
   "explaining-your-projects": {
     "overview": "Interviewers want to know what you did, why and what you learned. A clear story about your own project is often the strongest part of an interview.",
@@ -1551,9 +3685,44 @@
       [
         "Markdown basic syntax",
         "https://www.markdownguide.org/basic-syntax/"
+      ],
+      [
+        "GitHub Actions documentation",
+        "https://docs.github.com/en/actions"
       ]
     ],
-    "minutes": 30
+    "minutes": 30,
+    "leadIn": "After system design basics for interviews, this lesson moves to explaining your projects so you can apply the previous concept with more depth and better engineering judgment.",
+    "examples": [
+      {
+        "title": "Real-world example: Explaining your projects",
+        "text": "In interview readiness, teams use explaining your projects to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "explaining your projects",
+        "interview readiness",
+        "explaining your projects best practices",
+        "explaining your projects design patterns",
+        "explaining your projects trade-offs",
+        "explaining your projects implementation checklist"
+      ],
+      "links": [
+        [
+          "Architecture Decision Records",
+          "https://adr.github.io/"
+        ],
+        [
+          "Entity Framework Core",
+          "https://learn.microsoft.com/en-us/ef/core/"
+        ],
+        [
+          "Google Cloud Architecture Framework",
+          "https://cloud.google.com/architecture/framework"
+        ]
+      ]
+    }
   },
   "mock-technical-interviews": {
     "overview": "Mock interviews let you practise under realistic pressure and get honest feedback before the real thing.",
@@ -1575,8 +3744,43 @@
       [
         "Big O notation (Wikipedia)",
         "https://en.wikipedia.org/wiki/Big_O_notation"
+      ],
+      [
+        "Entity Framework Core",
+        "https://learn.microsoft.com/en-us/ef/core/"
       ]
     ],
-    "minutes": 35
+    "minutes": 35,
+    "leadIn": "After explaining your projects, this lesson moves to mock technical interviews so you can apply the previous concept with more depth and better engineering judgment.",
+    "examples": [
+      {
+        "title": "Real-world example: Mock technical interviews",
+        "text": "In interview readiness, teams use mock technical interviews to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "mock technical interviews",
+        "interview readiness",
+        "mock technical interviews best practices",
+        "mock technical interviews design patterns",
+        "mock technical interviews trade-offs",
+        "mock technical interviews implementation checklist"
+      ],
+      "links": [
+        [
+          "Architecture Decision Records",
+          "https://adr.github.io/"
+        ],
+        [
+          "Azure AI Search documentation",
+          "https://learn.microsoft.com/en-us/azure/search/"
+        ],
+        [
+          "Azure App Service documentation",
+          "https://learn.microsoft.com/en-us/azure/app-service/"
+        ]
+      ]
+    }
   }
 }

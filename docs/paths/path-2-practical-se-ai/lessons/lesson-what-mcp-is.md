@@ -17,6 +17,8 @@ estimatedEffort: about 45 min
 
 Module: [Intro to MCP](../modules/module-intro-to-mcp.md)
 
+_Where this fits: This module begins with what mcp is, setting the foundation for everything that follows in intro to mcp. Focus on understanding the reasoning first, then map each idea to your project work._
+
 The Model Context Protocol (MCP) is an open standard for connecting AI applications to tools and data. One MCP server can serve many different agents.
 
 ## Key concepts
@@ -61,6 +63,14 @@ flowchart LR
   classDef external fill:#ffffff,stroke:#68738b,color:#2b3550,stroke-dasharray:6 4
 ```
 
+## In the real world
+
+_Real products are simplified here to show the idea._
+
+### Real-world example: What MCP is
+
+In intro to mcp, teams use what mcp is to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes.
+
 ## Try it
 
 Read the MCP introduction and draw how a coding agent, an MCP client and two MCP servers connect. Label what each server exposes.
@@ -78,5 +88,16 @@ Read the MCP introduction and draw how a coding agent, an MCP client and two MCP
 ## Learn more from official sources
 
 - [Model Context Protocol](https://modelcontextprotocol.io/)
+- [GitHub Docs](https://docs.github.com/)
+
+## Explore further
+
+**Words to search for:** what mcp is, intro to mcp, what mcp is best practices, what mcp is design patterns, what mcp is trade-offs, what mcp is implementation checklist.
+
+**Further reading:**
+
+- [Azure App Service documentation](https://learn.microsoft.com/en-us/azure/app-service/)
+- [Azure OpenAI Service docs](https://learn.microsoft.com/en-us/azure/ai-services/openai/)
+- [GitHub Actions documentation](https://docs.github.com/en/actions)
 
 Next: the module lab, [Connect an MCP server](../exercises/exercise-intro-to-mcp.md). On the learning platform: <https://learn.unindlabs.com/paths/practical-ai/lessons/what-mcp-is>

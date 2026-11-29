@@ -1,0 +1,22 @@
+---
+title: Data Leakage And Exfiltration
+---
+%% caption: Visual map for Data Leakage And Exfiltration: from core concept to implementation checks and production-ready outcomes.
+flowchart LR
+  user[Learner goal]
+  concept[Core concept\nData Leakage And Exfiltration]
+  design[Design and reasoning]
+  build[Implementation steps]
+  check[Validation and quality checks]
+  outcome[Production-ready outcome]
+
+  user --> concept
+  concept --> design
+  design --> build
+  build --> check
+  check --> outcome
+
+  class user user
+  class concept,design,build service
+  class check data
+  class outcome external

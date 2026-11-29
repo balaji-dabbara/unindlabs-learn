@@ -17,6 +17,8 @@ estimatedEffort: about 45 min
 
 Module: [Continuous integration](../modules/module-continuous-integration.md)
 
+_Where this fits: After github actions basics, this lesson moves to running tests on every pull request so you can apply the previous concept with more depth and better engineering judgment._
+
 Running tests on every pull request means problems are caught before merge, not after. Fast, reliable CI is what lets teams move quickly.
 
 ## Key concepts
@@ -55,6 +57,14 @@ flowchart LR
   classDef external fill:#ffffff,stroke:#68738b,color:#2b3550,stroke-dasharray:6 4
 ```
 
+## In the real world
+
+_Real products are simplified here to show the idea._
+
+### Real-world example: Running tests on every pull request
+
+In continuous integration, teams use running tests on every pull request to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes.
+
 ## Try it
 
 Extend your workflow to run on pull requests, cache NuGet packages and publish a test summary. Compare run times with and without the cache.
@@ -72,5 +82,16 @@ Extend your workflow to run on pull requests, cache NuGet packages and publish a
 ## Learn more from official sources
 
 - [GitHub Actions documentation](https://docs.github.com/en/actions)
+- [xUnit documentation](https://xunit.net/docs/getting-started/v2/getting-started)
+
+## Explore further
+
+**Words to search for:** running tests on every pull request, continuous integration, running tests on every pull request best practices, running tests on every pull request design patterns, running tests on every pull request trade-offs, running tests on every pull request implementation checklist.
+
+**Further reading:**
+
+- [Entity Framework Core](https://learn.microsoft.com/en-us/ef/core/)
+- [Model Context Protocol](https://modelcontextprotocol.io/)
+- [React documentation](https://react.dev/)
 
 Next: the module lab, [CI pipeline](../exercises/exercise-continuous-integration.md). On the learning platform: <https://learn.unindlabs.com/paths/practical-ai/lessons/running-tests-on-every-pull-request>

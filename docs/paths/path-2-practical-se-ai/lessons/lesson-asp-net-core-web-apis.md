@@ -17,6 +17,8 @@ estimatedEffort: about 45 min
 
 Module: [Web & APIs with ASP.NET Core](../modules/module-web-and-apis-with-asp-net-core.md)
 
+_Where this fits: After http & rest, this lesson moves to asp.net core web apis so you can apply the previous concept with more depth and better engineering judgment._
+
 ASP.NET Core is a fast, production-grade framework for web APIs. Its built-in dependency injection, validation and OpenAPI support help you build APIs properly.
 
 ## Key concepts
@@ -56,6 +58,14 @@ flowchart LR
   classDef external fill:#ffffff,stroke:#68738b,color:#2b3550,stroke-dasharray:6 4
 ```
 
+## In the real world
+
+_Real products are simplified here to show the idea._
+
+### Real-world example: ASP.NET Core Web APIs
+
+In web & apis with asp.net core, teams use asp.net core web apis to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes.
+
 ## Try it
 
 Build the events API you designed with validation, problem details for every error and an OpenAPI document. Check it in the generated API explorer.
@@ -74,5 +84,15 @@ Build the events API you designed with validation, problem details for every err
 
 - [Create web APIs with ASP.NET Core (Microsoft Learn)](https://learn.microsoft.com/en-us/aspnet/core/web-api/)
 - [Handle errors in ASP.NET Core (Microsoft Learn)](https://learn.microsoft.com/en-us/aspnet/core/fundamentals/error-handling)
+
+## Explore further
+
+**Words to search for:** asp.net core web apis, web & apis with asp.net core, asp.net core web apis best practices, asp.net core web apis design patterns, asp.net core web apis trade-offs, asp.net core web apis implementation checklist.
+
+**Further reading:**
+
+- [ASP.NET Core documentation](https://learn.microsoft.com/en-us/aspnet/core/)
+- [Entity Framework Core](https://learn.microsoft.com/en-us/ef/core/)
+- [MDN Web Docs](https://developer.mozilla.org/en-US/)
 
 Next: the module lab, [Event booking API](../exercises/exercise-web-and-apis-with-asp-net-core.md). On the learning platform: <https://learn.unindlabs.com/paths/practical-ai/lessons/asp-net-core-web-apis>

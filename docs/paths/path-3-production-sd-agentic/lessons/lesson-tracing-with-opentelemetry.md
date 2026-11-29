@@ -17,6 +17,8 @@ estimatedEffort: about 45 min
 
 Module: [Observability](../modules/module-observability.md)
 
+_Where this fits: After structured logging & kql, this lesson moves to tracing with opentelemetry so you can apply the previous concept with more depth and better engineering judgment._
+
 Distributed tracing follows a single request across services. OpenTelemetry is the open standard for producing those traces.
 
 ## Key concepts
@@ -57,6 +59,14 @@ flowchart LR
   classDef external fill:#ffffff,stroke:#68738b,color:#2b3550,stroke-dasharray:6 4
 ```
 
+## In the real world
+
+_Real products are simplified here to show the idea._
+
+### Real-world example: Tracing with OpenTelemetry
+
+In observability, teams use tracing with opentelemetry to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes.
+
 ## Try it
 
 Instrument two services with OpenTelemetry and follow one request across both, finding the slowest span.
@@ -74,5 +84,16 @@ Instrument two services with OpenTelemetry and follow one request across both, f
 ## Learn more from official sources
 
 - [OpenTelemetry documentation](https://opentelemetry.io/docs/)
+- [GitHub Docs](https://docs.github.com/)
+
+## Explore further
+
+**Words to search for:** tracing with opentelemetry, observability, tracing with opentelemetry best practices, tracing with opentelemetry design patterns, tracing with opentelemetry trade-offs, tracing with opentelemetry implementation checklist.
+
+**Further reading:**
+
+- [Azure App Service documentation](https://learn.microsoft.com/en-us/azure/app-service/)
+- [Azure Monitor documentation](https://learn.microsoft.com/en-us/azure/azure-monitor/)
+- [MDN Web Docs](https://developer.mozilla.org/en-US/)
 
 Next: the module lab, [Instrument the service](../exercises/exercise-observability.md). On the learning platform: <https://learn.unindlabs.com/paths/production-agentic/lessons/tracing-with-opentelemetry>

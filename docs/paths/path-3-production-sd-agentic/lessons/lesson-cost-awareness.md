@@ -17,6 +17,8 @@ estimatedEffort: about 25 min
 
 Module: [Cloud infrastructure on Azure](../modules/module-cloud-infrastructure-on-azure.md)
 
+_Where this fits: After infrastructure as code with bicep, this lesson moves to cost awareness so you can apply the previous concept with more depth and better engineering judgment._
+
 In the cloud, every design decision has a price. Engineers who understand cost build systems that the business can afford to run.
 
 ## Key concepts
@@ -24,6 +26,47 @@ In the cloud, every design decision has a price. Engineers who understand cost b
 - Estimating cost before you build
 - Budgets, alerts and tagging
 - Common savings: right-sizing, autoscaling and shutting down idle environments
+
+## Diagram
+
+**Cost Awareness.** Visual map for Cost Awareness: from core concept to implementation checks and production-ready outcomes.
+
+```mermaid
+flowchart LR
+  user[Learner goal]
+  concept[Core concept\nCost Awareness]
+  design[Design and reasoning]
+  build[Implementation steps]
+  check[Validation and quality checks]
+  outcome[Production-ready outcome]
+
+  user --> concept
+  concept --> design
+  design --> build
+  build --> check
+  check --> outcome
+
+  class user user
+  class concept,design,build service
+  class check data
+  class outcome external
+%% Shared Unind styles, appended to every diagram. Use them with `class <node ids> <style>`.
+  classDef user fill:#fff4ec,stroke:#f26a21,color:#7a3410
+  classDef client fill:#eef2fa,stroke:#142b5c,color:#142b5c
+  classDef service fill:#142b5c,stroke:#142b5c,color:#ffffff
+  classDef data fill:#e8f5ee,stroke:#257f55,color:#174f35
+  classDef queue fill:#f5f7fb,stroke:#68738b,color:#2b3550
+  classDef agent fill:#fde7d9,stroke:#c2500f,color:#7a3410
+  classDef external fill:#ffffff,stroke:#68738b,color:#2b3550,stroke-dasharray:6 4
+```
+
+## In the real world
+
+_Real products are simplified here to show the idea._
+
+### Real-world example: Cost awareness
+
+In cloud infrastructure on azure, teams use cost awareness to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes.
 
 ## Try it
 
@@ -42,5 +85,16 @@ Estimate the monthly cost of your environment, tag every resource, set a budget 
 ## Learn more from official sources
 
 - [Cost Management documentation (Microsoft Learn)](https://learn.microsoft.com/en-us/azure/cost-management-billing/)
+- [xUnit documentation](https://xunit.net/docs/getting-started/v2/getting-started)
+
+## Explore further
+
+**Words to search for:** cost awareness, cloud infrastructure on azure, cost awareness best practices, cost awareness design patterns, cost awareness trade-offs, cost awareness implementation checklist.
+
+**Further reading:**
+
+- [Azure Architecture Center](https://learn.microsoft.com/en-us/azure/architecture/)
+- [Architecture Decision Records](https://adr.github.io/)
+- [Google Cloud Architecture Framework](https://cloud.google.com/architecture/framework)
 
 Next: the module lab, [Infrastructure as code](../exercises/exercise-cloud-infrastructure-on-azure.md). On the learning platform: <https://learn.unindlabs.com/paths/production-agentic/lessons/cost-awareness>

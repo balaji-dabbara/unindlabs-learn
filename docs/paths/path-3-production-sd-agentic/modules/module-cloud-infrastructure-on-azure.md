@@ -19,6 +19,8 @@ exerciseRefs:
 
 Part of [Automate delivery on Azure](../milestones/milestone-automate-delivery.md).
 
+This module builds practical confidence in cloud infrastructure on azure through focused lessons and hands-on implementation. You will connect the core ideas to production decisions, learn to communicate your reasoning clearly, and practise with realistic scenarios that mirror modern engineering teams. By the end, you will complete the module lab, "Infrastructure as code", as evidence that you can apply these concepts with discipline and consistency.
+
 
 ## Lessons
 

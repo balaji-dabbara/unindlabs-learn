@@ -4,7 +4,7 @@ This repository contains a separate learning platform for the four UNIND academy
 
 ## Learning paths
 
-1. Foundations of Software Engineering
+1. Foundations of Software Engineering & AI
 2. Practical Software Engineering & AI
 3. Production Engineering, System Design & Agentic AI
 4. Internship in Product Lab

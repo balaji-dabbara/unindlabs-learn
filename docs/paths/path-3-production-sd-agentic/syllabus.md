@@ -33,6 +33,8 @@ Work through the lessons, then finish the module lab. A lab is complete only whe
 
 #### System design & architecture (about 6 h 15 min)
 
+This module builds practical confidence in system design & architecture through focused lessons and hands-on implementation. You will connect the core ideas to production decisions, learn to communicate your reasoning clearly, and practise with realistic scenarios that mirror modern engineering teams. By the end, you will complete the module lab, "Architecture review", as evidence that you can apply these concepts with discipline and consistency.
+
 Lessons:
 
 - Requirements & trade-offs (40 min)
@@ -61,6 +63,8 @@ Done when:
 Estimated time: about 2 h 30 min. Submit: Written report. Stretch: Estimate the monthly Azure cost of the design.
 
 #### Security in production (about 7 h 35 min)
+
+This module builds practical confidence in security in production through focused lessons and hands-on implementation. You will connect the core ideas to production decisions, learn to communicate your reasoning clearly, and practise with realistic scenarios that mirror modern engineering teams. By the end, you will complete the module lab, "Threat model and secrets", as evidence that you can apply these concepts with discipline and consistency.
 
 Lessons:
 
@@ -100,6 +104,8 @@ Estimated time: about 4 h 45 min. Submit: Code in your repository. Stretch: Add 
 
 #### Cloud infrastructure on Azure (about 5 h 45 min)
 
+This module builds practical confidence in cloud infrastructure on azure through focused lessons and hands-on implementation. You will connect the core ideas to production decisions, learn to communicate your reasoning clearly, and practise with realistic scenarios that mirror modern engineering teams. By the end, you will complete the module lab, "Infrastructure as code", as evidence that you can apply these concepts with discipline and consistency.
+
 Lessons:
 
 - Networking (20 min)
@@ -128,6 +134,8 @@ Estimated time: about 3 h 45 min. Submit: Code in your repository. Stretch: Show
 
 #### Containers & orchestration (about 7 h 35 min)
 
+This module builds practical confidence in containers & orchestration through focused lessons and hands-on implementation. You will connect the core ideas to production decisions, learn to communicate your reasoning clearly, and practise with realistic scenarios that mirror modern engineering teams. By the end, you will complete the module lab, "Containerise and run", as evidence that you can apply these concepts with discipline and consistency.
+
 Lessons:
 
 - Docker (40 min)
@@ -155,6 +163,8 @@ Done when:
 Estimated time: about 4 h 45 min. Submit: Code in your repository. Stretch: Deploy the same image to AKS.
 
 #### CI/CD pipelines (about 6 h 15 min)
+
+This module builds practical confidence in ci/cd pipelines through focused lessons and hands-on implementation. You will connect the core ideas to production decisions, learn to communicate your reasoning clearly, and practise with realistic scenarios that mirror modern engineering teams. By the end, you will complete the module lab, "Safe release pipeline", as evidence that you can apply these concepts with discipline and consistency.
 
 Lessons:
 
@@ -194,6 +204,8 @@ Estimated time: about 4 h. Submit: Code in your repository. Stretch: Roll back a
 
 #### Observability (about 7 h 35 min)
 
+This module builds practical confidence in observability through focused lessons and hands-on implementation. You will connect the core ideas to production decisions, learn to communicate your reasoning clearly, and practise with realistic scenarios that mirror modern engineering teams. By the end, you will complete the module lab, "Instrument the service", as evidence that you can apply these concepts with discipline and consistency.
+
 Lessons:
 
 - Azure Monitor & Application Insights (40 min)
@@ -221,6 +233,8 @@ Done when:
 Estimated time: about 4 h 45 min. Submit: Code in your repository. Stretch: Add synthetic availability tests.
 
 #### Reliability engineering (about 6 h 15 min)
+
+This module builds practical confidence in reliability engineering through focused lessons and hands-on implementation. You will connect the core ideas to production decisions, learn to communicate your reasoning clearly, and practise with realistic scenarios that mirror modern engineering teams. By the end, you will complete the module lab, "SLOs and load testing", as evidence that you can apply these concepts with discipline and consistency.
 
 Lessons:
 
@@ -250,6 +264,8 @@ Done when:
 Estimated time: about 3 h. Submit: Written report. Stretch: Test what happens when a dependency fails, with a chaos experiment.
 
 #### Incident management (about 5 h 20 min)
+
+This module builds practical confidence in incident management through focused lessons and hands-on implementation. You will connect the core ideas to production decisions, learn to communicate your reasoning clearly, and practise with realistic scenarios that mirror modern engineering teams. By the end, you will complete the module lab, "Incident drill", as evidence that you can apply these concepts with discipline and consistency.
 
 Lessons:
 
@@ -290,6 +306,8 @@ Estimated time: about 3 h. Submit: Written report. Stretch: Run the next drill a
 
 #### Agentic AI systems (about 7 h 5 min)
 
+This module builds practical confidence in agentic ai systems through focused lessons and hands-on implementation. You will connect the core ideas to production decisions, learn to communicate your reasoning clearly, and practise with realistic scenarios that mirror modern engineering teams. By the end, you will complete the module lab, "Build a bounded agent", as evidence that you can apply these concepts with discipline and consistency.
+
 Lessons:
 
 - Agent architectures (30 min)
@@ -319,6 +337,8 @@ Estimated time: about 4 h. Submit: Code in your repository. Stretch: Split the w
 
 #### MCP & AI integrations (about 7 h 10 min)
 
+This module builds practical confidence in mcp & ai integrations through focused lessons and hands-on implementation. You will connect the core ideas to production decisions, learn to communicate your reasoning clearly, and practise with realistic scenarios that mirror modern engineering teams. By the end, you will complete the module lab, "Ship an MCP server", as evidence that you can apply these concepts with discipline and consistency.
+
 Lessons:
 
 - Model Context Protocol (MCP) (20 min)
@@ -347,6 +367,8 @@ Estimated time: about 4 h 45 min. Submit: Code in your repository. Stretch: Add 
 
 #### AI security (about 6 h 25 min)
 
+This module builds practical confidence in ai security through focused lessons and hands-on implementation. You will connect the core ideas to production decisions, learn to communicate your reasoning clearly, and practise with realistic scenarios that mirror modern engineering teams. By the end, you will complete the module lab, "Red-team your agent", as evidence that you can apply these concepts with discipline and consistency.
+
 Lessons:
 
 - Prompt injection & jailbreaks (50 min)
@@ -374,6 +396,8 @@ Done when:
 Estimated time: about 3 h 30 min. Submit: Written report. Stretch: Swap attack sets with another team and test each other’s agents.
 
 #### Production RAG & LLMOps (about 6 h 20 min)
+
+This module builds practical confidence in production rag & llmops through focused lessons and hands-on implementation. You will connect the core ideas to production decisions, learn to communicate your reasoning clearly, and practise with realistic scenarios that mirror modern engineering teams. By the end, you will complete the module lab, "Evaluate and monitor RAG", as evidence that you can apply these concepts with discipline and consistency.
 
 Lessons:
 
@@ -414,6 +438,8 @@ Estimated time: about 4 h. Submit: Code in your repository. Stretch: A/B test tw
 
 #### Agents & apps on platforms (about 5 h 35 min)
 
+This module builds practical confidence in agents & apps on platforms through focused lessons and hands-on implementation. You will connect the core ideas to production decisions, learn to communicate your reasoning clearly, and practise with realistic scenarios that mirror modern engineering teams. By the end, you will complete the module lab, "Publish an agent", as evidence that you can apply these concepts with discipline and consistency.
+
 Lessons:
 
 - Microsoft Teams agents (20 min)
@@ -451,6 +477,8 @@ Estimated time: about 3 h 45 min. Submit: Live demo. Stretch: Ship the agent to 
 **Estimated effort:** about 6 h 5 min of lessons and labs, plus the capstone project.
 
 #### Capstone delivery (about 6 h 5 min)
+
+This module builds practical confidence in capstone delivery through focused lessons and hands-on implementation. You will connect the core ideas to production decisions, learn to communicate your reasoning clearly, and practise with realistic scenarios that mirror modern engineering teams. By the end, you will complete the module lab, "Go-live readiness review", as evidence that you can apply these concepts with discipline and consistency.
 
 Lessons:
 

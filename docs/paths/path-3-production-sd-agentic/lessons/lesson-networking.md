@@ -17,6 +17,8 @@ estimatedEffort: about 20 min
 
 Module: [Cloud infrastructure on Azure](../modules/module-cloud-infrastructure-on-azure.md)
 
+_Where this fits: This module begins with networking, setting the foundation for everything that follows in cloud infrastructure on azure. Focus on understanding the reasoning first, then map each idea to your project work._
+
 Cloud networking controls what can talk to what. Private networking keeps databases and internal services off the public internet.
 
 ## Key concepts
@@ -53,6 +55,14 @@ flowchart LR
   classDef external fill:#ffffff,stroke:#68738b,color:#2b3550,stroke-dasharray:6 4
 ```
 
+## In the real world
+
+_Real products are simplified here to show the idea._
+
+### Real-world example: Networking
+
+In cloud infrastructure on azure, teams use networking to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes.
+
 ## Try it
 
 Put your database behind a private endpoint so only your app can reach it, and prove that it is unreachable from the internet.
@@ -70,5 +80,16 @@ Put your database behind a private endpoint so only your app can reach it, and p
 ## Learn more from official sources
 
 - [Azure networking overview (Microsoft Learn)](https://learn.microsoft.com/en-us/azure/networking/fundamentals/networking-overview)
+- [Entity Framework Core](https://learn.microsoft.com/en-us/ef/core/)
+
+## Explore further
+
+**Words to search for:** networking, cloud infrastructure on azure, networking best practices, networking design patterns, networking trade-offs, networking implementation checklist.
+
+**Further reading:**
+
+- [Azure App Service documentation](https://learn.microsoft.com/en-us/azure/app-service/)
+- [Azure Bicep documentation](https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/)
+- [Azure Container Apps docs](https://learn.microsoft.com/en-us/azure/container-apps/)
 
 Next: the module lab, [Infrastructure as code](../exercises/exercise-cloud-infrastructure-on-azure.md). On the learning platform: <https://learn.unindlabs.com/paths/production-agentic/lessons/networking>

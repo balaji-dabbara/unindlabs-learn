@@ -19,6 +19,8 @@ exerciseRefs:
 
 Part of [Ship a full-stack app to Azure](../milestones/milestone-full-stack-cloud.md).
 
+This module builds practical confidence in react with typescript through focused lessons and hands-on implementation. You will connect the core ideas to production decisions, learn to communicate your reasoning clearly, and practise with realistic scenarios that mirror modern engineering teams. By the end, you will complete the module lab, "Booking front end", as evidence that you can apply these concepts with discipline and consistency.
+
 
 ## Lessons
 

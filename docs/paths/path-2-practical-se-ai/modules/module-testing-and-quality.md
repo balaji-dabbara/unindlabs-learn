@@ -18,6 +18,8 @@ exerciseRefs:
 
 Part of [Build APIs and data](../milestones/milestone-apis-and-data.md).
 
+This module builds practical confidence in testing & quality through focused lessons and hands-on implementation. You will connect the core ideas to production decisions, learn to communicate your reasoning clearly, and practise with realistic scenarios that mirror modern engineering teams. By the end, you will complete the module lab, "Test the API", as evidence that you can apply these concepts with discipline and consistency.
+
 
 ## Lessons
 

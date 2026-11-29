@@ -17,6 +17,8 @@ estimatedEffort: about 35 min
 
 Module: [Web & APIs with ASP.NET Core](../modules/module-web-and-apis-with-asp-net-core.md)
 
+_Where this fits: After asp.net core web apis, this lesson moves to real-time with signalr so you can apply the previous concept with more depth and better engineering judgment._
+
 SignalR pushes updates from the server to clients instantly, for features such as live seat counts, chat and notifications.
 
 ## Key concepts
@@ -55,6 +57,14 @@ flowchart LR
   classDef external fill:#ffffff,stroke:#68738b,color:#2b3550,stroke-dasharray:6 4
 ```
 
+## In the real world
+
+_Real products are simplified here to show the idea._
+
+### Real-world example: Real-time with SignalR
+
+In web & apis with asp.net core, teams use real-time with signalr to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes.
+
 ## Try it
 
 Add a SignalR hub that pushes the remaining seat count to every client viewing an event whenever a booking is made.
@@ -72,5 +82,16 @@ Add a SignalR hub that pushes the remaining seat count to every client viewing a
 ## Learn more from official sources
 
 - [Introduction to SignalR (Microsoft Learn)](https://learn.microsoft.com/en-us/aspnet/core/signalr/introduction)
+- [ASP.NET Core documentation](https://learn.microsoft.com/en-us/aspnet/core/)
+
+## Explore further
+
+**Words to search for:** real-time with signalr, web & apis with asp.net core, real-time with signalr best practices, real-time with signalr design patterns, real-time with signalr trade-offs, real-time with signalr implementation checklist.
+
+**Further reading:**
+
+- [.NET documentation](https://learn.microsoft.com/en-us/dotnet/)
+- [Azure App Service documentation](https://learn.microsoft.com/en-us/azure/app-service/)
+- [OpenAI API documentation](https://platform.openai.com/docs/overview)
 
 Next: the module lab, [Event booking API](../exercises/exercise-web-and-apis-with-asp-net-core.md). On the learning platform: <https://learn.unindlabs.com/paths/practical-ai/lessons/real-time-with-signalr>

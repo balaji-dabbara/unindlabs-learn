@@ -17,6 +17,8 @@ estimatedEffort: about 30 min
 
 Module: [Agentic AI systems](../modules/module-agentic-ai-systems.md)
 
+_Where this fits: This module begins with agent architectures, setting the foundation for everything that follows in agentic ai systems. Focus on understanding the reasoning first, then map each idea to your project work._
+
 An AI agent is a model in a loop: it reasons, chooses tools, acts and observes the results. Choosing the right architecture keeps agents useful and controllable.
 
 ## Key concepts
@@ -56,6 +58,14 @@ flowchart LR
   classDef external fill:#ffffff,stroke:#68738b,color:#2b3550,stroke-dasharray:6 4
 ```
 
+## In the real world
+
+_Real products are simplified here to show the idea._
+
+### Real-world example: Agent architectures
+
+In agentic ai systems, teams use agent architectures to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes.
+
 ## Try it
 
 For a support-triage task, design both a fixed workflow and an autonomous agent. Compare their reliability, cost and risk in a short table.
@@ -73,5 +83,16 @@ For a support-triage task, design both a fixed workflow and an autonomous agent.
 ## Learn more from official sources
 
 - [Microsoft Agent Framework (Microsoft Learn)](https://learn.microsoft.com/en-us/agent-framework/)
+- [Azure OpenAI Service docs](https://learn.microsoft.com/en-us/azure/ai-services/openai/)
+
+## Explore further
+
+**Words to search for:** agent architectures, agentic ai systems, agent architectures best practices, agent architectures design patterns, agent architectures trade-offs, agent architectures implementation checklist.
+
+**Further reading:**
+
+- [Azure Architecture Center](https://learn.microsoft.com/en-us/azure/architecture/)
+- [Google Cloud Architecture Framework](https://cloud.google.com/architecture/framework)
+- [OpenAI API documentation](https://platform.openai.com/docs/overview)
 
 Next: the module lab, [Build a bounded agent](../exercises/exercise-agentic-ai-systems.md). On the learning platform: <https://learn.unindlabs.com/paths/production-agentic/lessons/agent-architectures>

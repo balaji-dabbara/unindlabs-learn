@@ -17,6 +17,8 @@ estimatedEffort: about 45 min
 
 Module: [CI/CD pipelines](../modules/module-ci-cd-pipelines.md)
 
+_Where this fits: After github actions & azure devops pipelines, this lesson moves to release strategies so you can apply the previous concept with more depth and better engineering judgment._
+
 Release strategies limit the damage a bad change can do. Blue-green and canary releases expose new versions gradually or let you switch back instantly.
 
 ## Key concepts
@@ -56,6 +58,14 @@ flowchart LR
   classDef external fill:#ffffff,stroke:#68738b,color:#2b3550,stroke-dasharray:6 4
 ```
 
+## In the real world
+
+_Real products are simplified here to show the idea._
+
+### Real-world example: Release strategies
+
+In ci/cd pipelines, teams use release strategies to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes.
+
 ## Try it
 
 Run a canary release that sends a small share of traffic to a new version, watch error rates and then complete or abort it.
@@ -73,5 +83,16 @@ Run a canary release that sends a small share of traffic to a new version, watch
 ## Learn more from official sources
 
 - [Azure Container Apps documentation (Microsoft Learn)](https://learn.microsoft.com/en-us/azure/container-apps/)
+- [SRE Book](https://sre.google/sre-book/table-of-contents/)
+
+## Explore further
+
+**Words to search for:** release strategies, ci/cd pipelines, release strategies best practices, release strategies design patterns, release strategies trade-offs, release strategies implementation checklist.
+
+**Further reading:**
+
+- [Azure App Service documentation](https://learn.microsoft.com/en-us/azure/app-service/)
+- [Azure Bicep documentation](https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/)
+- [Docker Docs](https://docs.docker.com/)
 
 Next: the module lab, [Safe release pipeline](../exercises/exercise-ci-cd-pipelines.md). On the learning platform: <https://learn.unindlabs.com/paths/production-agentic/lessons/release-strategies>

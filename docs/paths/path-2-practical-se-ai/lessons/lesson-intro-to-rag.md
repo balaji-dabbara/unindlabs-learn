@@ -17,6 +17,8 @@ estimatedEffort: about 40 min
 
 Module: [Building with LLMs](../modules/module-building-with-llms.md)
 
+_Where this fits: After embeddings & azure ai search, this lesson moves to intro to rag so you can apply the previous concept with more depth and better engineering judgment._
+
 Retrieval-augmented generation (RAG) gives the model relevant passages from your own data so that answers are grounded and can cite sources.
 
 ## Key concepts
@@ -57,6 +59,14 @@ flowchart LR
   classDef external fill:#ffffff,stroke:#68738b,color:#2b3550,stroke-dasharray:6 4
 ```
 
+## In the real world
+
+_Real products are simplified here to show the idea._
+
+### Real-world example: Intro to RAG
+
+In building with llms, teams use intro to rag to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes.
+
 ## Try it
 
 Build a RAG endpoint that cites its sources. Create 20 test questions with expected answers, score the system and analyse every failure.
@@ -74,5 +84,16 @@ Build a RAG endpoint that cites its sources. Create 20 test questions with expec
 ## Learn more from official sources
 
 - [RAG in Azure AI Search (Microsoft Learn)](https://learn.microsoft.com/en-us/azure/search/retrieval-augmented-generation-overview)
+- [xUnit documentation](https://xunit.net/docs/getting-started/v2/getting-started)
+
+## Explore further
+
+**Words to search for:** intro to rag, building with llms, intro to rag best practices, intro to rag design patterns, intro to rag trade-offs, intro to rag implementation checklist.
+
+**Further reading:**
+
+- [Azure OpenAI Service docs](https://learn.microsoft.com/en-us/azure/ai-services/openai/)
+- [OpenAI API documentation](https://platform.openai.com/docs/overview)
+- [GitHub Actions documentation](https://docs.github.com/en/actions)
 
 Next: the module lab, [Ask your documents](../exercises/exercise-building-with-llms.md). On the learning platform: <https://learn.unindlabs.com/paths/practical-ai/lessons/intro-to-rag>

@@ -17,6 +17,8 @@ estimatedEffort: about 45 min
 
 Module: [System design & architecture](../modules/module-system-design-and-architecture.md)
 
+_Where this fits: After service boundaries, this lesson moves to data & caching so you can apply the previous concept with more depth and better engineering judgment._
+
 Where data lives and how it is cached decides much of a system’s speed and correctness. Caching helps only when you understand what can go stale.
 
 ## Key concepts
@@ -53,6 +55,14 @@ flowchart LR
   classDef external fill:#ffffff,stroke:#68738b,color:#2b3550,stroke-dasharray:6 4
 ```
 
+## In the real world
+
+_Real products are simplified here to show the idea._
+
+### Real-world example: Data & caching
+
+In system design & architecture, teams use data & caching to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes.
+
 ## Try it
 
 Add a cache-aside cache for event details, choose an expiry and describe what a user sees when the data is stale.
@@ -70,5 +80,16 @@ Add a cache-aside cache for event details, choose an expiry and describe what a 
 ## Learn more from official sources
 
 - [Cloud design patterns (Microsoft Learn)](https://learn.microsoft.com/en-us/azure/architecture/patterns/)
+- [GitHub Actions documentation](https://docs.github.com/en/actions)
+
+## Explore further
+
+**Words to search for:** data & caching, system design & architecture, data & caching best practices, data & caching design patterns, data & caching trade-offs, data & caching implementation checklist.
+
+**Further reading:**
+
+- [AWS Architecture Center](https://aws.amazon.com/architecture/)
+- [Azure Architecture Center](https://learn.microsoft.com/en-us/azure/architecture/)
+- [Google Cloud Architecture Framework](https://cloud.google.com/architecture/framework)
 
 Next: the module lab, [Architecture review](../exercises/exercise-system-design-and-architecture.md). On the learning platform: <https://learn.unindlabs.com/paths/production-agentic/lessons/data-and-caching>

@@ -1,6 +1,6 @@
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->
 
-# Path 1 Syllabus: Foundations of Software Engineering
+# Path 1 Syllabus: Foundations of Software Engineering & AI
 
 Start from zero and deliver a complete software application.
 

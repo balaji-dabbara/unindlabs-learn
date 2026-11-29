@@ -74,6 +74,7 @@ Completed Path 2, or shown equivalent skills through our assessment and a review
 
 ## Syllabus
 
+- [Before you start: set up your tools](setup.md)
 - [Full syllabus](syllabus.md)
 - On the learning platform: <https://learn.unindlabs.com/paths/production-agentic>
 

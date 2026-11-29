@@ -80,6 +80,7 @@ For learners who have completed Path 1, or can demonstrate equivalent coding fun
 
 ## Syllabus
 
+- [Before you start: set up your tools](setup.md)
 - [Full syllabus](syllabus.md)
 - On the learning platform: <https://learn.unindlabs.com/paths/practical-ai>
 

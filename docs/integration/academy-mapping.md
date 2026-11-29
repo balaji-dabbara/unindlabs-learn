@@ -25,7 +25,7 @@ descriptive ids and keeps the Launchpad id on each path as `launchpadId`.
 
 | # | Path | LMS route | Launchpad route | Docs folder |
 |---|---|---|---|---|
-| 1 | Foundations of Software Engineering | `/paths/foundations` | `/academy/basic` | `path-1-foundations` |
+| 1 | Foundations of Software Engineering & AI | `/paths/foundations` | `/academy/basic` | `path-1-foundations` |
 | 2 | Practical Software Engineering & AI | `/paths/practical-ai` | `/academy/foundations` | `path-2-practical-se-ai` |
 | 3 | Production Engineering, System Design & Agentic AI | `/paths/production-agentic` | `/academy/production` | `path-3-production-sd-agentic` |
 | 4 | Internship in Product Lab | `/paths/internship` | `/academy/internship` | `path-4-internship` |

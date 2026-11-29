@@ -17,6 +17,8 @@ estimatedEffort: about 25 min
 
 Module: [Web & APIs with ASP.NET Core](../modules/module-web-and-apis-with-asp-net-core.md)
 
+_Where this fits: This module begins with how the web works, setting the foundation for everything that follows in web & apis with asp.net core. Focus on understanding the reasoning first, then map each idea to your project work._
+
 Knowing what happens between typing a URL and seeing a page helps you debug slow, broken and insecure web apps.
 
 ## Key concepts
@@ -56,6 +58,14 @@ flowchart LR
   classDef external fill:#ffffff,stroke:#68738b,color:#2b3550,stroke-dasharray:6 4
 ```
 
+## In the real world
+
+_Real products are simplified here to show the idea._
+
+### Real-world example: How the web works
+
+In web & apis with asp.net core, teams use how the web works to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes.
+
 ## Try it
 
 Trace one request to your app in the browser’s network tab. Record DNS and connection time, status, headers and caching behaviour.
@@ -73,5 +83,16 @@ Trace one request to your app in the browser’s network tab. Record DNS and con
 ## Learn more from official sources
 
 - [HTTP (MDN Web Docs)](https://developer.mozilla.org/en-US/docs/Web/HTTP)
+- [ASP.NET Core documentation](https://learn.microsoft.com/en-us/aspnet/core/)
+
+## Explore further
+
+**Words to search for:** how the web works, web & apis with asp.net core, how the web works best practices, how the web works design patterns, how the web works trade-offs, how the web works implementation checklist.
+
+**Further reading:**
+
+- [Azure App Service documentation](https://learn.microsoft.com/en-us/azure/app-service/)
+- [OWASP Top 10](https://owasp.org/www-project-top-ten/)
+- [Azure Container Apps docs](https://learn.microsoft.com/en-us/azure/container-apps/)
 
 Next: the module lab, [Event booking API](../exercises/exercise-web-and-apis-with-asp-net-core.md). On the learning platform: <https://learn.unindlabs.com/paths/practical-ai/lessons/how-the-web-works>

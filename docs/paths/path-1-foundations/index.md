@@ -1,7 +1,7 @@
 ---
 contentType: path
 pathId: path-1
-title: 'Path 1: Foundations of Software Engineering'
+title: 'Path 1: Foundations of Software Engineering & AI'
 sequence: 1
 targetLearnerProfile: 'School students, first-year learners and complete beginners.'
 outcomes:
@@ -60,7 +60,7 @@ tags:
 
 <!-- Generated from src/data/syllabus.json by `npm run generate:syllabus`. Do not edit by hand. -->
 
-# Path 1: Foundations of Software Engineering
+# Path 1: Foundations of Software Engineering & AI
 
 ## Path overview
 

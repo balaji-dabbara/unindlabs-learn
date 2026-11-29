@@ -1,0 +1,22 @@
+---
+title: Dependency Hygiene
+---
+%% caption: Visual map for Dependency Hygiene: from core concept to implementation checks and production-ready outcomes.
+flowchart LR
+  user[Learner goal]
+  concept[Core concept\nDependency Hygiene]
+  design[Design and reasoning]
+  build[Implementation steps]
+  check[Validation and quality checks]
+  outcome[Production-ready outcome]
+
+  user --> concept
+  concept --> design
+  design --> build
+  build --> check
+  check --> outcome
+
+  class user user
+  class concept,design,build service
+  class check data
+  class outcome external
