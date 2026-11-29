@@ -1,4 +1,4 @@
-import { useEffect } from 'react';
+import { useEffect, useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { Header } from '../components/Header';
 import { ProgressBar, StepMark } from '../components/Progress';
@@ -13,11 +13,34 @@ export function PathPage({ path }: { path: Path }) {
   const steps = stepsOf(path);
   const nextPath = paths[paths.indexOf(path) + 1];
 
-  // Launchpad deep-links to milestones (`/paths/<id>#<milestone-id>`). The page renders after the
-  // browser's own anchor scroll, so scroll to the milestone once it exists.
+  // Milestones start collapsed except the one with your next step (or the first). Modules inside an
+  // open milestone start open; `collapsedModules` records the ones you close.
+  const defaultMilestone = summary.next?.milestone.id ?? path.milestones[0].id;
+  const [openMilestones, setOpenMilestones] = useState<string[]>(() => [defaultMilestone]);
+  const [collapsedModules, setCollapsedModules] = useState<string[]>([]);
+
+  const toggleMilestone = (id: string) =>
+    setOpenMilestones((open) => (open.includes(id) ? open.filter((item) => item !== id) : [...open, id]));
+  const toggleModule = (id: string) =>
+    setCollapsedModules((closed) => (closed.includes(id) ? closed.filter((item) => item !== id) : [...closed, id]));
+  const expandAll = () => {
+    setOpenMilestones(path.milestones.map((milestone) => milestone.id));
+    setCollapsedModules([]);
+  };
+  const collapseAll = () => setOpenMilestones([]);
+  const allExpanded = openMilestones.length === path.milestones.length && collapsedModules.length === 0;
+  const allCollapsed = openMilestones.length === 0;
+
+  // Launchpad deep-links to milestones (`/paths/<id>#<milestone-id>`). Open that milestone, then
+  // scroll to it once it exists (the page renders after the browser's own anchor scroll).
   useEffect(() => {
-    if (hash) document.getElementById(decodeURIComponent(hash.slice(1)))?.scrollIntoView();
-  }, [hash, path.id]);
+    if (!hash) return;
+    const id = decodeURIComponent(hash.slice(1));
+    if (path.milestones.some((milestone) => milestone.id === id)) {
+      setOpenMilestones((open) => (open.includes(id) ? open : [...open, id]));
+    }
+    requestAnimationFrame(() => document.getElementById(id)?.scrollIntoView());
+  }, [hash, path.id, path.milestones]);
 
   const stepNumber = (id: string) => steps.findIndex((step) => step.id === id) + 1;
   const stateOf = (id: string) => (done.includes(id) ? 'done' : summary.next?.id === id ? 'current' : 'todo');
@@ -88,93 +111,117 @@ export function PathPage({ path }: { path: Path }) {
         </section>
 
         <section className="lp-route" aria-labelledby="route-heading">
-          <h2 id="route-heading">Start at the top, or jump to any step</h2>
+          <div className="lp-route__head">
+            <h2 id="route-heading">Start at the top, or jump to any step</h2>
+            <div className="lp-route__toggles" role="group" aria-label="Show or hide milestones">
+              <button type="button" onClick={expandAll} disabled={allExpanded}>Expand all</button>
+              <button type="button" onClick={collapseAll} disabled={allCollapsed}>Collapse all</button>
+            </div>
+          </div>
           <ol className="stepper">
             {path.milestones.map((milestone, index) => {
               const ids = milestone.modules.flatMap((module) => [...module.lessons.map((lesson) => lesson.id), module.lab.id]);
               const finished = ids.filter((id) => done.includes(id)).length;
+              const isOpen = openMilestones.includes(milestone.id);
+              const bodyId = `${milestone.id}-body`;
               return (
-                <li className={`stepper__milestone${finished === ids.length ? ' stepper__milestone--done' : ''}`} id={milestone.id} key={milestone.id}>
+                <li className={`stepper__milestone${finished === ids.length ? ' stepper__milestone--done' : ''}${isOpen ? ' is-open' : ''}`} id={milestone.id} key={milestone.id}>
                   <span className="stepper__number" aria-hidden="true">{finished === ids.length ? '✓' : index + 1}</span>
                   <div className="stepper__body">
-                    <p className="stepper__label">
-                      Milestone {index + 1}{milestone.capstone ? ' · Capstone' : ''} · {finished} of {ids.length} steps done
-                    </p>
-                    <p className="stepper__time">
-                      <span>About {formatMinutes(milestoneMinutes(milestone))} of lessons and labs</span>
-                      {finished > 0 && finished < ids.length && <span> · {formatMinutes(remaining(milestone.modules))} left</span>}
-                      {milestone.projects.length > 0 && <span> · plus {milestone.projects.length === 1 ? 'the milestone project' : `${milestone.projects.length} milestone projects`}</span>}
-                      {milestone.capstone && <span> · plus the capstone project</span>}
-                    </p>
-                    <h3>{milestone.title}</h3>
+                    <h3 className="stepper__heading">
+                      <button type="button" className="stepper__toggle" aria-expanded={isOpen} aria-controls={bodyId} onClick={() => toggleMilestone(milestone.id)}>
+                        <span className="stepper__label">
+                          Milestone {index + 1}{milestone.capstone ? ' · Capstone' : ''} · {finished} of {ids.length} steps done
+                        </span>
+                        <span className="stepper__time">
+                          <span>About {formatMinutes(milestoneMinutes(milestone))} of lessons and labs</span>
+                          {finished > 0 && finished < ids.length && <span> · {formatMinutes(remaining(milestone.modules))} left</span>}
+                          {milestone.projects.length > 0 && <span> · plus {milestone.projects.length === 1 ? 'the milestone project' : `${milestone.projects.length} milestone projects`}</span>}
+                          {milestone.capstone && <span> · plus the capstone project</span>}
+                        </span>
+                        <span className="stepper__title">{milestone.title}</span>
+                        <span className="chevron" aria-hidden="true" />
+                      </button>
+                    </h3>
                     <p className="stepper__goal">{milestone.goal}</p>
 
-                    {milestone.modules.map((module) => (
-                      <section className="module-block" key={module.id} aria-label={module.title}>
-                        <h4>
-                          <span className="module-block__title">{module.title}</span>
-                          {isModuleDone(module, done) && <span className="chip chip--done">Module complete</span>}
-                          <span className="module-block__time" aria-label={`Estimated time: ${formatMinutes(moduleMinutes(module))}`}>
-                            {formatMinutes(moduleMinutes(module))}
-                          </span>
-                        </h4>
-                        <ul className="step-list">
-                          {module.lessons.map((lesson) => (
-                            <li key={lesson.id}>
-                              <Link to={`/paths/${path.id}/lessons/${lesson.id}`} className={`step-row step-row--${stateOf(lesson.id)}`}>
-                                <StepMark state={stateOf(lesson.id)} />
-                                <span className="step-row__type">Lesson {stepNumber(lesson.id)}</span>
-                                <span className="step-row__title">{lesson.title}</span>
-                                <span className="step-row__time">{formatMinutes(lesson.content.minutes)}</span>
-                              </Link>
-                            </li>
-                          ))}
-                          <li>
-                            <Link to={`/paths/${path.id}/labs/${module.id}`} className={`step-row step-row--lab step-row--${stateOf(module.lab.id)}`}>
-                              <StepMark state={stateOf(module.lab.id)} />
-                              <span className="step-row__type">Lab</span>
-                              <span className="step-row__title">{module.lab.title}</span>
-                              <span className="step-row__time">{formatMinutes(module.lab.minutes)}</span>
-                            </Link>
-                          </li>
-                        </ul>
-                      </section>
-                    ))}
+                    <div id={bodyId} className="stepper__content" hidden={!isOpen}>
+                      {milestone.modules.map((module) => {
+                        const moduleOpen = !collapsedModules.includes(module.id);
+                        const listId = `${milestone.id}-${module.id}-steps`;
+                        return (
+                          <section className={`module-block${moduleOpen ? ' is-open' : ''}`} key={module.id} aria-label={module.title}>
+                            <h4>
+                              <button type="button" className="module-block__toggle" aria-expanded={moduleOpen} aria-controls={listId} onClick={() => toggleModule(module.id)}>
+                                <span className="chevron" aria-hidden="true" />
+                                <span className="module-block__title">{module.title}</span>
+                                {isModuleDone(module, done) && <span className="chip chip--done">Module complete</span>}
+                                <span className="module-block__count">{plural(module.lessons.length, 'lesson')} + lab</span>
+                                <span className="module-block__time" aria-label={`Estimated time: ${formatMinutes(moduleMinutes(module))}`}>
+                                  {formatMinutes(moduleMinutes(module))}
+                                </span>
+                              </button>
+                            </h4>
+                            <ul className="step-list" id={listId} hidden={!moduleOpen}>
+                              {module.lessons.map((lesson) => (
+                                <li key={lesson.id}>
+                                  <Link to={`/paths/${path.id}/lessons/${lesson.id}`} className={`step-row step-row--${stateOf(lesson.id)}`}>
+                                    <StepMark state={stateOf(lesson.id)} />
+                                    <span className="step-row__type">Lesson {stepNumber(lesson.id)}</span>
+                                    <span className="step-row__title">{lesson.title}</span>
+                                    <span className="step-row__time">{formatMinutes(lesson.content.minutes)}</span>
+                                  </Link>
+                                </li>
+                              ))}
+                              <li>
+                                <Link to={`/paths/${path.id}/labs/${module.id}`} className={`step-row step-row--lab step-row--${stateOf(module.lab.id)}`}>
+                                  <StepMark state={stateOf(module.lab.id)} />
+                                  <span className="step-row__type">Lab</span>
+                                  <span className="step-row__title">{module.lab.title}</span>
+                                  <span className="step-row__time">{formatMinutes(module.lab.minutes)}</span>
+                                </Link>
+                              </li>
+                            </ul>
+                          </section>
+                        );
+                      })}
 
-                    {milestone.projects.map((project) => (
-                      <details className="activity-card brief" key={project.title}>
-                        <summary>
-                          <span>Milestone project · mentor reviewed</span>
-                          <strong>{project.title}</strong>
-                          <em>{project.summary}</em>
-                        </summary>
-                        <p>{project.problem}</p>
-                        <h5>Deliverables</h5>
-                        <ul>{project.deliverables.map((item) => <li key={item}>{item}</li>)}</ul>
-                        <h5>How it is assessed</h5>
-                        <ul>{project.evaluation.map((item) => <li key={item}>{item}</li>)}</ul>
-                      </details>
-                    ))}
-                    {milestone.capstone && (
-                      <details className="activity-card brief" open>
-                        <summary>
-                          <span>Capstone project</span>
-                          <strong>{path.capstoneBrief.title}</strong>
-                          <em>{path.capstone}</em>
-                        </summary>
-                        <p>{path.capstoneBrief.scenario}</p>
-                        <h5>Phases</h5>
-                        <ol>{path.capstoneBrief.phases.map((item) => <li key={item}>{item}</li>)}</ol>
-                        <h5>Rubric</h5>
-                        <ul>{path.capstoneBrief.rubric.map((item) => <li key={item}>{item}</li>)}</ul>
-                      </details>
-                    )}
+                      {milestone.projects.map((project) => (
+                        <details className="activity-card brief" key={project.title}>
+                          <summary>
+                            <span>Milestone project · mentor reviewed</span>
+                            <strong>{project.title}</strong>
+                            <em>{project.summary}</em>
+                          </summary>
+                          <p>{project.problem}</p>
+                          <h5>Deliverables</h5>
+                          <ul>{project.deliverables.map((item) => <li key={item}>{item}</li>)}</ul>
+                          <h5>How it is assessed</h5>
+                          <ul>{project.evaluation.map((item) => <li key={item}>{item}</li>)}</ul>
+                        </details>
+                      ))}
+                      {milestone.capstone && (
+                        <details className="activity-card brief" open>
+                          <summary>
+                            <span>Capstone project</span>
+                            <strong>{path.capstoneBrief.title}</strong>
+                            <em>{path.capstone}</em>
+                          </summary>
+                          <p>{path.capstoneBrief.scenario}</p>
+                          <h5>Phases</h5>
+                          <ol>{path.capstoneBrief.phases.map((item) => <li key={item}>{item}</li>)}</ol>
+                          <h5>Rubric</h5>
+                          <ul>{path.capstoneBrief.rubric.map((item) => <li key={item}>{item}</li>)}</ul>
+                        </details>
+                      )}
+                    </div>
                   </div>
                 </li>
               );
             })}
           </ol>
         </section>
+
 
         {nextPath && (
           <section className="next-path" aria-label="Where to go next">

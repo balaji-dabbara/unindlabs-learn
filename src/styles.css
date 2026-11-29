@@ -127,10 +127,10 @@ code { font-family: var(--mono); }
 .stepper__number { width: 44px; height: 44px; display: grid; place-items: center; border-radius: 50%; background: var(--brand); color: #fff; font-weight: 900; position: relative; z-index: 1; }
 .stepper__milestone--done .stepper__number { background: var(--success); }
 .stepper__label { color: var(--accent-strong); font-size: 12px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; }
-.stepper__body h3 { margin-top: 4px; font-size: 24px; }
+.stepper__body h3 { margin: 0; font-size: inherit; }
 .stepper__goal { margin-top: 6px; color: var(--muted); }
 .module-block { margin-top: 18px; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
-.module-block h4 { display: flex; align-items: center; gap: 8px; padding: 12px 16px; background: var(--surface); font-size: 16px; border-bottom: 1px solid var(--line); }
+.module-block h4 { margin: 0; background: var(--surface); font-size: 16px; border-bottom: 1px solid var(--line); }
 .step-list { list-style: none; margin: 0; padding: 0; }
 .step-list li + li { border-top: 1px solid var(--line); }
 .step-row { display: flex; align-items: center; gap: 12px; padding: 11px 16px; color: var(--text); }
@@ -315,3 +315,29 @@ code { font-family: var(--mono); }
 .code-block__bar button:hover { background: #2a3b63; }
 .code-block pre { margin: 0; padding: 14px 16px; overflow-x: auto; color: #e6ebf5; font-size: 13.5px; line-height: 1.55; }
 .code-block code { background: none; padding: 0; font-family: var(--mono); color: inherit; white-space: pre; }
+
+/* ---------- Collapsible milestones and modules ---------- */
+.lp-route__head { display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; }
+.lp-route__toggles { display: flex; gap: 8px; }
+.lp-route__toggles button { min-height: 36px; padding: 0 14px; border: 1px solid var(--line); border-radius: 8px; background: #fff; color: var(--brand); font-weight: 800; font-size: 13px; cursor: pointer; }
+.lp-route__toggles button:hover:not(:disabled) { background: var(--surface); }
+.lp-route__toggles button:disabled { color: #9aa6bd; cursor: default; }
+.stepper__milestone:not(.is-open) { padding-bottom: 24px; }
+.stepper__toggle { position: relative; display: grid; gap: 2px; width: 100%; padding: 0 44px 0 0; border: 0; background: none; font: inherit; color: inherit; text-align: left; cursor: pointer; }
+.stepper__toggle:hover .stepper__title { color: var(--brand); text-decoration: underline; text-underline-offset: 4px; }
+.stepper__title { display: block; margin-top: 4px; color: var(--ink); font-size: 24px; font-weight: 800; line-height: 1.15; letter-spacing: -0.025em; }
+.stepper__label, .stepper__time { display: block; }
+.stepper__toggle > .chevron { position: absolute; right: 8px; top: 50%; margin-top: -6px; }
+.stepper__content { margin-top: 4px; }
+.chevron { width: 11px; height: 11px; flex: 0 0 11px; border-right: 2.5px solid var(--brand); border-bottom: 2.5px solid var(--brand); transform: rotate(-45deg); transition: transform .18s ease; }
+[aria-expanded="true"] > .chevron { transform: rotate(45deg); }
+.module-block:not(.is-open) h4 { border-bottom: 0; }
+.module-block__toggle { display: flex; align-items: center; gap: 10px; width: 100%; padding: 12px 16px; border: 0; background: none; font: inherit; font-weight: 800; color: var(--ink); text-align: left; cursor: pointer; }
+.module-block__toggle:hover { background: #eceff6; }
+.module-block__toggle .chevron { width: 9px; height: 9px; flex-basis: 9px; }
+.module-block__count { color: var(--muted); font-size: 13px; font-weight: 600; }
+@media (max-width: 560px) {
+  .module-block__count { display: none; }
+  .stepper__title { font-size: 20px; }
+}
+@media (prefers-reduced-motion: reduce) { .chevron { transition: none; } }
