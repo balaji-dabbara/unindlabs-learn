@@ -104,6 +104,7 @@ for (const p of syllabus.paths) {
     for (const mod of m.modules) {
       const where = `${p.id}/${m.id}/${mod.title}`;
       if (!mod.topics.length) fail(`${where} has no topics`);
+      if (p.moduleIntrosRequired && (!mod.intro || mod.intro.length < 120)) fail(`${where} needs an introduction of at least 120 characters`);
       lessonIds.push(...mod.topics.map(slugify));
       moduleIds.push(slugify(mod.title));
       // Every module ends with a rigorous, checkable lab.

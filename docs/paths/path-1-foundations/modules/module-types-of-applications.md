@@ -21,6 +21,9 @@ exerciseRefs:
 
 Part of [Software engineering foundations](../milestones/milestone-basic-engineering-foundations.md).
 
+Software comes in different shapes: console tools, websites, mobile apps, APIs with no screen at all, background services and AI applications. Each shape suits different problems and users, and real products usually combine several. This module tours each type with examples you already use, so that you can choose the right shape for what you build, and in the lab you classify real software yourself.
+
+
 ## Lessons
 
 1. [Console applications](../lessons/lesson-console-applications.md)

@@ -19,6 +19,7 @@ exerciseRefs:
 
 Part of [Operate in production](../milestones/milestone-operate.md).
 
+
 ## Lessons
 
 1. [Azure Monitor & Application Insights](../lessons/lesson-azure-monitor-and-application-insights.md)

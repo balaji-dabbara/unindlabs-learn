@@ -19,6 +19,7 @@ exerciseRefs:
 
 Part of [Build agentic AI](../milestones/milestone-agentic-ai.md).
 
+
 ## Lessons
 
 1. [Retrieval with Azure AI Search](../lessons/lesson-retrieval-with-azure-ai-search.md)

@@ -19,6 +19,7 @@ exerciseRefs:
 
 Part of [Deliver as a team: capstone](../milestones/milestone-team-capstone.md).
 
+
 ## Lessons
 
 1. [Agile sprints](../lessons/lesson-agile-sprints.md)

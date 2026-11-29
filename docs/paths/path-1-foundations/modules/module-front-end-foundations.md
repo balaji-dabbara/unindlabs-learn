@@ -18,6 +18,9 @@ exerciseRefs:
 
 Part of [Build web features](../milestones/milestone-basic-web-features.md).
 
+The front end is the part of your application that people actually see and use. HTML gives a page its structure, CSS its look and layout, and JavaScript its behaviour. In this module you learn all three together by building a notes page, without any framework, so that you understand what frameworks do for you later.
+
+
 ## Lessons
 
 1. [HTML](../lessons/lesson-html.md)

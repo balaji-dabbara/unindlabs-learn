@@ -3,7 +3,7 @@ import { Header } from '../components/Header';
 import { Examples } from '../components/Examples';
 import { LessonDiagram } from '../components/LessonDiagram';
 import { ModuleNav, RouteBlock, Toc } from '../components/Route';
-import type { Path } from '../data/curriculum';
+import { moduleMinutes, type Path } from '../data/curriculum';
 import { stepsOf, useProgress } from '../lib/progress';
 import { formatMinutes, lowerFirst, rich } from '../lib/text';
 
@@ -46,6 +46,22 @@ export function LessonPage({ path }: { path: Path }) {
           <p className="lesson-meta">
             {formatMinutes(lesson.content.minutes)} · {path.level} · {complete ? 'Completed ✓' : 'Not completed yet'} · Milestone {milestoneNumber}: {lowerFirst(milestone.goal)}
           </p>
+          {module.intro &&
+            (position === 0 ? (
+              <section className="module-intro" aria-labelledby="module-intro-heading">
+                <p className="module-intro__label">Module introduction</p>
+                <h2 id="module-intro-heading">{module.title}</h2>
+                <p>{rich(module.intro)}</p>
+                <p className="module-intro__meta">
+                  {module.lessons.length} lessons and a hands-on lab · about {formatMinutes(moduleMinutes(module))}
+                </p>
+              </section>
+            ) : (
+              <details className="module-intro module-intro--compact">
+                <summary>About this module: {module.title}</summary>
+                <p>{rich(module.intro)}</p>
+              </details>
+            ))}
           <p className="lesson-summary">{rich(lesson.content.overview)}</p>
 
           <section className="lesson-section" id="learn">

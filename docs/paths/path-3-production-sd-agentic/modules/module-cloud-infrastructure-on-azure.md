@@ -19,6 +19,7 @@ exerciseRefs:
 
 Part of [Automate delivery on Azure](../milestones/milestone-automate-delivery.md).
 
+
 ## Lessons
 
 1. [Networking](../lessons/lesson-networking.md)

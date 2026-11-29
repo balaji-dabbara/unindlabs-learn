@@ -20,6 +20,9 @@ exerciseRefs:
 
 Part of [Software engineering foundations](../milestones/milestone-basic-engineering-foundations.md).
 
+Every engineer works from a set of tools: a terminal, an editor, a language toolkit and version control. In this module you install and learn the ones you will use for the whole path, VS Code, the .NET SDK, Git and GitHub, and learn the terminal commands that tie them together. By the end of the lab your first project is running and published on GitHub.
+
+
 ## Lessons
 
 1. [Terminal basics](../lessons/lesson-terminal-basics.md)

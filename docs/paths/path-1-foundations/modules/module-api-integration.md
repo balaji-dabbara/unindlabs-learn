@@ -18,6 +18,9 @@ exerciseRefs:
 
 Part of [Build web features](../milestones/milestone-basic-web-features.md).
 
+A web page becomes an application when it loads and saves real data. In this module you connect your page to an API: fetching data when the page opens, sending data from a form, and handling slow and failed requests in a way users understand. In the lab your notes page talks to a real API end to end.
+
+
 ## Lessons
 
 1. [Fetching data](../lessons/lesson-fetching-data.md)

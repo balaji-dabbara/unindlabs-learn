@@ -18,6 +18,9 @@ exerciseRefs:
 
 Part of [Team software development](../milestones/milestone-basic-team-development.md).
 
+Testing is how you prove software works and keep it working as it changes. In this module you learn to write test cases from acceptance criteria, run them by hand, and automate the important ones as unit tests with xUnit. In the lab you test your Task Tracker and add a test for every bug you find.
+
+
 ## Lessons
 
 1. [Test cases](../lessons/lesson-test-cases.md)

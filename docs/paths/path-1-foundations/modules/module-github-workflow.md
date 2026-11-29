@@ -18,6 +18,9 @@ exerciseRefs:
 
 Part of [Team software development](../milestones/milestone-basic-team-development.md).
 
+Professional teams rarely change code alone. They work on branches, propose changes through pull requests and review each other’s work before it reaches the main branch. In this module you learn that workflow on GitHub, and in the lab you swap reviews with a partner, including resolving a merge conflict.
+
+
 ## Lessons
 
 1. [Branches](../lessons/lesson-branches.md)

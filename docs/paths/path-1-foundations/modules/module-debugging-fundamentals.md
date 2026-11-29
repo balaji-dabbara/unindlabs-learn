@@ -18,6 +18,9 @@ exerciseRefs:
 
 Part of [Think like a developer](../milestones/milestone-basic-think-like-a-developer.md).
 
+Every developer writes bugs; good developers find and fix them methodically. This module teaches you to read error messages, use the debugger to see inside a running program, and use AI assistants to suggest causes without trusting them blindly. In the lab you fix a deliberately broken program and explain the root cause of every bug.
+
+
 ## Lessons
 
 1. [Reading errors](../lessons/lesson-reading-errors.md)

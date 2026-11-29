@@ -19,6 +19,9 @@ exerciseRefs:
 
 Part of [Building software with data](../milestones/milestone-basic-building-with-data.md).
 
+Almost every application stores its important data in a relational database: students and courses, customers and orders, accounts and payments. In this module you learn how tables, rows, keys and relationships keep that data organised and consistent. In the lab you create your first database and see keys reject bad data.
+
+
 ## Lessons
 
 1. [Tables](../lessons/lesson-tables.md)

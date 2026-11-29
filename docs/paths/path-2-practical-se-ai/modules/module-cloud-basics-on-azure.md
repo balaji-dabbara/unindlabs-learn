@@ -19,6 +19,7 @@ exerciseRefs:
 
 Part of [Ship a full-stack app to Azure](../milestones/milestone-full-stack-cloud.md).
 
+
 ## Lessons
 
 1. [Deploying to Azure App Service](../lessons/lesson-deploying-to-azure-app-service.md)

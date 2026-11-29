@@ -148,6 +148,7 @@ function renderSyllabus(p) {
       lines.push(
         `#### ${mod.title} (about ${formatMinutes(moduleMinutes(p, mod))})`,
         "",
+        ...(mod.intro ? [mod.intro, ""] : []),
         "Lessons:",
         "",
         list(mod.topics.map((topic) => `${topic} (${formatMinutes(lessonMinutes(p, topic))})`)),
@@ -264,6 +265,8 @@ function renderModule(p, m, mod) {
     `# Module: ${mod.title}`,
     "",
     `Part of [${m.title}](../milestones/${ids(p, m).milestoneId}.md).`,
+    "",
+    ...(mod.intro ? [mod.intro, ""] : []),
     "",
     "## Lessons",
     "",

@@ -18,6 +18,9 @@ exerciseRefs:
 
 Part of [Team software development](../milestones/milestone-basic-team-development.md).
 
+Good engineers make their work easy for others to use and continue. That means a README a newcomer can follow, design notes that record decisions, and issues that say clearly what needs doing. In this module you practise all three, and in the lab you make your Task Tracker ready for a new teammate to join.
+
+
 ## Lessons
 
 1. [Writing READMEs](../lessons/lesson-writing-readmes.md)

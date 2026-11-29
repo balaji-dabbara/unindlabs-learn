@@ -19,6 +19,7 @@ exerciseRefs:
 
 Part of [Design systems](../milestones/milestone-system-design.md).
 
+
 ## Lessons
 
 1. [Microsoft Entra ID & access control](../lessons/lesson-microsoft-entra-id-and-access-control.md)

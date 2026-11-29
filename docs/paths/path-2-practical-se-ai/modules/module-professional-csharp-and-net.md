@@ -20,6 +20,7 @@ exerciseRefs:
 
 Part of [Code like a professional](../milestones/milestone-code-foundations.md).
 
+
 ## Lessons
 
 1. [Object-oriented design](../lessons/lesson-object-oriented-design.md)

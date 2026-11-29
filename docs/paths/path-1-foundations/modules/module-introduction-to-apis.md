@@ -18,6 +18,9 @@ exerciseRefs:
 
 Part of [Building software with data](../milestones/milestone-basic-building-with-data.md).
 
+APIs are how programs talk to each other, and HTTP is the language most of them speak. Before you build your own API, this module shows you what happens in a request and a response, what status codes mean and how data travels as JSON. In the lab you call a real public API and take its responses apart.
+
+
 ## Lessons
 
 1. [HTTP](../lessons/lesson-http.md)

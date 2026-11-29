@@ -19,6 +19,7 @@ exerciseRefs:
 
 Part of [Code like a professional](../milestones/milestone-code-foundations.md).
 
+
 ## Lessons
 
 1. [AI coding assistants in the editor](../lessons/lesson-ai-coding-assistants-in-the-editor.md)

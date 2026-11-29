@@ -19,6 +19,9 @@ exerciseRefs:
 
 Part of [Software engineering foundations](../milestones/milestone-basic-engineering-foundations.md).
 
+AI assistants can make you learn and work much faster, or stop you learning at all, depending on how you use them. This module teaches you to use them as a tutor: try first, ask good prompts, check every answer against real code and official documentation, and stay honest about what you used. In the lab you learn a concept with AI and then prove you understood it.
+
+
 ## Lessons
 
 1. [Using AI effectively](../lessons/lesson-using-ai-effectively.md)

@@ -18,6 +18,9 @@ exerciseRefs:
 
 Part of [Building software with data](../milestones/milestone-basic-building-with-data.md).
 
+Before you create tables, you decide what to store and how the pieces relate. That design, the data model, is hard to change once an app has users, so it is worth getting right. This module teaches you to find entities, choose their attributes and add constraints, and in the lab you model a college library on paper and as an ER diagram.
+
+
 ## Lessons
 
 1. [Entities](../lessons/lesson-entities.md)

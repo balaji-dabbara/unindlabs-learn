@@ -18,6 +18,9 @@ exerciseRefs:
 
 Part of [Build web features](../milestones/milestone-basic-web-features.md).
 
+Every browser comes with built-in tools that show you what a page is really doing: its HTML and CSS, every network request and every JavaScript error. Web developers use them all day to find bugs and slow requests. In this module you learn the Elements, Network and Console panels, and in the lab you track down a bug using only these tools.
+
+
 ## Lessons
 
 1. [Developer tools](../lessons/lesson-developer-tools.md)

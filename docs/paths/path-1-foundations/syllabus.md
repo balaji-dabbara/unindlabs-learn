@@ -33,6 +33,8 @@ Work through the lessons, then finish the module lab. A lab is complete only whe
 
 #### How software works (about 2 h 30 min)
 
+Before you write code, it helps to know what you are building. Every app you use, from WhatsApp to IRCTC, is a set of programs working together: a frontend you see, a backend that applies the rules, a database that remembers, and APIs that connect them, usually running in the cloud. In this module you take that apart piece by piece, and in the lab you map how an app you use every day really works.
+
 Lessons:
 
 - Programs and applications (30 min)
@@ -60,6 +62,8 @@ Done when:
 Estimated time: about 1 h. Submit: Written notes. Stretch: Compare your diagram with a classmate’s for a different app and list three differences.
 
 #### Types of applications (about 3 h 25 min)
+
+Software comes in different shapes: console tools, websites, mobile apps, APIs with no screen at all, background services and AI applications. Each shape suits different problems and users, and real products usually combine several. This module tours each type with examples you already use, so that you can choose the right shape for what you build, and in the lab you classify real software yourself.
 
 Lessons:
 
@@ -91,6 +95,8 @@ Estimated time: about 1 h. Submit: Written notes. Stretch: Find one product that
 
 #### Software engineering workflow (about 2 h 45 min)
 
+Professional software is not just written; it is planned, built, tested, deployed and operated, in a cycle that repeats for every feature. Knowing this workflow explains why teams use issues, pull requests, tests and monitoring, the habits you will practise for the rest of the path. In the lab you follow one feature through every stage of its life.
+
 Lessons:
 
 - Plan (25 min)
@@ -120,6 +126,8 @@ Estimated time: about 1 h. Submit: Written notes. Stretch: Turn your write-up in
 
 #### Developer setup (about 4 h 45 min)
 
+Every engineer works from a set of tools: a terminal, an editor, a language toolkit and version control. In this module you install and learn the ones you will use for the whole path, VS Code, the .NET SDK, Git and GitHub, and learn the terminal commands that tie them together. By the end of the lab your first project is running and published on GitHub.
+
 Lessons:
 
 - Terminal basics (40 min)
@@ -148,6 +156,8 @@ Done when:
 Estimated time: about 2 h. Submit: Code in your repository. Stretch: Add a GitHub profile README that links to the repository.
 
 #### Learning with AI (about 2 h 35 min)
+
+AI assistants can make you learn and work much faster, or stop you learning at all, depending on how you use them. This module teaches you to use them as a tutor: try first, ask good prompts, check every answer against real code and official documentation, and stay honest about what you used. In the lab you learn a concept with AI and then prove you understood it.
 
 Lessons:
 
@@ -187,6 +197,8 @@ Estimated time: about 1 h. Submit: Written notes. Stretch: Write an AI usage not
 
 #### Problem solving (about 2 h 50 min)
 
+Programming is mostly problem solving; the code comes last. In this module you learn to break a problem into small steps, describe it as input, process and output, and plan the logic with pseudocode and flowcharts before you type anything. These habits make every later module easier, and in the lab you plan a real solution entirely on paper.
+
 Lessons:
 
 - Breaking problems into steps (25 min)
@@ -214,6 +226,8 @@ Done when:
 Estimated time: about 1 h 15 min. Submit: Written notes. Stretch: Ask a classmate to follow your pseudocode by hand and fix any step they misread.
 
 #### Programming fundamentals (about 3 h 35 min)
+
+Variables, data types, conditions, loops and functions are the building blocks of every program, in every language. This module teaches them in C#, one at a time, with small programs you can run and change. In the lab you combine them into a grade calculator that handles bad input without crashing.
 
 Lessons:
 
@@ -244,6 +258,8 @@ Estimated time: about 1 h 30 min. Submit: Code in your repository. Stretch: Add 
 
 #### Working with data (about 2 h 50 min)
 
+Real programs handle many values at once: a class of students, a basket of items, a list of tasks. Collections such as arrays, lists and dictionaries hold them, and choosing the right one keeps code simple and fast. In this module you learn when to use each, and in the lab you build a class marks register that stores, sorts and looks up students.
+
 Lessons:
 
 - Arrays (25 min)
@@ -270,6 +286,8 @@ Done when:
 Estimated time: about 1 h 30 min. Submit: Code in your repository. Stretch: Load the students from a text file instead of hard-coding them.
 
 #### Debugging fundamentals (about 3 h 25 min)
+
+Every developer writes bugs; good developers find and fix them methodically. This module teaches you to read error messages, use the debugger to see inside a running program, and use AI assistants to suggest causes without trusting them blindly. In the lab you fix a deliberately broken program and explain the root cause of every bug.
 
 Lessons:
 
@@ -308,6 +326,8 @@ Estimated time: about 2 h. Submit: Code in your repository. Stretch: Write a sho
 
 #### Relational databases (about 3 h 30 min)
 
+Almost every application stores its important data in a relational database: students and courses, customers and orders, accounts and payments. In this module you learn how tables, rows, keys and relationships keep that data organised and consistent. In the lab you create your first database and see keys reject bad data.
+
 Lessons:
 
 - Tables (25 min)
@@ -336,6 +356,8 @@ Estimated time: about 2 h. Submit: Code in your repository. Stretch: Draw your t
 
 #### Data modelling (about 2 h 10 min)
 
+Before you create tables, you decide what to store and how the pieces relate. That design, the data model, is hard to change once an app has users, so it is worth getting right. This module teaches you to find entities, choose their attributes and add constraints, and in the lab you model a college library on paper and as an ER diagram.
+
 Lessons:
 
 - Entities (15 min)
@@ -362,6 +384,8 @@ Done when:
 Estimated time: about 1 h 15 min. Submit: Written report. Stretch: Add a reservations entity and explain how it changes the model.
 
 #### SQL fundamentals (about 3 h 35 min)
+
+SQL is the language for asking questions of a database and changing its data. A handful of statements, SELECT, INSERT, UPDATE and DELETE, cover most of what applications do, and they map directly to the create, read, update and delete operations you will build into APIs. In the lab you answer a librarian’s real questions with queries.
 
 Lessons:
 
@@ -391,6 +415,8 @@ Done when:
 Estimated time: about 2 h. Submit: Code in your repository. Stretch: Add an index and explain which query it speeds up.
 
 #### Introduction to APIs (about 2 h 15 min)
+
+APIs are how programs talk to each other, and HTTP is the language most of them speak. Before you build your own API, this module shows you what happens in a request and a response, what status codes mean and how data travels as JSON. In the lab you call a real public API and take its responses apart.
 
 Lessons:
 
@@ -430,6 +456,8 @@ Estimated time: about 1 h. Submit: Written notes. Stretch: Draw the request and 
 
 #### Front-end foundations (about 3 h 10 min)
 
+The front end is the part of your application that people actually see and use. HTML gives a page its structure, CSS its look and layout, and JavaScript its behaviour. In this module you learn all three together by building a notes page, without any framework, so that you understand what frameworks do for you later.
+
 Lessons:
 
 - HTML (30 min)
@@ -456,6 +484,8 @@ Done when:
 Estimated time: about 2 h. Submit: Code in your repository. Stretch: Let users delete a note, with a confirmation step.
 
 #### Browser developer tools (about 2 h 30 min)
+
+Every browser comes with built-in tools that show you what a page is really doing: its HTML and CSS, every network request and every JavaScript error. Web developers use them all day to find bugs and slow requests. In this module you learn the Elements, Network and Console panels, and in the lab you track down a bug using only these tools.
 
 Lessons:
 
@@ -484,6 +514,8 @@ Estimated time: about 1 h 15 min. Submit: Written notes. Stretch: Throttle the n
 
 #### API integration (about 3 h 5 min)
 
+A web page becomes an application when it loads and saves real data. In this module you connect your page to an API: fetching data when the page opens, sending data from a form, and handling slow and failed requests in a way users understand. In the lab your notes page talks to a real API end to end.
+
 Lessons:
 
 - Fetching data (25 min)
@@ -510,6 +542,8 @@ Done when:
 Estimated time: about 1 h 45 min. Submit: Code in your repository. Stretch: Retry a failed request once before showing the error.
 
 #### Accessibility fundamentals (about 2 h 45 min)
+
+Many people use the web with a keyboard, a screen reader or magnification, and many countries require public websites to be accessible. Building accessibility in from the start is far easier than fixing it later. This module covers labels and semantic HTML, keyboard access and colour contrast, and in the lab you test and fix your own page.
 
 Lessons:
 
@@ -549,6 +583,8 @@ Estimated time: about 1 h 30 min. Submit: Written report. Stretch: Try the page 
 
 #### GitHub workflow (about 2 h 55 min)
 
+Professional teams rarely change code alone. They work on branches, propose changes through pull requests and review each other’s work before it reaches the main branch. In this module you learn that workflow on GitHub, and in the lab you swap reviews with a partner, including resolving a merge conflict.
+
 Lessons:
 
 - Branches (30 min)
@@ -575,6 +611,8 @@ Done when:
 Estimated time: about 1 h 45 min. Submit: Code in your repository. Stretch: Add a pull request template to the repository.
 
 #### Professional engineering (about 2 h 35 min)
+
+Good engineers make their work easy for others to use and continue. That means a README a newcomer can follow, design notes that record decisions, and issues that say clearly what needs doing. In this module you practise all three, and in the lab you make your Task Tracker ready for a new teammate to join.
 
 Lessons:
 
@@ -603,6 +641,8 @@ Estimated time: about 1 h 30 min. Submit: Written report. Stretch: Add a CONTRIB
 
 #### AI-assisted development (about 2 h 50 min)
 
+Beyond learning, AI assistants are now part of everyday development: drafting tests, writing documentation and suggesting refactorings. Used well they save time; used carelessly they add bugs. In this module you use them for real engineering tasks while staying responsible for the result, and in the lab you improve your own code with an assistant and record what it got wrong.
+
 Lessons:
 
 - Generating tests with AI (25 min)
@@ -629,6 +669,8 @@ Done when:
 Estimated time: about 1 h 45 min. Submit: Code in your repository. Stretch: Compare two assistants on the same refactoring and note the differences.
 
 #### Testing fundamentals (about 3 h 35 min)
+
+Testing is how you prove software works and keep it working as it changes. In this module you learn to write test cases from acceptance criteria, run them by hand, and automate the important ones as unit tests with xUnit. In the lab you test your Task Tracker and add a test for every bug you find.
 
 Lessons:
 
@@ -668,6 +710,8 @@ Estimated time: about 2 h 15 min. Submit: Code in your repository. Stretch: Run 
 
 #### Security awareness (about 3 h 20 min)
 
+Security mistakes in small apps become serious problems in real ones: data leaks, hijacked accounts and stolen keys. This module covers the basics every developer must know: the difference between authentication and authorisation, validating every input on the server, and keeping secrets out of code. In the lab you find and fix these mistakes in your own app.
+
 Lessons:
 
 - Authentication vs authorisation (30 min)
@@ -695,6 +739,8 @@ Estimated time: about 2 h. Submit: Code in your repository. Stretch: Add a simpl
 
 #### Deployment concepts (about 2 h 10 min)
 
+Software is only useful when people can reach it. In this module you learn where applications are hosted, on clouds such as Azure, AWS and Google Cloud, and how CI/CD pipelines build, test and deploy every change automatically. In the lab you plan a deployment and set up a pipeline that tests every push.
+
 Lessons:
 
 - Hosting basics (15 min)
@@ -720,6 +766,8 @@ Done when:
 Estimated time: about 1 h 30 min. Submit: Written report. Stretch: Deploy the app to a free hosting tier and share the link.
 
 #### Monitoring basics (about 3 h 20 min)
+
+Once software is live, you need to know when something goes wrong before your users tell you. Logs record what happened, good error handling keeps users informed while engineers get the details, and health checks let platforms restart a broken app. In this module you make your app observable, and in the lab you break it on purpose and watch what it reports.
 
 Lessons:
 
@@ -747,6 +795,8 @@ Done when:
 Estimated time: about 2 h. Submit: Code in your repository. Stretch: Count errors per endpoint and print a summary when the app stops.
 
 #### Product delivery (about 2 h 10 min)
+
+Delivering software means showing it working, listening to feedback and improving it in small steps. In this module you prepare a demo around real user journeys, collect feedback without defending your work, and turn it into the next iteration. In the lab you rehearse, gather feedback and ship one improvement, ready for your capstone.
 
 Lessons:
 

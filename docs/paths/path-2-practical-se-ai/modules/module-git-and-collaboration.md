@@ -19,6 +19,7 @@ exerciseRefs:
 
 Part of [Code like a professional](../milestones/milestone-code-foundations.md).
 
+
 ## Lessons
 
 1. [Branching strategies](../lessons/lesson-branching-strategies.md)

@@ -20,6 +20,9 @@ exerciseRefs:
 
 Part of [Software engineering foundations](../milestones/milestone-basic-engineering-foundations.md).
 
+Professional software is not just written; it is planned, built, tested, deployed and operated, in a cycle that repeats for every feature. Knowing this workflow explains why teams use issues, pull requests, tests and monitoring, the habits you will practise for the rest of the path. In the lab you follow one feature through every stage of its life.
+
+
 ## Lessons
 
 1. [Plan](../lessons/lesson-plan.md)

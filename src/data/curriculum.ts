@@ -27,7 +27,7 @@ const captionFiles = import.meta.glob('./diagrams/*/*.caption.txt', { query: '?r
 
 export type SkillStage = 'Introduced' | 'Practised' | 'Production-ready' | '—';
 
-type RawModule = { title: string; topics: string[]; lab: Omit<Lab, 'id'> };
+type RawModule = { title: string; intro?: string; topics: string[]; lab: Omit<Lab, 'id'> };
 type RawMilestone = {
   id: string;
   title: string;
@@ -134,6 +134,8 @@ export type Lab = {
 export type Module = {
   id: string;
   title: string;
+  /** What the module covers, why it matters and what you will do. Shown before its lessons. */
+  intro?: string;
   lessons: Lesson[];
   lab: Lab;
 };
@@ -176,6 +178,8 @@ export type Path = {
   diagramsRequired?: boolean;
   /** When true, the validator requires real-world examples for every lesson in the path. */
   examplesRequired?: boolean;
+  /** When true, the validator requires an introduction for every module in the path. */
+  moduleIntrosRequired?: boolean;
 };
 
 export const slugify = (text: string) =>
@@ -206,6 +210,7 @@ const buildPath = (raw: RawPath): Path => ({
     modules: milestone.modules.map((module) => ({
       id: slugify(module.title),
       title: module.title,
+      intro: module.intro,
       lessons: module.topics.map((topic) => ({
         id: slugify(topic),
         title: topic,

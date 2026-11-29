@@ -19,6 +19,9 @@ exerciseRefs:
 
 Part of [Think like a developer](../milestones/milestone-basic-think-like-a-developer.md).
 
+Programming is mostly problem solving; the code comes last. In this module you learn to break a problem into small steps, describe it as input, process and output, and plan the logic with pseudocode and flowcharts before you type anything. These habits make every later module easier, and in the lab you plan a real solution entirely on paper.
+
+
 ## Lessons
 
 1. [Breaking problems into steps](../lessons/lesson-breaking-problems-into-steps.md)

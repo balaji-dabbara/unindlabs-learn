@@ -162,7 +162,9 @@ export function PathPage({ path }: { path: Path }) {
                                 </span>
                               </button>
                             </h4>
-                            <ul className="step-list" id={listId} hidden={!moduleOpen}>
+                            <div id={listId} hidden={!moduleOpen}>
+                            {module.intro && <p className="module-block__intro">{module.intro}</p>}
+                            <ul className="step-list">
                               {module.lessons.map((lesson) => (
                                 <li key={lesson.id}>
                                   <Link to={`/paths/${path.id}/lessons/${lesson.id}`} className={`step-row step-row--${stateOf(lesson.id)}`}>
@@ -182,6 +184,7 @@ export function PathPage({ path }: { path: Path }) {
                                 </Link>
                               </li>
                             </ul>
+                            </div>
                           </section>
                         );
                       })}

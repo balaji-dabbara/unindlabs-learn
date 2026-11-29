@@ -20,6 +20,7 @@ exerciseRefs:
 
 Part of [Run it live: capstone](../milestones/milestone-production-capstone.md).
 
+
 ## Lessons
 
 1. [Design review](../lessons/lesson-design-review.md)

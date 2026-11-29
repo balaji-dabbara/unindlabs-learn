@@ -20,6 +20,9 @@ exerciseRefs:
 
 Part of [Think like a developer](../milestones/milestone-basic-think-like-a-developer.md).
 
+Variables, data types, conditions, loops and functions are the building blocks of every program, in every language. This module teaches them in C#, one at a time, with small programs you can run and change. In the lab you combine them into a grade calculator that handles bad input without crashing.
+
+
 ## Lessons
 
 1. [Variables](../lessons/lesson-variables.md)

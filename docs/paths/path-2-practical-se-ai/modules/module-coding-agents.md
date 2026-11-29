@@ -19,6 +19,7 @@ exerciseRefs:
 
 Part of [Engineer with AI](../milestones/milestone-ai-engineering.md).
 
+
 ## Lessons
 
 1. [Coding agents: GitHub Copilot, Claude Code, OpenAI Codex & Cursor](../lessons/lesson-coding-agents-github-copilot-claude-code-openai-codex-and-cursor.md)

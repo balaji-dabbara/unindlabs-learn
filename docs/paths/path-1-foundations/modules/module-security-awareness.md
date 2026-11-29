@@ -18,6 +18,9 @@ exerciseRefs:
 
 Part of [Ship software](../milestones/milestone-basic-ship-software.md).
 
+Security mistakes in small apps become serious problems in real ones: data leaks, hijacked accounts and stolen keys. This module covers the basics every developer must know: the difference between authentication and authorisation, validating every input on the server, and keeping secrets out of code. In the lab you find and fix these mistakes in your own app.
+
+
 ## Lessons
 
 1. [Authentication vs authorisation](../lessons/lesson-authentication-vs-authorisation.md)

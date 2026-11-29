@@ -19,6 +19,7 @@ exerciseRefs:
 
 Part of [Operate and improve live systems](../milestones/milestone-internship-operations.md).
 
+
 ## Lessons
 
 1. [Prompt and retrieval quality checks](../lessons/lesson-prompt-and-retrieval-quality-checks.md)

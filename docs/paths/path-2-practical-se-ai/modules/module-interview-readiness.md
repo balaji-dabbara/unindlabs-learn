@@ -20,6 +20,7 @@ exerciseRefs:
 
 Part of [Deliver as a team: capstone](../milestones/milestone-team-capstone.md).
 
+
 ## Lessons
 
 1. [Data structures & algorithms practice](../lessons/lesson-data-structures-and-algorithms-practice.md)

@@ -19,6 +19,7 @@ exerciseRefs:
 
 Part of [Join a delivery squad](../milestones/milestone-internship-onboarding.md).
 
+
 ## Lessons
 
 1. [Branch strategy](../lessons/lesson-branch-strategy.md)

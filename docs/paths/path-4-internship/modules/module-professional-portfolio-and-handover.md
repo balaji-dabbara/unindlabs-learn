@@ -19,6 +19,7 @@ exerciseRefs:
 
 Part of [Portfolio showcase capstone](../milestones/milestone-internship-showcase.md).
 
+
 ## Lessons
 
 1. [Delivery case study](../lessons/lesson-delivery-case-study.md)

@@ -1,4 +1,4 @@
-import { useEffect, useId, useState } from 'react';
+import { useEffect, useId, useRef, useState, type KeyboardEvent } from 'react';
 import type { LessonDiagram as Diagram } from '../data/curriculum';
 
 type MermaidApi = typeof import('mermaid').default;
@@ -26,24 +26,37 @@ function loadMermaid() {
   return mermaidReady;
 }
 
+type Tab = 'diagram' | 'code';
+
+/**
+ * A diagram in one frame, with Diagram and Code tabs in the top-right corner. The Code tab shows the
+ * Mermaid source with Copy and Open in Mermaid Live actions.
+ */
 function MermaidFigure({ diagram }: { diagram: Extract<Diagram, { kind: 'mermaid' }> }) {
-  const id = `mmd-${useId().replace(/[^a-zA-Z0-9]/g, '')}`;
+  const baseId = useId().replace(/[^a-zA-Z0-9]/g, '');
+  const renderId = `mmd-${baseId}`;
+  const [tab, setTab] = useState<Tab>('diagram');
   const [svg, setSvg] = useState('');
   const [error, setError] = useState('');
   const [copied, setCopied] = useState(false);
+  const tabRefs = { diagram: useRef<HTMLButtonElement>(null), code: useRef<HTMLButtonElement>(null) };
 
   useEffect(() => {
     let cancelled = false;
     setSvg('');
     setError('');
     loadMermaid()
-      .then((mermaid) => mermaid.render(id, diagram.source))
+      .then((mermaid) => mermaid.render(renderId, diagram.source))
       .then((result) => !cancelled && setSvg(result.svg))
-      .catch((reason: unknown) => !cancelled && setError(String(reason)));
+      .catch((reason: unknown) => {
+        if (cancelled) return;
+        setError(String(reason));
+        setTab('code');
+      });
     return () => {
       cancelled = true;
     };
-  }, [id, diagram.source]);
+  }, [renderId, diagram.source]);
 
   const copy = async () => {
     await navigator.clipboard.writeText(diagram.source);
@@ -51,23 +64,73 @@ function MermaidFigure({ diagram }: { diagram: Extract<Diagram, { kind: 'mermaid
     window.setTimeout(() => setCopied(false), 1800);
   };
 
+  // Arrow keys move between tabs, as in the WAI-ARIA tabs pattern.
+  const onTabKey = (event: KeyboardEvent<HTMLButtonElement>) => {
+    if (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') return;
+    event.preventDefault();
+    const next: Tab = tab === 'diagram' ? 'code' : 'diagram';
+    setTab(next);
+    tabRefs[next].current?.focus();
+  };
+
+  const tabButton = (id: Tab, label: string) => (
+    <button
+      ref={tabRefs[id]}
+      type="button"
+      role="tab"
+      id={`${baseId}-tab-${id}`}
+      aria-selected={tab === id}
+      aria-controls={`${baseId}-panel-${id}`}
+      tabIndex={tab === id ? 0 : -1}
+      className="diagram__tab"
+      onClick={() => setTab(id)}
+      onKeyDown={onTabKey}
+    >
+      {label}
+    </button>
+  );
+
   return (
     <figure className="diagram" aria-label={diagram.title}>
-      {/* Mermaid output is sanitised by Mermaid itself (securityLevel: 'strict'). */}
-      {svg ? (
-        <div className="diagram__canvas" role="img" aria-label={`${diagram.title}. ${diagram.caption}`} dangerouslySetInnerHTML={{ __html: svg }} />
-      ) : (
-        <div className="diagram__canvas diagram__canvas--loading">{error ? 'This diagram could not be drawn. Its source is below.' : 'Drawing diagram…'}</div>
-      )}
-      <figcaption>
-        <strong>{diagram.title}.</strong> {diagram.caption}
-      </figcaption>
-      <details className="diagram__source" open={Boolean(error)}>
-        <summary>Diagram source (Mermaid)</summary>
-        <p>Paste it into <a href="https://mermaid.live" target="_blank" rel="noreferrer">Mermaid Live</a>, GitHub, Notion or any Mermaid-aware tool.</p>
-        <pre><code>{diagram.source}</code></pre>
-        <button type="button" className="diagram__copy" onClick={copy}>{copied ? 'Copied ✓' : 'Copy source'}</button>
-      </details>
+      <div className="diagram__bar">
+        <span className="diagram__name">{diagram.title}</span>
+        <div className="diagram__tabs" role="tablist" aria-label={`${diagram.title}: view`}>
+          {tabButton('diagram', 'Diagram')}
+          {tabButton('code', 'Code')}
+        </div>
+      </div>
+
+      <div
+        id={`${baseId}-panel-diagram`}
+        role="tabpanel"
+        aria-labelledby={`${baseId}-tab-diagram`}
+        hidden={tab !== 'diagram'}
+        className="diagram__canvas"
+      >
+        {/* Mermaid output is sanitised by Mermaid itself (securityLevel: 'strict'). */}
+        {svg ? (
+          <div role="img" aria-label={`${diagram.title}. ${diagram.caption}`} dangerouslySetInnerHTML={{ __html: svg }} />
+        ) : (
+          <p className="diagram__status">{error ? 'This diagram could not be drawn. See the Code tab.' : 'Drawing diagram…'}</p>
+        )}
+      </div>
+
+      <div
+        id={`${baseId}-panel-code`}
+        role="tabpanel"
+        aria-labelledby={`${baseId}-tab-code`}
+        hidden={tab !== 'code'}
+        className="diagram__code"
+      >
+        <div className="diagram__code-actions">
+          <span>Mermaid</span>
+          <a href="https://mermaid.live" target="_blank" rel="noreferrer">Open Mermaid Live ↗</a>
+          <button type="button" onClick={copy}>{copied ? 'Copied ✓' : 'Copy'}</button>
+        </div>
+        <pre tabIndex={0}><code>{diagram.source}</code></pre>
+      </div>
+
+      <figcaption>{diagram.caption}</figcaption>
     </figure>
   );
 }
@@ -75,13 +138,14 @@ function MermaidFigure({ diagram }: { diagram: Extract<Diagram, { kind: 'mermaid
 export function LessonDiagram({ diagram }: { diagram: Diagram }) {
   if (diagram.kind === 'mermaid') return <MermaidFigure diagram={diagram} />;
   return (
-    <figure className="diagram">
+    <figure className="diagram" aria-label={diagram.title}>
+      <div className="diagram__bar">
+        <span className="diagram__name">{diagram.title}</span>
+      </div>
       <div className="diagram__canvas">
         <img src={diagram.url} alt={`${diagram.title}. ${diagram.caption}`} loading="lazy" />
       </div>
-      <figcaption>
-        <strong>{diagram.title}.</strong> {diagram.caption}
-      </figcaption>
+      <figcaption>{diagram.caption}</figcaption>
     </figure>
   );
 }

@@ -17,6 +17,9 @@ exerciseRefs:
 
 Part of [Ship software](../milestones/milestone-basic-ship-software.md).
 
+Software is only useful when people can reach it. In this module you learn where applications are hosted, on clouds such as Azure, AWS and Google Cloud, and how CI/CD pipelines build, test and deploy every change automatically. In the lab you plan a deployment and set up a pipeline that tests every push.
+
+
 ## Lessons
 
 1. [Hosting basics](../lessons/lesson-hosting-basics.md)

@@ -19,6 +19,7 @@ exerciseRefs:
 
 Part of [Join a delivery squad](../milestones/milestone-internship-onboarding.md).
 
+
 ## Lessons
 
 1. [Domain understanding](../lessons/lesson-domain-understanding.md)

@@ -18,6 +18,7 @@ exerciseRefs:
 
 Part of [Engineer with AI](../milestones/milestone-ai-engineering.md).
 
+
 ## Lessons
 
 1. [What MCP is](../lessons/lesson-what-mcp-is.md)

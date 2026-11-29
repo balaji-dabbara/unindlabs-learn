@@ -19,6 +19,7 @@ exerciseRefs:
 
 Part of [Deliver customer-facing features](../milestones/milestone-internship-feature-delivery.md).
 
+
 ## Lessons
 
 1. [Regression strategy](../lessons/lesson-regression-strategy.md)

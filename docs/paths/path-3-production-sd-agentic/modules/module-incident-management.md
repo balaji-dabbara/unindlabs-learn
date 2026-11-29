@@ -19,6 +19,7 @@ exerciseRefs:
 
 Part of [Operate in production](../milestones/milestone-operate.md).
 
+
 ## Lessons
 
 1. [On-call practice](../lessons/lesson-on-call-practice.md)

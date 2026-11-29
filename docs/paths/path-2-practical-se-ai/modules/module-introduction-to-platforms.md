@@ -19,6 +19,7 @@ exerciseRefs:
 
 Part of [Explore platforms](../milestones/milestone-platforms-intro.md).
 
+
 ## Lessons
 
 1. [Track A: Android with Kotlin & Jetpack Compose](../lessons/lesson-track-a-android-with-kotlin-and-jetpack-compose.md)

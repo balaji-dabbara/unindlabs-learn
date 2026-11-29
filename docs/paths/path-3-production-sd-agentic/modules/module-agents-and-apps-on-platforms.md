@@ -19,6 +19,7 @@ exerciseRefs:
 
 Part of [Ship agents on platforms](../milestones/milestone-platform-agents.md).
 
+
 ## Lessons
 
 1. [Microsoft Teams agents](../lessons/lesson-microsoft-teams-agents.md)

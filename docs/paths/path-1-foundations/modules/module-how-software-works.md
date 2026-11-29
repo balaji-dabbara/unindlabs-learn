@@ -19,6 +19,9 @@ exerciseRefs:
 
 Part of [Software engineering foundations](../milestones/milestone-basic-engineering-foundations.md).
 
+Before you write code, it helps to know what you are building. Every app you use, from WhatsApp to IRCTC, is a set of programs working together: a frontend you see, a backend that applies the rules, a database that remembers, and APIs that connect them, usually running in the cloud. In this module you take that apart piece by piece, and in the lab you map how an app you use every day really works.
+
+
 ## Lessons
 
 1. [Programs and applications](../lessons/lesson-programs-and-applications.md)

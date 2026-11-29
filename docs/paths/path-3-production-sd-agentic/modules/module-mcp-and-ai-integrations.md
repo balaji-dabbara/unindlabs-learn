@@ -19,6 +19,7 @@ exerciseRefs:
 
 Part of [Build agentic AI](../milestones/milestone-agentic-ai.md).
 
+
 ## Lessons
 
 1. [Model Context Protocol (MCP)](../lessons/lesson-model-context-protocol-mcp.md)

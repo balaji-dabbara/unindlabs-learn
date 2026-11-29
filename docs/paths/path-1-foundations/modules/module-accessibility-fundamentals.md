@@ -18,6 +18,9 @@ exerciseRefs:
 
 Part of [Build web features](../milestones/milestone-basic-web-features.md).
 
+Many people use the web with a keyboard, a screen reader or magnification, and many countries require public websites to be accessible. Building accessibility in from the start is far easier than fixing it later. This module covers labels and semantic HTML, keyboard access and colour contrast, and in the lab you test and fix your own page.
+
+
 ## Lessons
 
 1. [Semantic HTML and labels](../lessons/lesson-semantic-html-and-labels.md)

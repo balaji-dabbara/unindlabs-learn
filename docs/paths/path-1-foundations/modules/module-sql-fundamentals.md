@@ -20,6 +20,9 @@ exerciseRefs:
 
 Part of [Building software with data](../milestones/milestone-basic-building-with-data.md).
 
+SQL is the language for asking questions of a database and changing its data. A handful of statements, SELECT, INSERT, UPDATE and DELETE, cover most of what applications do, and they map directly to the create, read, update and delete operations you will build into APIs. In the lab you answer a librarian’s real questions with queries.
+
+
 ## Lessons
 
 1. [SELECT](../lessons/lesson-select.md)

@@ -19,6 +19,7 @@ exerciseRefs:
 
 Part of [Automate delivery on Azure](../milestones/milestone-automate-delivery.md).
 
+
 ## Lessons
 
 1. [GitHub Actions & Azure DevOps Pipelines](../lessons/lesson-github-actions-and-azure-devops-pipelines.md)

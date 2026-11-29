@@ -18,6 +18,9 @@ exerciseRefs:
 
 Part of [Ship software](../milestones/milestone-basic-ship-software.md).
 
+Delivering software means showing it working, listening to feedback and improving it in small steps. In this module you prepare a demo around real user journeys, collect feedback without defending your work, and turn it into the next iteration. In the lab you rehearse, gather feedback and ship one improvement, ready for your capstone.
+
+
 ## Lessons
 
 1. [Demo preparation](../lessons/lesson-demo-preparation.md)
