@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { Header } from '../components/Header';
 import { ProgressBar, StepMark } from '../components/Progress';
+import { ResetProgress } from '../components/ResetProgress';
 import { useSetup } from './SetupPage';
 import { labsOf, lessonsOf, milestoneMinutes, moduleMinutes, modulesOf, pathMinutes, paths, type Module, type Path } from '../data/curriculum';
 import { isModuleDone, stepsOf, summarise, useProgress } from '../lib/progress';
@@ -93,6 +94,7 @@ export function PathPage({ path }: { path: Path }) {
             ) : (
               <p className="resume-card__next"><strong>Path complete.</strong> Share your capstone with your mentor.</p>
             )}
+            <ResetProgress pathId={path.id} modules={modulesOf(path)} scope="the whole path" done={done} />
           </aside>
         </header>
 
@@ -234,6 +236,7 @@ export function PathPage({ path }: { path: Path }) {
                           <ul>{path.capstoneBrief.rubric.map((item) => <li key={item}>{item}</li>)}</ul>
                         </details>
                       )}
+                      <ResetProgress pathId={path.id} modules={milestone.modules} scope={`Milestone ${index + 1}`} done={done} />
                     </div>
                   </div>
                 </li>

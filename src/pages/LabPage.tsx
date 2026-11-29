@@ -3,7 +3,7 @@ import { Link, Navigate, useParams } from 'react-router-dom';
 import { Header } from '../components/Header';
 import { ModuleNav, RouteBlock, Toc } from '../components/Route';
 import { submissionLabels, type Path } from '../data/curriculum';
-import { stepsOf, useProgress } from '../lib/progress';
+import { labChecksKey, stepsOf, useProgress } from '../lib/progress';
 import { formatMinutes, rich } from '../lib/text';
 
 function readChecks(key: string) {
@@ -17,7 +17,7 @@ function readChecks(key: string) {
 export function LabPage({ path }: { path: Path }) {
   const { moduleId } = useParams();
   const { done, set } = useProgress(path.id);
-  const checksKey = `lms-lab-${path.id}-${moduleId}`;
+  const checksKey = labChecksKey(path.id, moduleId ?? '');
   const [checks, setChecks] = useState(() => readChecks(checksKey));
   const step = stepsOf(path).find((item) => item.kind === 'lab' && item.module.id === moduleId);
 

@@ -27,6 +27,38 @@ export function writeProgress(pathId: string, ids: string[]) {
   window.dispatchEvent(new window.CustomEvent(changeEvent, { detail: pathId }));
 }
 
+/** Where a lab's ticked tasks and acceptance criteria are stored. */
+export const labChecksKey = (pathId: string, moduleId: string) => `lms-lab-${pathId}-${moduleId}`;
+
+/** What a reset cleared, so it can be undone. */
+export type ProgressSnapshot = { done: string[]; labChecks: Record<string, string | null> };
+
+/**
+ * Clears progress for some modules of a path: their lessons, labs and lab checklists. Setup ticks
+ * and preferences are kept. Returns a snapshot for `restoreProgress`.
+ */
+export function resetProgress(pathId: string, modules: Module[]): ProgressSnapshot {
+  const done = readProgress(pathId);
+  const labChecks: Record<string, string | null> = {};
+  for (const module of modules) {
+    const checks = labChecksKey(pathId, module.id);
+    labChecks[checks] = localStorage.getItem(checks);
+    localStorage.removeItem(checks);
+  }
+  const cleared = new Set(modules.flatMap((module) => [...module.lessons.map((lesson) => lesson.id), module.lab.id]));
+  writeProgress(pathId, done.filter((id) => !cleared.has(id)));
+  return { done, labChecks };
+}
+
+/** Puts back exactly what `resetProgress` cleared. */
+export function restoreProgress(pathId: string, snapshot: ProgressSnapshot) {
+  for (const [checks, value] of Object.entries(snapshot.labChecks)) {
+    if (value === null) localStorage.removeItem(checks);
+    else localStorage.setItem(checks, value);
+  }
+  writeProgress(pathId, snapshot.done);
+}
+
 /** Completed ids for a path, kept in sync across components and browser tabs. */
 export function useProgress(pathId: string) {
   const [done, setDone] = useState<string[]>(() => readProgress(pathId));
