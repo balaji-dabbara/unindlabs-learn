@@ -1,0 +1,15 @@
+---
+title: Front-end and End-to-end Testing
+---
+%% caption: Component-level user behaviour and complete browser journeys both run as required pull request checks
+flowchart TD
+logic[Fast unit tests: domain rules] --> component[Component tests: accessible controls and UI states]
+component --> browser[Browser end-to-end: client to API booking journey]
+browser --> report[Visible test result and trace]
+fixtures[Isolated repeatable test data] --> component
+fixtures --> browser
+pipeline[Pull request workflow] --> logic
+pipeline --> component
+pipeline --> browser
+browser -->|failure| block[Required check blocks merge]
+report -->|pass| merge[Reviewed change can merge]

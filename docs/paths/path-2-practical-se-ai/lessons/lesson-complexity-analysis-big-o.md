@@ -29,27 +29,17 @@ Big O notation describes how the time or memory a solution needs grows with inpu
 
 ## Diagram
 
-**Complexity Analysis Big O.** Visual map for Complexity Analysis Big O: from core concept to implementation checks and production-ready outcomes.
+**Complexity Analysis Big O.** O(1), O(log n), O(n), O(n log n) and O(n²); Time and space complexity
 
 ```mermaid
 flowchart LR
-  user[Learner goal]
-  concept[Core concept\nComplexity Analysis Big O]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+n[Input size n] --> constant["O 1: fixed work"]
+n --> logarithmic["O log n: halve search space"]
+n --> linear["O n: visit each item"]
+n --> nlogn["O n log n: efficient comparison sort"]
+n --> quadratic["O n squared: compare nested pairs"]
+quadratic --> warning[At large n, nested work dominates]
+linear --> measure[State time and auxiliary space]
 %% Shared Unind styles, appended to every diagram. Use them with `class <node ids> <style>`.
   classDef user fill:#fff4ec,stroke:#f26a21,color:#7a3410
   classDef client fill:#eef2fa,stroke:#142b5c,color:#142b5c
@@ -64,9 +54,9 @@ flowchart LR
 
 _Real products are simplified here to show the idea._
 
-### Real-world example: Complexity analysis (Big O)
+### Comparing a scan with indexed membership checks
 
-In interview readiness, teams use complexity analysis (big o) to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes.
+Checking each of `n` attendee IDs against a second list using nested loops can require about `n × m` comparisons. Building a hash set first makes expected lookup work linear in the combined input sizes, at the cost of additional memory; benchmark and state both time and space.
 
 ## Try it
 

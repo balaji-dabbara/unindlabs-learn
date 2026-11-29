@@ -29,44 +29,32 @@ REST is a common style for designing HTTP APIs around resources. Consistent desi
 
 ## Diagram
 
-**Http And Rest.** Visual map for Http And Rest: from core concept to implementation checks and production-ready outcomes.
+**Http And Rest.** Resources, URLs and methods; Status codes and problem details for errors
 
 ```mermaid
-flowchart LR
-  user[Learner goal]
-  concept[Core concept\nHttp And Rest]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
-%% Shared Unind styles, appended to every diagram. Use them with `class <node ids> <style>`.
-  classDef user fill:#fff4ec,stroke:#f26a21,color:#7a3410
-  classDef client fill:#eef2fa,stroke:#142b5c,color:#142b5c
-  classDef service fill:#142b5c,stroke:#142b5c,color:#ffffff
-  classDef data fill:#e8f5ee,stroke:#257f55,color:#174f35
-  classDef queue fill:#f5f7fb,stroke:#68738b,color:#2b3550
-  classDef agent fill:#fde7d9,stroke:#c2500f,color:#7a3410
-  classDef external fill:#ffffff,stroke:#68738b,color:#2b3550,stroke-dasharray:6 4
+sequenceDiagram
+actor Client
+participant API
+participant Resource
+Client->>API: GET /orders/42
+API->>Resource: Read order
+Resource-->>API: Order representation
+API-->>Client: 200 OK plus JSON
+Client->>API: POST /orders with representation
+API->>Resource: Validate and create
+Resource-->>API: Created order
+API-->>Client: 201 Created plus Location
+Client->>API: Invalid request
+API-->>Client: 400 Problem Details
 ```
 
 ## In the real world
 
 _Real products are simplified here to show the idea._
 
-### Real-world example: HTTP & REST
+### Choosing resource-oriented booking endpoints
 
-In web & apis with asp.net core, teams use http & rest to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes.
+A client reads `GET /events/42`, creates a booking with `POST /events/42/bookings`, and receives `201 Created` with a `Location` for the new resource. If the event has filled since the page loaded, the API returns a documented conflict response rather than pretending the booking succeeded.
 
 ## Try it
 

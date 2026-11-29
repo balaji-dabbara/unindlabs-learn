@@ -1,22 +1,12 @@
 ---
 title: Nuget And Npm
 ---
-%% caption: Visual map for Nuget And Npm: from core concept to implementation checks and production-ready outcomes.
+%% caption: Adding, updating and removing packages; Version ranges and lock files for reproducible builds
 flowchart LR
-  user[Learner goal]
-  concept[Core concept\nNuget And Npm]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+manifest[Project manifest] --> resolver[Package manager resolves versions]
+resolver --> lock[Lock file records exact graph]
+lock --> restore[Restore reproducibly]
+registry[Package registry] --> resolver
+advisory[Security advisories] --> review[Review package health and licence]
+review --> manifest
+lock --> ci[CI uses same dependency graph]

@@ -29,44 +29,30 @@ Mock interviews let you practise under realistic pressure and get honest feedbac
 
 ## Diagram
 
-**Mock Technical Interviews.** Visual map for Mock Technical Interviews: from core concept to implementation checks and production-ready outcomes.
+**Mock Technical Interviews.** The usual interview structure: introduction, problem, discussion, questions; Communicating while you solve
 
 ```mermaid
-flowchart LR
-  user[Learner goal]
-  concept[Core concept\nMock Technical Interviews]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
-%% Shared Unind styles, appended to every diagram. Use them with `class <node ids> <style>`.
-  classDef user fill:#fff4ec,stroke:#f26a21,color:#7a3410
-  classDef client fill:#eef2fa,stroke:#142b5c,color:#142b5c
-  classDef service fill:#142b5c,stroke:#142b5c,color:#ffffff
-  classDef data fill:#e8f5ee,stroke:#257f55,color:#174f35
-  classDef queue fill:#f5f7fb,stroke:#68738b,color:#2b3550
-  classDef agent fill:#fde7d9,stroke:#c2500f,color:#7a3410
-  classDef external fill:#ffffff,stroke:#68738b,color:#2b3550,stroke-dasharray:6 4
+sequenceDiagram
+participant Interviewer
+participant Candidate
+participant Problem
+participant Feedback
+Interviewer->>Candidate: Explain problem and constraints
+Candidate->>Interviewer: Ask clarifying questions
+Candidate->>Problem: State approach and complexity
+Candidate->>Problem: Implement and test edge cases
+Interviewer-->>Candidate: Give follow-up or hint
+Candidate->>Interviewer: Explain trade-off and revise
+Interviewer->>Feedback: Record evidence and practice action
 ```
 
 ## In the real world
 
 _Real products are simplified here to show the idea._
 
-### Real-world example: Mock technical interviews
+### Turning interview feedback into practice
 
-In interview readiness, teams use mock technical interviews to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes.
+After a mock interview, the mentor notes that the candidate coded before clarifying input limits and missed an empty-list case. The candidate adds those steps to a practice checklist, solves a new problem aloud and records whether the same gaps recur.
 
 ## Try it
 

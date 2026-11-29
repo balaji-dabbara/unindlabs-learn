@@ -29,27 +29,20 @@ Most of your code comes from dependencies, and so do many vulnerabilities. Keepi
 
 ## Diagram
 
-**Dependency Hygiene.** Visual map for Dependency Hygiene: from core concept to implementation checks and production-ready outcomes.
+**Dependency Hygiene.** Vulnerability scanning and automated update pull requests; Pinning and reviewing updates
 
 ```mermaid
 flowchart LR
-  user[Learner goal]
-  concept[Core concept\nDependency Hygiene]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+manifest[Direct dependencies] --> dependencyGraph[Resolved dependency graph]
+dependencyGraph --> scan[Vulnerability and licence scan]
+dependencyGraph --> unused[Find unused packages]
+scan --> decision{Risk or unsupported package?}
+unused --> decision
+decision -->|yes| update[Remove, update or pin reviewed version]
+decision -->|no| lock[Commit lock file]
+update --> tests[Build and test]
+tests --> lock
+lock --> automation[Automated update pull request]
 %% Shared Unind styles, appended to every diagram. Use them with `class <node ids> <style>`.
   classDef user fill:#fff4ec,stroke:#f26a21,color:#7a3410
   classDef client fill:#eef2fa,stroke:#142b5c,color:#142b5c

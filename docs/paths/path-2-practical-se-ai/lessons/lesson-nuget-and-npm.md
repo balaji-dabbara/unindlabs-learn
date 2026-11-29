@@ -29,27 +29,17 @@ Package managers let you reuse other people’s code safely. NuGet serves .NET a
 
 ## Diagram
 
-**Nuget And Npm.** Visual map for Nuget And Npm: from core concept to implementation checks and production-ready outcomes.
+**Nuget And Npm.** Adding, updating and removing packages; Version ranges and lock files for reproducible builds
 
 ```mermaid
 flowchart LR
-  user[Learner goal]
-  concept[Core concept\nNuget And Npm]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+manifest[Project manifest] --> resolver[Package manager resolves versions]
+resolver --> lock[Lock file records exact graph]
+lock --> restore[Restore reproducibly]
+registry[Package registry] --> resolver
+advisory[Security advisories] --> review[Review package health and licence]
+review --> manifest
+lock --> ci[CI uses same dependency graph]
 %% Shared Unind styles, appended to every diagram. Use them with `class <node ids> <style>`.
   classDef user fill:#fff4ec,stroke:#f26a21,color:#7a3410
   classDef client fill:#eef2fa,stroke:#142b5c,color:#142b5c
@@ -64,9 +54,9 @@ flowchart LR
 
 _Real products are simplified here to show the idea._
 
-### Real-world example: NuGet & npm
+### Reproducible client dependencies
 
-In developer tooling, teams use nuget & npm to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes.
+A React teammate adds a package and commits the updated `package-lock.json`; another teammate runs `npm ci` and gets the same dependency tree. Before merging, the team checks the package's maintenance, licence and advisories instead of adding it only because a code sample used it.
 
 ## Try it
 

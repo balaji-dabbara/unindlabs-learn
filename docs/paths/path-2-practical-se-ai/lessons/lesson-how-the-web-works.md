@@ -62,9 +62,9 @@ flowchart LR
 
 _Real products are simplified here to show the idea._
 
-### Real-world example: How the web works
+### Following a page request to its response
 
-In web & apis with asp.net core, teams use how the web works to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes.
+When a student opens an event link, the browser resolves the host name, establishes a TLS-protected connection and sends an HTTP request with cookies and headers. The API returns a status, response headers and JSON; the browser's network panel helps distinguish a DNS/connect delay from a slow server response.
 
 ## Try it
 

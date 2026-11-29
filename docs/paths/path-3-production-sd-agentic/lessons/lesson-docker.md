@@ -29,27 +29,18 @@ Containers package an app with everything it needs to run, so it behaves the sam
 
 ## Diagram
 
-**Docker.** Visual map for Docker: from core concept to implementation checks and production-ready outcomes.
+**Docker.** Images, containers and layers; Multi-stage builds and small images
 
 ```mermaid
 flowchart LR
-  user[Learner goal]
-  concept[Core concept\nDocker]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+source[Application source] --> build[Build stage with SDK]
+build --> publish[Publish self-contained app files]
+publish --> runtime[Small runtime image]
+runtime --> image[Immutable container image]
+image --> container[Running container]
+base[Minimal trusted base image] --> runtime
+user[Non-root runtime user] --> container
+secret[Secret at runtime] -. never baked into .-> image
 %% Shared Unind styles, appended to every diagram. Use them with `class <node ids> <style>`.
   classDef user fill:#fff4ec,stroke:#f26a21,color:#7a3410
   classDef client fill:#eef2fa,stroke:#142b5c,color:#142b5c

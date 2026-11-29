@@ -29,27 +29,17 @@ Estimates help a team decide what fits and spot risky work early. Relative sizin
 
 ## Diagram
 
-**Estimation.** Visual map for Estimation: from core concept to implementation checks and production-ready outcomes.
+**Estimation.** Relative sizing with story points or t-shirt sizes; Splitting large items until they are small enough
 
 ```mermaid
 flowchart LR
-  user[Learner goal]
-  concept[Core concept\nEstimation]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+large[Large work item] --> split[Split by user-visible outcome]
+split --> slices[Small independent slices]
+slices --> size[Compare relative effort and uncertainty]
+size --> forecast[Use historical throughput range]
+unknowns[Unknowns] --> experiment[Spike or clarify assumption]
+experiment --> size
+forecast --> plan[Plan with contingency, not a date promise]
 %% Shared Unind styles, appended to every diagram. Use them with `class <node ids> <style>`.
   classDef user fill:#fff4ec,stroke:#f26a21,color:#7a3410
   classDef client fill:#eef2fa,stroke:#142b5c,color:#142b5c
@@ -64,9 +54,9 @@ flowchart LR
 
 _Real products are simplified here to show the idea._
 
-### Real-world example: Estimation
+### Estimating uncertainty rather than promising a date
 
-In project execution, teams use estimation to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes.
+The team compares a small label change with a new search integration and finds the latter has unknown API and ranking behaviour. They split out a short investigation, estimate the remaining work after learning, and use previous throughput as a range for planning—not as an individual performance target.
 
 ## Try it
 

@@ -29,27 +29,19 @@ Connecting agents to real systems is where value and risk both live. Good integr
 
 ## Diagram
 
-**Connecting Agents To Tools And Data.** Visual map for Connecting Agents To Tools And Data: from core concept to implementation checks and production-ready outcomes.
+**Connecting Agents To Tools And Data.** Choosing which data and actions to expose; Scoping access per user
 
 ```mermaid
 flowchart LR
-  user[Learner goal]
-  concept[Core concept\nConnecting Agents To Tools And Data]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+user[Authenticated user] --> agent[Agent session]
+agent --> registry[Approved tool registry]
+registry --> tool[Tool contract]
+tool --> identity[User-scoped identity]
+identity --> data[(Authorised data only)]
+data --> paginate[Bounded and paginated result]
+paginate --> filter[Minimise sensitive fields]
+filter --> agent
+otherUser[Different user] -. isolated permissions .-> identity
 %% Shared Unind styles, appended to every diagram. Use them with `class <node ids> <style>`.
   classDef user fill:#fff4ec,stroke:#f26a21,color:#7a3410
   classDef client fill:#eef2fa,stroke:#142b5c,color:#142b5c

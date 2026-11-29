@@ -1294,12 +1294,40 @@
           "goal": "Design a database and expose it through a well-tested ASP.NET Core API that CI checks on every change.",
           "modules": [
             {
+              "title": "Databases",
+              "topics": [
+                "SQL & Azure SQL",
+                "Data modelling",
+                "Entity Framework Core",
+                "Migrations",
+                "Transactions & concurrency control"
+              ],
+              "lab": {
+                "title": "Schema and migrations",
+                "brief": "Turn your data model into a database that builds itself, protects its data and safely handles simultaneous updates.",
+                "tasks": [
+                  "Design the schema with keys, constraints and indexes.",
+                  "Implement it with Entity Framework Core and migrations.",
+                  "Seed realistic sample data and compare one raw SQL query with its LINQ version.",
+                  "Use a transaction or atomic database operation to prevent concurrent bookings from exceeding available capacity; write a test that reproduces the race."
+                ],
+                "acceptance": [
+                  "The database builds from migrations alone and constraints reject invalid data.",
+                  "The main list query has no N+1 queries, demonstrated with SQL logs.",
+                  "A concurrent booking test proves capacity is never exceeded and losing requests receive a clear conflict response."
+                ],
+                "submission": "code",
+                "stretch": "Write a migration that changes a column without losing data and document its deployment order.",
+                "minutes": 210
+              },
+              "intro": "Start with relational data because API behaviour depends on sound entities, constraints and queries. You will model the booking domain, understand how EF Core maps it, and protect invariants when updates overlap. The schema and migration lab produces the durable foundation for the API module that follows."
+            },
+            {
               "title": "Web & APIs with ASP.NET Core",
               "topics": [
                 "How the web works",
                 "HTTP & REST",
                 "ASP.NET Core Web APIs",
-                "Real-time with SignalR",
                 "Authentication basics"
               ],
               "lab": {
@@ -1308,54 +1336,28 @@
                 "tasks": [
                   "Build REST endpoints for events and bookings, with input validation.",
                   "Return problem details and the right status code for every error.",
-                  "Add authentication so that only signed-in users can book.",
-                  "Push live seat counts to clients with SignalR."
+                  "Add authentication and authorisation so users can book for themselves while only organisers can manage events.",
+                  "Use the database model and concurrency-safe booking operation from the preceding module."
                 ],
                 "acceptance": [
                   "The OpenAPI document describes every endpoint.",
                   "Booking without signing in returns 401.",
-                  "An event cannot be overbooked, even when two clients book at the same moment."
+                  "A signed-in user without the required role receives 403, and a user cannot read or change another user's booking.",
+                  "An event cannot be overbooked under concurrent requests; a test proves the invariant and conflicting requests return a documented response."
                 ],
                 "submission": "code",
-                "stretch": "Add rate limiting to the booking endpoint.",
+                "stretch": "Add SignalR updates for live seat counts, then verify reconnecting clients receive the current state.",
                 "minutes": 180
               },
               "intro": "This module builds practical confidence in web & apis with asp.net core through focused lessons and hands-on implementation. You will connect the core ideas to production decisions, learn to communicate your reasoning clearly, and practise with realistic scenarios that mirror modern engineering teams. By the end, you will complete the module lab, \"Event booking API\", as evidence that you can apply these concepts with discipline and consistency."
-            },
-            {
-              "title": "Databases",
-              "topics": [
-                "SQL & Azure SQL",
-                "Data modelling",
-                "Entity Framework Core",
-                "Migrations"
-              ],
-              "lab": {
-                "title": "Schema and migrations",
-                "brief": "Turn your data model into a database that builds itself and protects its own data.",
-                "tasks": [
-                  "Design the schema with keys, constraints and indexes.",
-                  "Implement it with Entity Framework Core and migrations.",
-                  "Seed realistic sample data.",
-                  "Write one query in raw SQL and compare it with the LINQ version."
-                ],
-                "acceptance": [
-                  "The database builds from migrations alone.",
-                  "Constraints reject invalid data.",
-                  "The main list endpoint has no N+1 queries, shown in the logs."
-                ],
-                "submission": "code",
-                "stretch": "Write a migration that changes a column without losing data.",
-                "minutes": 180
-              },
-              "intro": "This module builds practical confidence in databases through focused lessons and hands-on implementation. You will connect the core ideas to production decisions, learn to communicate your reasoning clearly, and practise with realistic scenarios that mirror modern engineering teams. By the end, you will complete the module lab, \"Schema and migrations\", as evidence that you can apply these concepts with discipline and consistency."
             },
             {
               "title": "Testing & quality",
               "topics": [
                 "Unit & integration tests with xUnit",
                 "Linting & formatting",
-                "Test-driven habits"
+                "Test-driven habits",
+                "Front-end and end-to-end testing"
               ],
               "lab": {
                 "title": "Test the API",
@@ -1364,11 +1366,14 @@
                   "Write unit tests for the business rules.",
                   "Write integration tests that run against a real test database.",
                   "Build one feature test-first and show the red and green commits.",
-                  "Turn on code analysers and fix every warning."
+                  "Turn on code analysers and fix every warning.",
+                  "Write React component tests for booking form validation, loading/error states and accessible user interactions.",
+                  "Write an end-to-end test for a user booking an event, plus a negative case, and run both from one documented command."
                 ],
                 "acceptance": [
                   "Tests cover success and failure for every endpoint.",
-                  "All tests run with one command and need no manual setup.",
+                  "API, component and end-to-end tests run with documented commands and isolated test data.",
+                  "The end-to-end test proves one successful booking and one rejected or unauthorised journey.",
                   "Zero analyser warnings."
                 ],
                 "submission": "code",
@@ -1388,7 +1393,8 @@
                 "title": "CI pipeline",
                 "brief": "Make it impossible to merge code that breaks the build or the tests.",
                 "tasks": [
-                  "Add a GitHub Actions workflow that builds, checks formatting and runs tests on every pull request.",
+                  "Add a GitHub Actions workflow that builds and tests the .NET API and React client on every pull request.",
+                  "Run the browser end-to-end booking journey against an isolated test environment in CI.",
                   "Make the check required before merging.",
                   "Break a test on purpose in a pull request and show CI blocking it.",
                   "Cache dependencies to speed up the run."
@@ -1396,6 +1402,7 @@
                 "acceptance": [
                   "Every pull request shows a passing or failing check.",
                   "A pull request with a failing test cannot be merged.",
+                  "API, client and browser journey results are visible as required checks before merge.",
                   "The workflow file is readable and commented."
                 ],
                 "submission": "code",
@@ -1413,11 +1420,13 @@
               "deliverables": [
                 "An ASP.NET Core Web API with authentication and an OpenAPI document",
                 "An Entity Framework Core data model with migrations",
-                "Unit and integration tests and a GitHub Actions workflow that runs them on every pull request"
+                "Unit, integration and authorisation tests, including a concurrent booking test",
+                "A GitHub Actions workflow that runs API tests on every pull request and blocks a failing merge"
               ],
               "evaluation": [
                 "Booking rules hold under concurrent requests",
                 "The database builds from migrations alone and constraints reject invalid data",
+                "Tests distinguish 401 from 403 and prove one user cannot access another user's booking",
                 "CI blocks merging when a test fails",
                 "Errors use problem details and the right status codes"
               ]
@@ -1444,15 +1453,17 @@
                   "Build typed components for the event list, event detail and booking form.",
                   "Call your API and show loading, empty and error states.",
                   "Validate the form in the browser and show errors returned by the server.",
-                  "Test the app with the keyboard only and check screen-reader labels."
+                  "Test the app with the keyboard only and check screen-reader labels.",
+                  "Add component tests for successful booking, client and server validation, and loading/error states."
                 ],
                 "acceptance": [
                   "Strict TypeScript with no `any`.",
                   "Every API state has a visible UI.",
+                  "Component tests cover the main booking form states and run in CI.",
                   "The Lighthouse accessibility score is 90 or above."
                 ],
                 "submission": "code",
-                "stretch": "Add component tests for the booking form.",
+                "stretch": "Add keyboard-driven browser tests for focus order and screen-reader announcements.",
                 "minutes": 180
               },
               "intro": "This module builds practical confidence in react with typescript through focused lessons and hands-on implementation. You will connect the core ideas to production decisions, learn to communicate your reasoning clearly, and practise with realistic scenarios that mirror modern engineering teams. By the end, you will complete the module lab, \"Booking front end\", as evidence that you can apply these concepts with discipline and consistency."
@@ -1463,7 +1474,8 @@
                 "Deploying to Azure App Service",
                 "Environments & configuration",
                 "Deploying from GitHub Actions",
-                "Logs & Application Insights"
+                "Logs & Application Insights",
+                "Release health checks and rollback"
               ],
               "lab": {
                 "title": "Deploy through a pipeline",
@@ -1472,16 +1484,22 @@
                   "Create staging and production environments on Azure App Service.",
                   "Extend your workflow to deploy to staging on merge and to production after approval.",
                   "Keep connection strings in app settings, not in code.",
-                  "Send logs and requests to Application Insights and find one real request."
+                  "Use short-lived federated identity where supported; keep cloud credentials out of workflow files and logs.",
+                  "Run a post-deploy health check and smoke test against staging before production approval.",
+                  "Trace one request across the API and a database or AI dependency, and configure and test one actionable failure alert.",
+                  "Rehearse a rollback to the last known healthy release and verify the health check and smoke journey after recovery."
                 ],
                 "acceptance": [
                   "A merge to `main` reaches staging with no manual steps.",
                   "A production deploy needs an approval.",
-                  "You can show a request trace in Application Insights."
+                  "A failed health or smoke check prevents promotion to production.",
+                  "A trace shows the request and a dependency, with sensitive values redacted.",
+                  "A tested alert identifies the failed health signal and has a documented response or mentor-sandbox simulation.",
+                  "The team demonstrates or simulates a rollback, records the trigger and verifies the recovered release."
                 ],
                 "submission": "demo",
                 "stretch": "Add a health-check endpoint and an alert when it fails.",
-                "minutes": 180
+                "minutes": 240
               },
               "intro": "This module builds practical confidence in cloud basics on azure through focused lessons and hands-on implementation. You will connect the core ideas to production decisions, learn to communicate your reasoning clearly, and practise with realistic scenarios that mirror modern engineering teams. By the end, you will complete the module lab, \"Deploy through a pipeline\", as evidence that you can apply these concepts with discipline and consistency."
             }
@@ -1494,12 +1512,15 @@
               "deliverables": [
                 "A React and TypeScript front end with loading, empty and error states",
                 "Staging and production environments on Azure App Service",
-                "A pipeline that deploys to staging on merge and to production after approval"
+                "A pipeline that tests API and client changes, deploys to staging, runs smoke checks and deploys to production after approval",
+                "A browser test for a successful booking and a rejected booking, run in CI",
+                "Application Insights evidence for a request-to-database trace and a tested health alert"
               ],
               "evaluation": [
                 "The live app works end to end in production",
-                "No manual steps between merge and staging",
-                "Telemetry in Application Insights shows real requests",
+                "A failing API, client or browser test blocks the pull request; staging smoke checks gate production promotion",
+                "Tests prove authentication, authorisation and user-owned booking access",
+                "Telemetry shows a correlated request and dependency without sensitive prompt or user data",
                 "Accessibility score of 90 or above"
               ]
             }
@@ -1553,12 +1574,16 @@
                   "Index a set of documents with embeddings in Azure AI Search.",
                   "Build an endpoint that answers questions and cites its sources.",
                   "Add one tool call, such as looking up a record in your database.",
-                  "Build a test set of 20 questions with expected answers and score your system."
+                  "Build a test set of 20 questions with expected answers and score your system.",
+                  "Test an unsupported question and a document containing hostile instructions; require abstention or safe handling rather than following retrieved instructions.",
+                  "Apply document access filters before returning retrieval results, and ensure logs exclude prompts, personal data and secrets."
                 ],
                 "acceptance": [
                   "Every answer cites its sources.",
                   "The score on your test set is recorded, and each failure is analysed.",
-                  "No prompts with secrets and no keys are in source code."
+                  "Unsupported questions are refused and hostile retrieved text cannot trigger an unauthorised tool action.",
+                  "A test proves one user's document cannot be retrieved by another user; logs contain no secrets or sensitive prompt text.",
+                  "No keys are stored in source code."
                 ],
                 "submission": "code",
                 "stretch": "Compare two chunking strategies on your test set.",
@@ -1602,11 +1627,15 @@
               "deliverables": [
                 "A RAG endpoint that answers questions with citations",
                 "An evaluation set of at least 20 questions with expected answers and a scored report",
+                "Security tests for unsupported questions, hostile retrieved content and document-level access controls",
+                "A logging and telemetry note showing how sensitive prompt content is excluded",
                 "An AGENTS.md and at least one agent-delivered pull request in the repository"
               ],
               "evaluation": [
                 "Every answer cites its sources and the assistant refuses when evidence is missing",
                 "The evaluation score is recorded and failures are analysed",
+                "Hostile retrieved text cannot bypass tool permissions or document access filters",
+                "Telemetry is useful for debugging without recording secrets or sensitive user content",
                 "No keys or secrets in code",
                 "Agent-written code went through the same review as human code"
               ]
@@ -1733,7 +1762,7 @@
           "capstone": true
         }
       ],
-      "capstone": "A deployed, tested full-stack application with an AI-powered feature, built by your team from a real brief: planned in sprints, reviewed through pull requests and demonstrated to mentors.",
+      "capstone": "A scoped, deployed and tested full-stack application with one evaluated AI feature, built by your team from a mentor-approved brief and demonstrated with evidence.",
       "outcomes": [
         "Write, debug and structure C# programs with confidence",
         "Use Git, pull requests and code review as part of a team",
@@ -1747,19 +1776,22 @@
       ],
       "capstoneBrief": {
         "title": "Deployed full-stack product with an AI feature",
-        "scenario": "Your team builds a product from a real brief, planned in sprints, with a tested ASP.NET Core API, a React front end, CI/CD to Azure and at least one AI-powered feature that is evaluated, not just demoed.",
+        "scenario": "Your team agrees a mentor-approved minimum viable product with one primary user journey, explicit non-goals and a cost-conscious deployment plan. Deliver a tested ASP.NET Core API and React client through CI/CD, then integrate one small evaluated AI feature; teams may reuse their earlier RAG work. The separate platform-track build is not a capstone dependency.",
         "phases": [
-          "Sprint zero: brief, backlog, definition of done, repository and CI",
-          "Build sprints delivering reviewed, tested slices to staging",
-          "Add and evaluate the AI feature",
-          "Release to production, demo and retrospective"
+          "Sprint zero: mentor-approved MVP, one primary journey, explicit non-goals, risk notes, cost-conscious plan, backlog, definition of done and CI",
+          "Build reviewed vertical slices; run API, client and browser tests in CI and deploy to staging",
+          "Integrate one small AI feature (reuse the earlier RAG project if useful); evaluate citations, abstention and access boundaries",
+          "Complete security and observability checks, obtain production approval, smoke-test, demonstrate rollback readiness and hold a retrospective",
+          "Each learner submits individual contribution evidence and explains one technical trade-off"
         ],
         "rubric": [
-          "The product is live in production and deployed through the pipeline",
-          "Automated tests run in CI and protect `main`",
-          "The AI feature has an evaluation set and a recorded score",
-          "Sprint artefacts show planning, review and retrospectives",
-          "Each learner can explain their work and one trade-off in interview style"
+          "The mentor-approved MVP and its one primary journey work in production; non-goals keep the scope bounded",
+          "API, React component and browser end-to-end positive and negative tests run as required CI checks",
+          "Security evidence covers authentication, authorisation, input validation, dependency/secret checks and least-privilege configuration",
+          "The AI feature has a scored evaluation set and tests for citations, insufficient evidence, hostile retrieved content and access controls",
+          "A correlated request trace includes a relevant dependency; dashboards or queries show errors and latency, logs exclude sensitive content, and one alert is tested",
+          "Release evidence includes staging smoke checks, production approval, a post-release health check and a documented rollback plan",
+          "Sprint artefacts show planning, review and retrospective actions; each learner submits attributable work and explains a trade-off"
         ]
       },
       "moduleIntrosRequired": true,
@@ -1767,11 +1799,11 @@
       "examplesRequired": true,
       "exploreRequired": true,
       "setup": {
-        "intro": "Set up these tools before Path 2 starts. This ensures your machine can build full-stack applications, run tests and deploy to Azure without setup blockers during labs.",
+        "intro": "Set up the shared engineering tools before Path 2, then choose only the platform tools and Azure AI access you need for later milestones. Use a mentor-managed repository or sandbox if account permissions or cloud access are unavailable; do not create billable resources without approval.",
         "items": [
           {
             "id": "nodejs",
-            "title": "Node.js 20 LTS",
+            "title": "Node.js 26 LTS",
             "why": "Path 2 uses React, TypeScript and npm scripts for frontend and automation work.",
             "required": true,
             "links": [
@@ -1780,7 +1812,7 @@
                 "https://nodejs.org/en/download"
               ],
               [
-                "Install Node.js on Windows/macOS/Linux",
+                "Node.js release and support schedule",
                 "https://nodejs.org/en/about/previous-releases"
               ],
               [
@@ -1789,8 +1821,8 @@
               ]
             ],
             "steps": [
-              "Install Node.js 20 LTS from nodejs.org.",
-              "On Windows you can use `winget install OpenJS.NodeJS.LTS`; on macOS you can use `brew install node@20`.",
+              "Install the active Node.js 26 LTS release from the official downloads page.",
+              "On Windows you can use `winget install OpenJS.NodeJS.LTS`; on macOS use the official installer or `brew install node@26`.",
               "Reopen the terminal and confirm npm is available."
             ],
             "verify": "node --version"
@@ -1854,8 +1886,12 @@
             "required": true,
             "links": [
               [
-                "Azure Data Studio",
-                "https://learn.microsoft.com/en-us/azure-data-studio/download-azure-data-studio"
+                "MSSQL extension for Visual Studio Code",
+                "https://learn.microsoft.com/en-us/sql/tools/visual-studio-code-extensions/mssql/mssql-extension-visual-studio-code"
+              ],
+              [
+                "Azure Data Studio retirement and migration guidance",
+                "https://learn.microsoft.com/en-us/sql/tools/whats-happening-azure-data-studio"
               ],
               [
                 "SQL Server tools",
@@ -1867,8 +1903,8 @@
               ]
             ],
             "steps": [
-              "Install Azure Data Studio or your preferred SQL client.",
-              "Install SQL extensions if prompted.",
+              "Install the supported MSSQL extension in Visual Studio Code; Azure Data Studio retired on 28 February 2026 and should not be used for new setups.",
+              "Connect to a mentor-provided or local SQL Server/Azure SQL database.",
               "Connect to a sample SQL database and run a basic SELECT query."
             ],
             "verify": "Open your SQL client and run: SELECT 1;"
@@ -1898,6 +1934,61 @@
               "Ask a test prompt about your current project and verify response quality."
             ],
             "verify": "Ask one coding question in your assistant and confirm you receive a response."
+          },
+          {
+            "id": "git-and-github",
+            "title": "Git and GitHub access",
+            "why": "Git branches, pull requests, code review and required CI checks are assessed throughout Path 2.",
+            "required": true,
+            "links": [
+              ["Install Git", "https://git-scm.com/downloads"],
+              ["Create a GitHub account", "https://docs.github.com/en/get-started/start-your-journey/creating-an-account-on-github"],
+              ["About protected branches", "https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches"]
+            ],
+            "steps": [
+              "Install Git and configure your author name and email.",
+              "Sign in to GitHub and confirm you can access a course or personal practice repository.",
+              "Create a short-lived branch, commit a README change, push it and open a pull request.",
+              "If organisation settings prevent branch protection or Actions, ask your mentor for a managed team repository; do not weaken another repository's policies."
+            ],
+            "verify": "Run `git --version`, `git config user.name` and `git config user.email`; confirm a practice pull request is visible in GitHub."
+          },
+          {
+            "id": "azure-ai-access",
+            "title": "Approved Azure AI and Search access",
+            "why": "Milestone 4 uses a model deployment and Azure AI Search; arrange an approved subscription or mentor-provided shared environment before that milestone.",
+            "required": true,
+            "links": [
+              ["Azure OpenAI documentation", "https://learn.microsoft.com/en-us/azure/ai-services/openai/"],
+              ["Azure AI Search documentation", "https://learn.microsoft.com/en-us/azure/search/"],
+              ["Azure OpenAI quotas and limits", "https://learn.microsoft.com/en-us/azure/ai-services/openai/quotas-limits"]
+            ],
+            "steps": [
+              "Confirm with your mentor whether you will use an approved personal sandbox or a shared course environment; do not provision resources without approval.",
+              "Record the approved endpoint, model deployment name, region and Search service/index access method without putting credentials in source control.",
+              "Use the narrowest available role and follow the mentor's usage limits and cleanup instructions.",
+              "If service access or quota is unavailable, use the mentor-provided mock/shared environment and document the limitation rather than creating unapproved resources."
+            ],
+            "verify": "Confirm the mentor-approved endpoint and deployment are reachable with your assigned identity, or record the approved shared/mock environment for the lab."
+          },
+          {
+            "id": "chosen-platform-tooling",
+            "title": "Tools for one chosen platform track",
+            "why": "The platform milestone asks you to ship one small build, not install or complete every platform track.",
+            "required": false,
+            "links": [
+              ["Android Studio installation", "https://developer.android.com/studio/install"],
+              ["Xcode and Apple platform development", "https://developer.apple.com/xcode/"],
+              ["Chrome extension development", "https://developer.chrome.com/docs/extensions/get-started"],
+              ["VS Code extension development", "https://code.visualstudio.com/api/get-started/your-first-extension"]
+            ],
+            "steps": [
+              "Choose one track with your mentor; skip this item until the platform milestone if you have not chosen yet.",
+              "For Android, install Android Studio and an emulator; verify the sample app starts.",
+              "For iOS, use a Mac with Xcode and its simulator. Without a Mac, choose Android or an extension track unless your mentor provides supported remote Mac access.",
+              "For browser extensions, enable the browser's extension developer mode; for VS Code, run the sample in an Extension Development Host."
+            ],
+            "verify": "Build and launch the sample for your chosen track, or confirm with your mentor that the track is available in the supported lab environment."
           }
         ]
       },

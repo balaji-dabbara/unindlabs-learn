@@ -29,27 +29,19 @@ Load testing shows how your system behaves under real traffic before users find 
 
 ## Diagram
 
-**Load Testing With Azure Load Testing.** Visual map for Load Testing With Azure Load Testing: from core concept to implementation checks and production-ready outcomes.
+**Load Testing With Azure Load Testing.** Load, stress and soak tests; Writing realistic test scenarios
 
 ```mermaid
 flowchart LR
-  user[Learner goal]
-  concept[Core concept\nLoad Testing With Azure Load Testing]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+scenario[Realistic user journey and think time] --> load[Load profile]
+load -->|steady expected traffic| loadTest[Load test]
+load -->|above expected traffic| stress[Stress test]
+load -->|long duration| soak[Soak test]
+loadTest --> metrics[Throughput, errors and latency percentiles]
+stress --> metrics
+soak --> metrics
+metrics --> bottleneck[Identify saturated dependency]
+bottleneck --> retest[Change one variable and repeat]
 %% Shared Unind styles, appended to every diagram. Use them with `class <node ids> <style>`.
   classDef user fill:#fff4ec,stroke:#f26a21,color:#7a3410
   classDef client fill:#eef2fa,stroke:#142b5c,color:#142b5c

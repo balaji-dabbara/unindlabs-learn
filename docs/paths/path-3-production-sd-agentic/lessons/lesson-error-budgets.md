@@ -29,27 +29,18 @@ An error budget is the unreliability your SLO allows. It turns reliability into 
 
 ## Diagram
 
-**Error Budgets.** Visual map for Error Budgets: from core concept to implementation checks and production-ready outcomes.
+**Error Budgets.** Calculating an error budget from an SLO; Burn rate and burn-rate alerts
 
 ```mermaid
 flowchart LR
-  user[Learner goal]
-  concept[Core concept\nError Budgets]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+slo[SLO target over window] --> allowed[Allowed unreliability]
+allowed --> budget[Error budget]
+observed[Observed bad events] --> consumed[Budget consumed]
+consumed --> remaining[Remaining budget]
+remaining --> decision{Burn rate acceptable?}
+decision -->|yes| delivery[Continue planned delivery]
+decision -->|no| reliability[Pause risky releases; improve reliability]
+reliability --> observed
 %% Shared Unind styles, appended to every diagram. Use them with `class <node ids> <style>`.
   classDef user fill:#fff4ec,stroke:#f26a21,color:#7a3410
   classDef client fill:#eef2fa,stroke:#142b5c,color:#142b5c

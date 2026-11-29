@@ -29,27 +29,15 @@ Interviewers want to know what you did, why and what you learned. A clear story 
 
 ## Diagram
 
-**Explaining Your Projects.** Visual map for Explaining Your Projects: from core concept to implementation checks and production-ready outcomes.
+**Explaining Your Projects.** Situation, task, action and result; Naming your own contribution in a team project
 
 ```mermaid
 flowchart LR
-  user[Learner goal]
-  concept[Core concept\nExplaining Your Projects]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+situation[Situation: user and context] --> task[Task: problem and goal]
+task --> action[Action: your specific contribution]
+action --> result[Result: evidence or outcome]
+result --> tradeoff[Trade-off and alternative considered]
+tradeoff --> learning[What you would change next]
 %% Shared Unind styles, appended to every diagram. Use them with `class <node ids> <style>`.
   classDef user fill:#fff4ec,stroke:#f26a21,color:#7a3410
   classDef client fill:#eef2fa,stroke:#142b5c,color:#142b5c
@@ -64,9 +52,9 @@ flowchart LR
 
 _Real products are simplified here to show the idea._
 
-### Real-world example: Explaining your projects
+### Explaining an attributable capstone decision
 
-In interview readiness, teams use explaining your projects to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes.
+A candidate describes owning the booking API's concurrency test, the race it exposed and the conditional database update chosen to fix it. They show the test and pull request, explain the alternative considered, and distinguish their contribution from work completed by teammates.
 
 ## Try it
 

@@ -29,44 +29,26 @@ Demos show stakeholders working software; retrospectives help the team improve h
 
 ## Diagram
 
-**Demos And Retrospectives.** Visual map for Demos And Retrospectives: from core concept to implementation checks and production-ready outcomes.
+**Demos And Retrospectives.** Demoing working software against the sprint goal; Running a blameless retrospective
 
 ```mermaid
-flowchart LR
-  user[Learner goal]
-  concept[Core concept\nDemos And Retrospectives]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
-%% Shared Unind styles, appended to every diagram. Use them with `class <node ids> <style>`.
-  classDef user fill:#fff4ec,stroke:#f26a21,color:#7a3410
-  classDef client fill:#eef2fa,stroke:#142b5c,color:#142b5c
-  classDef service fill:#142b5c,stroke:#142b5c,color:#ffffff
-  classDef data fill:#e8f5ee,stroke:#257f55,color:#174f35
-  classDef queue fill:#f5f7fb,stroke:#68738b,color:#2b3550
-  classDef agent fill:#fde7d9,stroke:#c2500f,color:#7a3410
-  classDef external fill:#ffffff,stroke:#68738b,color:#2b3550,stroke-dasharray:6 4
+timeline
+section Sprint evidence
+Working increment : Demo against sprint goal
+User feedback : Capture observed friction
+section Improvement loop
+Retrospective : Identify one process change
+Owner assigned : Turn action into an issue
+Next sprint : Check whether change helped
 ```
 
 ## In the real world
 
 _Real products are simplified here to show the idea._
 
-### Real-world example: Demos & retrospectives
+### Closing the feedback loop after a demo
 
-In project execution, teams use demos & retrospectives to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes.
+In a sprint demo, a mentor tries the event filter and reports that the selected date is lost after returning from an event page. The team records the observed behaviour, decides whether it fits the sprint goal, and assigns one small follow-up action in the retrospective with an owner.
 
 ## Try it
 

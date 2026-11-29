@@ -8,7 +8,9 @@ task: 'Build a question-answering feature over your own documents, and measure h
 acceptanceCriteria:
   - Every answer cites its sources.
   - 'The score on your test set is recorded, and each failure is analysed.'
-  - No prompts with secrets and no keys are in source code.
+  - Unsupported questions are refused and hostile retrieved text cannot trigger an unauthorised tool action.
+  - A test proves one user's document cannot be retrieved by another user; logs contain no secrets or sensitive prompt text.
+  - No keys are stored in source code.
 submissionType: code
 ---
 
@@ -26,6 +28,8 @@ Build a question-answering feature over your own documents, and measure how good
 2. Build an endpoint that answers questions and cites its sources.
 3. Add one tool call, such as looking up a record in your database.
 4. Build a test set of 20 questions with expected answers and score your system.
+5. Test an unsupported question and a document containing hostile instructions; require abstention or safe handling rather than following retrieved instructions.
+6. Apply document access filters before returning retrieval results, and ensure logs exclude prompts, personal data and secrets.
 
 ## Acceptance criteria
 
@@ -33,7 +37,9 @@ The lab is complete only when every criterion is met and you can show the eviden
 
 - Every answer cites its sources.
 - The score on your test set is recorded, and each failure is analysed.
-- No prompts with secrets and no keys are in source code.
+- Unsupported questions are refused and hostile retrieved text cannot trigger an unauthorised tool action.
+- A test proves one user's document cannot be retrieved by another user; logs contain no secrets or sensitive prompt text.
+- No keys are stored in source code.
 
 ## Estimated time
 

@@ -1,22 +1,19 @@
 ---
 title: Rollbacks
 ---
-%% caption: Visual map for Rollbacks: from core concept to implementation checks and production-ready outcomes.
-flowchart LR
-  user[Learner goal]
-  concept[Core concept\nRollbacks]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+%% caption: Rolling back code versus rolling forward with a fix; Database changes that stay backwards compatible
+sequenceDiagram
+participant Pipeline
+participant App as Application version
+participant DB as Database schema
+participant Monitor
+Pipeline->>DB: Apply backward-compatible schema expansion
+Pipeline->>App: Deploy new code
+App->>Monitor: Emit health and error signals
+alt release unhealthy
+  Monitor-->>Pipeline: Alert threshold crossed
+  Pipeline->>App: Roll back application version
+  Note over DB: Keep additive schema until old code is safe
+else release healthy
+  Pipeline->>DB: Later remove obsolete field in separate change
+end

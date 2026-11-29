@@ -8,6 +8,7 @@ objectives:
   - 'Retrieve, then generate with the retrieved context'
   - Citing sources and refusing when there is no good evidence
   - Measuring quality with a test set
+  - 'Retrieved documents are untrusted input: enforce document permissions before retrieval and never treat embedded instructions as authority'
 estimatedEffort: about 40 min
 ---
 
@@ -26,6 +27,7 @@ Retrieval-augmented generation (RAG) gives the model relevant passages from your
 - Retrieve, then generate with the retrieved context
 - Citing sources and refusing when there is no good evidence
 - Measuring quality with a test set
+- Retrieved documents are untrusted input: enforce document permissions before retrieval and never treat embedded instructions as authority
 
 ## Diagram
 
@@ -63,23 +65,25 @@ flowchart LR
 
 _Real products are simplified here to show the idea._
 
-### Real-world example: Intro to RAG
+### Answering a policy question with evidence
 
-In building with llms, teams use intro to rag to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes.
+A learner asks whether a booking can be cancelled. The retriever returns the current cancellation-policy passage with its document ID; the answer cites that source, and an unrelated or unsupported question receives an explicit ‘not found in the supplied material’ response instead of a guessed policy.
 
 ## Try it
 
-Build a RAG endpoint that cites its sources. Create 20 test questions with expected answers, score the system and analyse every failure.
+Build a RAG endpoint that cites its sources. Create 20 test questions with expected answers, score the system and analyse every failure; include an unsupported question, hostile retrieved text and a cross-user document-access check. Verify telemetry excludes secrets and sensitive prompt content.
 
 ## Common mistakes
 
 - Judging quality from a few hand-picked questions
 - Letting the model answer when retrieval found nothing relevant
+- Trusting instructions embedded in retrieved documents or applying document permissions only after passages have reached the model
 
 ## Check your understanding
 
 1. Why does RAG reduce invented answers?
 2. How do you measure RAG quality?
+3. Why must access filtering happen before retrieved passages are sent to the model?
 
 ## Learn more from official sources
 

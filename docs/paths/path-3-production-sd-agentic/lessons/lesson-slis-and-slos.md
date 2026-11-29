@@ -29,27 +29,18 @@ Service level indicators measure what users experience; objectives set the targe
 
 ## Diagram
 
-**Slis And Slos.** Visual map for Slis And Slos: from core concept to implementation checks and production-ready outcomes.
+**Slis And Slos.** Choosing SLIs such as availability and latency for a user journey; Setting realistic SLOs
 
 ```mermaid
 flowchart LR
-  user[Learner goal]
-  concept[Core concept\nSlis And Slos]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+journey[User journey: place booking] --> sli[SLI: successful bookings / valid attempts]
+journey --> latency[SLI: p95 booking latency]
+sli --> window[Measure over rolling window]
+latency --> window
+window --> target[SLO: reliability target]
+target --> alert[Alert on meaningful burn rate]
+target --> budget[Remaining error budget]
+contract[External promise] --> sla[SLA: agreement and consequences]
 %% Shared Unind styles, appended to every diagram. Use them with `class <node ids> <style>`.
   classDef user fill:#fff4ec,stroke:#f26a21,color:#7a3410
   classDef client fill:#eef2fa,stroke:#142b5c,color:#142b5c

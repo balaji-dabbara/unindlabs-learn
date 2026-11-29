@@ -1,22 +1,13 @@
 ---
 title: A First Look At Chatgpt Claude And Teams Apps
 ---
-%% caption: Visual map for A First Look At Chatgpt Claude And Teams Apps: from core concept to implementation checks and production-ready outcomes.
+%% caption: Apps and connectors for ChatGPT and Claude, often built on MCP; Teams apps, bots and message extensions
 flowchart LR
-  user[Learner goal]
-  concept[Core concept\nA First Look At Chatgpt Claude And Teams Apps]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+platform[Chat platform] --> identity[User identity and consent]
+platform --> connector[App, connector or extension]
+connector --> protocol[MCP or platform API]
+protocol --> tools[Declared tools and data]
+tools --> service[Your service]
+service --> result[Structured response]
+identity --> permissions[Admin and user permission review]
+permissions -. constrains .-> tools

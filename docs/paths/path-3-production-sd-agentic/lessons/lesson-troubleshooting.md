@@ -29,27 +29,18 @@ Troubleshooting is a method, not luck. Forming and testing hypotheses with data 
 
 ## Diagram
 
-**Troubleshooting.** Visual map for Troubleshooting: from core concept to implementation checks and production-ready outcomes.
+**Troubleshooting.** Mitigate first, then find the root cause; Hypothesis, test, conclude
 
 ```mermaid
-flowchart LR
-  user[Learner goal]
-  concept[Core concept\nTroubleshooting]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+flowchart TD
+symptom[Observed symptom] --> scope[Measure affected users and components]
+scope --> timeline[Check recent deploys and dependency health]
+timeline --> hypothesis[State one testable hypothesis]
+hypothesis --> test[Run a safe discriminating test]
+test -->|supported| mitigate[Mitigate user impact]
+test -->|rejected| hypothesis
+mitigate --> verify[Verify recovery with telemetry]
+verify --> rootCause[Investigate root cause after stabilisation]
 %% Shared Unind styles, appended to every diagram. Use them with `class <node ids> <style>`.
   classDef user fill:#fff4ec,stroke:#f26a21,color:#7a3410
   classDef client fill:#eef2fa,stroke:#142b5c,color:#142b5c

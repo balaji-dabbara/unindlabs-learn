@@ -1,22 +1,10 @@
 ---
 title: Explaining Your Projects
 ---
-%% caption: Visual map for Explaining Your Projects: from core concept to implementation checks and production-ready outcomes.
+%% caption: Situation, task, action and result; Naming your own contribution in a team project
 flowchart LR
-  user[Learner goal]
-  concept[Core concept\nExplaining Your Projects]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+situation[Situation: user and context] --> task[Task: problem and goal]
+task --> action[Action: your specific contribution]
+action --> result[Result: evidence or outcome]
+result --> tradeoff[Trade-off and alternative considered]
+tradeoff --> learning[What you would change next]

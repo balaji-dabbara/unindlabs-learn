@@ -1,22 +1,14 @@
 ---
 title: Alerting
 ---
-%% caption: Visual map for Alerting: from core concept to implementation checks and production-ready outcomes.
-flowchart LR
-  user[Learner goal]
-  concept[Core concept\nAlerting]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+%% caption: Alerting on symptoms, not causes; Thresholds, windows and severity
+stateDiagram-v2
+[*] --> Normal
+Normal --> Pending: user-impact SLI breaches window
+Pending --> Normal: signal recovers before duration
+Pending --> Firing: breach persists
+Firing --> Page: actionable and urgent
+Firing --> Ticket: non-urgent trend
+Page --> Acknowledged: on-call accepts
+Acknowledged --> Resolved: mitigation verified
+Resolved --> [*]

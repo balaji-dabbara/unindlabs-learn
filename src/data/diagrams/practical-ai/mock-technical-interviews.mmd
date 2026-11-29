@@ -1,22 +1,16 @@
 ---
 title: Mock Technical Interviews
 ---
-%% caption: Visual map for Mock Technical Interviews: from core concept to implementation checks and production-ready outcomes.
-flowchart LR
-  user[Learner goal]
-  concept[Core concept\nMock Technical Interviews]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+%% caption: The usual interview structure: introduction, problem, discussion, questions; Communicating while you solve
+sequenceDiagram
+participant Interviewer
+participant Candidate
+participant Problem
+participant Feedback
+Interviewer->>Candidate: Explain problem and constraints
+Candidate->>Interviewer: Ask clarifying questions
+Candidate->>Problem: State approach and complexity
+Candidate->>Problem: Implement and test edge cases
+Interviewer-->>Candidate: Give follow-up or hint
+Candidate->>Interviewer: Explain trade-off and revise
+Interviewer->>Feedback: Record evidence and practice action

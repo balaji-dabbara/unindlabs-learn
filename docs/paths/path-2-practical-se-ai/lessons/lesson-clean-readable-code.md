@@ -29,27 +29,19 @@ Code is read far more often than it is written. Clean code uses clear names, sma
 
 ## Diagram
 
-**Clean Readable Code.** Visual map for Clean Readable Code: from core concept to implementation checks and production-ready outcomes.
+**Clean Readable Code.** Naming that reveals intent; Small methods with one job, and early returns instead of deep nesting
 
 ```mermaid
-flowchart LR
-  user[Learner goal]
-  concept[Core concept\nClean Readable Code]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+flowchart TD
+longMethod[Long method with mixed responsibilities]
+longMethod --> parse[Parse and validate input]
+longMethod --> calculate[Calculate domain result]
+longMethod --> format[Format output]
+parse --> namedFunctions[Small named functions]
+calculate --> namedFunctions
+format --> namedFunctions
+namedFunctions --> tests[Existing tests preserve behaviour]
+tests --> formatted[Formatter and analyser checks]
 %% Shared Unind styles, appended to every diagram. Use them with `class <node ids> <style>`.
   classDef user fill:#fff4ec,stroke:#f26a21,color:#7a3410
   classDef client fill:#eef2fa,stroke:#142b5c,color:#142b5c
@@ -64,9 +56,9 @@ flowchart LR
 
 _Real products are simplified here to show the idea._
 
-### Real-world example: Clean, readable code
+### Refactoring a booking handler
 
-In professional c# and .net, teams use clean, readable code to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes.
+A handler that validates a request, checks capacity, creates a booking and sends email is hard to review. Extracting named validation and booking operations makes the order and failure paths visible; existing tests confirm the refactor preserves behaviour.
 
 ## Try it
 

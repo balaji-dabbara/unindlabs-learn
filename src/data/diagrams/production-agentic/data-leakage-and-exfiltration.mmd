@@ -1,22 +1,14 @@
 ---
 title: Data Leakage And Exfiltration
 ---
-%% caption: Visual map for Data Leakage And Exfiltration: from core concept to implementation checks and production-ready outcomes.
-flowchart LR
-  user[Learner goal]
-  concept[Core concept\nData Leakage And Exfiltration]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+%% caption: Leaks through responses, tool calls, URLs and images; Keeping secrets out of the context entirely
+flowchart TD
+sources[User prompt, retrieved content, tool result] --> context[Model context]
+secret[Credentials and personal data] --> boundary[Keep secret outside context]
+context --> output[Generated response]
+context --> toolCall[Tool call arguments]
+output --> inspect[Output data-loss checks]
+toolCall --> inspect
+inspect --> decision{Sensitive data or unsafe destination?}
+decision -->|yes| redact[Redact or block; audit event]
+decision -->|no| release[Return permitted result]

@@ -29,27 +29,20 @@ GitHub Actions runs automated workflows when things happen in your repository, s
 
 ## Diagram
 
-**Github Actions Basics.** Visual map for Github Actions Basics: from core concept to implementation checks and production-ready outcomes.
+**Github Actions Basics.** Workflows, jobs, steps and runners; Triggers such as `push` and `pull_request`
 
 ```mermaid
 flowchart LR
-  user[Learner goal]
-  concept[Core concept\nGithub Actions Basics]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+event[push or pull_request event] --> runner[GitHub-hosted runner]
+runner --> checkout[Checkout repository]
+checkout --> setup[Set up SDK and dependencies]
+setup --> jobs{Jobs}
+jobs --> build[Build]
+jobs --> test[Run tests]
+jobs --> scan[Optional security checks]
+build --> status[Check result]
+test --> status
+scan --> status
 %% Shared Unind styles, appended to every diagram. Use them with `class <node ids> <style>`.
   classDef user fill:#fff4ec,stroke:#f26a21,color:#7a3410
   classDef client fill:#eef2fa,stroke:#142b5c,color:#142b5c
@@ -64,9 +57,9 @@ flowchart LR
 
 _Real products are simplified here to show the idea._
 
-### Real-world example: GitHub Actions basics
+### Separating build and test jobs in CI
 
-In continuous integration, teams use github actions basics to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes.
+A GitHub Actions workflow restores the .NET solution, builds it, and runs xUnit on pull requests. A failed test produces a required status check that blocks merge; test results are published so reviewers can see which behaviour failed without rerunning the job locally.
 
 ## Try it
 

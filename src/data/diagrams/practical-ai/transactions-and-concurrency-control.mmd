@@ -1,0 +1,13 @@
+---
+title: Transactions and Concurrency Control
+---
+%% caption: Two booking requests contend for the last seat; an atomic conditional update preserves the capacity invariant
+sequenceDiagram
+participant A as Request A
+participant B as Request B
+participant DB as Booking database
+A->>DB: UPDATE event SET seats = seats - 1 WHERE seats > 0
+B->>DB: UPDATE event SET seats = seats - 1 WHERE seats > 0
+DB-->>A: One row updated and booking committed
+DB-->>B: Zero rows updated and conflict returned
+Note over A,DB: The database operation makes check and decrement atomic

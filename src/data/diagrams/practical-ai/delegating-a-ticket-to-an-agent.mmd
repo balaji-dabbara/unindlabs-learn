@@ -1,22 +1,18 @@
 ---
 title: Delegating A Ticket To An Agent
 ---
-%% caption: Visual map for Delegating A Ticket To An Agent: from core concept to implementation checks and production-ready outcomes.
-flowchart LR
-  user[Learner goal]
-  concept[Core concept\nDelegating A Ticket To An Agent]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+%% caption: Writing well-scoped issues with acceptance criteria; Pointing the agent at tests and conventions
+sequenceDiagram
+actor Engineer
+participant Issue as Ticket
+participant Agent
+participant Tests
+participant Reviewer
+Engineer->>Issue: Define context, scope and acceptance criteria
+Engineer->>Agent: Assign ticket and point to conventions
+Agent->>Engineer: Propose plan
+Engineer-->>Agent: Confirm or narrow plan
+Agent->>Tests: Implement and run focused tests
+Tests-->>Agent: Evidence and failures
+Agent-->>Reviewer: Open pull request with summary
+Reviewer->>Reviewer: Check diff, tests and scope

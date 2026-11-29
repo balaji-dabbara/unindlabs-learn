@@ -26,8 +26,8 @@ moduleRefs:
   - module-developer-tooling
   - module-git-and-collaboration
   - module-ai-assisted-development
-  - module-web-and-apis-with-asp-net-core
   - module-databases
+  - module-web-and-apis-with-asp-net-core
   - module-testing-and-quality
   - module-continuous-integration
   - module-react-with-typescript
@@ -92,8 +92,8 @@ For learners who have completed Path 1, or can demonstrate equivalent coding fun
    - [Git & collaboration](modules/module-git-and-collaboration.md), lab: [Team feature branches](exercises/exercise-git-and-collaboration.md)
    - [AI-assisted development](modules/module-ai-assisted-development.md), lab: [Pair with an assistant](exercises/exercise-ai-assisted-development.md)
 2. [Build APIs and data](milestones/milestone-apis-and-data.md)
-   - [Web & APIs with ASP.NET Core](modules/module-web-and-apis-with-asp-net-core.md), lab: [Event booking API](exercises/exercise-web-and-apis-with-asp-net-core.md)
    - [Databases](modules/module-databases.md), lab: [Schema and migrations](exercises/exercise-databases.md)
+   - [Web & APIs with ASP.NET Core](modules/module-web-and-apis-with-asp-net-core.md), lab: [Event booking API](exercises/exercise-web-and-apis-with-asp-net-core.md)
    - [Testing & quality](modules/module-testing-and-quality.md), lab: [Test the API](exercises/exercise-testing-and-quality.md)
    - [Continuous integration](modules/module-continuous-integration.md), lab: [CI pipeline](exercises/exercise-continuous-integration.md)
 3. [Ship a full-stack app to Azure](milestones/milestone-full-stack-cloud.md)

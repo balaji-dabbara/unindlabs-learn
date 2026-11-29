@@ -1,22 +1,14 @@
 ---
 title: Prompting And Planning Tasks
 ---
-%% caption: Visual map for Prompting And Planning Tasks: from core concept to implementation checks and production-ready outcomes.
+%% caption: Stating the goal, constraints and expected output; Breaking work into small steps and checking each one
 flowchart LR
-  user[Learner goal]
-  concept[Core concept\nPrompting And Planning Tasks]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+goal[Goal] --> prompt[Task specification]
+constraints[Constraints and non-goals] --> prompt
+context[Relevant files and facts] --> prompt
+examples[Expected format or examples] --> prompt
+prompt --> plan[Small ordered steps]
+plan --> execute[One step at a time]
+execute --> verify[Check each result against acceptance criteria]
+verify -->|gap| revise[Clarify prompt or plan]
+revise --> plan

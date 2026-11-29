@@ -1,22 +1,14 @@
 ---
 title: Secure Defaults
 ---
-%% caption: Visual map for Secure Defaults: from core concept to implementation checks and production-ready outcomes.
-flowchart LR
-  user[Learner goal]
-  concept[Core concept\nSecure Defaults]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+%% caption: The OWASP Top 10 as a checklist; HTTPS, security headers and safe error responses
+flowchart TD
+request[Untrusted request] --> tls[HTTPS only]
+tls --> auth[Authenticate identity]
+auth --> policy[Authorise least privilege]
+policy --> validate[Validate input and size]
+validate --> operation[Perform allowed operation]
+operation --> response[Safe response; no internals]
+headers[Secure headers] --> response
+threat[STRIDE threat review] --> controls[Select mitigations]
+controls --> auth

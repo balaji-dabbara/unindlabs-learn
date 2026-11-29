@@ -29,35 +29,21 @@ A blameless postmortem looks for what in the system let the incident happen, not
 
 ## Diagram
 
-**Blameless Postmortems.** Visual map for Blameless Postmortems: from core concept to implementation checks and production-ready outcomes.
+**Blameless Postmortems.** Timeline, impact, causes and contributing factors; Actions with owners and dates
 
 ```mermaid
-flowchart LR
-  user[Learner goal]
-  concept[Core concept\nBlameless Postmortems]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
-%% Shared Unind styles, appended to every diagram. Use them with `class <node ids> <style>`.
-  classDef user fill:#fff4ec,stroke:#f26a21,color:#7a3410
-  classDef client fill:#eef2fa,stroke:#142b5c,color:#142b5c
-  classDef service fill:#142b5c,stroke:#142b5c,color:#ffffff
-  classDef data fill:#e8f5ee,stroke:#257f55,color:#174f35
-  classDef queue fill:#f5f7fb,stroke:#68738b,color:#2b3550
-  classDef agent fill:#fde7d9,stroke:#c2500f,color:#7a3410
-  classDef external fill:#ffffff,stroke:#68738b,color:#2b3550,stroke-dasharray:6 4
+sequenceDiagram
+participant Service
+participant Monitor
+participant OnCall as Incident team
+participant Review as Post-incident review
+Service-->>Monitor: User-facing symptoms begin
+Monitor-->>OnCall: Alert detected and acknowledged
+OnCall->>Service: Apply mitigation
+Service-->>Monitor: Recovery signal verified
+OnCall->>Review: Share factual timeline and impact
+Review->>Review: Identify contributing conditions
+Review-->>OnCall: Assign owned corrective actions
 ```
 
 ## In the real world

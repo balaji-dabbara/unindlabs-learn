@@ -29,27 +29,19 @@ Junior interviews increasingly include simple system design. A clear structure s
 
 ## Diagram
 
-**System Design Basics For Interviews.** Visual map for System Design Basics For Interviews: from core concept to implementation checks and production-ready outcomes.
+**System Design Basics For Interviews.** Clarifying requirements and scale first; Sketching clients, APIs, databases and caches
 
 ```mermaid
 flowchart LR
-  user[Learner goal]
-  concept[Core concept\nSystem Design Basics For Interviews]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+requirements[Clarify users, traffic and SLOs] --> client[Client]
+client --> api[API gateway or service]
+api --> cache[(Cache for repeat reads)]
+api --> database[(Durable database)]
+api --> queue[Queue for asynchronous work]
+queue --> worker[Background worker]
+worker --> database
+api --> bottleneck[Name bottleneck and failure mode]
+requirements --> tradeoff[Explain consistency, latency and availability trade-offs]
 %% Shared Unind styles, appended to every diagram. Use them with `class <node ids> <style>`.
   classDef user fill:#fff4ec,stroke:#f26a21,color:#7a3410
   classDef client fill:#eef2fa,stroke:#142b5c,color:#142b5c
@@ -64,9 +56,9 @@ flowchart LR
 
 _Real products are simplified here to show the idea._
 
-### Real-world example: System design basics for interviews
+### Starting a URL shortener design from requirements
 
-In interview readiness, teams use system design basics for interviews to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes.
+Before drawing services, a candidate asks whether links expire, how redirects behave and what traffic is expected. They sketch a write path, a highly read-heavy redirect path and durable key storage, then identify cache invalidation and abuse controls as trade-offs instead of assuming a hash map can serve production traffic.
 
 ## Try it
 

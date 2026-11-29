@@ -1,22 +1,16 @@
 ---
 title: Publishing Store Review And Distribution
 ---
-%% caption: Visual map for Publishing Store Review And Distribution: from core concept to implementation checks and production-ready outcomes.
-flowchart LR
-  user[Learner goal]
-  concept[Core concept\nPublishing Store Review And Distribution]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+%% caption: Store and marketplace review requirements; Privacy policies and data handling statements
+stateDiagram-v2
+[*] --> Draft
+Draft --> PrivacyReviewed: data collection disclosed
+PrivacyReviewed --> PermissionsReviewed: least privilege checked
+PermissionsReviewed --> Submitted: package and support details ready
+Submitted --> UnderReview
+UnderReview --> Approved: requirements met
+UnderReview --> ChangesRequested: policy or metadata gap
+ChangesRequested --> Draft: revise and resubmit
+Approved --> Distributed
+Distributed --> Maintained: updates and support
+Maintained --> [*]

@@ -1,22 +1,14 @@
 ---
 title: Track A Android With Kotlin And Jetpack Compose
 ---
-%% caption: Visual map for Track A Android With Kotlin And Jetpack Compose: from core concept to implementation checks and production-ready outcomes.
-flowchart LR
-  user[Learner goal]
-  concept[Core concept\nTrack A Android With Kotlin And Jetpack Compose]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+%% caption: Kotlin basics for C# developers; Composable functions and state
+stateDiagram-v2
+[*] --> Loading
+Loading --> Content: API returns data
+Loading --> Empty: API returns no records
+Loading --> Error: network fails
+Content --> Loading: refresh
+Empty --> Loading: retry or change filter
+Error --> Loading: retry
+Content --> Content: Compose recomposes after state changes
+Content --> [*]

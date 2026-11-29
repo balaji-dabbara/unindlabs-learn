@@ -29,35 +29,22 @@ GitHub Apps and Actions bring automation and agents into developers’ workflows
 
 ## Diagram
 
-**Github Apps And Actions.** Visual map for Github Apps And Actions: from core concept to implementation checks and production-ready outcomes.
+**Github Apps And Actions.** GitHub Apps, webhooks and fine-grained permissions; Custom actions for workflows
 
 ```mermaid
-flowchart LR
-  user[Learner goal]
-  concept[Core concept\nGithub Apps And Actions]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
-%% Shared Unind styles, appended to every diagram. Use them with `class <node ids> <style>`.
-  classDef user fill:#fff4ec,stroke:#f26a21,color:#7a3410
-  classDef client fill:#eef2fa,stroke:#142b5c,color:#142b5c
-  classDef service fill:#142b5c,stroke:#142b5c,color:#ffffff
-  classDef data fill:#e8f5ee,stroke:#257f55,color:#174f35
-  classDef queue fill:#f5f7fb,stroke:#68738b,color:#2b3550
-  classDef agent fill:#fde7d9,stroke:#c2500f,color:#7a3410
-  classDef external fill:#ffffff,stroke:#68738b,color:#2b3550,stroke-dasharray:6 4
+sequenceDiagram
+participant Repo as Repository
+participant App as GitHub App
+participant Webhook
+participant Action as GitHub Action
+participant API as GitHub API
+Repo->>App: Install with selected permissions
+Repo->>Webhook: Pull request event
+Webhook->>Action: Validate signed event
+Action->>App: Request installation token
+App-->>Action: Short-lived scoped token
+Action->>API: Perform permitted workflow action
+Note over App,API: Avoid broad personal access tokens
 ```
 
 ## In the real world

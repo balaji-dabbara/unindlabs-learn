@@ -29,27 +29,18 @@ A scalable system handles more load by adding resources rather than by being rew
 
 ## Diagram
 
-**Scalability.** Visual map for Scalability: from core concept to implementation checks and production-ready outcomes.
+**Scalability.** Stateless services and horizontal scaling; Partitioning and sharding data
 
 ```mermaid
 flowchart LR
-  user[Learner goal]
-  concept[Core concept\nScalability]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+client[Requests] --> gateway[Rate limit and route]
+gateway --> replicas[Stateless service replicas]
+replicas --> cache[(Shared cache)]
+replicas --> partition[Partition key]
+partition --> shardA[(Data shard A)]
+partition --> shardB[(Data shard B)]
+queue[Queue] --> backpressure[Bound work when consumers lag]
+backpressure --> replicas
 %% Shared Unind styles, appended to every diagram. Use them with `class <node ids> <style>`.
   classDef user fill:#fff4ec,stroke:#f26a21,color:#7a3410
   classDef client fill:#eef2fa,stroke:#142b5c,color:#142b5c

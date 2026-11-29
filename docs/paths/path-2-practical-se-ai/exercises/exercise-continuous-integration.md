@@ -8,6 +8,7 @@ task: Make it impossible to merge code that breaks the build or the tests.
 acceptanceCriteria:
   - Every pull request shows a passing or failing check.
   - A pull request with a failing test cannot be merged.
+  - 'API, client and browser journey results are visible as required checks before merge.'
   - The workflow file is readable and commented.
 submissionType: code
 ---
@@ -22,10 +23,11 @@ Make it impossible to merge code that breaks the build or the tests.
 
 ## Tasks
 
-1. Add a GitHub Actions workflow that builds, checks formatting and runs tests on every pull request.
-2. Make the check required before merging.
-3. Break a test on purpose in a pull request and show CI blocking it.
-4. Cache dependencies to speed up the run.
+1. Add a GitHub Actions workflow that builds and tests the .NET API and React client on every pull request.
+2. Run the browser end-to-end booking journey against an isolated test environment in CI.
+3. Make the check required before merging.
+4. Break a test on purpose in a pull request and show CI blocking it.
+5. Cache dependencies to speed up the run.
 
 ## Acceptance criteria
 
@@ -33,6 +35,7 @@ The lab is complete only when every criterion is met and you can show the eviden
 
 - Every pull request shows a passing or failing check.
 - A pull request with a failing test cannot be merged.
+- API, client and browser journey results are visible as required checks before merge.
 - The workflow file is readable and commented.
 
 ## Estimated time

@@ -29,27 +29,21 @@ Production AI must be good, fast, affordable and safe at the same time. Balancin
 
 ## Diagram
 
-**Cost Latency And Safety.** Visual map for Cost Latency And Safety: from core concept to implementation checks and production-ready outcomes.
+**Cost Latency And Safety.** Choosing model sizes and caching responses; Streaming and parallel calls for latency
 
 ```mermaid
-flowchart LR
-  user[Learner goal]
-  concept[Core concept\nCost Latency And Safety]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+flowchart TD
+request[User request] --> route{Task complexity and risk}
+route -->|simple| small[Smaller suitable model]
+route -->|complex| capable[More capable model]
+small --> cache{Safe cache hit?}
+capable --> cache
+cache -->|yes| response[Return cached response]
+cache -->|no| parallel[Parallelise independent retrieval]
+parallel --> stream[Stream response where appropriate]
+stream --> safety[Content safety and output validation]
+safety --> response
+budget[Token and spend limits] --> route
 %% Shared Unind styles, appended to every diagram. Use them with `class <node ids> <style>`.
   classDef user fill:#fff4ec,stroke:#f26a21,color:#7a3410
   classDef client fill:#eef2fa,stroke:#142b5c,color:#142b5c

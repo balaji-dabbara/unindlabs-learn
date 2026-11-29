@@ -1,22 +1,12 @@
 ---
 title: Typescript Essentials
 ---
-%% caption: Visual map for Typescript Essentials: from core concept to implementation checks and production-ready outcomes.
+%% caption: Basic types, interfaces and type aliases; Union types and narrowing
 flowchart LR
-  user[Learner goal]
-  concept[Core concept\nTypescript Essentials]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+value[unknown API value] --> guard{Type guard}
+guard -->|string| text[string branch]
+guard -->|number| numeric[number branch]
+guard -->|null or other| fallback[Handle remaining case]
+text --> narrowed[Narrowed union type]
+numeric --> narrowed
+fallback --> exhaustive[Exhaustive handling]

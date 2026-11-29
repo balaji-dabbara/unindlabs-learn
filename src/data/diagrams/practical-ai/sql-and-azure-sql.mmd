@@ -1,22 +1,13 @@
 ---
 title: SQL And Azure SQL
 ---
-%% caption: Visual map for SQL And Azure SQL: from core concept to implementation checks and production-ready outcomes.
-flowchart LR
-  user[Learner goal]
-  concept[Core concept\nSQL And Azure SQL]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+%% caption: Joins, aggregates and subqueries in T-SQL; Indexes and reading a query plan
+flowchart TD
+query[SELECT and JOIN] --> plan[Query optimiser]
+plan --> index{Useful index?}
+index -->|seek| seek[Read matching index range]
+index -->|no| scan[Scan rows]
+seek --> aggregate[GROUP BY and aggregate]
+scan --> aggregate
+aggregate --> result[Result rows]
+result --> inspect[Review actual execution plan]

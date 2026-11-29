@@ -29,27 +29,19 @@ GitHub Actions and Azure DevOps Pipelines both automate build, test and release.
 
 ## Diagram
 
-**Github Actions And Azure Devops Pipelines.** Visual map for Github Actions And Azure Devops Pipelines: from core concept to implementation checks and production-ready outcomes.
+**Github Actions And Azure Devops Pipelines.** Multi-stage pipelines: build, test, scan, deploy; Reusable workflows and templates
 
 ```mermaid
 flowchart LR
-  user[Learner goal]
-  concept[Core concept\nGithub Actions And Azure Devops Pipelines]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+commit[Commit or pull request] --> build[Build once]
+build --> test[Unit and integration tests]
+test --> scan[Dependency and security scan]
+scan --> artifact[Versioned artifact]
+artifact --> staging[Deploy to staging]
+staging --> approval[Approval gate]
+approval --> production[Deploy same artifact]
+identity[OIDC federated identity] --> production
+production --> verify[Smoke test and health verification]
 %% Shared Unind styles, appended to every diagram. Use them with `class <node ids> <style>`.
   classDef user fill:#fff4ec,stroke:#f26a21,color:#7a3410
   classDef client fill:#eef2fa,stroke:#142b5c,color:#142b5c

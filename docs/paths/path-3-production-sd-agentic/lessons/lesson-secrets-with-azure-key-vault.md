@@ -29,35 +29,22 @@ Secrets such as keys and connection strings must never live in code. Azure Key V
 
 ## Diagram
 
-**Secrets With Azure Key Vault.** Visual map for Secrets With Azure Key Vault: from core concept to implementation checks and production-ready outcomes.
+**Secrets With Azure Key Vault.** Storing secrets, keys and certificates in Key Vault; Reading secrets with managed identity
 
 ```mermaid
-flowchart LR
-  user[Learner goal]
-  concept[Core concept\nSecrets With Azure Key Vault]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
-%% Shared Unind styles, appended to every diagram. Use them with `class <node ids> <style>`.
-  classDef user fill:#fff4ec,stroke:#f26a21,color:#7a3410
-  classDef client fill:#eef2fa,stroke:#142b5c,color:#142b5c
-  classDef service fill:#142b5c,stroke:#142b5c,color:#ffffff
-  classDef data fill:#e8f5ee,stroke:#257f55,color:#174f35
-  classDef queue fill:#f5f7fb,stroke:#68738b,color:#2b3550
-  classDef agent fill:#fde7d9,stroke:#c2500f,color:#7a3410
-  classDef external fill:#ffffff,stroke:#68738b,color:#2b3550,stroke-dasharray:6 4
+sequenceDiagram
+participant App as Azure workload
+participant Identity as Managed identity
+participant Entra as Entra ID
+participant Vault as Key Vault
+App->>Identity: Request token
+Identity->>Entra: Workload identity assertion
+Entra-->>Identity: Short-lived token
+Identity->>Vault: Read named secret
+Vault->>Vault: Check role and access policy
+Vault-->>App: Secret value over TLS
+App->>App: Use in memory and never log it
+Note over App,Vault: Rotation and audit logs limit exposure
 ```
 
 ## In the real world

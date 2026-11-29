@@ -7,11 +7,14 @@ problemStatement: The events team wants a public website for students to browse 
 deliverables:
   - 'A React and TypeScript front end with loading, empty and error states'
   - Staging and production environments on Azure App Service
-  - A pipeline that deploys to staging on merge and to production after approval
+  - 'A pipeline that tests API and client changes, deploys to staging, runs smoke checks and deploys to production after approval'
+  - 'A browser test for a successful booking and a rejected booking, run in CI'
+  - Application Insights evidence for a request-to-database trace and a tested health alert
 evaluationCriteria:
   - The live app works end to end in production
-  - No manual steps between merge and staging
-  - Telemetry in Application Insights shows real requests
+  - 'A failing API, client or browser test blocks the pull request; staging smoke checks gate production promotion'
+  - 'Tests prove authentication, authorisation and user-owned booking access'
+  - Telemetry shows a correlated request and dependency without sensitive prompt or user data
   - Accessibility score of 90 or above
 estimatedEffort: milestone-based
 ---
@@ -30,13 +33,16 @@ The events team wants a public website for students to browse and book events. B
 
 - A React and TypeScript front end with loading, empty and error states
 - Staging and production environments on Azure App Service
-- A pipeline that deploys to staging on merge and to production after approval
+- A pipeline that tests API and client changes, deploys to staging, runs smoke checks and deploys to production after approval
+- A browser test for a successful booking and a rejected booking, run in CI
+- Application Insights evidence for a request-to-database trace and a tested health alert
 
 ## How it is assessed
 
 - The live app works end to end in production
-- No manual steps between merge and staging
-- Telemetry in Application Insights shows real requests
+- A failing API, client or browser test blocks the pull request; staging smoke checks gate production promotion
+- Tests prove authentication, authorisation and user-owned booking access
+- Telemetry shows a correlated request and dependency without sensitive prompt or user data
 - Accessibility score of 90 or above
 
 ## Modules that prepare you

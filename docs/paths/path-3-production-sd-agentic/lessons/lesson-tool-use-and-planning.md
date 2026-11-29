@@ -29,27 +29,20 @@ Agents get things done through tools. Clear tool definitions and planning make t
 
 ## Diagram
 
-**Tool Use And Planning.** Visual map for Tool Use And Planning: from core concept to implementation checks and production-ready outcomes.
+**Tool Use And Planning.** Designing tools with clear names, schemas and descriptions; Planning steps before acting
 
 ```mermaid
 flowchart LR
-  user[Learner goal]
-  concept[Core concept\nTool Use And Planning]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+task[User task] --> plan[Bounded plan]
+plan --> step[Next step]
+step --> tool[Tool with name and schema]
+tool --> validate[Validate arguments and permission]
+validate -->|allowed| execute[Execute action]
+validate -->|denied| explain[Explain limitation]
+execute --> observe[Inspect result]
+observe --> done{Goal met or limit reached?}
+done -->|no| step
+done -->|yes| answer[Summarise result and evidence]
 %% Shared Unind styles, appended to every diagram. Use them with `class <node ids> <style>`.
   classDef user fill:#fff4ec,stroke:#f26a21,color:#7a3410
   classDef client fill:#eef2fa,stroke:#142b5c,color:#142b5c

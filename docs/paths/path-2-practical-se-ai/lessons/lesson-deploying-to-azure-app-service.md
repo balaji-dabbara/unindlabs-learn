@@ -29,27 +29,18 @@ Azure App Service runs web apps without you managing servers. It is a simple, pr
 
 ## Diagram
 
-**Deploying To Azure App Service.** Visual map for Deploying To Azure App Service: from core concept to implementation checks and production-ready outcomes.
+**Deploying To Azure App Service.** App Service plans, apps and deployment slots; Deploying a .NET app and serving a front end
 
 ```mermaid
 flowchart LR
-  user[Learner goal]
-  concept[Core concept\nDeploying To Azure App Service]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+source[Source commit] --> build[Build and test artifact]
+build --> staging[Deploy to staging slot]
+staging --> health[HTTPS and health checks]
+health -->|pass| swap[Swap staging into production]
+health -->|fail| diagnose[Inspect logs; production untouched]
+swap --> monitor[Monitor requests and dependencies]
+plan[App Service plan] --> app[Web app instance]
+app --> staging
 %% Shared Unind styles, appended to every diagram. Use them with `class <node ids> <style>`.
   classDef user fill:#fff4ec,stroke:#f26a21,color:#7a3410
   classDef client fill:#eef2fa,stroke:#142b5c,color:#142b5c
@@ -64,9 +55,9 @@ flowchart LR
 
 _Real products are simplified here to show the idea._
 
-### Real-world example: Deploying to Azure App Service
+### Testing an App Service slot before promotion
 
-In cloud basics on azure, teams use deploying to azure app service to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes.
+A tested API package is deployed to an App Service staging slot and checked over HTTPS before traffic is switched. The team records the chosen plan and expected usage, and avoids making a developer's laptop the normal production deployment path.
 
 ## Try it
 

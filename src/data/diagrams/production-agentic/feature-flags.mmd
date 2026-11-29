@@ -1,22 +1,14 @@
 ---
 title: Feature Flags
 ---
-%% caption: Visual map for Feature Flags: from core concept to implementation checks and production-ready outcomes.
-flowchart LR
-  user[Learner goal]
-  concept[Core concept\nFeature Flags]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+%% caption: Release, experiment and operational flags; Targeting users and gradual rollout
+stateDiagram-v2
+[*] --> Disabled
+Disabled --> Internal: enable for staff
+Internal --> Canary: enable for small cohort
+Canary --> Gradual: health metrics pass
+Gradual --> Enabled: full rollout
+Canary --> Disabled: error or safety regression
+Gradual --> Disabled: rollback switch
+Enabled --> Cleanup: remove obsolete flag code
+Cleanup --> [*]

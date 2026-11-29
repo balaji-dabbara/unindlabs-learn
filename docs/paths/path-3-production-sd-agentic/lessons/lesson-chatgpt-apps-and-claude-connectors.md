@@ -29,35 +29,24 @@ ChatGPT apps and Claude connectors let users reach your service from inside AI a
 
 ## Diagram
 
-**Chatgpt Apps And Claude Connectors.** Visual map for Chatgpt Apps And Claude Connectors: from core concept to implementation checks and production-ready outcomes.
+**Chatgpt Apps And Claude Connectors.** Exposing your service through MCP for chat platforms; Authentication and user consent
 
 ```mermaid
-flowchart LR
-  user[Learner goal]
-  concept[Core concept\nChatgpt Apps And Claude Connectors]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
-%% Shared Unind styles, appended to every diagram. Use them with `class <node ids> <style>`.
-  classDef user fill:#fff4ec,stroke:#f26a21,color:#7a3410
-  classDef client fill:#eef2fa,stroke:#142b5c,color:#142b5c
-  classDef service fill:#142b5c,stroke:#142b5c,color:#ffffff
-  classDef data fill:#e8f5ee,stroke:#257f55,color:#174f35
-  classDef queue fill:#f5f7fb,stroke:#68738b,color:#2b3550
-  classDef agent fill:#fde7d9,stroke:#c2500f,color:#7a3410
-  classDef external fill:#ffffff,stroke:#68738b,color:#2b3550,stroke-dasharray:6 4
+sequenceDiagram
+actor User
+participant Platform as Chat platform
+participant Connector
+participant MCP as MCP service
+participant Data
+User->>Platform: Ask to use connected data
+Platform->>Connector: Request available actions
+Connector->>MCP: Discover tools and authenticate
+MCP-->>Connector: Tools with schemas
+Connector->>MCP: Call user-approved action
+MCP->>Data: Enforce user permissions
+Data-->>MCP: Permitted result
+MCP-->>Platform: Structured result with provenance
+Platform-->>User: Present result and request consent when needed
 ```
 
 ## In the real world

@@ -29,27 +29,19 @@ Secure defaults mean the safe option is the easy one: HTTPS only, least privileg
 
 ## Diagram
 
-**Secure Defaults.** Visual map for Secure Defaults: from core concept to implementation checks and production-ready outcomes.
+**Secure Defaults.** The OWASP Top 10 as a checklist; HTTPS, security headers and safe error responses
 
 ```mermaid
-flowchart LR
-  user[Learner goal]
-  concept[Core concept\nSecure Defaults]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+flowchart TD
+request[Untrusted request] --> tls[HTTPS only]
+tls --> auth[Authenticate identity]
+auth --> policy[Authorise least privilege]
+policy --> validate[Validate input and size]
+validate --> operation[Perform allowed operation]
+operation --> response[Safe response; no internals]
+headers[Secure headers] --> response
+threat[STRIDE threat review] --> controls[Select mitigations]
+controls --> auth
 %% Shared Unind styles, appended to every diagram. Use them with `class <node ids> <style>`.
   classDef user fill:#fff4ec,stroke:#f26a21,color:#7a3410
   classDef client fill:#eef2fa,stroke:#142b5c,color:#142b5c

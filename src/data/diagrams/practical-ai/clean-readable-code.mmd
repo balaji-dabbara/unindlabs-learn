@@ -1,22 +1,14 @@
 ---
 title: Clean Readable Code
 ---
-%% caption: Visual map for Clean Readable Code: from core concept to implementation checks and production-ready outcomes.
-flowchart LR
-  user[Learner goal]
-  concept[Core concept\nClean Readable Code]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+%% caption: Naming that reveals intent; Small methods with one job, and early returns instead of deep nesting
+flowchart TD
+longMethod[Long method with mixed responsibilities]
+longMethod --> parse[Parse and validate input]
+longMethod --> calculate[Calculate domain result]
+longMethod --> format[Format output]
+parse --> namedFunctions[Small named functions]
+calculate --> namedFunctions
+format --> namedFunctions
+namedFunctions --> tests[Existing tests preserve behaviour]
+tests --> formatted[Formatter and analyser checks]

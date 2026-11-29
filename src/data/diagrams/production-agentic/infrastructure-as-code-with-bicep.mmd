@@ -1,22 +1,13 @@
 ---
 title: Infrastructure As Code With Bicep
 ---
-%% caption: Visual map for Infrastructure As Code With Bicep: from core concept to implementation checks and production-ready outcomes.
+%% caption: Resources, parameters, variables and modules in Bicep; Idempotent deployments and what-if previews
 flowchart LR
-  user[Learner goal]
-  concept[Core concept\nInfrastructure As Code With Bicep]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+parameters[Parameters] --> template[Bicep template]
+modules[Reusable modules] --> template
+variables[Derived variables] --> template
+template --> whatif[az deployment what-if]
+whatif --> review[Review proposed resource changes]
+review --> deploy[Deploy declaratively]
+deploy --> state[Azure resources match declared state]
+portal[Manual portal change] -. drift detected on next deployment .-> state

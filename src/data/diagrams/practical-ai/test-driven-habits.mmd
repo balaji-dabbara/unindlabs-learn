@@ -1,22 +1,11 @@
 ---
 title: Test Driven Habits
 ---
-%% caption: Visual map for Test Driven Habits: from core concept to implementation checks and production-ready outcomes.
-flowchart LR
-  user[Learner goal]
-  concept[Core concept\nTest Driven Habits]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+%% caption: Red, green, refactor; Writing the smallest test that fails for the right reason
+stateDiagram-v2
+[*] --> Red: write a failing behaviour test
+Red --> Green: implement the smallest change
+Green --> Refactor: improve structure
+Refactor --> Green: keep tests passing
+Refactor --> Red: add next behaviour
+Green --> [*]: when acceptance criteria are met

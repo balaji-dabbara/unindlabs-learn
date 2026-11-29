@@ -1,22 +1,13 @@
 ---
 title: Microsoft Teams Agents
 ---
-%% caption: Visual map for Microsoft Teams Agents: from core concept to implementation checks and production-ready outcomes.
+%% caption: Bots, message extensions and tabs; Authentication with Entra ID single sign-on
 flowchart LR
-  user[Learner goal]
-  concept[Core concept\nMicrosoft Teams Agents]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+teamsUser[Teams user] -->|SSO identity| TeamsApp[Teams app]
+TeamsApp --> tab[Tab: web experience]
+TeamsApp --> bot[Bot: conversational messages]
+TeamsApp --> extension[Message extension: contextual action]
+bot --> service[Backend service]
+service --> graphApi[Microsoft Graph with scoped consent]
+admin[Admin approval and tenant policy] --> install[Install app]
+install --> TeamsApp

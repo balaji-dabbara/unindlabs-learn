@@ -29,44 +29,33 @@ Modern apps wait on files, databases and networks. `async` and `await` keep them
 
 ## Diagram
 
-**Async And Error Handling.** Visual map for Async And Error Handling: from core concept to implementation checks and production-ready outcomes.
+**Async And Error Handling.** `async`/`await` and `Task`, and why you should not block with `.Result`; Throwing and catching specific exceptions, and when to let them bubble up
 
 ```mermaid
-flowchart LR
-  user[Learner goal]
-  concept[Core concept\nAsync And Error Handling]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
-%% Shared Unind styles, appended to every diagram. Use them with `class <node ids> <style>`.
-  classDef user fill:#fff4ec,stroke:#f26a21,color:#7a3410
-  classDef client fill:#eef2fa,stroke:#142b5c,color:#142b5c
-  classDef service fill:#142b5c,stroke:#142b5c,color:#ffffff
-  classDef data fill:#e8f5ee,stroke:#257f55,color:#174f35
-  classDef queue fill:#f5f7fb,stroke:#68738b,color:#2b3550
-  classDef agent fill:#fde7d9,stroke:#c2500f,color:#7a3410
-  classDef external fill:#ffffff,stroke:#68738b,color:#2b3550,stroke-dasharray:6 4
+sequenceDiagram
+actor Caller
+participant Service
+participant File as JSON file
+Caller->>Service: LoadAsync(token)
+Service->>File: Read asynchronously
+alt valid JSON
+  File-->>Service: bytes
+  Service-->>Caller: parsed data
+else missing or invalid
+  File-->>Service: IOException or JsonException
+  Service-->>Caller: meaningful failure
+end
+Caller->>Service: Cancel(token)
+Service-->>Caller: OperationCanceledException
 ```
 
 ## In the real world
 
 _Real products are simplified here to show the idea._
 
-### Real-world example: Async & error handling
+### Cancelling a slow event search
 
-In professional c# and .net, teams use async & error handling to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes.
+When a visitor changes a search filter, the client cancels the previous `SearchEventsAsync` request with a `CancellationToken`. The API passes cancellation to its database call, avoiding wasted work; expected cancellation is not reported as an application failure.
 
 ## Try it
 

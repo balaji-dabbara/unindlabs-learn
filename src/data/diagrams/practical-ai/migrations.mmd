@@ -1,22 +1,13 @@
 ---
 title: Migrations
 ---
-%% caption: Visual map for Migrations: from core concept to implementation checks and production-ready outcomes.
-flowchart LR
-  user[Learner goal]
-  concept[Core concept\nMigrations]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+%% caption: Creating and applying migrations; Reviewing generated migration code before applying it
+stateDiagram-v2
+[*] --> ModelChanged
+ModelChanged --> MigrationCreated: add migration
+MigrationCreated --> Reviewed: inspect generated SQL
+Reviewed --> Applied: update database
+Applied --> Verified: run app and tests
+Reviewed --> Rejected: unsafe or data-losing change
+Rejected --> ModelChanged: revise migration
+Verified --> [*]

@@ -29,27 +29,20 @@ Agent pull requests need the same review as any other. Because agents change man
 
 ## Diagram
 
-**Reviewing Agent Pull Requests.** Visual map for Reviewing Agent Pull Requests: from core concept to implementation checks and production-ready outcomes.
+**Reviewing Agent Pull Requests.** Reviewing the diff, the tests and the commands the agent ran; Checking for scope creep and unrelated changes
 
 ```mermaid
-flowchart LR
-  user[Learner goal]
-  concept[Core concept\nReviewing Agent Pull Requests]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+flowchart TD
+agentPR[Agent pull request] --> scope[Check only requested scope]
+agentPR --> diff[Review every changed file]
+agentPR --> tests[Verify commands and test evidence]
+agentPR --> security[Check secrets and unsafe operations]
+scope --> decision{Meets ticket?}
+diff --> decision
+tests --> decision
+security --> decision
+decision -->|yes| approve[Approve and merge normally]
+decision -->|no| feedback[Request precise, actionable changes]
 %% Shared Unind styles, appended to every diagram. Use them with `class <node ids> <style>`.
   classDef user fill:#fff4ec,stroke:#f26a21,color:#7a3410
   classDef client fill:#eef2fa,stroke:#142b5c,color:#142b5c
@@ -64,9 +57,9 @@ flowchart LR
 
 _Real products are simplified here to show the idea._
 
-### Real-world example: Reviewing agent pull requests
+### Finding scope creep in an agent pull request
 
-In coding agents, teams use reviewing agent pull requests to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes.
+An agent asked to add a search filter also changes authentication middleware and updates unrelated packages. The reviewer checks the whole diff, verifies claimed test commands, requests the unrelated changes be reverted, and accepts only after the focused tests pass.
 
 ## Try it
 

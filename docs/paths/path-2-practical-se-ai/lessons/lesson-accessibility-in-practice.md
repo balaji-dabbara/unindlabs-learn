@@ -29,27 +29,21 @@ Accessibility in a real app means forms, dialogs and dynamic updates work for ke
 
 ## Diagram
 
-**Accessibility In Practice.** Visual map for Accessibility In Practice: from core concept to implementation checks and production-ready outcomes.
+**Accessibility In Practice.** Labels, errors and focus management in forms; Accessible names and roles for custom components
 
 ```mermaid
-flowchart LR
-  user[Learner goal]
-  concept[Core concept\nAccessibility In Practice]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+flowchart TD
+form[Form control] --> label[Programmatic label and accessible name]
+form --> hint[Instructions linked to control]
+form --> validation[Inline validation message]
+validation --> focus[Move focus to first invalid field]
+status[Async status update] --> live[Announce through live region]
+keyboard[Keyboard interaction] --> focusOrder[Visible, logical focus order]
+label --> usable[Screen-reader and keyboard usable]
+hint --> usable
+focus --> usable
+live --> usable
+focusOrder --> usable
 %% Shared Unind styles, appended to every diagram. Use them with `class <node ids> <style>`.
   classDef user fill:#fff4ec,stroke:#f26a21,color:#7a3410
   classDef client fill:#eef2fa,stroke:#142b5c,color:#142b5c
@@ -64,9 +58,9 @@ flowchart LR
 
 _Real products are simplified here to show the idea._
 
-### Real-world example: Accessibility in practice
+### Making form errors discoverable without a pointer
 
-In react with typescript, teams use accessibility in practice to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes.
+When booking details are invalid, each field has a programmatic label and its error is linked with `aria-describedby`; focus moves to an error summary or the first invalid field. A live status announces successful booking, and keyboard testing confirms focus remains visible and predictable.
 
 ## Try it
 

@@ -1,22 +1,16 @@
 ---
 title: Accessibility In Practice
 ---
-%% caption: Visual map for Accessibility In Practice: from core concept to implementation checks and production-ready outcomes.
-flowchart LR
-  user[Learner goal]
-  concept[Core concept\nAccessibility In Practice]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+%% caption: Labels, errors and focus management in forms; Accessible names and roles for custom components
+flowchart TD
+form[Form control] --> label[Programmatic label and accessible name]
+form --> hint[Instructions linked to control]
+form --> validation[Inline validation message]
+validation --> focus[Move focus to first invalid field]
+status[Async status update] --> live[Announce through live region]
+keyboard[Keyboard interaction] --> focusOrder[Visible, logical focus order]
+label --> usable[Screen-reader and keyboard usable]
+hint --> usable
+focus --> usable
+live --> usable
+focusOrder --> usable

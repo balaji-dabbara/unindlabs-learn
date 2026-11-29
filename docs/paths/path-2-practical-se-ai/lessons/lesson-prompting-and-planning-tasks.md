@@ -29,27 +29,19 @@ Clear prompts get better results. Writing a short plan first, with the goal, con
 
 ## Diagram
 
-**Prompting And Planning Tasks.** Visual map for Prompting And Planning Tasks: from core concept to implementation checks and production-ready outcomes.
+**Prompting And Planning Tasks.** Stating the goal, constraints and expected output; Breaking work into small steps and checking each one
 
 ```mermaid
 flowchart LR
-  user[Learner goal]
-  concept[Core concept\nPrompting And Planning Tasks]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+goal[Goal] --> prompt[Task specification]
+constraints[Constraints and non-goals] --> prompt
+context[Relevant files and facts] --> prompt
+examples[Expected format or examples] --> prompt
+prompt --> plan[Small ordered steps]
+plan --> execute[One step at a time]
+execute --> verify[Check each result against acceptance criteria]
+verify -->|gap| revise[Clarify prompt or plan]
+revise --> plan
 %% Shared Unind styles, appended to every diagram. Use them with `class <node ids> <style>`.
   classDef user fill:#fff4ec,stroke:#f26a21,color:#7a3410
   classDef client fill:#eef2fa,stroke:#142b5c,color:#142b5c
@@ -64,9 +56,9 @@ flowchart LR
 
 _Real products are simplified here to show the idea._
 
-### Real-world example: Prompting and planning tasks
+### Turning a vague request into a testable task
 
-In ai-assisted development, teams use prompting and planning tasks to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes.
+Instead of asking an agent to ‘improve event search’, the issue defines supported filters, a maximum page size, empty-result behaviour and an API test for each case. The agent can work within a bounded scope, and the reviewer can judge the result against observable acceptance criteria.
 
 ## Try it
 

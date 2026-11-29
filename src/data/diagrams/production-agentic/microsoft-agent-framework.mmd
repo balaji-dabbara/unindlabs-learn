@@ -1,22 +1,16 @@
 ---
 title: Microsoft Agent Framework
 ---
-%% caption: Visual map for Microsoft Agent Framework: from core concept to implementation checks and production-ready outcomes.
-flowchart LR
-  user[Learner goal]
-  concept[Core concept\nMicrosoft Agent Framework]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+%% caption: Creating an agent with instructions and tools; Workflows that combine agents and steps
+sequenceDiagram
+participant App
+participant Agent as Configured agent
+participant Tool
+participant Workflow
+App->>Agent: Instructions plus user task
+Agent->>Tool: Typed tool request
+Tool-->>Agent: Result
+Agent-->>Workflow: State or structured result
+Workflow->>Workflow: Run next declared step
+Workflow-->>App: Final result and trace data
+Note over Agent,Workflow: Keep tools, workflow state and orchestration observable

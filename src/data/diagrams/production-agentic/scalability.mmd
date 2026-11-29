@@ -1,22 +1,13 @@
 ---
 title: Scalability
 ---
-%% caption: Visual map for Scalability: from core concept to implementation checks and production-ready outcomes.
+%% caption: Stateless services and horizontal scaling; Partitioning and sharding data
 flowchart LR
-  user[Learner goal]
-  concept[Core concept\nScalability]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+client[Requests] --> gateway[Rate limit and route]
+gateway --> replicas[Stateless service replicas]
+replicas --> cache[(Shared cache)]
+replicas --> partition[Partition key]
+partition --> shardA[(Data shard A)]
+partition --> shardB[(Data shard B)]
+queue[Queue] --> backpressure[Bound work when consumers lag]
+backpressure --> replicas

@@ -1,22 +1,12 @@
 ---
 title: Branching Strategies
 ---
-%% caption: Visual map for Branching Strategies: from core concept to implementation checks and production-ready outcomes.
-flowchart LR
-  user[Learner goal]
-  concept[Core concept\nBranching Strategies]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+%% caption: Trunk-based development and short-lived feature branches; Naming branches after issues
+gitGraph
+commit id: "main stays releasable"
+branch feature/search
+commit id: "small tested change"
+commit id: "review feedback"
+checkout main
+merge feature/search id: "merge after checks"
+commit id: "release candidate"

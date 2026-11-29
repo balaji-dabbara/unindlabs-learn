@@ -29,44 +29,27 @@ Migrations version your database schema alongside your code, so that every envir
 
 ## Diagram
 
-**Migrations.** Visual map for Migrations: from core concept to implementation checks and production-ready outcomes.
+**Migrations.** Creating and applying migrations; Reviewing generated migration code before applying it
 
 ```mermaid
-flowchart LR
-  user[Learner goal]
-  concept[Core concept\nMigrations]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
-%% Shared Unind styles, appended to every diagram. Use them with `class <node ids> <style>`.
-  classDef user fill:#fff4ec,stroke:#f26a21,color:#7a3410
-  classDef client fill:#eef2fa,stroke:#142b5c,color:#142b5c
-  classDef service fill:#142b5c,stroke:#142b5c,color:#ffffff
-  classDef data fill:#e8f5ee,stroke:#257f55,color:#174f35
-  classDef queue fill:#f5f7fb,stroke:#68738b,color:#2b3550
-  classDef agent fill:#fde7d9,stroke:#c2500f,color:#7a3410
-  classDef external fill:#ffffff,stroke:#68738b,color:#2b3550,stroke-dasharray:6 4
+stateDiagram-v2
+[*] --> ModelChanged
+ModelChanged --> MigrationCreated: add migration
+MigrationCreated --> Reviewed: inspect generated SQL
+Reviewed --> Applied: update database
+Applied --> Verified: run app and tests
+Reviewed --> Rejected: unsafe or data-losing change
+Rejected --> ModelChanged: revise migration
+Verified --> [*]
 ```
 
 ## In the real world
 
 _Real products are simplified here to show the idea._
 
-### Real-world example: Migrations
+### Adding a required venue field safely
 
-In databases, teams use migrations to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes.
+An existing `Events` table has rows when a required `Venue` column is introduced. The migration first adds it as nullable, deploys code that writes the value, backfills existing rows, and only then adds the not-null constraint; the generated SQL is reviewed before applying it.
 
 ## Try it
 

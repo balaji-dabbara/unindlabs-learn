@@ -29,27 +29,21 @@ Once your app is live, logs and telemetry are how you know what it is doing. App
 
 ## Diagram
 
-**Logs And Application Insights.** Visual map for Logs And Application Insights: from core concept to implementation checks and production-ready outcomes.
+**Logs And Application Insights.** Structured logging with `ILogger`; Requests, dependencies, exceptions and traces in Application Insights
 
 ```mermaid
 flowchart LR
-  user[Learner goal]
-  concept[Core concept\nLogs And Application Insights]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+request[HTTP request] --> operation[Operation ID]
+operation --> app[Application code]
+app --> dependency[Database or outbound dependency]
+app --> log[Structured ILogger event]
+app --> exception[Exception telemetry]
+request --> trace[Distributed trace]
+log --> insights[Application Insights]
+exception --> insights
+trace --> insights
+dependency --> insights
+insights --> query[Find one operation across signals]
 %% Shared Unind styles, appended to every diagram. Use them with `class <node ids> <style>`.
   classDef user fill:#fff4ec,stroke:#f26a21,color:#7a3410
   classDef client fill:#eef2fa,stroke:#142b5c,color:#142b5c
@@ -64,9 +58,9 @@ flowchart LR
 
 _Real products are simplified here to show the idea._
 
-### Real-world example: Logs & Application Insights
+### Correlating a slow booking request
 
-In cloud basics on azure, teams use logs & application insights to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes.
+An Application Insights operation ID connects the HTTP request to its SQL dependency, showing that the endpoint's delay comes from a query rather than React rendering. The team logs event IDs and timings but excludes access tokens, attendee details and request bodies.
 
 ## Try it
 

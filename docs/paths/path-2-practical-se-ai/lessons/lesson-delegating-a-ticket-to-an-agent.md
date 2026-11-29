@@ -29,44 +29,32 @@ Delegating to an agent works like delegating to a new teammate: clear scope, acc
 
 ## Diagram
 
-**Delegating A Ticket To An Agent.** Visual map for Delegating A Ticket To An Agent: from core concept to implementation checks and production-ready outcomes.
+**Delegating A Ticket To An Agent.** Writing well-scoped issues with acceptance criteria; Pointing the agent at tests and conventions
 
 ```mermaid
-flowchart LR
-  user[Learner goal]
-  concept[Core concept\nDelegating A Ticket To An Agent]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
-%% Shared Unind styles, appended to every diagram. Use them with `class <node ids> <style>`.
-  classDef user fill:#fff4ec,stroke:#f26a21,color:#7a3410
-  classDef client fill:#eef2fa,stroke:#142b5c,color:#142b5c
-  classDef service fill:#142b5c,stroke:#142b5c,color:#ffffff
-  classDef data fill:#e8f5ee,stroke:#257f55,color:#174f35
-  classDef queue fill:#f5f7fb,stroke:#68738b,color:#2b3550
-  classDef agent fill:#fde7d9,stroke:#c2500f,color:#7a3410
-  classDef external fill:#ffffff,stroke:#68738b,color:#2b3550,stroke-dasharray:6 4
+sequenceDiagram
+actor Engineer
+participant Issue as Ticket
+participant Agent
+participant Tests
+participant Reviewer
+Engineer->>Issue: Define context, scope and acceptance criteria
+Engineer->>Agent: Assign ticket and point to conventions
+Agent->>Engineer: Propose plan
+Engineer-->>Agent: Confirm or narrow plan
+Agent->>Tests: Implement and run focused tests
+Tests-->>Agent: Evidence and failures
+Agent-->>Reviewer: Open pull request with summary
+Reviewer->>Reviewer: Check diff, tests and scope
 ```
 
 ## In the real world
 
 _Real products are simplified here to show the idea._
 
-### Real-world example: Delegating a ticket to an agent
+### Delegating a bounded pagination change
 
-In coding agents, teams use delegating a ticket to an agent to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes.
+An issue asks an agent to add a page-size parameter to `GET /events`, cap it at 100, preserve existing defaults and add tests for invalid values. The engineer reviews the plan before edits and stops delegation if the agent proposes changing unrelated authentication code.
 
 ## Try it
 

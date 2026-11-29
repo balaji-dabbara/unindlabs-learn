@@ -29,27 +29,18 @@ Staging and production should run the same code with different configuration. Ke
 
 ## Diagram
 
-**Environments And Configuration.** Visual map for Environments And Configuration: from core concept to implementation checks and production-ready outcomes.
+**Environments And Configuration.** App settings and connection strings per environment; Matching staging to production as closely as practical
 
 ```mermaid
-flowchart LR
-  user[Learner goal]
-  concept[Core concept\nEnvironments And Configuration]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+flowchart TD
+sameArtifact[One built artifact] --> dev[Development settings]
+sameArtifact --> staging[Staging settings]
+sameArtifact --> prod[Production settings]
+dev --> validate[Validate required configuration]
+staging --> validate
+prod --> validate
+secretStore[Secret store or managed identity] --> prod
+repo[Repository] -. contains no secrets .-> sameArtifact
 %% Shared Unind styles, appended to every diagram. Use them with `class <node ids> <style>`.
   classDef user fill:#fff4ec,stroke:#f26a21,color:#7a3410
   classDef client fill:#eef2fa,stroke:#142b5c,color:#142b5c
@@ -64,9 +55,9 @@ flowchart LR
 
 _Real products are simplified here to show the idea._
 
-### Real-world example: Environments & configuration
+### Promoting one artifact across environments
 
-In cloud basics on azure, teams use environments & configuration to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes.
+The exact same API artifact runs in staging and production; only environment settings such as database endpoint differ. A staging smoke test catches a missing setting before approval, and production credentials are supplied by the platform rather than stored in repository files.
 
 ## Try it
 

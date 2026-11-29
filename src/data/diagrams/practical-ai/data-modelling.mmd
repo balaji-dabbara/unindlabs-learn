@@ -1,22 +1,30 @@
 ---
 title: Data Modelling
 ---
-%% caption: Visual map for Data Modelling: from core concept to implementation checks and production-ready outcomes.
-flowchart LR
-  user[Learner goal]
-  concept[Core concept\nData Modelling]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+%% caption: Normalisation and when to denormalise; Constraints: keys, unique, check and not-null
+erDiagram
+MEMBER ||--o{ LOAN : borrows
+BOOK ||--o{ LOAN : appears_in
+BOOK ||--|{ BOOK_COPY : has
+MEMBER {
+  int member_id PK
+  string email UK
+}
+BOOK {
+  int book_id PK
+  string isbn UK
+  string title
+}
+BOOK_COPY {
+  int copy_id PK
+  int book_id FK
+  string status
+}
+LOAN {
+  int loan_id PK
+  int member_id FK
+  int copy_id FK
+  date borrowed_on
+  date due_on
+  date returned_on
+}

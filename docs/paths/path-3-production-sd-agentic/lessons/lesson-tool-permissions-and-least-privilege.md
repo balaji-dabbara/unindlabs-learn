@@ -29,27 +29,18 @@ If an agent can be tricked, its permissions decide how much damage it can do. Le
 
 ## Diagram
 
-**Tool Permissions And Least Privilege.** Visual map for Tool Permissions And Least Privilege: from core concept to implementation checks and production-ready outcomes.
+**Tool Permissions And Least Privilege.** Giving each tool only the access it needs; Per-user, short-lived credentials
 
 ```mermaid
 flowchart LR
-  user[Learner goal]
-  concept[Core concept\nTool Permissions And Least Privilege]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+agent[Agent identity] --> toolA[Search tool: read-only]
+agent --> toolB[Ticket tool: scoped write]
+toolA --> scopeA[Specific index and user filter]
+toolB --> scopeB[Specific project and allowed fields]
+credential[Short-lived credential] --> toolA
+credential --> toolB
+destination[Destination allow-list] --> toolB
+admin[Wildcard administrator token] -. avoid .-> agent
 %% Shared Unind styles, appended to every diagram. Use them with `class <node ids> <style>`.
   classDef user fill:#fff4ec,stroke:#f26a21,color:#7a3410
   classDef client fill:#eef2fa,stroke:#142b5c,color:#142b5c

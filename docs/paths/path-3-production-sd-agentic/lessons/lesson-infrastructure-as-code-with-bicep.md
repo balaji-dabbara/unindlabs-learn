@@ -29,27 +29,18 @@ Infrastructure as code describes your cloud resources in files that are reviewed
 
 ## Diagram
 
-**Infrastructure As Code With Bicep.** Visual map for Infrastructure As Code With Bicep: from core concept to implementation checks and production-ready outcomes.
+**Infrastructure As Code With Bicep.** Resources, parameters, variables and modules in Bicep; Idempotent deployments and what-if previews
 
 ```mermaid
 flowchart LR
-  user[Learner goal]
-  concept[Core concept\nInfrastructure As Code With Bicep]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+parameters[Parameters] --> template[Bicep template]
+modules[Reusable modules] --> template
+variables[Derived variables] --> template
+template --> whatif[az deployment what-if]
+whatif --> review[Review proposed resource changes]
+review --> deploy[Deploy declaratively]
+deploy --> state[Azure resources match declared state]
+portal[Manual portal change] -. drift detected on next deployment .-> state
 %% Shared Unind styles, appended to every diagram. Use them with `class <node ids> <style>`.
   classDef user fill:#fff4ec,stroke:#f26a21,color:#7a3410
   classDef client fill:#eef2fa,stroke:#142b5c,color:#142b5c

@@ -1,22 +1,14 @@
 ---
 title: Branch Protection And Required Checks
 ---
-%% caption: Visual map for Branch Protection And Required Checks: from core concept to implementation checks and production-ready outcomes.
-flowchart LR
-  user[Learner goal]
-  concept[Core concept\nBranch Protection And Required Checks]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+%% caption: Protecting `main`; Required status checks and required reviews
+stateDiagram-v2
+[*] --> OpenPR
+OpenPR --> ChecksRunning
+ChecksRunning --> Blocked: required check fails
+Blocked --> ChecksRunning: push fix
+ChecksRunning --> ReviewPending: all checks pass
+ReviewPending --> Blocked: changes requested
+ReviewPending --> Mergeable: approvals satisfied
+Mergeable --> Merged
+Merged --> [*]

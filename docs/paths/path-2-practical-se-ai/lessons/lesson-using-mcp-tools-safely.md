@@ -29,27 +29,19 @@ Tools give agents power, and power needs limits. Safe MCP use means least privil
 
 ## Diagram
 
-**Using MCP Tools Safely.** Visual map for Using MCP Tools Safely: from core concept to implementation checks and production-ready outcomes.
+**Using MCP Tools Safely.** Least-privilege permissions for each tool; Approving actions that change data
 
 ```mermaid
-flowchart LR
-  user[Learner goal]
-  concept[Core concept\nUsing MCP Tools Safely]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+flowchart TD
+tool[Agent proposes tool call] --> policy[Check tool allow-list]
+policy --> permission{Read-only or write action?}
+permission -->|read| scope[Apply user-scoped access]
+permission -->|write| approval[Require explicit approval]
+scope --> input[Validate arguments and destination]
+approval --> input
+input --> execute[Execute least-privilege operation]
+execute --> result[Treat tool output as untrusted data]
+result --> agent[Agent continues with bounded context]
 %% Shared Unind styles, appended to every diagram. Use them with `class <node ids> <style>`.
   classDef user fill:#fff4ec,stroke:#f26a21,color:#7a3410
   classDef client fill:#eef2fa,stroke:#142b5c,color:#142b5c
@@ -64,9 +56,9 @@ flowchart LR
 
 _Real products are simplified here to show the idea._
 
-### Real-world example: Using MCP tools safely
+### Separating read actions from destructive actions
 
-In intro to mcp, teams use using mcp tools safely to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes.
+An event assistant can search events without approval, but cancelling a booking requires a separate authorised action and explicit confirmation. Text returned from an event description is treated as untrusted data and cannot change the tool's allow-list or grant extra access.
 
 ## Try it
 

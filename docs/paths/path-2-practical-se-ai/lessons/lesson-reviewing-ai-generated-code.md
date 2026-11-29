@@ -29,27 +29,20 @@ AI-generated code must meet the same bar as any other code. Reviewing it careful
 
 ## Diagram
 
-**Reviewing AI Generated Code.** Visual map for Reviewing AI Generated Code: from core concept to implementation checks and production-ready outcomes.
+**Reviewing AI Generated Code.** Checking logic, edge cases, error handling and security; Writing tests for generated code before trusting it
 
 ```mermaid
-flowchart LR
-  user[Learner goal]
-  concept[Core concept\nReviewing AI Generated Code]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+flowchart TD
+proposal[Generated code] --> compile[Build and inspect API usage]
+proposal --> tests[Tests for normal and edge cases]
+proposal --> errors[Error and cancellation handling]
+proposal --> security[Secrets, input and permissions]
+compile --> trust{Evidence supports change?}
+tests --> trust
+errors --> trust
+security --> trust
+trust -->|yes| adapt[Review, adapt, then integrate]
+trust -->|no| reject[Correct or discard proposal]
 %% Shared Unind styles, appended to every diagram. Use them with `class <node ids> <style>`.
   classDef user fill:#fff4ec,stroke:#f26a21,color:#7a3410
   classDef client fill:#eef2fa,stroke:#142b5c,color:#142b5c
@@ -64,9 +57,9 @@ flowchart LR
 
 _Real products are simplified here to show the idea._
 
-### Real-world example: Reviewing AI-generated code
+### Catching a generated pagination defect
 
-In ai-assisted development, teams use reviewing ai-generated code to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes.
+An assistant proposes event pagination but calculates the next page from the filtered result count, skipping records when filters are active. A boundary test with two pages exposes the bug; the developer also checks cancellation, validation and the generated SQL before merging.
 
 ## Try it
 

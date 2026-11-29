@@ -29,35 +29,23 @@ Being on call means responding when production needs a human. Good on-call pract
 
 ## Diagram
 
-**On Call Practice.** Visual map for On Call Practice: from core concept to implementation checks and production-ready outcomes.
+**On Call Practice.** Rotations, escalation and handovers; Acknowledging, assessing and communicating
 
 ```mermaid
-flowchart LR
-  user[Learner goal]
-  concept[Core concept\nOn Call Practice]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
-%% Shared Unind styles, appended to every diagram. Use them with `class <node ids> <style>`.
-  classDef user fill:#fff4ec,stroke:#f26a21,color:#7a3410
-  classDef client fill:#eef2fa,stroke:#142b5c,color:#142b5c
-  classDef service fill:#142b5c,stroke:#142b5c,color:#ffffff
-  classDef data fill:#e8f5ee,stroke:#257f55,color:#174f35
-  classDef queue fill:#f5f7fb,stroke:#68738b,color:#2b3550
-  classDef agent fill:#fde7d9,stroke:#c2500f,color:#7a3410
-  classDef external fill:#ffffff,stroke:#68738b,color:#2b3550,stroke-dasharray:6 4
+sequenceDiagram
+participant Alert
+participant Primary as Primary on-call
+participant Secondary as Escalation
+participant Lead as Incident lead
+Alert->>Primary: Page with impact and runbook
+Primary->>Primary: Acknowledge and assess severity
+alt within response target
+  Primary->>Lead: Declare incident and communicate
+else needs help
+  Primary->>Secondary: Escalate with evidence
+  Secondary->>Lead: Join response
+end
+Lead-->>Primary: Assign mitigation and updates
 ```
 
 ## In the real world

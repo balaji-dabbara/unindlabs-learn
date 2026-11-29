@@ -29,27 +29,18 @@ AI chat platforms and Microsoft Teams let you put your features where people alr
 
 ## Diagram
 
-**A First Look At Chatgpt Claude And Teams Apps.** Visual map for A First Look At Chatgpt Claude And Teams Apps: from core concept to implementation checks and production-ready outcomes.
+**A First Look At Chatgpt Claude And Teams Apps.** Apps and connectors for ChatGPT and Claude, often built on MCP; Teams apps, bots and message extensions
 
 ```mermaid
 flowchart LR
-  user[Learner goal]
-  concept[Core concept\nA First Look At Chatgpt Claude And Teams Apps]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+platform[Chat platform] --> identity[User identity and consent]
+platform --> connector[App, connector or extension]
+connector --> protocol[MCP or platform API]
+protocol --> tools[Declared tools and data]
+tools --> service[Your service]
+service --> result[Structured response]
+identity --> permissions[Admin and user permission review]
+permissions -. constrains .-> tools
 %% Shared Unind styles, appended to every diagram. Use them with `class <node ids> <style>`.
   classDef user fill:#fff4ec,stroke:#f26a21,color:#7a3410
   classDef client fill:#eef2fa,stroke:#142b5c,color:#142b5c
@@ -64,9 +55,9 @@ flowchart LR
 
 _Real products are simplified here to show the idea._
 
-### Real-world example: A first look at ChatGPT, Claude & Teams apps
+### Choosing a platform integration boundary
 
-In introduction to platforms, teams use a first look at chatgpt, claude & teams apps to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes.
+A support team could expose event lookup through an approved chat connector, while staff workflows may fit a Teams tab or message extension. In each case, the service checks the caller's identity and permissions; platform approval and consent rules differ, so a connector is not simply a public API wrapper.
 
 ## Try it
 

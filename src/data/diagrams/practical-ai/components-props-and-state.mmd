@@ -1,22 +1,11 @@
 ---
 title: Components Props And State
 ---
-%% caption: Visual map for Components Props And State: from core concept to implementation checks and production-ready outcomes.
+%% caption: Function components and props; State with `useState`, and lifting state up
 flowchart LR
-  user[Learner goal]
-  concept[Core concept\nComponents Props And State]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+parent[Parent component] -->|props: initial value and callbacks| child[Child component]
+child -->|user event| setter[useState setter]
+setter --> state[Component state]
+state --> render[Render with stable list keys]
+render --> child
+child -. events travel up as callbacks .-> parent

@@ -1,22 +1,13 @@
 ---
 title: Docker
 ---
-%% caption: Visual map for Docker: from core concept to implementation checks and production-ready outcomes.
+%% caption: Images, containers and layers; Multi-stage builds and small images
 flowchart LR
-  user[Learner goal]
-  concept[Core concept\nDocker]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+source[Application source] --> build[Build stage with SDK]
+build --> publish[Publish self-contained app files]
+publish --> runtime[Small runtime image]
+runtime --> image[Immutable container image]
+image --> container[Running container]
+base[Minimal trusted base image] --> runtime
+user[Non-root runtime user] --> container
+secret[Secret at runtime] -. never baked into .-> image

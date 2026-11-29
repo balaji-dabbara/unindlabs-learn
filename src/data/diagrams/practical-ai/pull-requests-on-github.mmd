@@ -1,22 +1,17 @@
 ---
 title: Pull Requests On Github
 ---
-%% caption: Visual map for Pull Requests On Github: from core concept to implementation checks and production-ready outcomes.
-flowchart LR
-  user[Learner goal]
-  concept[Core concept\nPull Requests On Github]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+%% caption: Descriptions that link the issue and explain the change; Draft pull requests for early feedback
+sequenceDiagram
+actor Author
+participant Git as Feature branch
+participant CI as Required checks
+participant Review as Reviewer
+participant Main as Protected main
+Author->>Git: Push focused commits
+Author->>Review: Open PR linked to issue
+Review->>CI: Checks run
+CI-->>Review: Pass or actionable failure
+Review-->>Author: Approve or request changes
+Author->>Git: Address feedback
+Review->>Main: Merge after approval and checks

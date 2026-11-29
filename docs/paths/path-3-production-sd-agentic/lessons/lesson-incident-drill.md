@@ -29,35 +29,22 @@ An incident drill on your own capstone proves your monitoring, runbooks and team
 
 ## Diagram
 
-**Incident Drill.** Visual map for Incident Drill: from core concept to implementation checks and production-ready outcomes.
+**Incident Drill.** Injecting realistic failures; Running the incident with clear roles
 
 ```mermaid
-flowchart LR
-  user[Learner goal]
-  concept[Core concept\nIncident Drill]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
-%% Shared Unind styles, appended to every diagram. Use them with `class <node ids> <style>`.
-  classDef user fill:#fff4ec,stroke:#f26a21,color:#7a3410
-  classDef client fill:#eef2fa,stroke:#142b5c,color:#142b5c
-  classDef service fill:#142b5c,stroke:#142b5c,color:#ffffff
-  classDef data fill:#e8f5ee,stroke:#257f55,color:#174f35
-  classDef queue fill:#f5f7fb,stroke:#68738b,color:#2b3550
-  classDef agent fill:#fde7d9,stroke:#c2500f,color:#7a3410
-  classDef external fill:#ffffff,stroke:#68738b,color:#2b3550,stroke-dasharray:6 4
+sequenceDiagram
+participant Controller as Drill controller
+participant Service
+participant OnCall as Incident team
+participant Telemetry
+Controller->>Service: Inject approved failure
+Service->>Telemetry: Emit failure signals
+Telemetry-->>OnCall: Alert
+OnCall->>OnCall: Acknowledge, triage and assign roles
+OnCall->>Service: Apply runbook mitigation
+Service-->>Telemetry: Recovery signal
+Telemetry-->>OnCall: Confirm service restored
+OnCall->>Controller: Record detection and restore times
 ```
 
 ## In the real world

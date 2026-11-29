@@ -1,22 +1,13 @@
 ---
 title: Design Docs
 ---
-%% caption: Visual map for Design Docs: from core concept to implementation checks and production-ready outcomes.
-flowchart LR
-  user[Learner goal]
-  concept[Core concept\nDesign Docs]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+%% caption: Structure: context, goals, non-goals, design, alternatives and risks; Architecture decision records (ADRs)
+flowchart TD
+context[Context and problem] --> goals[Goals and non-goals]
+goals --> design[Proposed design and C4 views]
+design --> alternatives[Alternatives considered]
+alternatives --> risks[Failure modes and risks]
+risks --> adr[ADR records decision and consequences]
+adr --> review[Review before implementation]
+review -->|accepted| build[Implementation follows decision]
+review -->|changes| design

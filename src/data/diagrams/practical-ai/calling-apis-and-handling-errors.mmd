@@ -1,22 +1,14 @@
 ---
 title: Calling APIs And Handling Errors
 ---
-%% caption: Visual map for Calling APIs And Handling Errors: from core concept to implementation checks and production-ready outcomes.
-flowchart LR
-  user[Learner goal]
-  concept[Core concept\nCalling APIs And Handling Errors]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+%% caption: Fetching data in effects or with a data library; Loading, empty, error and success states
+stateDiagram-v2
+[*] --> Loading
+Loading --> Success: 2xx with data
+Loading --> Empty: 2xx with no results
+Loading --> Error: network or server failure
+Loading --> Invalid: 400 validation details
+Invalid --> Loading: user corrects form
+Error --> Loading: retry
+Success --> Loading: refresh
+Empty --> Loading: change filter

@@ -1,22 +1,15 @@
 ---
 title: Permissions And Guardrails
 ---
-%% caption: Visual map for Permissions And Guardrails: from core concept to implementation checks and production-ready outcomes.
-flowchart LR
-  user[Learner goal]
-  concept[Core concept\nPermissions And Guardrails]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+%% caption: Separate read and write permissions; Input and output filtering
+flowchart TD
+request[Tool request] --> identity[Resolve user and workload identity]
+identity --> action{Read or write?}
+action -->|read| readScope[Read-only scope]
+action -->|write| approval[Approval and narrow role]
+readScope --> filter[Input/output filtering]
+approval --> filter
+filter --> rate[Rate and spending limits]
+rate --> destination[Allow-listed destination]
+destination --> execute[Execute and audit]
+execute --> monitor[Monitor policy outcomes]

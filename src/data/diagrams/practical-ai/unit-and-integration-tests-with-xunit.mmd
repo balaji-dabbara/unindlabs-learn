@@ -1,22 +1,19 @@
 ---
 title: Unit And Integration Tests With Xunit
 ---
-%% caption: Visual map for Unit And Integration Tests With Xunit: from core concept to implementation checks and production-ready outcomes.
+%% caption: Arrange, act, assert, and one behaviour per test; Integration tests with `WebApplicationFactory` and a real test database
 flowchart LR
-  user[Learner goal]
-  concept[Core concept\nUnit And Integration Tests With Xunit]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+Arrange[Arrange inputs and dependencies] --> Act[Call one behaviour]
+Act --> Assert[Assert observable result]
+subgraph unit[Unit test]
+  subject[Target class]
+  fake[Fake dependency]
+  subject --> fake
+end
+subgraph integration[Integration test]
+  host[WebApplicationFactory host]
+  realDb[Test database]
+  host --> realDb
+end
+unit --> report[Test result]
+integration --> report

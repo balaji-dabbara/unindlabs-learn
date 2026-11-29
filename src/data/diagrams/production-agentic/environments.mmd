@@ -1,22 +1,17 @@
 ---
 title: Environments
 ---
-%% caption: Visual map for Environments: from core concept to implementation checks and production-ready outcomes.
-flowchart LR
-  user[Learner goal]
-  concept[Core concept\nEnvironments]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+%% caption: Development, staging and production; Configuration per environment
+sequenceDiagram
+participant CI
+participant Dev as Development
+participant Stage as Staging
+participant Prod as Production
+CI->>CI: Build one versioned artifact
+CI->>Dev: Deploy artifact and test
+Dev-->>CI: Checks pass
+CI->>Stage: Promote same artifact
+Stage-->>CI: Approval and health checks
+CI->>Prod: Promote same artifact
+Prod-->>CI: Observe health signals
+Note over Dev,Prod: Configuration differs but the artifact does not

@@ -29,27 +29,21 @@ Azure Monitor and Application Insights collect metrics, logs and traces from you
 
 ## Diagram
 
-**Azure Monitor And Application Insights.** Visual map for Azure Monitor And Application Insights: from core concept to implementation checks and production-ready outcomes.
+**Azure Monitor And Application Insights.** Metrics, logs and traces; Application Insights for requests, dependencies and exceptions
 
 ```mermaid
 flowchart LR
-  user[Learner goal]
-  concept[Core concept\nAzure Monitor And Application Insights]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+client[Request] --> app[Application]
+app --> dependency[SQL or external dependency]
+app --> logs[Logs]
+app --> metrics[Metrics]
+app --> traces[Distributed traces]
+logs --> monitor[Azure Monitor workspace]
+metrics --> monitor
+traces --> insights[Application Insights]
+dependency --> insights
+insights --> workbook[Workbook and dashboard]
+monitor --> alert[Actionable alert]
 %% Shared Unind styles, appended to every diagram. Use them with `class <node ids> <style>`.
   classDef user fill:#fff4ec,stroke:#f26a21,color:#7a3410
   classDef client fill:#eef2fa,stroke:#142b5c,color:#142b5c

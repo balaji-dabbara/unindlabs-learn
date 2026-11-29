@@ -29,27 +29,18 @@ Coding agents go beyond completions: they read a codebase, plan, edit many files
 
 ## Diagram
 
-**Coding Agents Github Copilot Claude Code Openai Codex And Cursor.** Visual map for Coding Agents Github Copilot Claude Code Openai Codex And Cursor: from core concept to implementation checks and production-ready outcomes.
+**Coding Agents Github Copilot Claude Code Openai Codex And Cursor.** Editor assistants versus autonomous agents; How agents use the terminal, tests and repository context
 
 ```mermaid
-flowchart LR
-  user[Learner goal]
-  concept[Core concept\nCoding Agents Github Copilot Claude Code Openai Codex And Cursor]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+flowchart TD
+task[Well-defined task] --> context[Repository instructions and relevant files]
+context --> agent[Agent plans and proposes edits]
+agent --> tools[Terminal, editor and tests]
+tools --> diff[Patch and evidence]
+diff --> human[Engineer reviews scope and correctness]
+human -->|accept| merge[Integrate change]
+human -->|revise| agent
+novel[Ambiguous or high-impact task] --> humanLead[Human decomposes and directs work]
 %% Shared Unind styles, appended to every diagram. Use them with `class <node ids> <style>`.
   classDef user fill:#fff4ec,stroke:#f26a21,color:#7a3410
   classDef client fill:#eef2fa,stroke:#142b5c,color:#142b5c
@@ -64,9 +55,9 @@ flowchart LR
 
 _Real products are simplified here to show the idea._
 
-### Real-world example: Coding agents: GitHub Copilot, Claude Code, OpenAI Codex & Cursor
+### Comparing agents on the same bounded issue
 
-In coding agents, teams use coding agents: github copilot, claude code, openai codex & cursor to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes.
+Two coding agents receive the same issue to add server-side pagination, the same repository instructions and the same acceptance tests. The engineer compares changed files, test evidence, scope adherence and review effort across repeated runs rather than declaring a winner from one output.
 
 ## Try it
 

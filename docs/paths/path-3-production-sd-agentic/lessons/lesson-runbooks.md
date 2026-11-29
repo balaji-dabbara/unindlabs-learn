@@ -29,27 +29,17 @@ A runbook is step-by-step guidance for handling a known problem. Good runbooks l
 
 ## Diagram
 
-**Runbooks.** Visual map for Runbooks: from core concept to implementation checks and production-ready outcomes.
+**Runbooks.** Structure: symptoms, impact, diagnosis, mitigation and escalation; Linking runbooks from alerts
 
 ```mermaid
-flowchart LR
-  user[Learner goal]
-  concept[Core concept\nRunbooks]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+flowchart TD
+alert[Alert or symptom] --> impact[Confirm user impact and scope]
+impact --> diagnosis[Run safe diagnostic queries]
+diagnosis --> decision{Known failure mode?}
+decision -->|yes| mitigation[Approved mitigation steps]
+decision -->|no| escalation[Escalate with evidence]
+mitigation --> verify[Verify recovery against SLI]
+verify --> record[Record actions and update runbook]
 %% Shared Unind styles, appended to every diagram. Use them with `class <node ids> <style>`.
   classDef user fill:#fff4ec,stroke:#f26a21,color:#7a3410
   classDef client fill:#eef2fa,stroke:#142b5c,color:#142b5c

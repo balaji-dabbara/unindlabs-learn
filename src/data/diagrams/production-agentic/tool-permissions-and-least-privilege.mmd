@@ -1,22 +1,13 @@
 ---
 title: Tool Permissions And Least Privilege
 ---
-%% caption: Visual map for Tool Permissions And Least Privilege: from core concept to implementation checks and production-ready outcomes.
+%% caption: Giving each tool only the access it needs; Per-user, short-lived credentials
 flowchart LR
-  user[Learner goal]
-  concept[Core concept\nTool Permissions And Least Privilege]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+agent[Agent identity] --> toolA[Search tool: read-only]
+agent --> toolB[Ticket tool: scoped write]
+toolA --> scopeA[Specific index and user filter]
+toolB --> scopeB[Specific project and allowed fields]
+credential[Short-lived credential] --> toolA
+credential --> toolB
+destination[Destination allow-list] --> toolB
+admin[Wildcard administrator token] -. avoid .-> agent

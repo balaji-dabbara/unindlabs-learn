@@ -1,22 +1,18 @@
 ---
 title: On Call Practice
 ---
-%% caption: Visual map for On Call Practice: from core concept to implementation checks and production-ready outcomes.
-flowchart LR
-  user[Learner goal]
-  concept[Core concept\nOn Call Practice]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+%% caption: Rotations, escalation and handovers; Acknowledging, assessing and communicating
+sequenceDiagram
+participant Alert
+participant Primary as Primary on-call
+participant Secondary as Escalation
+participant Lead as Incident lead
+Alert->>Primary: Page with impact and runbook
+Primary->>Primary: Acknowledge and assess severity
+alt within response target
+  Primary->>Lead: Declare incident and communicate
+else needs help
+  Primary->>Secondary: Escalate with evidence
+  Secondary->>Lead: Join response
+end
+Lead-->>Primary: Assign mitigation and updates

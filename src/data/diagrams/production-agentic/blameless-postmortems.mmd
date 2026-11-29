@@ -1,22 +1,16 @@
 ---
 title: Blameless Postmortems
 ---
-%% caption: Visual map for Blameless Postmortems: from core concept to implementation checks and production-ready outcomes.
-flowchart LR
-  user[Learner goal]
-  concept[Core concept\nBlameless Postmortems]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+%% caption: Timeline, impact, causes and contributing factors; Actions with owners and dates
+sequenceDiagram
+participant Service
+participant Monitor
+participant OnCall as Incident team
+participant Review as Post-incident review
+Service-->>Monitor: User-facing symptoms begin
+Monitor-->>OnCall: Alert detected and acknowledged
+OnCall->>Service: Apply mitigation
+Service-->>Monitor: Recovery signal verified
+OnCall->>Review: Share factual timeline and impact
+Review->>Review: Identify contributing conditions
+Review-->>OnCall: Assign owned corrective actions

@@ -29,35 +29,18 @@ The capstone ends with a postmortem of your drill and a demo of the live system:
 
 ## Diagram
 
-**Postmortem And Demo.** Visual map for Postmortem And Demo: from core concept to implementation checks and production-ready outcomes.
+**Postmortem And Demo.** Writing a blameless postmortem; Demoing the live system and its operations
 
 ```mermaid
-flowchart LR
-  user[Learner goal]
-  concept[Core concept\nPostmortem And Demo]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
-%% Shared Unind styles, appended to every diagram. Use them with `class <node ids> <style>`.
-  classDef user fill:#fff4ec,stroke:#f26a21,color:#7a3410
-  classDef client fill:#eef2fa,stroke:#142b5c,color:#142b5c
-  classDef service fill:#142b5c,stroke:#142b5c,color:#ffffff
-  classDef data fill:#e8f5ee,stroke:#257f55,color:#174f35
-  classDef queue fill:#f5f7fb,stroke:#68738b,color:#2b3550
-  classDef agent fill:#fde7d9,stroke:#c2500f,color:#7a3410
-  classDef external fill:#ffffff,stroke:#68738b,color:#2b3550,stroke-dasharray:6 4
+timeline
+section Incident learning
+Impact begins : User-facing symptoms appear
+Detection : Alert and response timeline recorded
+Mitigation : Recovery actions and evidence captured
+section Follow-through
+Contributing factors : System conditions, not individual blame
+Corrective actions : Owners and due dates assigned
+Demo : Show service behaviour and operational evidence
 ```
 
 ## In the real world

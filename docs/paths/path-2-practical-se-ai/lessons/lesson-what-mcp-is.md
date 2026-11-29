@@ -67,9 +67,9 @@ flowchart LR
 
 _Real products are simplified here to show the idea._
 
-### Real-world example: What MCP is
+### Distinguishing an MCP host from its servers
 
-In intro to mcp, teams use what mcp is to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes.
+An editor acts as the MCP host and creates a client connection to a GitHub server and a separate read-only database server. Each server advertises its own tools or resources through the protocol; MCP standardises discovery and calls but does not make an installed server trustworthy by itself.
 
 ## Try it
 

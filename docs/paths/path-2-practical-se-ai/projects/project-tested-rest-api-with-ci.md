@@ -7,10 +7,12 @@ problemStatement: 'A campus events team needs a reliable booking back end. Build
 deliverables:
   - An ASP.NET Core Web API with authentication and an OpenAPI document
   - An Entity Framework Core data model with migrations
-  - Unit and integration tests and a GitHub Actions workflow that runs them on every pull request
+  - 'Unit, integration and authorisation tests, including a concurrent booking test'
+  - A GitHub Actions workflow that runs API tests on every pull request and blocks a failing merge
 evaluationCriteria:
   - Booking rules hold under concurrent requests
   - The database builds from migrations alone and constraints reject invalid data
+  - Tests distinguish 401 from 403 and prove one user cannot access another user's booking
   - CI blocks merging when a test fails
   - Errors use problem details and the right status codes
 estimatedEffort: milestone-based
@@ -30,18 +32,20 @@ A campus events team needs a reliable booking back end. Build a REST API backed 
 
 - An ASP.NET Core Web API with authentication and an OpenAPI document
 - An Entity Framework Core data model with migrations
-- Unit and integration tests and a GitHub Actions workflow that runs them on every pull request
+- Unit, integration and authorisation tests, including a concurrent booking test
+- A GitHub Actions workflow that runs API tests on every pull request and blocks a failing merge
 
 ## How it is assessed
 
 - Booking rules hold under concurrent requests
 - The database builds from migrations alone and constraints reject invalid data
+- Tests distinguish 401 from 403 and prove one user cannot access another user's booking
 - CI blocks merging when a test fails
 - Errors use problem details and the right status codes
 
 ## Modules that prepare you
 
-- [Web & APIs with ASP.NET Core](../modules/module-web-and-apis-with-asp-net-core.md), lab [Event booking API](../exercises/exercise-web-and-apis-with-asp-net-core.md)
 - [Databases](../modules/module-databases.md), lab [Schema and migrations](../exercises/exercise-databases.md)
+- [Web & APIs with ASP.NET Core](../modules/module-web-and-apis-with-asp-net-core.md), lab [Event booking API](../exercises/exercise-web-and-apis-with-asp-net-core.md)
 - [Testing & quality](../modules/module-testing-and-quality.md), lab [Test the API](../exercises/exercise-testing-and-quality.md)
 - [Continuous integration](../modules/module-continuous-integration.md), lab [CI pipeline](../exercises/exercise-continuous-integration.md)

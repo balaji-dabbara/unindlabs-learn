@@ -29,44 +29,25 @@ Writing a failing test first clarifies what you are building and gives you a saf
 
 ## Diagram
 
-**Test Driven Habits.** Visual map for Test Driven Habits: from core concept to implementation checks and production-ready outcomes.
+**Test Driven Habits.** Red, green, refactor; Writing the smallest test that fails for the right reason
 
 ```mermaid
-flowchart LR
-  user[Learner goal]
-  concept[Core concept\nTest Driven Habits]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
-%% Shared Unind styles, appended to every diagram. Use them with `class <node ids> <style>`.
-  classDef user fill:#fff4ec,stroke:#f26a21,color:#7a3410
-  classDef client fill:#eef2fa,stroke:#142b5c,color:#142b5c
-  classDef service fill:#142b5c,stroke:#142b5c,color:#ffffff
-  classDef data fill:#e8f5ee,stroke:#257f55,color:#174f35
-  classDef queue fill:#f5f7fb,stroke:#68738b,color:#2b3550
-  classDef agent fill:#fde7d9,stroke:#c2500f,color:#7a3410
-  classDef external fill:#ffffff,stroke:#68738b,color:#2b3550,stroke-dasharray:6 4
+stateDiagram-v2
+[*] --> Red: write a failing behaviour test
+Red --> Green: implement the smallest change
+Green --> Refactor: improve structure
+Refactor --> Green: keep tests passing
+Refactor --> Red: add next behaviour
+Green --> [*]: when acceptance criteria are met
 ```
 
 ## In the real world
 
 _Real products are simplified here to show the idea._
 
-### Real-world example: Test-driven habits
+### Driving the full-event rule test-first
 
-In testing & quality, teams use test-driven habits to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes.
+The first test submits a booking when capacity is zero and expects a conflict; it fails because the endpoint currently accepts the request. The smallest rule change makes it pass, then a refactor moves the check into the booking operation while the test remains green.
 
 ## Try it
 

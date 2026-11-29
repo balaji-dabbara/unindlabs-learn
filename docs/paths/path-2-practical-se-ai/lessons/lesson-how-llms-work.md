@@ -29,27 +29,20 @@ Large language models predict the next token based on patterns learned from huge
 
 ## Diagram
 
-**How Llms Work.** Visual map for How Llms Work: from core concept to implementation checks and production-ready outcomes.
+**How Llms Work.** Tokens, context windows and temperature; Why models can sound confident and still be wrong
 
 ```mermaid
 flowchart LR
-  user[Learner goal]
-  concept[Core concept\nHow Llms Work]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+system[System message] --> context[Context window]
+user[User message] --> context
+history[Conversation history] --> context
+context --> tokens[Tokenisation]
+tokens --> model[Next-token prediction]
+model --> output[Generated token sequence]
+output -->|append| context
+temperature[Sampling temperature] -. changes token selection .-> model
+context --> limit{Context limit}
+limit -->|exceeded| truncation[Older or excess context unavailable]
 %% Shared Unind styles, appended to every diagram. Use them with `class <node ids> <style>`.
   classDef user fill:#fff4ec,stroke:#f26a21,color:#7a3410
   classDef client fill:#eef2fa,stroke:#142b5c,color:#142b5c
@@ -64,9 +57,9 @@ flowchart LR
 
 _Real products are simplified here to show the idea._
 
-### Real-world example: How LLMs work
+### Separating fluent generation from verified facts
 
-In building with llms, teams use how llms work to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes.
+A model asked for an event's start time may produce a plausible but invented value if that fact is absent from context. Repeating the prompt with different sampling settings can change wording, but none of those outputs is authoritative; the application must fetch the time from the event record.
 
 ## Try it
 

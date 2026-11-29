@@ -1,22 +1,15 @@
 ---
 title: Reviewing AI Generated Code
 ---
-%% caption: Visual map for Reviewing AI Generated Code: from core concept to implementation checks and production-ready outcomes.
-flowchart LR
-  user[Learner goal]
-  concept[Core concept\nReviewing AI Generated Code]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+%% caption: Checking logic, edge cases, error handling and security; Writing tests for generated code before trusting it
+flowchart TD
+proposal[Generated code] --> compile[Build and inspect API usage]
+proposal --> tests[Tests for normal and edge cases]
+proposal --> errors[Error and cancellation handling]
+proposal --> security[Secrets, input and permissions]
+compile --> trust{Evidence supports change?}
+tests --> trust
+errors --> trust
+security --> trust
+trust -->|yes| adapt[Review, adapt, then integrate]
+trust -->|no| reject[Correct or discard proposal]

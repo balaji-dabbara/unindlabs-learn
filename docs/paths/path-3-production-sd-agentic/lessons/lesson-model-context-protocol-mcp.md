@@ -29,27 +29,18 @@ In production, MCP is how you expose your systems to agents in a standard, contr
 
 ## Diagram
 
-**Model Context Protocol MCP.** Visual map for Model Context Protocol MCP: from core concept to implementation checks and production-ready outcomes.
+**Model Context Protocol MCP.** Transports: local stdio and remote HTTP; Tools, resources, prompts and capabilities
 
 ```mermaid
 flowchart LR
-  user[Learner goal]
-  concept[Core concept\nModel Context Protocol MCP]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+MCPHost[Host] --> MCPClient[Client]
+MCPClient -->|stdio for local process| Local[MCP server]
+MCPClient -->|HTTP transport| Remote[Remote MCP server]
+Local --> capabilities[Tools, resources and prompts]
+Remote --> capabilities
+MCPClient --> init[Initialise and negotiate capabilities]
+init --> capabilities
+Remote --> auth[Authenticate and authorise remote access]
 %% Shared Unind styles, appended to every diagram. Use them with `class <node ids> <style>`.
   classDef user fill:#fff4ec,stroke:#f26a21,color:#7a3410
   classDef client fill:#eef2fa,stroke:#142b5c,color:#142b5c

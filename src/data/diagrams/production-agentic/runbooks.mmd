@@ -1,22 +1,12 @@
 ---
 title: Runbooks
 ---
-%% caption: Visual map for Runbooks: from core concept to implementation checks and production-ready outcomes.
-flowchart LR
-  user[Learner goal]
-  concept[Core concept\nRunbooks]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+%% caption: Structure: symptoms, impact, diagnosis, mitigation and escalation; Linking runbooks from alerts
+flowchart TD
+alert[Alert or symptom] --> impact[Confirm user impact and scope]
+impact --> diagnosis[Run safe diagnostic queries]
+diagnosis --> decision{Known failure mode?}
+decision -->|yes| mitigation[Approved mitigation steps]
+decision -->|no| escalation[Escalate with evidence]
+mitigation --> verify[Verify recovery against SLI]
+verify --> record[Record actions and update runbook]

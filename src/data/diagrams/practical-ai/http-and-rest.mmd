@@ -1,22 +1,18 @@
 ---
 title: Http And Rest
 ---
-%% caption: Visual map for Http And Rest: from core concept to implementation checks and production-ready outcomes.
-flowchart LR
-  user[Learner goal]
-  concept[Core concept\nHttp And Rest]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+%% caption: Resources, URLs and methods; Status codes and problem details for errors
+sequenceDiagram
+actor Client
+participant API
+participant Resource
+Client->>API: GET /orders/42
+API->>Resource: Read order
+Resource-->>API: Order representation
+API-->>Client: 200 OK plus JSON
+Client->>API: POST /orders with representation
+API->>Resource: Validate and create
+Resource-->>API: Created order
+API-->>Client: 201 Created plus Location
+Client->>API: Invalid request
+API-->>Client: 400 Problem Details

@@ -1,22 +1,15 @@
 ---
 title: Reviewing Agent Pull Requests
 ---
-%% caption: Visual map for Reviewing Agent Pull Requests: from core concept to implementation checks and production-ready outcomes.
-flowchart LR
-  user[Learner goal]
-  concept[Core concept\nReviewing Agent Pull Requests]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+%% caption: Reviewing the diff, the tests and the commands the agent ran; Checking for scope creep and unrelated changes
+flowchart TD
+agentPR[Agent pull request] --> scope[Check only requested scope]
+agentPR --> diff[Review every changed file]
+agentPR --> tests[Verify commands and test evidence]
+agentPR --> security[Check secrets and unsafe operations]
+scope --> decision{Meets ticket?}
+diff --> decision
+tests --> decision
+security --> decision
+decision -->|yes| approve[Approve and merge normally]
+decision -->|no| feedback[Request precise, actionable changes]

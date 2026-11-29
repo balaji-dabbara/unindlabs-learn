@@ -1,22 +1,17 @@
 ---
 title: AI Coding Assistants In The Editor
 ---
-%% caption: Visual map for AI Coding Assistants In The Editor: from core concept to implementation checks and production-ready outcomes.
-flowchart LR
-  user[Learner goal]
-  concept[Core concept\nAI Coding Assistants In The Editor]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+%% caption: Inline completions, chat and edits in the editor; Giving context: open files, comments and clear names
+sequenceDiagram
+actor Developer
+participant Editor
+participant Context as Open files and selection
+participant Assistant
+participant Diff
+Developer->>Editor: Ask for a bounded change
+Editor->>Context: Gather relevant code context
+Context->>Assistant: Prompt plus selected context
+Assistant-->>Diff: Proposed completion or edit
+Developer->>Diff: Read every changed line
+Developer->>Editor: Accept, edit, or reject
+Editor->>Developer: Run tests and inspect result

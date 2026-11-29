@@ -29,35 +29,23 @@ Microsoft Entra ID provides identity for users and services. Role-based access c
 
 ## Diagram
 
-**Microsoft Entra Id And Access Control.** Visual map for Microsoft Entra Id And Access Control: from core concept to implementation checks and production-ready outcomes.
+**Microsoft Entra Id And Access Control.** App registrations, tokens and scopes; Role-based access control for users and for Azure resources
 
 ```mermaid
-flowchart LR
-  user[Learner goal]
-  concept[Core concept\nMicrosoft Entra Id And Access Control]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
-%% Shared Unind styles, appended to every diagram. Use them with `class <node ids> <style>`.
-  classDef user fill:#fff4ec,stroke:#f26a21,color:#7a3410
-  classDef client fill:#eef2fa,stroke:#142b5c,color:#142b5c
-  classDef service fill:#142b5c,stroke:#142b5c,color:#ffffff
-  classDef data fill:#e8f5ee,stroke:#257f55,color:#174f35
-  classDef queue fill:#f5f7fb,stroke:#68738b,color:#2b3550
-  classDef agent fill:#fde7d9,stroke:#c2500f,color:#7a3410
-  classDef external fill:#ffffff,stroke:#68738b,color:#2b3550,stroke-dasharray:6 4
+sequenceDiagram
+actor User
+participant App
+participant Entra as Microsoft Entra ID
+participant API
+participant Resource as Azure resource
+User->>App: Sign in
+App->>Entra: Request delegated token with scopes
+Entra-->>App: Signed access token
+App->>API: Token
+API->>API: Validate token and policy
+API->>Resource: Managed identity with narrow RBAC role
+Resource-->>API: Permitted operation
+API-->>App: Response
 ```
 
 ## In the real world

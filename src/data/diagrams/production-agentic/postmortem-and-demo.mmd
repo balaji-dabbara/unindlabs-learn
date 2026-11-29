@@ -1,22 +1,13 @@
 ---
 title: Postmortem And Demo
 ---
-%% caption: Visual map for Postmortem And Demo: from core concept to implementation checks and production-ready outcomes.
-flowchart LR
-  user[Learner goal]
-  concept[Core concept\nPostmortem And Demo]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+%% caption: Writing a blameless postmortem; Demoing the live system and its operations
+timeline
+section Incident learning
+Impact begins : User-facing symptoms appear
+Detection : Alert and response timeline recorded
+Mitigation : Recovery actions and evidence captured
+section Follow-through
+Contributing factors : System conditions, not individual blame
+Corrective actions : Owners and due dates assigned
+Demo : Show service behaviour and operational evidence

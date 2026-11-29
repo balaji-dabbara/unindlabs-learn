@@ -1,22 +1,12 @@
 ---
 title: Complexity Analysis Big O
 ---
-%% caption: Visual map for Complexity Analysis Big O: from core concept to implementation checks and production-ready outcomes.
+%% caption: O(1), O(log n), O(n), O(n log n) and O(n²); Time and space complexity
 flowchart LR
-  user[Learner goal]
-  concept[Core concept\nComplexity Analysis Big O]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+n[Input size n] --> constant["O 1: fixed work"]
+n --> logarithmic["O log n: halve search space"]
+n --> linear["O n: visit each item"]
+n --> nlogn["O n log n: efficient comparison sort"]
+n --> quadratic["O n squared: compare nested pairs"]
+quadratic --> warning[At large n, nested work dominates]
+linear --> measure[State time and auxiliary space]

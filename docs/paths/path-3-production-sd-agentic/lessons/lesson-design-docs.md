@@ -29,27 +29,18 @@ A design document lets reviewers challenge a design before it is built. Architec
 
 ## Diagram
 
-**Design Docs.** Visual map for Design Docs: from core concept to implementation checks and production-ready outcomes.
+**Design Docs.** Structure: context, goals, non-goals, design, alternatives and risks; Architecture decision records (ADRs)
 
 ```mermaid
-flowchart LR
-  user[Learner goal]
-  concept[Core concept\nDesign Docs]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+flowchart TD
+context[Context and problem] --> goals[Goals and non-goals]
+goals --> design[Proposed design and C4 views]
+design --> alternatives[Alternatives considered]
+alternatives --> risks[Failure modes and risks]
+risks --> adr[ADR records decision and consequences]
+adr --> review[Review before implementation]
+review -->|accepted| build[Implementation follows decision]
+review -->|changes| design
 %% Shared Unind styles, appended to every diagram. Use them with `class <node ids> <style>`.
   classDef user fill:#fff4ec,stroke:#f26a21,color:#7a3410
   classDef client fill:#eef2fa,stroke:#142b5c,color:#142b5c

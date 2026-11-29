@@ -29,44 +29,43 @@ Entity Framework Core maps C# classes to database tables so that you can query w
 
 ## Diagram
 
-**Entity Framework Core.** Visual map for Entity Framework Core: from core concept to implementation checks and production-ready outcomes.
+**Entity Framework Core.** DbContext, entities and relationships; Querying with LINQ, tracking and `AsNoTracking`
 
 ```mermaid
-flowchart LR
-  user[Learner goal]
-  concept[Core concept\nEntity Framework Core]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
-%% Shared Unind styles, appended to every diagram. Use them with `class <node ids> <style>`.
-  classDef user fill:#fff4ec,stroke:#f26a21,color:#7a3410
-  classDef client fill:#eef2fa,stroke:#142b5c,color:#142b5c
-  classDef service fill:#142b5c,stroke:#142b5c,color:#ffffff
-  classDef data fill:#e8f5ee,stroke:#257f55,color:#174f35
-  classDef queue fill:#f5f7fb,stroke:#68738b,color:#2b3550
-  classDef agent fill:#fde7d9,stroke:#c2500f,color:#7a3410
-  classDef external fill:#ffffff,stroke:#68738b,color:#2b3550,stroke-dasharray:6 4
+classDiagram
+class Book {
+  +int Id
+  +string Isbn
+  +string Title
+  +List~Loan~ Loans
+}
+class Loan {
+  +int Id
+  +int BookId
+  +DateOnly DueOn
+  +Book Book
+}
+class LibraryDbContext {
+  +DbSet~Book~ Books
+  +DbSet~Loan~ Loans
+}
+class LINQQuery {
+  +Where(predicate)
+  +Select(projection)
+  +ToListAsync()
+}
+Book "1" --> "many" Loan
+LibraryDbContext ..> LINQQuery : translates
+LINQQuery ..> Database : SQL
 ```
 
 ## In the real world
 
 _Real products are simplified here to show the idea._
 
-### Real-world example: Entity Framework Core
+### Avoiding an N+1 query in the event list
 
-In databases, teams use entity framework core to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes.
+The first version loads 40 events and then issues a separate booking-count query for each event. SQL logging exposes the 41 round trips; projecting the event fields and aggregate into one query returns the view model in a bounded query count without materialising every booking entity.
 
 ## Try it
 

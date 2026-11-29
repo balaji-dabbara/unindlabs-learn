@@ -1,22 +1,11 @@
 ---
 title: Agile Sprints
 ---
-%% caption: Visual map for Agile Sprints: from core concept to implementation checks and production-ready outcomes.
-flowchart LR
-  user[Learner goal]
-  concept[Core concept\nAgile Sprints]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+%% caption: Sprint planning, the daily stand-up, review and retrospective; A sprint goal that gives the team focus
+stateDiagram-v2
+[*] --> Planning: choose sprint goal
+Planning --> InProgress: select ready work
+InProgress --> Review: daily coordination and build
+Review --> Retrospective: demo completed increment
+Retrospective --> Planning: owned improvement actions
+InProgress --> Planning: unfinished work is re-planned, not hidden

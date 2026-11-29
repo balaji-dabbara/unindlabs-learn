@@ -3,11 +3,12 @@ contentType: module
 moduleId: module-testing-and-quality
 pathId: path-2
 title: Testing & quality
-summary: 'Unit & integration tests with xUnit, Linting & formatting, Test-driven habits. Ends with the lab "Test the API".'
+summary: 'Unit & integration tests with xUnit, Linting & formatting, Test-driven habits, Front-end and end-to-end testing. Ends with the lab "Test the API".'
 lessonRefs:
   - lesson-unit-and-integration-tests-with-xunit
   - lesson-linting-and-formatting
   - lesson-test-driven-habits
+  - lesson-front-end-and-end-to-end-testing
 exerciseRefs:
   - exercise-testing-and-quality
 ---
@@ -26,6 +27,7 @@ This module builds practical confidence in testing & quality through focused les
 1. [Unit & integration tests with xUnit](../lessons/lesson-unit-and-integration-tests-with-xunit.md)
 2. [Linting & formatting](../lessons/lesson-linting-and-formatting.md)
 3. [Test-driven habits](../lessons/lesson-test-driven-habits.md)
+4. [Front-end and end-to-end testing](../lessons/lesson-front-end-and-end-to-end-testing.md)
 
 ## Module lab
 

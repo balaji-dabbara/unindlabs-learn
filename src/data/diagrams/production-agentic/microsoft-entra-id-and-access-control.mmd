@@ -1,22 +1,18 @@
 ---
 title: Microsoft Entra Id And Access Control
 ---
-%% caption: Visual map for Microsoft Entra Id And Access Control: from core concept to implementation checks and production-ready outcomes.
-flowchart LR
-  user[Learner goal]
-  concept[Core concept\nMicrosoft Entra Id And Access Control]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+%% caption: App registrations, tokens and scopes; Role-based access control for users and for Azure resources
+sequenceDiagram
+actor User
+participant App
+participant Entra as Microsoft Entra ID
+participant API
+participant Resource as Azure resource
+User->>App: Sign in
+App->>Entra: Request delegated token with scopes
+Entra-->>App: Signed access token
+App->>API: Token
+API->>API: Validate token and policy
+API->>Resource: Managed identity with narrow RBAC role
+Resource-->>API: Permitted operation
+API-->>App: Response

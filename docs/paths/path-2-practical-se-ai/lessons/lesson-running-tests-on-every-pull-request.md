@@ -8,6 +8,7 @@ objectives:
   - Triggering on `pull_request`
   - Caching dependencies to keep runs fast
   - Publishing test results where reviewers see them
+  - 'Running .NET, React component and browser end-to-end checks against isolated test data'
 estimatedEffort: about 45 min
 ---
 
@@ -26,6 +27,7 @@ Running tests on every pull request means problems are caught before merge, not 
 - Triggering on `pull_request`
 - Caching dependencies to keep runs fast
 - Publishing test results where reviewers see them
+- Running .NET, React component and browser end-to-end checks against isolated test data
 
 ## Diagram
 
@@ -61,13 +63,13 @@ flowchart LR
 
 _Real products are simplified here to show the idea._
 
-### Real-world example: Running tests on every pull request
+### Checking the complete booking journey on a pull request
 
-In continuous integration, teams use running tests on every pull request to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes.
+For each pull request, CI runs API and React tests, then starts an isolated test environment for Playwright to sign in, book an available event and verify a full-event failure. Unique test data and stable accessible selectors keep parallel runs independent and reduce flaky retries.
 
 ## Try it
 
-Extend your workflow to run on pull requests, cache NuGet packages and publish a test summary. Compare run times with and without the cache.
+Extend your workflow to build and test the API and React client on pull requests, run a browser booking journey against isolated test data, cache dependencies and publish a test summary. Break one check and prove the required status blocks merging.
 
 ## Common mistakes
 

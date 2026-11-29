@@ -29,27 +29,17 @@ TypeScript adds types to JavaScript, catching mistakes before the code runs. It 
 
 ## Diagram
 
-**Typescript Essentials.** Visual map for Typescript Essentials: from core concept to implementation checks and production-ready outcomes.
+**Typescript Essentials.** Basic types, interfaces and type aliases; Union types and narrowing
 
 ```mermaid
 flowchart LR
-  user[Learner goal]
-  concept[Core concept\nTypescript Essentials]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+value[unknown API value] --> guard{Type guard}
+guard -->|string| text[string branch]
+guard -->|number| numeric[number branch]
+guard -->|null or other| fallback[Handle remaining case]
+text --> narrowed[Narrowed union type]
+numeric --> narrowed
+fallback --> exhaustive[Exhaustive handling]
 %% Shared Unind styles, appended to every diagram. Use them with `class <node ids> <style>`.
   classDef user fill:#fff4ec,stroke:#f26a21,color:#7a3410
   classDef client fill:#eef2fa,stroke:#142b5c,color:#142b5c
@@ -64,9 +54,9 @@ flowchart LR
 
 _Real products are simplified here to show the idea._
 
-### Real-world example: TypeScript essentials
+### Representing API outcomes as a discriminated union
 
-In react with typescript, teams use typescript essentials to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes.
+A booking request can be `loading`, `confirmed` or `failed`, with each state carrying only the fields it needs. A TypeScript discriminant lets the UI handle each state explicitly, while a runtime response check is still needed because compile-time types do not validate incoming JSON.
 
 ## Try it
 

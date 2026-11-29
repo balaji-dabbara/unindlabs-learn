@@ -1,22 +1,13 @@
 ---
 title: Terminal And Powershell
 ---
-%% caption: Visual map for Terminal And Powershell: from core concept to implementation checks and production-ready outcomes.
+%% caption: Commands, pipelines and objects in PowerShell; Writing scripts with parameters and error checks
 flowchart LR
-  user[Learner goal]
-  concept[Core concept\nTerminal And Powershell]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+command[Get-ChildItem] -->|objects| pipeline[PowerShell pipeline]
+pipeline --> filter[Where-Object]
+filter --> select[Select-Object]
+select --> output[Structured result]
+script[Param and validation] --> pipeline
+pipeline --> exitCode{Success?}
+exitCode -->|yes| zero[Exit 0]
+exitCode -->|no| nonzero[Write error and exit non-zero]

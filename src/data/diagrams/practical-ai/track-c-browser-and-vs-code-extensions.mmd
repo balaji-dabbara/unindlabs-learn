@@ -1,22 +1,14 @@
 ---
 title: Track C Browser And Vs Code Extensions
 ---
-%% caption: Visual map for Track C Browser And Vs Code Extensions: from core concept to implementation checks and production-ready outcomes.
+%% caption: Browser extension manifests, permissions and content scripts; VS Code extension commands and activation
 flowchart LR
-  user[Learner goal]
-  concept[Core concept\nTrack C Browser And Vs Code Extensions]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+manifest[Extension manifest] --> permissions[Declared permissions and activation]
+permissions --> event[Browser or VS Code activation event]
+event --> host[Extension host]
+host --> command[Registered command]
+command --> api[Editor or browser API]
+api --> result[User-visible feature]
+permissions --> review{Minimum required?}
+review -->|no| reduce[Remove unnecessary permission]
+reduce --> manifest

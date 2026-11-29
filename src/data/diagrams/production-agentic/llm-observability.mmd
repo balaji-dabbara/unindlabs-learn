@@ -1,22 +1,16 @@
 ---
 title: LLM Observability
 ---
-%% caption: Visual map for LLM Observability: from core concept to implementation checks and production-ready outcomes.
-flowchart LR
-  user[Learner goal]
-  concept[Core concept\nLLM Observability]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+%% caption: Tracing model calls and tool calls; Tracking tokens, cost and latency
+sequenceDiagram
+participant App
+participant Model
+participant Tool
+participant Telemetry
+App->>Telemetry: Start trace and record safe metadata
+App->>Model: Request with model and token budget
+Model-->>App: Response and usage metadata
+App->>Tool: Optional tool call
+Tool-->>App: Tool result and duration
+App->>Telemetry: Record latency, tokens, cost and outcome
+Note over App,Telemetry: Redact secrets and personal data before logging

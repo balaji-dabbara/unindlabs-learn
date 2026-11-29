@@ -1,22 +1,16 @@
 ---
 title: Logs And Application Insights
 ---
-%% caption: Visual map for Logs And Application Insights: from core concept to implementation checks and production-ready outcomes.
+%% caption: Structured logging with `ILogger`; Requests, dependencies, exceptions and traces in Application Insights
 flowchart LR
-  user[Learner goal]
-  concept[Core concept\nLogs And Application Insights]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+request[HTTP request] --> operation[Operation ID]
+operation --> app[Application code]
+app --> dependency[Database or outbound dependency]
+app --> log[Structured ILogger event]
+app --> exception[Exception telemetry]
+request --> trace[Distributed trace]
+log --> insights[Application Insights]
+exception --> insights
+trace --> insights
+dependency --> insights
+insights --> query[Find one operation across signals]

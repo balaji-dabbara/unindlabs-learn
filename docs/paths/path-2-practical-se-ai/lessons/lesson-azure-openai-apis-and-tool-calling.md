@@ -29,44 +29,30 @@ The Azure OpenAI APIs let your app call models securely. Tool calling lets the m
 
 ## Diagram
 
-**Azure Openai APIs And Tool Calling.** Visual map for Azure Openai APIs And Tool Calling: from core concept to implementation checks and production-ready outcomes.
+**Azure Openai APIs And Tool Calling.** Calling chat completions from C#; Defining tools with JSON schemas and running them safely
 
 ```mermaid
-flowchart LR
-  user[Learner goal]
-  concept[Core concept\nAzure Openai APIs And Tool Calling]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
-%% Shared Unind styles, appended to every diagram. Use them with `class <node ids> <style>`.
-  classDef user fill:#fff4ec,stroke:#f26a21,color:#7a3410
-  classDef client fill:#eef2fa,stroke:#142b5c,color:#142b5c
-  classDef service fill:#142b5c,stroke:#142b5c,color:#ffffff
-  classDef data fill:#e8f5ee,stroke:#257f55,color:#174f35
-  classDef queue fill:#f5f7fb,stroke:#68738b,color:#2b3550
-  classDef agent fill:#fde7d9,stroke:#c2500f,color:#7a3410
-  classDef external fill:#ffffff,stroke:#68738b,color:#2b3550,stroke-dasharray:6 4
+sequenceDiagram
+participant App
+participant Model as Azure OpenAI model
+participant Tool as Application tool
+App->>Model: Messages plus JSON tool schema
+Model-->>App: Tool call name and arguments
+App->>App: Validate schema and authorise action
+App->>Tool: Execute allowed operation
+Tool-->>App: Result data
+App->>Model: Tool result message
+Model-->>App: User-facing response
+Note over App,Tool: Model proposes and the application enforces permissions
 ```
 
 ## In the real world
 
 _Real products are simplified here to show the idea._
 
-### Real-world example: Azure OpenAI APIs & tool calling
+### Restricting a model-requested lookup tool
 
-In building with llms, teams use azure openai apis & tool calling to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes.
+A model proposes `getEvent` with an event ID and date range. The application validates the JSON schema, checks that the signed-in user may view that event, and runs a read-only query; a model-generated tool call is a proposal, not permission to access data.
 
 ## Try it
 

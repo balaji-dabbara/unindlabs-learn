@@ -1,22 +1,17 @@
 ---
 title: Authentication Basics
 ---
-%% caption: Visual map for Authentication Basics: from core concept to implementation checks and production-ready outcomes.
-flowchart LR
-  user[Learner goal]
-  concept[Core concept\nAuthentication Basics]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+%% caption: Cookies versus tokens, and when each fits; Authorisation policies and roles
+sequenceDiagram
+actor User
+participant App
+participant IdP as Identity provider
+participant API
+User->>App: Start sign-in
+App->>IdP: OIDC authorization request
+IdP-->>App: Signed token or secure session
+App->>API: Request with credential
+API->>API: Validate issuer, audience and signature
+API->>API: Apply role or policy authorization
+API-->>App: Resource or 403 Forbidden
+Note over App,IdP: App does not store user passwords

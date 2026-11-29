@@ -1,22 +1,16 @@
 ---
 title: Data Structures And Problem Solving
 ---
-%% caption: Visual map for Data Structures And Problem Solving: from core concept to implementation checks and production-ready outcomes.
+%% caption: Arrays, lists, stacks, queues, hash maps and trees; Breaking a problem down: examples, edge cases, a plan, then code
 flowchart LR
-  user[Learner goal]
-  concept[Core concept\nData Structures And Problem Solving]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+input[Input values] --> choose{What operation?}
+choose -->|membership check| set[HashSet: expected constant-time lookup]
+choose -->|key lookup| map[Dictionary: key to value]
+choose -->|last in, first out| stack[Stack]
+choose -->|first in, first out| queue[Queue]
+choose -->|ordered indexed access| list[List or array]
+set --> result[Result]
+map --> result
+stack --> result
+queue --> result
+list --> result

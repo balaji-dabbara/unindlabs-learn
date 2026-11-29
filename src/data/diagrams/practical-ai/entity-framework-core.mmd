@@ -1,22 +1,29 @@
 ---
 title: Entity Framework Core
 ---
-%% caption: Visual map for Entity Framework Core: from core concept to implementation checks and production-ready outcomes.
-flowchart LR
-  user[Learner goal]
-  concept[Core concept\nEntity Framework Core]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+%% caption: DbContext, entities and relationships; Querying with LINQ, tracking and `AsNoTracking`
+classDiagram
+class Book {
+  +int Id
+  +string Isbn
+  +string Title
+  +List~Loan~ Loans
+}
+class Loan {
+  +int Id
+  +int BookId
+  +DateOnly DueOn
+  +Book Book
+}
+class LibraryDbContext {
+  +DbSet~Book~ Books
+  +DbSet~Loan~ Loans
+}
+class LINQQuery {
+  +Where(predicate)
+  +Select(projection)
+  +ToListAsync()
+}
+Book "1" --> "many" Loan
+LibraryDbContext ..> LINQQuery : translates
+LINQQuery ..> Database : SQL

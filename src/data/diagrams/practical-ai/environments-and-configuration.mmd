@@ -1,22 +1,13 @@
 ---
 title: Environments And Configuration
 ---
-%% caption: Visual map for Environments And Configuration: from core concept to implementation checks and production-ready outcomes.
-flowchart LR
-  user[Learner goal]
-  concept[Core concept\nEnvironments And Configuration]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+%% caption: App settings and connection strings per environment; Matching staging to production as closely as practical
+flowchart TD
+sameArtifact[One built artifact] --> dev[Development settings]
+sameArtifact --> staging[Staging settings]
+sameArtifact --> prod[Production settings]
+dev --> validate[Validate required configuration]
+staging --> validate
+prod --> validate
+secretStore[Secret store or managed identity] --> prod
+repo[Repository] -. contains no secrets .-> sameArtifact

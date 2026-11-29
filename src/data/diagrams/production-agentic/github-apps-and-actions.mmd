@@ -1,22 +1,17 @@
 ---
 title: Github Apps And Actions
 ---
-%% caption: Visual map for Github Apps And Actions: from core concept to implementation checks and production-ready outcomes.
-flowchart LR
-  user[Learner goal]
-  concept[Core concept\nGithub Apps And Actions]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+%% caption: GitHub Apps, webhooks and fine-grained permissions; Custom actions for workflows
+sequenceDiagram
+participant Repo as Repository
+participant App as GitHub App
+participant Webhook
+participant Action as GitHub Action
+participant API as GitHub API
+Repo->>App: Install with selected permissions
+Repo->>Webhook: Pull request event
+Webhook->>Action: Validate signed event
+Action->>App: Request installation token
+App-->>Action: Short-lived scoped token
+Action->>API: Perform permitted workflow action
+Note over App,API: Avoid broad personal access tokens

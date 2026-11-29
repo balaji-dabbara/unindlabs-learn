@@ -7,10 +7,14 @@ problemStatement: 'Students waste time searching course handbooks and policies. 
 deliverables:
   - A RAG endpoint that answers questions with citations
   - An evaluation set of at least 20 questions with expected answers and a scored report
+  - 'Security tests for unsupported questions, hostile retrieved content and document-level access controls'
+  - A logging and telemetry note showing how sensitive prompt content is excluded
   - An AGENTS.md and at least one agent-delivered pull request in the repository
 evaluationCriteria:
   - Every answer cites its sources and the assistant refuses when evidence is missing
   - The evaluation score is recorded and failures are analysed
+  - Hostile retrieved text cannot bypass tool permissions or document access filters
+  - Telemetry is useful for debugging without recording secrets or sensitive user content
   - No keys or secrets in code
   - Agent-written code went through the same review as human code
 estimatedEffort: milestone-based
@@ -30,12 +34,16 @@ Students waste time searching course handbooks and policies. Build an assistant 
 
 - A RAG endpoint that answers questions with citations
 - An evaluation set of at least 20 questions with expected answers and a scored report
+- Security tests for unsupported questions, hostile retrieved content and document-level access controls
+- A logging and telemetry note showing how sensitive prompt content is excluded
 - An AGENTS.md and at least one agent-delivered pull request in the repository
 
 ## How it is assessed
 
 - Every answer cites its sources and the assistant refuses when evidence is missing
 - The evaluation score is recorded and failures are analysed
+- Hostile retrieved text cannot bypass tool permissions or document access filters
+- Telemetry is useful for debugging without recording secrets or sensitive user content
 - No keys or secrets in code
 - Agent-written code went through the same review as human code
 

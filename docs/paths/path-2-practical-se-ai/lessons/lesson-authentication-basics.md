@@ -17,7 +17,7 @@ estimatedEffort: about 35 min
 
 Module: [Web & APIs with ASP.NET Core](../modules/module-web-and-apis-with-asp-net-core.md)
 
-_Where this fits: After real-time with signalr, this lesson moves to authentication basics so you can apply the previous concept with more depth and better engineering judgment._
+_Where this fits: After building an ASP.NET Core API, distinguish who is signed in from what that identity is permitted to do._
 
 Authentication proves who a user is; authorisation decides what they can do. Getting both right protects your users and your data.
 
@@ -29,48 +29,35 @@ Authentication proves who a user is; authorisation decides what they can do. Get
 
 ## Diagram
 
-**Authentication Basics.** Visual map for Authentication Basics: from core concept to implementation checks and production-ready outcomes.
+**Authentication Basics.** Cookies versus tokens, and when each fits; Authorisation policies and roles
 
 ```mermaid
-flowchart LR
-  user[Learner goal]
-  concept[Core concept\nAuthentication Basics]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
-%% Shared Unind styles, appended to every diagram. Use them with `class <node ids> <style>`.
-  classDef user fill:#fff4ec,stroke:#f26a21,color:#7a3410
-  classDef client fill:#eef2fa,stroke:#142b5c,color:#142b5c
-  classDef service fill:#142b5c,stroke:#142b5c,color:#ffffff
-  classDef data fill:#e8f5ee,stroke:#257f55,color:#174f35
-  classDef queue fill:#f5f7fb,stroke:#68738b,color:#2b3550
-  classDef agent fill:#fde7d9,stroke:#c2500f,color:#7a3410
-  classDef external fill:#ffffff,stroke:#68738b,color:#2b3550,stroke-dasharray:6 4
+sequenceDiagram
+actor User
+participant App
+participant IdP as Identity provider
+participant API
+User->>App: Start sign-in
+App->>IdP: OIDC authorization request
+IdP-->>App: Signed token or secure session
+App->>API: Request with credential
+API->>API: Validate issuer, audience and signature
+API->>API: Apply role or policy authorization
+API-->>App: Resource or 403 Forbidden
+Note over App,IdP: App does not store user passwords
 ```
 
 ## In the real world
 
 _Real products are simplified here to show the idea._
 
-### Real-world example: Authentication basics
+### Separating sign-in from permission checks
 
-In web & apis with asp.net core, teams use authentication basics to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes.
+A signed-in attendee can create a booking for their own account, while an organiser policy is required to publish an event. Tests expect `401` when no identity is supplied, `403` for a signed-in attendee attempting organiser work, and no access to another attendee's booking.
 
 ## Try it
 
-Protect the booking endpoint so only signed-in users can book, and only organisers can create events. Prove both rules with tests that expect 401 and 403.
+Protect the booking endpoint so only signed-in users can book, only organisers can create events, and each user can access only their own bookings. Prove unauthenticated, forbidden-role and cross-user attempts with tests that expect the correct response and no data leakage.
 
 ## Common mistakes
 

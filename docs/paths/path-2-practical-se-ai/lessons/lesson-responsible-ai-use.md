@@ -29,27 +29,19 @@ Responsible AI use protects users, clients and your team. It covers privacy, lic
 
 ## Diagram
 
-**Responsible AI Use.** Visual map for Responsible AI Use: from core concept to implementation checks and production-ready outcomes.
+**Responsible AI Use.** Keeping secrets and personal data out of prompts; Licence and attribution risks in generated code
 
 ```mermaid
-flowchart LR
-  user[Learner goal]
-  concept[Core concept\nResponsible AI Use]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+flowchart TD
+prompt[Prompt content] --> dataCheck{Contains personal data or secrets?}
+dataCheck -->|yes| remove[Remove or anonymise; do not disclose]
+dataCheck -->|no| use[Use approved assistant]
+use --> output[Generated output]
+output --> verify[Verify claims and test code]
+output --> licence[Check provenance and licence risk]
+verify --> disclose[Record meaningful AI assistance]
+licence --> disclose
+remove --> safePrompt[Minimised prompt]
 %% Shared Unind styles, appended to every diagram. Use them with `class <node ids> <style>`.
   classDef user fill:#fff4ec,stroke:#f26a21,color:#7a3410
   classDef client fill:#eef2fa,stroke:#142b5c,color:#142b5c
@@ -64,9 +56,9 @@ flowchart LR
 
 _Real products are simplified here to show the idea._
 
-### Real-world example: Responsible AI use
+### Choosing what can be shared with an assistant
 
-In ai-assisted development, teams use responsible ai use to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes.
+A team permits prompts containing synthetic event data but prohibits production attendee records, access tokens and private client code unless the approved service terms allow it. Contributors review generated code, check licences where relevant, and disclose material AI assistance in the pull request.
 
 ## Try it
 

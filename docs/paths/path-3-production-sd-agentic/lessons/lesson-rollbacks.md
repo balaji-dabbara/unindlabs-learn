@@ -29,35 +29,24 @@ Every release needs a way back. Fast, practised rollbacks turn a bad release fro
 
 ## Diagram
 
-**Rollbacks.** Visual map for Rollbacks: from core concept to implementation checks and production-ready outcomes.
+**Rollbacks.** Rolling back code versus rolling forward with a fix; Database changes that stay backwards compatible
 
 ```mermaid
-flowchart LR
-  user[Learner goal]
-  concept[Core concept\nRollbacks]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
-%% Shared Unind styles, appended to every diagram. Use them with `class <node ids> <style>`.
-  classDef user fill:#fff4ec,stroke:#f26a21,color:#7a3410
-  classDef client fill:#eef2fa,stroke:#142b5c,color:#142b5c
-  classDef service fill:#142b5c,stroke:#142b5c,color:#ffffff
-  classDef data fill:#e8f5ee,stroke:#257f55,color:#174f35
-  classDef queue fill:#f5f7fb,stroke:#68738b,color:#2b3550
-  classDef agent fill:#fde7d9,stroke:#c2500f,color:#7a3410
-  classDef external fill:#ffffff,stroke:#68738b,color:#2b3550,stroke-dasharray:6 4
+sequenceDiagram
+participant Pipeline
+participant App as Application version
+participant DB as Database schema
+participant Monitor
+Pipeline->>DB: Apply backward-compatible schema expansion
+Pipeline->>App: Deploy new code
+App->>Monitor: Emit health and error signals
+alt release unhealthy
+  Monitor-->>Pipeline: Alert threshold crossed
+  Pipeline->>App: Roll back application version
+  Note over DB: Keep additive schema until old code is safe
+else release healthy
+  Pipeline->>DB: Later remove obsolete field in separate change
+end
 ```
 
 ## In the real world

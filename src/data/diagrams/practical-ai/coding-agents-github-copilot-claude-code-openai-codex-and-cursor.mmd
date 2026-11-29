@@ -1,22 +1,13 @@
 ---
 title: Coding Agents Github Copilot Claude Code Openai Codex And Cursor
 ---
-%% caption: Visual map for Coding Agents Github Copilot Claude Code Openai Codex And Cursor: from core concept to implementation checks and production-ready outcomes.
-flowchart LR
-  user[Learner goal]
-  concept[Core concept\nCoding Agents Github Copilot Claude Code Openai Codex And Cursor]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+%% caption: Editor assistants versus autonomous agents; How agents use the terminal, tests and repository context
+flowchart TD
+task[Well-defined task] --> context[Repository instructions and relevant files]
+context --> agent[Agent plans and proposes edits]
+agent --> tools[Terminal, editor and tests]
+tools --> diff[Patch and evidence]
+diff --> human[Engineer reviews scope and correctness]
+human -->|accept| merge[Integrate change]
+human -->|revise| agent
+novel[Ambiguous or high-impact task] --> humanLead[Human decomposes and directs work]

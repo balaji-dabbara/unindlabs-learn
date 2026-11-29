@@ -29,27 +29,18 @@ Instruction files such as AGENTS.md tell coding agents how to build, test and st
 
 ## Diagram
 
-**Agent Instruction Files And Context.** Visual map for Agent Instruction Files And Context: from core concept to implementation checks and production-ready outcomes.
+**Agent Instruction Files And Context.** What to put in AGENTS.md: commands, conventions and rules; Keeping instructions short, specific and current
 
 ```mermaid
-flowchart LR
-  user[Learner goal]
-  concept[Core concept\nAgent Instruction Files And Context]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+flowchart TD
+global[Repository-wide rules] --> agent[Agent task]
+folder[Folder-specific instructions] --> agent
+files[Relevant source and tests] --> context[Focused context]
+issue[Acceptance criteria] --> context
+context --> agent
+stale[Outdated or contradictory instructions] --> noise[Noise and incorrect assumptions]
+noise --> agent
+agent --> outcome[Small scoped patch plus evidence]
 %% Shared Unind styles, appended to every diagram. Use them with `class <node ids> <style>`.
   classDef user fill:#fff4ec,stroke:#f26a21,color:#7a3410
   classDef client fill:#eef2fa,stroke:#142b5c,color:#142b5c
@@ -64,9 +55,9 @@ flowchart LR
 
 _Real products are simplified here to show the idea._
 
-### Real-world example: Agent instruction files & context
+### Keeping repository instructions executable
 
-In coding agents, teams use agent instruction files & context to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes.
+A repository instruction file names the real commands for restoring, testing and building the API and client, plus the rule to avoid committing secrets. A monthly check runs those commands and removes stale guidance, so an agent does not follow a copied instruction for tooling the project no longer uses.
 
 ## Try it
 

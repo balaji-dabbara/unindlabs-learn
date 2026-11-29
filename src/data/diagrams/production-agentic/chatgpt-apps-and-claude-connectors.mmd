@@ -1,22 +1,19 @@
 ---
 title: Chatgpt Apps And Claude Connectors
 ---
-%% caption: Visual map for Chatgpt Apps And Claude Connectors: from core concept to implementation checks and production-ready outcomes.
-flowchart LR
-  user[Learner goal]
-  concept[Core concept\nChatgpt Apps And Claude Connectors]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+%% caption: Exposing your service through MCP for chat platforms; Authentication and user consent
+sequenceDiagram
+actor User
+participant Platform as Chat platform
+participant Connector
+participant MCP as MCP service
+participant Data
+User->>Platform: Ask to use connected data
+Platform->>Connector: Request available actions
+Connector->>MCP: Discover tools and authenticate
+MCP-->>Connector: Tools with schemas
+Connector->>MCP: Call user-approved action
+MCP->>Data: Enforce user permissions
+Data-->>MCP: Permitted result
+MCP-->>Platform: Structured result with provenance
+Platform-->>User: Present result and request consent when needed

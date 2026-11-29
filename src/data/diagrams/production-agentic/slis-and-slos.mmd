@@ -1,22 +1,13 @@
 ---
 title: Slis And Slos
 ---
-%% caption: Visual map for Slis And Slos: from core concept to implementation checks and production-ready outcomes.
+%% caption: Choosing SLIs such as availability and latency for a user journey; Setting realistic SLOs
 flowchart LR
-  user[Learner goal]
-  concept[Core concept\nSlis And Slos]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+journey[User journey: place booking] --> sli[SLI: successful bookings / valid attempts]
+journey --> latency[SLI: p95 booking latency]
+sli --> window[Measure over rolling window]
+latency --> window
+window --> target[SLO: reliability target]
+target --> alert[Alert on meaningful burn rate]
+target --> budget[Remaining error budget]
+contract[External promise] --> sla[SLA: agreement and consequences]

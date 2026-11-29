@@ -1,0 +1,19 @@
+---
+title: Release Health Checks and Rollback
+---
+%% caption: A failing staging smoke check blocks promotion; rollback is verified against user health signals
+stateDiagram-v2
+[*] --> Candidate
+Candidate --> Staging: Deploy version
+Staging --> Validating: Run health and booking smoke checks
+Validating --> Approved: Signals pass
+Validating --> Blocked: Health or journey fails
+Approved --> Production: Human approval and promote
+Production --> Monitoring: Check user-impact signals
+Monitoring --> Healthy: Signals remain within target
+Monitoring --> Rollback: Regression crosses trigger
+Rollback --> Previous: Restore last known healthy version
+Previous --> Verified: Repeat health and smoke checks
+Blocked --> Previous: Keep production unchanged
+Verified --> [*]
+Healthy --> [*]

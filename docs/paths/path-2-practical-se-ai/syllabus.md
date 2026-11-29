@@ -160,9 +160,40 @@ Estimated time: about 3 h 15 min. Submit: Code in your repository. Stretch: Comp
 
 **Goal:** Design a database and expose it through a well-tested ASP.NET Core API that CI checks on every change.
 
-**Estimated effort:** about 21 h of lessons and labs, plus the milestone project.
+**Estimated effort:** about 23 h of lessons and labs, plus the milestone project.
 
-#### Web & APIs with ASP.NET Core (about 5 h 40 min)
+#### Databases (about 6 h 45 min)
+
+Start with relational data because API behaviour depends on sound entities, constraints and queries. You will model the booking domain, understand how EF Core maps it, and protect invariants when updates overlap. The schema and migration lab produces the durable foundation for the API module that follows.
+
+Lessons:
+
+- SQL & Azure SQL (35 min)
+- Data modelling (40 min)
+- Entity Framework Core (35 min)
+- Migrations (40 min)
+- Transactions & concurrency control (45 min)
+
+**Module lab: Schema and migrations**
+
+Turn your data model into a database that builds itself, protects its data and safely handles simultaneous updates.
+
+Tasks:
+
+1. Design the schema with keys, constraints and indexes.
+2. Implement it with Entity Framework Core and migrations.
+3. Seed realistic sample data and compare one raw SQL query with its LINQ version.
+4. Use a transaction or atomic database operation to prevent concurrent bookings from exceeding available capacity; write a test that reproduces the race.
+
+Done when:
+
+- The database builds from migrations alone and constraints reject invalid data.
+- The main list query has no N+1 queries, demonstrated with SQL logs.
+- A concurrent booking test proves capacity is never exceeded and losing requests receive a clear conflict response.
+
+Estimated time: about 3 h 30 min. Submit: Code in your repository. Stretch: Write a migration that changes a column without losing data and document its deployment order.
+
+#### Web & APIs with ASP.NET Core (about 5 h 5 min)
 
 This module builds practical confidence in web & apis with asp.net core through focused lessons and hands-on implementation. You will connect the core ideas to production decisions, learn to communicate your reasoning clearly, and practise with realistic scenarios that mirror modern engineering teams. By the end, you will complete the module lab, "Event booking API", as evidence that you can apply these concepts with discipline and consistency.
 
@@ -171,7 +202,6 @@ Lessons:
 - How the web works (25 min)
 - HTTP & REST (20 min)
 - ASP.NET Core Web APIs (45 min)
-- Real-time with SignalR (35 min)
 - Authentication basics (35 min)
 
 **Module lab: Event booking API**
@@ -182,48 +212,19 @@ Tasks:
 
 1. Build REST endpoints for events and bookings, with input validation.
 2. Return problem details and the right status code for every error.
-3. Add authentication so that only signed-in users can book.
-4. Push live seat counts to clients with SignalR.
+3. Add authentication and authorisation so users can book for themselves while only organisers can manage events.
+4. Use the database model and concurrency-safe booking operation from the preceding module.
 
 Done when:
 
 - The OpenAPI document describes every endpoint.
 - Booking without signing in returns 401.
-- An event cannot be overbooked, even when two clients book at the same moment.
+- A signed-in user without the required role receives 403, and a user cannot read or change another user's booking.
+- An event cannot be overbooked under concurrent requests; a test proves the invariant and conflicting requests return a documented response.
 
-Estimated time: about 3 h. Submit: Code in your repository. Stretch: Add rate limiting to the booking endpoint.
+Estimated time: about 3 h. Submit: Code in your repository. Stretch: Add SignalR updates for live seat counts, then verify reconnecting clients receive the current state.
 
-#### Databases (about 5 h 30 min)
-
-This module builds practical confidence in databases through focused lessons and hands-on implementation. You will connect the core ideas to production decisions, learn to communicate your reasoning clearly, and practise with realistic scenarios that mirror modern engineering teams. By the end, you will complete the module lab, "Schema and migrations", as evidence that you can apply these concepts with discipline and consistency.
-
-Lessons:
-
-- SQL & Azure SQL (35 min)
-- Data modelling (40 min)
-- Entity Framework Core (35 min)
-- Migrations (40 min)
-
-**Module lab: Schema and migrations**
-
-Turn your data model into a database that builds itself and protects its own data.
-
-Tasks:
-
-1. Design the schema with keys, constraints and indexes.
-2. Implement it with Entity Framework Core and migrations.
-3. Seed realistic sample data.
-4. Write one query in raw SQL and compare it with the LINQ version.
-
-Done when:
-
-- The database builds from migrations alone.
-- Constraints reject invalid data.
-- The main list endpoint has no N+1 queries, shown in the logs.
-
-Estimated time: about 3 h. Submit: Code in your repository. Stretch: Write a migration that changes a column without losing data.
-
-#### Testing & quality (about 5 h 20 min)
+#### Testing & quality (about 6 h 5 min)
 
 This module builds practical confidence in testing & quality through focused lessons and hands-on implementation. You will connect the core ideas to production decisions, learn to communicate your reasoning clearly, and practise with realistic scenarios that mirror modern engineering teams. By the end, you will complete the module lab, "Test the API", as evidence that you can apply these concepts with discipline and consistency.
 
@@ -232,6 +233,7 @@ Lessons:
 - Unit & integration tests with xUnit (35 min)
 - Linting & formatting (40 min)
 - Test-driven habits (35 min)
+- Front-end and end-to-end testing (45 min)
 
 **Module lab: Test the API**
 
@@ -243,11 +245,14 @@ Tasks:
 2. Write integration tests that run against a real test database.
 3. Build one feature test-first and show the red and green commits.
 4. Turn on code analysers and fix every warning.
+5. Write React component tests for booking form validation, loading/error states and accessible user interactions.
+6. Write an end-to-end test for a user booking an event, plus a negative case, and run both from one documented command.
 
 Done when:
 
 - Tests cover success and failure for every endpoint.
-- All tests run with one command and need no manual setup.
+- API, component and end-to-end tests run with documented commands and isolated test data.
+- The end-to-end test proves one successful booking and one rejected or unauthorised journey.
 - Zero analyser warnings.
 
 Estimated time: about 3 h 30 min. Submit: Code in your repository. Stretch: Measure coverage and add tests for the weakest area.
@@ -268,15 +273,17 @@ Make it impossible to merge code that breaks the build or the tests.
 
 Tasks:
 
-1. Add a GitHub Actions workflow that builds, checks formatting and runs tests on every pull request.
-2. Make the check required before merging.
-3. Break a test on purpose in a pull request and show CI blocking it.
-4. Cache dependencies to speed up the run.
+1. Add a GitHub Actions workflow that builds and tests the .NET API and React client on every pull request.
+2. Run the browser end-to-end booking journey against an isolated test environment in CI.
+3. Make the check required before merging.
+4. Break a test on purpose in a pull request and show CI blocking it.
+5. Cache dependencies to speed up the run.
 
 Done when:
 
 - Every pull request shows a passing or failing check.
 - A pull request with a failing test cannot be merged.
+- API, client and browser journey results are visible as required checks before merge.
 - The workflow file is readable and commented.
 
 Estimated time: about 3 h. Submit: Code in your repository. Stretch: Publish test results as a summary on the pull request.
@@ -289,7 +296,7 @@ Estimated time: about 3 h. Submit: Code in your repository. Stretch: Publish tes
 
 **Goal:** Build a React front end for your API and deploy the whole app to Azure through a pipeline.
 
-**Estimated effort:** about 11 h of lessons and labs, plus the milestone project.
+**Estimated effort:** about 13 h of lessons and labs, plus the milestone project.
 
 #### React with TypeScript (about 5 h 25 min)
 
@@ -312,16 +319,18 @@ Tasks:
 2. Call your API and show loading, empty and error states.
 3. Validate the form in the browser and show errors returned by the server.
 4. Test the app with the keyboard only and check screen-reader labels.
+5. Add component tests for successful booking, client and server validation, and loading/error states.
 
 Done when:
 
 - Strict TypeScript with no `any`.
 - Every API state has a visible UI.
+- Component tests cover the main booking form states and run in CI.
 - The Lighthouse accessibility score is 90 or above.
 
-Estimated time: about 3 h. Submit: Code in your repository. Stretch: Add component tests for the booking form.
+Estimated time: about 3 h. Submit: Code in your repository. Stretch: Add keyboard-driven browser tests for focus order and screen-reader announcements.
 
-#### Cloud basics on Azure (about 5 h 30 min)
+#### Cloud basics on Azure (about 7 h 5 min)
 
 This module builds practical confidence in cloud basics on azure through focused lessons and hands-on implementation. You will connect the core ideas to production decisions, learn to communicate your reasoning clearly, and practise with realistic scenarios that mirror modern engineering teams. By the end, you will complete the module lab, "Deploy through a pipeline", as evidence that you can apply these concepts with discipline and consistency.
 
@@ -331,6 +340,7 @@ Lessons:
 - Environments & configuration (40 min)
 - Deploying from GitHub Actions (35 min)
 - Logs & Application Insights (40 min)
+- Release health checks and rollback (35 min)
 
 **Module lab: Deploy through a pipeline**
 
@@ -341,15 +351,21 @@ Tasks:
 1. Create staging and production environments on Azure App Service.
 2. Extend your workflow to deploy to staging on merge and to production after approval.
 3. Keep connection strings in app settings, not in code.
-4. Send logs and requests to Application Insights and find one real request.
+4. Use short-lived federated identity where supported; keep cloud credentials out of workflow files and logs.
+5. Run a post-deploy health check and smoke test against staging before production approval.
+6. Trace one request across the API and a database or AI dependency, and configure and test one actionable failure alert.
+7. Rehearse a rollback to the last known healthy release and verify the health check and smoke journey after recovery.
 
 Done when:
 
 - A merge to `main` reaches staging with no manual steps.
 - A production deploy needs an approval.
-- You can show a request trace in Application Insights.
+- A failed health or smoke check prevents promotion to production.
+- A trace shows the request and a dependency, with sensitive values redacted.
+- A tested alert identifies the failed health signal and has a documented response or mentor-sandbox simulation.
+- The team demonstrates or simulates a rollback, records the trigger and verifies the recovered release.
 
-Estimated time: about 3 h. Submit: Live demo. Stretch: Add a health-check endpoint and an alert when it fails.
+Estimated time: about 4 h. Submit: Live demo. Stretch: Add a health-check endpoint and an alert when it fails.
 
 **Milestone project:**
 
@@ -412,12 +428,16 @@ Tasks:
 2. Build an endpoint that answers questions and cites its sources.
 3. Add one tool call, such as looking up a record in your database.
 4. Build a test set of 20 questions with expected answers and score your system.
+5. Test an unsupported question and a document containing hostile instructions; require abstention or safe handling rather than following retrieved instructions.
+6. Apply document access filters before returning retrieval results, and ensure logs exclude prompts, personal data and secrets.
 
 Done when:
 
 - Every answer cites its sources.
 - The score on your test set is recorded, and each failure is analysed.
-- No prompts with secrets and no keys are in source code.
+- Unsupported questions are refused and hostile retrieved text cannot trigger an unauthorised tool action.
+- A test proves one user's document cannot be retrieved by another user; logs contain no secrets or sensitive prompt text.
+- No keys are stored in source code.
 
 Estimated time: about 3 h 15 min. Submit: Code in your repository. Stretch: Compare two chunking strategies on your test set.
 
@@ -563,7 +583,7 @@ Estimated time: about 2 h. Submit: Presentation. Stretch: Do a second mock inter
 
 **Capstone project:**
 
-[Deployed full-stack product with an AI feature](capstone/capstone-deployed-full-stack-product-with-an-ai-feature.md): A deployed, tested full-stack application with an AI-powered feature, built by your team from a real brief: planned in sprints, reviewed through pull requests and demonstrated to mentors.
+[Deployed full-stack product with an AI feature](capstone/capstone-deployed-full-stack-product-with-an-ai-feature.md): A scoped, deployed and tested full-stack application with one evaluated AI feature, built by your team from a mentor-approved brief and demonstrated with evidence.
 
 ## Outcomes
 

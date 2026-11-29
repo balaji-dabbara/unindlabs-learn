@@ -1,22 +1,12 @@
 ---
 title: Demos And Retrospectives
 ---
-%% caption: Visual map for Demos And Retrospectives: from core concept to implementation checks and production-ready outcomes.
-flowchart LR
-  user[Learner goal]
-  concept[Core concept\nDemos And Retrospectives]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+%% caption: Demoing working software against the sprint goal; Running a blameless retrospective
+timeline
+section Sprint evidence
+Working increment : Demo against sprint goal
+User feedback : Capture observed friction
+section Improvement loop
+Retrospective : Identify one process change
+Owner assigned : Turn action into an issue
+Next sprint : Check whether change helped

@@ -1,22 +1,14 @@
 ---
 title: Collections And Linq
 ---
-%% caption: Visual map for Collections And Linq: from core concept to implementation checks and production-ready outcomes.
+%% caption: `Where`, `Select`, `OrderBy`, `GroupBy` and `Any`/`All`; Deferred execution: queries run when you enumerate them
 flowchart LR
-  user[Learner goal]
-  concept[Core concept\nCollections And Linq]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+books[(Books collection)] -->|Where: overdue| overdue[Overdue loans]
+books -->|GroupBy: member| grouped[Loans per member]
+grouped -->|Select: total fines| fines[Fine summary]
+books -->|OrderByDescending: count| popular[Most borrowed]
+subgraph deferred[Deferred query]
+  query[Build query]
+  enumerate[Enumerate results]
+  query --> enumerate
+end

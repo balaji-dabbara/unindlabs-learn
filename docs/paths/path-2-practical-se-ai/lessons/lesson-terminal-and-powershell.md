@@ -29,27 +29,18 @@ PowerShell is a powerful shell and scripting language. Scripting repetitive task
 
 ## Diagram
 
-**Terminal And Powershell.** Visual map for Terminal And Powershell: from core concept to implementation checks and production-ready outcomes.
+**Terminal And Powershell.** Commands, pipelines and objects in PowerShell; Writing scripts with parameters and error checks
 
 ```mermaid
 flowchart LR
-  user[Learner goal]
-  concept[Core concept\nTerminal And Powershell]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+command[Get-ChildItem] -->|objects| pipeline[PowerShell pipeline]
+pipeline --> filter[Where-Object]
+filter --> select[Select-Object]
+select --> output[Structured result]
+script[Param and validation] --> pipeline
+pipeline --> exitCode{Success?}
+exitCode -->|yes| zero[Exit 0]
+exitCode -->|no| nonzero[Write error and exit non-zero]
 %% Shared Unind styles, appended to every diagram. Use them with `class <node ids> <style>`.
   classDef user fill:#fff4ec,stroke:#f26a21,color:#7a3410
   classDef client fill:#eef2fa,stroke:#142b5c,color:#142b5c
@@ -64,9 +55,9 @@ flowchart LR
 
 _Real products are simplified here to show the idea._
 
-### Real-world example: Terminal & PowerShell
+### Failing a setup check clearly
 
-In developer tooling, teams use terminal & powershell to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes.
+A PowerShell readiness script checks `dotnet`, `node` and `git`, prints the missing tool, and exits non-zero if a required version is absent. A CI workflow can then stop immediately instead of running later steps with an incomplete environment.
 
 ## Try it
 

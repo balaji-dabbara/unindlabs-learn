@@ -29,27 +29,20 @@ Architecture starts with requirements, especially the non-functional ones: load,
 
 ## Diagram
 
-**Requirements And Trade Offs.** Visual map for Requirements And Trade Offs: from core concept to implementation checks and production-ready outcomes.
+**Requirements And Trade Offs.** Functional and non-functional requirements; Turning vague goals into measurable targets
 
 ```mermaid
-flowchart LR
-  user[Learner goal]
-  concept[Core concept\nRequirements And Trade Offs]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+flowchart TD
+goal[User goal: book a ticket] --> measures[Measurable requirements]
+measures --> load[Peak requests per second]
+measures --> latency[ p95 latency target]
+measures --> availability[Availability objective]
+measures --> security[Identity and data constraints]
+load --> design[Candidate architecture]
+latency --> design
+availability --> design
+security --> design
+design --> tradeoff[Record cost, consistency and complexity trade-offs]
 %% Shared Unind styles, appended to every diagram. Use them with `class <node ids> <style>`.
   classDef user fill:#fff4ec,stroke:#f26a21,color:#7a3410
   classDef client fill:#eef2fa,stroke:#142b5c,color:#142b5c

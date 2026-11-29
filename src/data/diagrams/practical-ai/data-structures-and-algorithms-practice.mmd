@@ -1,22 +1,16 @@
 ---
 title: Data Structures And Algorithms Practice
 ---
-%% caption: Visual map for Data Structures And Algorithms Practice: from core concept to implementation checks and production-ready outcomes.
-flowchart LR
-  user[Learner goal]
-  concept[Core concept\nData Structures And Algorithms Practice]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+%% caption: Common patterns: two pointers, sliding window, hash maps, BFS and DFS; Talking through your approach before coding
+flowchart TD
+problem[Input sequence] --> pattern{Recognise pattern}
+pattern -->|contiguous range| window[Sliding window]
+pattern -->|pair in sorted input| pointers[Two pointers]
+pattern -->|fast membership| map[Hash map]
+pattern -->|unweighted shortest path| bfs[BFS with queue]
+pattern -->|explore connected graph| dfs[DFS with stack or recursion]
+window --> edge[Check empty, duplicate and boundary cases]
+pointers --> edge
+map --> edge
+bfs --> edge
+dfs --> edge

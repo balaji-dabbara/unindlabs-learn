@@ -29,27 +29,18 @@ Capacity planning makes sure you have enough resources for expected load, with h
 
 ## Diagram
 
-**Capacity Planning.** Visual map for Capacity Planning: from core concept to implementation checks and production-ready outcomes.
+**Capacity Planning.** Forecasting load from data and events; Headroom and limits of each component
 
 ```mermaid
 flowchart LR
-  user[Learner goal]
-  concept[Core concept\nCapacity Planning]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+history[Traffic and event history] --> forecast[Forecast peak demand]
+forecast --> headroom[Add explicit headroom]
+headroom --> limits[Check quotas and component limits]
+limits --> capacity[Choose capacity and scaling policy]
+capacity --> observe[Compare forecast with real telemetry]
+observe -->|drift| forecast
+burst[Known event or launch] --> forecast
+scale[Autoscaling delay and maximum] --> limits
 %% Shared Unind styles, appended to every diagram. Use them with `class <node ids> <style>`.
   classDef user fill:#fff4ec,stroke:#f26a21,color:#7a3410
   classDef client fill:#eef2fa,stroke:#142b5c,color:#142b5c

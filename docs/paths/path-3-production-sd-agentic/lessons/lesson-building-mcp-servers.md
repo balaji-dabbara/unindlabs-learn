@@ -29,35 +29,25 @@ Building an MCP server turns your API into tools any compatible agent can use. C
 
 ## Diagram
 
-**Building MCP Servers.** Visual map for Building MCP Servers: from core concept to implementation checks and production-ready outcomes.
+**Building MCP Servers.** Using an official MCP SDK; Defining tools with input schemas and clear descriptions
 
 ```mermaid
-flowchart LR
-  user[Learner goal]
-  concept[Core concept\nBuilding MCP Servers]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
-%% Shared Unind styles, appended to every diagram. Use them with `class <node ids> <style>`.
-  classDef user fill:#fff4ec,stroke:#f26a21,color:#7a3410
-  classDef client fill:#eef2fa,stroke:#142b5c,color:#142b5c
-  classDef service fill:#142b5c,stroke:#142b5c,color:#ffffff
-  classDef data fill:#e8f5ee,stroke:#257f55,color:#174f35
-  classDef queue fill:#f5f7fb,stroke:#68738b,color:#2b3550
-  classDef agent fill:#fde7d9,stroke:#c2500f,color:#7a3410
-  classDef external fill:#ffffff,stroke:#68738b,color:#2b3550,stroke-dasharray:6 4
+sequenceDiagram
+participant Client as MCP client
+participant Server as SDK server
+participant Schema as Input schema
+participant Handler as Tool handler
+Client->>Server: Initialise and discover tools
+Server-->>Client: Tool name, description and schema
+Client->>Server: Call tool with arguments
+Server->>Schema: Validate types and bounds
+alt valid and authorised
+  Schema->>Handler: Invoke bounded operation
+  Handler-->>Server: Structured content
+else invalid or denied
+  Schema-->>Server: Useful safe error
+end
+Server-->>Client: MCP result
 ```
 
 ## In the real world

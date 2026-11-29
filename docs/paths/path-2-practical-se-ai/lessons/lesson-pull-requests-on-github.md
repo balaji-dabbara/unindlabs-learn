@@ -29,44 +29,31 @@ A good pull request makes review easy: it is small, explains the why and shows h
 
 ## Diagram
 
-**Pull Requests On Github.** Visual map for Pull Requests On Github: from core concept to implementation checks and production-ready outcomes.
+**Pull Requests On Github.** Descriptions that link the issue and explain the change; Draft pull requests for early feedback
 
 ```mermaid
-flowchart LR
-  user[Learner goal]
-  concept[Core concept\nPull Requests On Github]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
-%% Shared Unind styles, appended to every diagram. Use them with `class <node ids> <style>`.
-  classDef user fill:#fff4ec,stroke:#f26a21,color:#7a3410
-  classDef client fill:#eef2fa,stroke:#142b5c,color:#142b5c
-  classDef service fill:#142b5c,stroke:#142b5c,color:#ffffff
-  classDef data fill:#e8f5ee,stroke:#257f55,color:#174f35
-  classDef queue fill:#f5f7fb,stroke:#68738b,color:#2b3550
-  classDef agent fill:#fde7d9,stroke:#c2500f,color:#7a3410
-  classDef external fill:#ffffff,stroke:#68738b,color:#2b3550,stroke-dasharray:6 4
+sequenceDiagram
+actor Author
+participant Git as Feature branch
+participant CI as Required checks
+participant Review as Reviewer
+participant Main as Protected main
+Author->>Git: Push focused commits
+Author->>Review: Open PR linked to issue
+Review->>CI: Checks run
+CI-->>Review: Pass or actionable failure
+Review-->>Author: Approve or request changes
+Author->>Git: Address feedback
+Review->>Main: Merge after approval and checks
 ```
 
 ## In the real world
 
 _Real products are simplified here to show the idea._
 
-### Real-world example: Pull requests on GitHub
+### Making a pull request reviewable
 
-In git & collaboration, teams use pull requests on github to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes.
+A pull request that adds event pagination links its issue, explains the user impact, lists the API and UI tests run, and includes a screenshot of the changed screen. Reviewers can focus on the design and edge cases rather than asking what the change is meant to do.
 
 ## Try it
 

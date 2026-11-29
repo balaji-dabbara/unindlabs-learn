@@ -8,7 +8,8 @@ task: Build an API for events and bookings that stays correct when many users ac
 acceptanceCriteria:
   - The OpenAPI document describes every endpoint.
   - Booking without signing in returns 401.
-  - 'An event cannot be overbooked, even when two clients book at the same moment.'
+  - 'A signed-in user without the required role receives 403, and a user cannot read or change another user''s booking.'
+  - An event cannot be overbooked under concurrent requests; a test proves the invariant and conflicting requests return a documented response.
 submissionType: code
 ---
 
@@ -24,8 +25,8 @@ Build an API for events and bookings that stays correct when many users act at o
 
 1. Build REST endpoints for events and bookings, with input validation.
 2. Return problem details and the right status code for every error.
-3. Add authentication so that only signed-in users can book.
-4. Push live seat counts to clients with SignalR.
+3. Add authentication and authorisation so users can book for themselves while only organisers can manage events.
+4. Use the database model and concurrency-safe booking operation from the preceding module.
 
 ## Acceptance criteria
 
@@ -33,7 +34,8 @@ The lab is complete only when every criterion is met and you can show the eviden
 
 - The OpenAPI document describes every endpoint.
 - Booking without signing in returns 401.
-- An event cannot be overbooked, even when two clients book at the same moment.
+- A signed-in user without the required role receives 403, and a user cannot read or change another user's booking.
+- An event cannot be overbooked under concurrent requests; a test proves the invariant and conflicting requests return a documented response.
 
 ## Estimated time
 
@@ -45,6 +47,6 @@ Code in your repository, shared with your mentor for review.
 
 ## Stretch goal
 
-Add rate limiting to the booking endpoint.
+Add SignalR updates for live seat counts, then verify reconnecting clients receive the current state.
 
 Track this lab on the learning platform: <https://learn.unindlabs.com/paths/practical-ai/labs/web-and-apis-with-asp-net-core>

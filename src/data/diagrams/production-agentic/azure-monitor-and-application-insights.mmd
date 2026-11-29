@@ -1,22 +1,16 @@
 ---
 title: Azure Monitor And Application Insights
 ---
-%% caption: Visual map for Azure Monitor And Application Insights: from core concept to implementation checks and production-ready outcomes.
+%% caption: Metrics, logs and traces; Application Insights for requests, dependencies and exceptions
 flowchart LR
-  user[Learner goal]
-  concept[Core concept\nAzure Monitor And Application Insights]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+client[Request] --> app[Application]
+app --> dependency[SQL or external dependency]
+app --> logs[Logs]
+app --> metrics[Metrics]
+app --> traces[Distributed traces]
+logs --> monitor[Azure Monitor workspace]
+metrics --> monitor
+traces --> insights[Application Insights]
+dependency --> insights
+insights --> workbook[Workbook and dashboard]
+monitor --> alert[Actionable alert]

@@ -29,27 +29,19 @@ In the cloud, every design decision has a price. Engineers who understand cost b
 
 ## Diagram
 
-**Cost Awareness.** Visual map for Cost Awareness: from core concept to implementation checks and production-ready outcomes.
+**Cost Awareness.** Estimating cost before you build; Budgets, alerts and tagging
 
 ```mermaid
-flowchart LR
-  user[Learner goal]
-  concept[Core concept\nCost Awareness]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+flowchart TD
+workload[Expected workload] --> estimate[Estimate service quantities and usage]
+estimate --> tags[Apply ownership and environment tags]
+estimate --> budget[Set budget and alert thresholds]
+budget --> observe[Review actual consumption]
+observe --> decision{Over budget or idle?}
+decision -->|yes| rightsize[Right-size, autoscale or shut down non-production]
+decision -->|no| retain[Keep required capacity]
+rightsize --> observe
+retain --> estimate
 %% Shared Unind styles, appended to every diagram. Use them with `class <node ids> <style>`.
   classDef user fill:#fff4ec,stroke:#f26a21,color:#7a3410
   classDef client fill:#eef2fa,stroke:#142b5c,color:#142b5c

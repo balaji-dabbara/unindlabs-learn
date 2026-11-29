@@ -1,22 +1,13 @@
 ---
 title: Agent Instruction Files And Context
 ---
-%% caption: Visual map for Agent Instruction Files And Context: from core concept to implementation checks and production-ready outcomes.
-flowchart LR
-  user[Learner goal]
-  concept[Core concept\nAgent Instruction Files And Context]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+%% caption: What to put in AGENTS.md: commands, conventions and rules; Keeping instructions short, specific and current
+flowchart TD
+global[Repository-wide rules] --> agent[Agent task]
+folder[Folder-specific instructions] --> agent
+files[Relevant source and tests] --> context[Focused context]
+issue[Acceptance criteria] --> context
+context --> agent
+stale[Outdated or contradictory instructions] --> noise[Noise and incorrect assumptions]
+noise --> agent
+agent --> outcome[Small scoped patch plus evidence]

@@ -1,22 +1,18 @@
 ---
 title: Connecting An Agent To MCP Servers
 ---
-%% caption: Visual map for Connecting An Agent To MCP Servers: from core concept to implementation checks and production-ready outcomes.
-flowchart LR
-  user[Learner goal]
-  concept[Core concept\nConnecting An Agent To MCP Servers]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+%% caption: Configuring MCP servers in a client; Local versus remote servers
+sequenceDiagram
+participant Host as MCP host
+participant Client as MCP client
+participant Server as MCP server
+participant Tool
+Host->>Client: Load configured server
+Client->>Server: Initialise and negotiate capabilities
+Server-->>Client: Tools and resources
+Client->>Server: tools/list
+Client->>Server: tools/call with validated arguments
+Server->>Tool: Execute under scoped identity
+Tool-->>Server: Result
+Server-->>Client: Structured result
+Client-->>Host: Present result for agent

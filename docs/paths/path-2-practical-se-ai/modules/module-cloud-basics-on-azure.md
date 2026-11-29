@@ -3,12 +3,13 @@ contentType: module
 moduleId: module-cloud-basics-on-azure
 pathId: path-2
 title: Cloud basics on Azure
-summary: 'Deploying to Azure App Service, Environments & configuration, Deploying from GitHub Actions, Logs & Application Insights. Ends with the lab "Deploy through a pipeline".'
+summary: 'Deploying to Azure App Service, Environments & configuration, Deploying from GitHub Actions, Logs & Application Insights, Release health checks and rollback. Ends with the lab "Deploy through a pipeline".'
 lessonRefs:
   - lesson-deploying-to-azure-app-service
   - lesson-environments-and-configuration
   - lesson-deploying-from-github-actions
   - lesson-logs-and-application-insights
+  - lesson-release-health-checks-and-rollback
 exerciseRefs:
   - exercise-cloud-basics-on-azure
 ---
@@ -28,6 +29,7 @@ This module builds practical confidence in cloud basics on azure through focused
 2. [Environments & configuration](../lessons/lesson-environments-and-configuration.md)
 3. [Deploying from GitHub Actions](../lessons/lesson-deploying-from-github-actions.md)
 4. [Logs & Application Insights](../lessons/lesson-logs-and-application-insights.md)
+5. [Release health checks and rollback](../lessons/lesson-release-health-checks-and-rollback.md)
 
 ## Module lab
 

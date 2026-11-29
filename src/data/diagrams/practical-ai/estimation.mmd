@@ -1,22 +1,12 @@
 ---
 title: Estimation
 ---
-%% caption: Visual map for Estimation: from core concept to implementation checks and production-ready outcomes.
+%% caption: Relative sizing with story points or t-shirt sizes; Splitting large items until they are small enough
 flowchart LR
-  user[Learner goal]
-  concept[Core concept\nEstimation]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+large[Large work item] --> split[Split by user-visible outcome]
+split --> slices[Small independent slices]
+slices --> size[Compare relative effort and uncertainty]
+size --> forecast[Use historical throughput range]
+unknowns[Unknowns] --> experiment[Spike or clarify assumption]
+experiment --> size
+forecast --> plan[Plan with contingency, not a date promise]

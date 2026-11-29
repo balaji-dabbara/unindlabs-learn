@@ -1,22 +1,19 @@
 ---
 title: Async And Error Handling
 ---
-%% caption: Visual map for Async And Error Handling: from core concept to implementation checks and production-ready outcomes.
-flowchart LR
-  user[Learner goal]
-  concept[Core concept\nAsync And Error Handling]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+%% caption: `async`/`await` and `Task`, and why you should not block with `.Result`; Throwing and catching specific exceptions, and when to let them bubble up
+sequenceDiagram
+actor Caller
+participant Service
+participant File as JSON file
+Caller->>Service: LoadAsync(token)
+Service->>File: Read asynchronously
+alt valid JSON
+  File-->>Service: bytes
+  Service-->>Caller: parsed data
+else missing or invalid
+  File-->>Service: IOException or JsonException
+  Service-->>Caller: meaningful failure
+end
+Caller->>Service: Cancel(token)
+Service-->>Caller: OperationCanceledException

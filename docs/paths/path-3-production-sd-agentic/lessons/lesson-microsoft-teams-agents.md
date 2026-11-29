@@ -29,27 +29,18 @@ Microsoft Teams is where many organisations work. Teams agents and apps bring yo
 
 ## Diagram
 
-**Microsoft Teams Agents.** Visual map for Microsoft Teams Agents: from core concept to implementation checks and production-ready outcomes.
+**Microsoft Teams Agents.** Bots, message extensions and tabs; Authentication with Entra ID single sign-on
 
 ```mermaid
 flowchart LR
-  user[Learner goal]
-  concept[Core concept\nMicrosoft Teams Agents]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+teamsUser[Teams user] -->|SSO identity| TeamsApp[Teams app]
+TeamsApp --> tab[Tab: web experience]
+TeamsApp --> bot[Bot: conversational messages]
+TeamsApp --> extension[Message extension: contextual action]
+bot --> service[Backend service]
+service --> graphApi[Microsoft Graph with scoped consent]
+admin[Admin approval and tenant policy] --> install[Install app]
+install --> TeamsApp
 %% Shared Unind styles, appended to every diagram. Use them with `class <node ids> <style>`.
   classDef user fill:#fff4ec,stroke:#f26a21,color:#7a3410
   classDef client fill:#eef2fa,stroke:#142b5c,color:#142b5c

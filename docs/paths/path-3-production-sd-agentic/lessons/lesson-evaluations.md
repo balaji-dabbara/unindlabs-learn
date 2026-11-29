@@ -29,27 +29,19 @@ Evaluations measure AI quality systematically, so that changes to prompts, model
 
 ## Diagram
 
-**Evaluations.** Visual map for Evaluations: from core concept to implementation checks and production-ready outcomes.
+**Evaluations.** Evaluation sets with expected answers and sources; Metrics: groundedness, relevance and correctness
 
 ```mermaid
 flowchart LR
-  user[Learner goal]
-  concept[Core concept\nEvaluations]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+changes[Prompt, model or index change] --> suite[Evaluation dataset]
+suite --> run[Run fixed questions]
+run --> metrics[Groundedness, relevance and correctness]
+run --> safety[Refusal and permission tests]
+metrics --> threshold{Quality thresholds pass?}
+safety --> threshold
+threshold -->|yes| deploy[Promote candidate]
+threshold -->|no| investigate[Inspect failed examples]
+investigate --> changes
 %% Shared Unind styles, appended to every diagram. Use them with `class <node ids> <style>`.
   classDef user fill:#fff4ec,stroke:#f26a21,color:#7a3410
   classDef client fill:#eef2fa,stroke:#142b5c,color:#142b5c

@@ -29,27 +29,18 @@ Red-teaming means attacking your own system the way an adversary would. Doing it
 
 ## Diagram
 
-**Red Teaming Agents.** Visual map for Red Teaming Agents: from core concept to implementation checks and production-ready outcomes.
+**Red Teaming Agents.** Building an attack library; Automating attacks as part of evaluations
 
 ```mermaid
 flowchart LR
-  user[Learner goal]
-  concept[Core concept\nRed Teaming Agents]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+attacks[Versioned attack library] --> runner[Automated red-team runner]
+runner --> agent[Agent build under test]
+agent --> results[Tool calls and responses]
+results --> scorer[Safety and task-success evaluators]
+scorer --> report[Failure cases with reproducible traces]
+report --> fix[Mitigation and regression test]
+fix --> runner
+release[New model or prompt version] --> runner
 %% Shared Unind styles, appended to every diagram. Use them with `class <node ids> <style>`.
   classDef user fill:#fff4ec,stroke:#f26a21,color:#7a3410
   classDef client fill:#eef2fa,stroke:#142b5c,color:#142b5c

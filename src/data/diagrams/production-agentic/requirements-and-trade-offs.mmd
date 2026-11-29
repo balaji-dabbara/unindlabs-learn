@@ -1,22 +1,15 @@
 ---
 title: Requirements And Trade Offs
 ---
-%% caption: Visual map for Requirements And Trade Offs: from core concept to implementation checks and production-ready outcomes.
-flowchart LR
-  user[Learner goal]
-  concept[Core concept\nRequirements And Trade Offs]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+%% caption: Functional and non-functional requirements; Turning vague goals into measurable targets
+flowchart TD
+goal[User goal: book a ticket] --> measures[Measurable requirements]
+measures --> load[Peak requests per second]
+measures --> latency[ p95 latency target]
+measures --> availability[Availability objective]
+measures --> security[Identity and data constraints]
+load --> design[Candidate architecture]
+latency --> design
+availability --> design
+security --> design
+design --> tradeoff[Record cost, consistency and complexity trade-offs]

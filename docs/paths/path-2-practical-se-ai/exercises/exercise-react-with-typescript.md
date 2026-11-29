@@ -8,6 +8,7 @@ task: 'Build a typed, accessible React front end for your booking API.'
 acceptanceCriteria:
   - Strict TypeScript with no `any`.
   - Every API state has a visible UI.
+  - Component tests cover the main booking form states and run in CI.
   - The Lighthouse accessibility score is 90 or above.
 submissionType: code
 ---
@@ -26,6 +27,7 @@ Build a typed, accessible React front end for your booking API.
 2. Call your API and show loading, empty and error states.
 3. Validate the form in the browser and show errors returned by the server.
 4. Test the app with the keyboard only and check screen-reader labels.
+5. Add component tests for successful booking, client and server validation, and loading/error states.
 
 ## Acceptance criteria
 
@@ -33,6 +35,7 @@ The lab is complete only when every criterion is met and you can show the eviden
 
 - Strict TypeScript with no `any`.
 - Every API state has a visible UI.
+- Component tests cover the main booking form states and run in CI.
 - The Lighthouse accessibility score is 90 or above.
 
 ## Estimated time
@@ -45,6 +48,6 @@ Code in your repository, shared with your mentor for review.
 
 ## Stretch goal
 
-Add component tests for the booking form.
+Add keyboard-driven browser tests for focus order and screen-reader announcements.
 
 Track this lab on the learning platform: <https://learn.unindlabs.com/paths/practical-ai/labs/react-with-typescript>

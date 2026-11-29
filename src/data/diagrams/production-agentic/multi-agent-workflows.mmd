@@ -1,22 +1,15 @@
 ---
 title: Multi Agent Workflows
 ---
-%% caption: Visual map for Multi Agent Workflows: from core concept to implementation checks and production-ready outcomes.
+%% caption: Orchestrator and worker patterns; Passing context between agents
 flowchart LR
-  user[Learner goal]
-  concept[Core concept\nMulti Agent Workflows]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+request[Complex request] --> orchestrator[Orchestrator owns plan and stop rules]
+orchestrator --> workerA[Research worker: read-only]
+orchestrator --> workerB[Implementation worker: scoped files]
+workerA --> evidence[Evidence with sources]
+workerB --> patch[Proposed patch]
+evidence --> orchestrator
+patch --> orchestrator
+orchestrator --> review[Independent validation]
+review --> result[Combined response]
+context[Shared context budget] -. minimise hand-off data .-> workerA

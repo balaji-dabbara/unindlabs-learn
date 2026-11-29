@@ -1,22 +1,13 @@
 ---
 title: Capacity Planning
 ---
-%% caption: Visual map for Capacity Planning: from core concept to implementation checks and production-ready outcomes.
+%% caption: Forecasting load from data and events; Headroom and limits of each component
 flowchart LR
-  user[Learner goal]
-  concept[Core concept\nCapacity Planning]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+history[Traffic and event history] --> forecast[Forecast peak demand]
+forecast --> headroom[Add explicit headroom]
+headroom --> limits[Check quotas and component limits]
+limits --> capacity[Choose capacity and scaling policy]
+capacity --> observe[Compare forecast with real telemetry]
+observe -->|drift| forecast
+burst[Known event or launch] --> forecast
+scale[Autoscaling delay and maximum] --> limits

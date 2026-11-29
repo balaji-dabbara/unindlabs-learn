@@ -1,22 +1,14 @@
 ---
 title: Responsible AI Use
 ---
-%% caption: Visual map for Responsible AI Use: from core concept to implementation checks and production-ready outcomes.
-flowchart LR
-  user[Learner goal]
-  concept[Core concept\nResponsible AI Use]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+%% caption: Keeping secrets and personal data out of prompts; Licence and attribution risks in generated code
+flowchart TD
+prompt[Prompt content] --> dataCheck{Contains personal data or secrets?}
+dataCheck -->|yes| remove[Remove or anonymise; do not disclose]
+dataCheck -->|no| use[Use approved assistant]
+use --> output[Generated output]
+output --> verify[Verify claims and test code]
+output --> licence[Check provenance and licence risk]
+verify --> disclose[Record meaningful AI assistance]
+licence --> disclose
+remove --> safePrompt[Minimised prompt]

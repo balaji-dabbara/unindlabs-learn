@@ -1,22 +1,13 @@
 ---
 title: Structured Logging And KQL
 ---
-%% caption: Visual map for Structured Logging And KQL: from core concept to implementation checks and production-ready outcomes.
+%% caption: Structured log fields and correlation ids; KQL basics: `where`, `summarize`, `project` and `render`
 flowchart LR
-  user[Learner goal]
-  concept[Core concept\nStructured Logging And KQL]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+request[Request] --> scope[Correlation ID and trace context]
+scope --> log[Structured log fields]
+log --> store[Log Analytics]
+store --> filter[KQL where]
+filter --> summarise[summarize by operation or status]
+summarise --> project[project useful columns]
+project --> render[render trend or table]
+secret[Password or token] -. excluded from logs .-> log

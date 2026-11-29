@@ -29,44 +29,28 @@ Android apps are built in Kotlin, and Jetpack Compose is the modern way to build
 
 ## Diagram
 
-**Track A Android With Kotlin And Jetpack Compose.** Visual map for Track A Android With Kotlin And Jetpack Compose: from core concept to implementation checks and production-ready outcomes.
+**Track A Android With Kotlin And Jetpack Compose.** Kotlin basics for C# developers; Composable functions and state
 
 ```mermaid
-flowchart LR
-  user[Learner goal]
-  concept[Core concept\nTrack A Android With Kotlin And Jetpack Compose]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
-%% Shared Unind styles, appended to every diagram. Use them with `class <node ids> <style>`.
-  classDef user fill:#fff4ec,stroke:#f26a21,color:#7a3410
-  classDef client fill:#eef2fa,stroke:#142b5c,color:#142b5c
-  classDef service fill:#142b5c,stroke:#142b5c,color:#ffffff
-  classDef data fill:#e8f5ee,stroke:#257f55,color:#174f35
-  classDef queue fill:#f5f7fb,stroke:#68738b,color:#2b3550
-  classDef agent fill:#fde7d9,stroke:#c2500f,color:#7a3410
-  classDef external fill:#ffffff,stroke:#68738b,color:#2b3550,stroke-dasharray:6 4
+stateDiagram-v2
+[*] --> Loading
+Loading --> Content: API returns data
+Loading --> Empty: API returns no records
+Loading --> Error: network fails
+Content --> Loading: refresh
+Empty --> Loading: retry or change filter
+Error --> Loading: retry
+Content --> Content: Compose recomposes after state changes
+Content --> [*]
 ```
 
 ## In the real world
 
 _Real products are simplified here to show the idea._
 
-### Real-world example: Track A: Android with Kotlin & Jetpack Compose
+### Rendering event search results in Compose
 
-In introduction to platforms, teams use track a: android with kotlin & jetpack compose to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes.
+A Kotlin screen observes a state holder with loading, content and error states while an `IO` coroutine calls the events API. Compose redraws when state changes; the network request does not block the main thread, and the empty result has its own message rather than appearing as a failed load.
 
 ## Try it
 

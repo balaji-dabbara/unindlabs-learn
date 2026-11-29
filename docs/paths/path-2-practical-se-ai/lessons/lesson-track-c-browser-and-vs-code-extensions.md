@@ -29,27 +29,19 @@ Browser and VS Code extensions add features to tools people already use every da
 
 ## Diagram
 
-**Track C Browser And Vs Code Extensions.** Visual map for Track C Browser And Vs Code Extensions: from core concept to implementation checks and production-ready outcomes.
+**Track C Browser And Vs Code Extensions.** Browser extension manifests, permissions and content scripts; VS Code extension commands and activation
 
 ```mermaid
 flowchart LR
-  user[Learner goal]
-  concept[Core concept\nTrack C Browser And Vs Code Extensions]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+manifest[Extension manifest] --> permissions[Declared permissions and activation]
+permissions --> event[Browser or VS Code activation event]
+event --> host[Extension host]
+host --> command[Registered command]
+command --> api[Editor or browser API]
+api --> result[User-visible feature]
+permissions --> review{Minimum required?}
+review -->|no| reduce[Remove unnecessary permission]
+reduce --> manifest
 %% Shared Unind styles, appended to every diagram. Use them with `class <node ids> <style>`.
   classDef user fill:#fff4ec,stroke:#f26a21,color:#7a3410
   classDef client fill:#eef2fa,stroke:#142b5c,color:#142b5c
@@ -64,9 +56,9 @@ flowchart LR
 
 _Real products are simplified here to show the idea._
 
-### Real-world example: Track C: Browser & VS Code extensions
+### Scoping an extension's host permission
 
-In introduction to platforms, teams use track c: browser & vs code extensions to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes.
+A browser extension opens a search panel when the user clicks its toolbar icon and calls only the course-events API. Its manifest requests access to that API host instead of every site, and the developer tests the extension with a page that should not be accessible.
 
 ## Try it
 

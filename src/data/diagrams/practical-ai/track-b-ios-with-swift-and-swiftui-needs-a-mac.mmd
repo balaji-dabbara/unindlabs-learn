@@ -1,22 +1,20 @@
 ---
 title: Track B Ios With Swift And Swiftui Needs A Mac
 ---
-%% caption: Visual map for Track B Ios With Swift And Swiftui Needs A Mac: from core concept to implementation checks and production-ready outcomes.
-flowchart LR
-  user[Learner goal]
-  concept[Core concept\nTrack B Ios With Swift And Swiftui Needs A Mac]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+%% caption: Swift basics for C# developers; SwiftUI views and state
+sequenceDiagram
+actor User
+participant View as SwiftUI View
+participant Model as @State or observable model
+participant API
+User->>View: Tap refresh
+View->>Model: Update loading state
+Model-->>View: Re-render loading indicator
+Model->>API: async/await request
+alt response succeeds
+  API-->>Model: Decoded model
+  Model-->>View: Render content
+else request fails
+  API-->>Model: Error
+  Model-->>View: Render recoverable error
+end

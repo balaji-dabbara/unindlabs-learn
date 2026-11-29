@@ -29,27 +29,21 @@ Technical interviews often test data structures and algorithms. Regular practice
 
 ## Diagram
 
-**Data Structures And Algorithms Practice.** Visual map for Data Structures And Algorithms Practice: from core concept to implementation checks and production-ready outcomes.
+**Data Structures And Algorithms Practice.** Common patterns: two pointers, sliding window, hash maps, BFS and DFS; Talking through your approach before coding
 
 ```mermaid
-flowchart LR
-  user[Learner goal]
-  concept[Core concept\nData Structures And Algorithms Practice]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+flowchart TD
+problem[Input sequence] --> pattern{Recognise pattern}
+pattern -->|contiguous range| window[Sliding window]
+pattern -->|pair in sorted input| pointers[Two pointers]
+pattern -->|fast membership| map[Hash map]
+pattern -->|unweighted shortest path| bfs[BFS with queue]
+pattern -->|explore connected graph| dfs[DFS with stack or recursion]
+window --> edge[Check empty, duplicate and boundary cases]
+pointers --> edge
+map --> edge
+bfs --> edge
+dfs --> edge
 %% Shared Unind styles, appended to every diagram. Use them with `class <node ids> <style>`.
   classDef user fill:#fff4ec,stroke:#f26a21,color:#7a3410
   classDef client fill:#eef2fa,stroke:#142b5c,color:#142b5c
@@ -64,9 +58,9 @@ flowchart LR
 
 _Real products are simplified here to show the idea._
 
-### Real-world example: Data structures & algorithms practice
+### Selecting an algorithmic pattern from constraints
 
-In interview readiness, teams use data structures & algorithms practice to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes.
+Given timestamped visits, a candidate needs the longest contiguous window with at most two event categories. They state a sliding-window invariant, test empty and repeated inputs, and explain why each pointer moves at most once instead of presenting a memorised answer.
 
 ## Try it
 

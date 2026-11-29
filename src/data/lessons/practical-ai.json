@@ -29,8 +29,8 @@
     "leadIn": "This module begins with object-oriented design, setting the foundation for everything that follows in professional c# and .net. Focus on understanding the reasoning first, then map each idea to your project work.",
     "examples": [
       {
-        "title": "Real-world example: Object-oriented design",
-        "text": "In professional c# and .net, teams use object-oriented design to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+        "title": "Encapsulating a booking rule",
+        "text": "An `Event` object exposes `ReserveSeat()` rather than allowing controllers to decrement its capacity directly. The method rejects reservations when no seats remain, keeping the invariant beside the state it protects and making the rule straightforward to unit-test."
       }
     ],
     "explore": {
@@ -88,8 +88,8 @@
     "leadIn": "After object-oriented design, this lesson moves to collections & linq so you can apply the previous concept with more depth and better engineering judgment.",
     "examples": [
       {
-        "title": "Real-world example: Collections & LINQ",
-        "text": "In professional c# and .net, teams use collections & linq to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+        "title": "Finding events with remaining capacity",
+        "text": "A dashboard can query `events.Where(e => e.StartsAt > now && e.AvailableSeats > 0).OrderBy(e => e.StartsAt)` to show upcoming events that can still be booked. Materialise the query once when the results are needed; repeatedly enumerating a deferred query may repeat work."
       }
     ],
     "explore": {
@@ -147,8 +147,8 @@
     "leadIn": "After collections & linq, this lesson moves to async & error handling so you can apply the previous concept with more depth and better engineering judgment.",
     "examples": [
       {
-        "title": "Real-world example: Async & error handling",
-        "text": "In professional c# and .net, teams use async & error handling to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+        "title": "Cancelling a slow event search",
+        "text": "When a visitor changes a search filter, the client cancels the previous `SearchEventsAsync` request with a `CancellationToken`. The API passes cancellation to its database call, avoiding wasted work; expected cancellation is not reported as an application failure."
       }
     ],
     "explore": {
@@ -206,8 +206,8 @@
     "leadIn": "After async & error handling, this lesson moves to data structures & problem solving so you can apply the previous concept with more depth and better engineering judgment.",
     "examples": [
       {
-        "title": "Real-world example: Data structures & problem solving",
-        "text": "In professional c# and .net, teams use data structures & problem solving to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+        "title": "Finding duplicate event registrations",
+        "text": "To detect duplicate attendee IDs in a large import, add each ID to a `HashSet<int>` and flag one when `Add` returns false. This uses expected constant-time membership checks rather than comparing every pair of rows."
       }
     ],
     "explore": {
@@ -265,8 +265,8 @@
     "leadIn": "After data structures & problem solving, this lesson moves to clean, readable code so you can apply the previous concept with more depth and better engineering judgment.",
     "examples": [
       {
-        "title": "Real-world example: Clean, readable code",
-        "text": "In professional c# and .net, teams use clean, readable code to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+        "title": "Refactoring a booking handler",
+        "text": "A handler that validates a request, checks capacity, creates a booking and sends email is hard to review. Extracting named validation and booking operations makes the order and failure paths visible; existing tests confirm the refactor preserves behaviour."
       }
     ],
     "explore": {
@@ -324,8 +324,8 @@
     "leadIn": "This module begins with terminal & powershell, setting the foundation for everything that follows in developer tooling. Focus on understanding the reasoning first, then map each idea to your project work.",
     "examples": [
       {
-        "title": "Real-world example: Terminal & PowerShell",
-        "text": "In developer tooling, teams use terminal & powershell to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+        "title": "Failing a setup check clearly",
+        "text": "A PowerShell readiness script checks `dotnet`, `node` and `git`, prints the missing tool, and exits non-zero if a required version is absent. A CI workflow can then stop immediately instead of running later steps with an incomplete environment."
       }
     ],
     "explore": {
@@ -383,8 +383,8 @@
     "leadIn": "After terminal & powershell, this lesson moves to visual studio & vs code debugging so you can apply the previous concept with more depth and better engineering judgment.",
     "examples": [
       {
-        "title": "Real-world example: Visual Studio & VS Code debugging",
-        "text": "In developer tooling, teams use visual studio & vs code debugging to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+        "title": "Tracing an incorrect seat count",
+        "text": "A test shows the event list has one more available seat than the database. A conditional breakpoint on the capacity update, plus the call stack and watched event ID, reveals that a retry path applies the decrement twice; the fix is verified with a regression test."
       }
     ],
     "explore": {
@@ -442,8 +442,8 @@
     "leadIn": "After visual studio & vs code debugging, this lesson moves to nuget & npm so you can apply the previous concept with more depth and better engineering judgment.",
     "examples": [
       {
-        "title": "Real-world example: NuGet & npm",
-        "text": "In developer tooling, teams use nuget & npm to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+        "title": "Reproducible client dependencies",
+        "text": "A React teammate adds a package and commits the updated `package-lock.json`; another teammate runs `npm ci` and gets the same dependency tree. Before merging, the team checks the package's maintenance, licence and advisories instead of adding it only because a code sample used it."
       }
     ],
     "explore": {
@@ -501,8 +501,8 @@
     "leadIn": "After nuget & npm, this lesson moves to environment setup & configuration so you can apply the previous concept with more depth and better engineering judgment.",
     "examples": [
       {
-        "title": "Real-world example: Environment setup & configuration",
-        "text": "In developer tooling, teams use environment setup & configuration to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+        "title": "Keeping environment configuration out of code",
+        "text": "The same API build points to a local database in development and a managed database in staging through environment configuration. A connection string is supplied by local user secrets or the platform's secret store, never committed in `appsettings.json`."
       }
     ],
     "explore": {
@@ -560,8 +560,8 @@
     "leadIn": "This module begins with branching strategies, setting the foundation for everything that follows in git & collaboration. Focus on understanding the reasoning first, then map each idea to your project work.",
     "examples": [
       {
-        "title": "Real-world example: Branching strategies",
-        "text": "In git & collaboration, teams use branching strategies to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+        "title": "Keeping a small feature branch short-lived",
+        "text": "A developer branches from `main` to add event filtering, opens a draft pull request early, and merges after checks pass. Small changes reduce the chance that the branch conflicts with teammates' work or leaves `main` unstable."
       }
     ],
     "explore": {
@@ -619,8 +619,8 @@
     "leadIn": "After branching strategies, this lesson moves to pull requests on github so you can apply the previous concept with more depth and better engineering judgment.",
     "examples": [
       {
-        "title": "Real-world example: Pull requests on GitHub",
-        "text": "In git & collaboration, teams use pull requests on github to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+        "title": "Making a pull request reviewable",
+        "text": "A pull request that adds event pagination links its issue, explains the user impact, lists the API and UI tests run, and includes a screenshot of the changed screen. Reviewers can focus on the design and edge cases rather than asking what the change is meant to do."
       }
     ],
     "explore": {
@@ -678,8 +678,8 @@
     "leadIn": "After pull requests on github, this lesson moves to code review so you can apply the previous concept with more depth and better engineering judgment.",
     "examples": [
       {
-        "title": "Real-world example: Code review",
-        "text": "In git & collaboration, teams use code review to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+        "title": "Reviewing capacity validation",
+        "text": "A reviewer sees an endpoint check `AvailableSeats` in application code and then insert a booking in a separate operation. They mark it blocking because simultaneous requests can both pass; they ask for an atomic database operation and a concurrency test rather than a stylistic rewrite."
       }
     ],
     "explore": {
@@ -737,8 +737,8 @@
     "leadIn": "After code review, this lesson moves to resolving conflicts so you can apply the previous concept with more depth and better engineering judgment.",
     "examples": [
       {
-        "title": "Real-world example: Resolving conflicts",
-        "text": "In git & collaboration, teams use resolving conflicts to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+        "title": "Resolving competing API changes",
+        "text": "Two branches edit the booking response DTO: one adds a confirmation ID and another adds a status field. The author resolves the conflict by retaining both contract changes, checks the OpenAPI output, and reruns the API and client tests before updating the pull request."
       }
     ],
     "explore": {
@@ -796,8 +796,8 @@
     "leadIn": "This module begins with ai coding assistants in the editor, setting the foundation for everything that follows in ai-assisted development. Focus on understanding the reasoning first, then map each idea to your project work.",
     "examples": [
       {
-        "title": "Real-world example: AI coding assistants in the editor",
-        "text": "In ai-assisted development, teams use ai coding assistants in the editor to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+        "title": "Using editor assistance without yielding design control",
+        "text": "While adding a date filter, a developer asks an editor assistant to explain an unfamiliar component and propose a small typed change. They inspect the diff, reject a suggestion that duplicates API state, and run the existing component tests before accepting the useful portion."
       }
     ],
     "explore": {
@@ -855,8 +855,8 @@
     "leadIn": "After ai coding assistants in the editor, this lesson moves to prompting and planning tasks so you can apply the previous concept with more depth and better engineering judgment.",
     "examples": [
       {
-        "title": "Real-world example: Prompting and planning tasks",
-        "text": "In ai-assisted development, teams use prompting and planning tasks to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+        "title": "Turning a vague request into a testable task",
+        "text": "Instead of asking an agent to ‘improve event search’, the issue defines supported filters, a maximum page size, empty-result behaviour and an API test for each case. The agent can work within a bounded scope, and the reviewer can judge the result against observable acceptance criteria."
       }
     ],
     "explore": {
@@ -914,8 +914,8 @@
     "leadIn": "After prompting and planning tasks, this lesson moves to reviewing ai-generated code so you can apply the previous concept with more depth and better engineering judgment.",
     "examples": [
       {
-        "title": "Real-world example: Reviewing AI-generated code",
-        "text": "In ai-assisted development, teams use reviewing ai-generated code to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+        "title": "Catching a generated pagination defect",
+        "text": "An assistant proposes event pagination but calculates the next page from the filtered result count, skipping records when filters are active. A boundary test with two pages exposes the bug; the developer also checks cancellation, validation and the generated SQL before merging."
       }
     ],
     "explore": {
@@ -973,8 +973,8 @@
     "leadIn": "After reviewing ai-generated code, this lesson moves to responsible ai use so you can apply the previous concept with more depth and better engineering judgment.",
     "examples": [
       {
-        "title": "Real-world example: Responsible AI use",
-        "text": "In ai-assisted development, teams use responsible ai use to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+        "title": "Choosing what can be shared with an assistant",
+        "text": "A team permits prompts containing synthetic event data but prohibits production attendee records, access tokens and private client code unless the approved service terms allow it. Contributors review generated code, check licences where relevant, and disclose material AI assistance in the pull request."
       }
     ],
     "explore": {
@@ -1032,8 +1032,8 @@
     "leadIn": "This module begins with how the web works, setting the foundation for everything that follows in web & apis with asp.net core. Focus on understanding the reasoning first, then map each idea to your project work.",
     "examples": [
       {
-        "title": "Real-world example: How the web works",
-        "text": "In web & apis with asp.net core, teams use how the web works to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+        "title": "Following a page request to its response",
+        "text": "When a student opens an event link, the browser resolves the host name, establishes a TLS-protected connection and sends an HTTP request with cookies and headers. The API returns a status, response headers and JSON; the browser's network panel helps distinguish a DNS/connect delay from a slow server response."
       }
     ],
     "explore": {
@@ -1091,8 +1091,8 @@
     "leadIn": "After how the web works, this lesson moves to http & rest so you can apply the previous concept with more depth and better engineering judgment.",
     "examples": [
       {
-        "title": "Real-world example: HTTP & REST",
-        "text": "In web & apis with asp.net core, teams use http & rest to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+        "title": "Choosing resource-oriented booking endpoints",
+        "text": "A client reads `GET /events/42`, creates a booking with `POST /events/42/bookings`, and receives `201 Created` with a `Location` for the new resource. If the event has filled since the page loaded, the API returns a documented conflict response rather than pretending the booking succeeded."
       }
     ],
     "explore": {
@@ -1150,8 +1150,8 @@
     "leadIn": "After http & rest, this lesson moves to asp.net core web apis so you can apply the previous concept with more depth and better engineering judgment.",
     "examples": [
       {
-        "title": "Real-world example: ASP.NET Core Web APIs",
-        "text": "In web & apis with asp.net core, teams use asp.net core web apis to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+        "title": "Separating an endpoint from booking rules",
+        "text": "An ASP.NET Core endpoint binds and validates a booking request, then calls an injected booking service that owns the domain operation. A validation failure becomes a consistent Problem Details response, while OpenAPI describes the successful response and possible errors for client developers."
       }
     ],
     "explore": {
@@ -1179,65 +1179,6 @@
       ]
     }
   },
-  "real-time-with-signalr": {
-    "overview": "SignalR pushes updates from the server to clients instantly, for features such as live seat counts, chat and notifications.",
-    "concepts": [
-      "Hubs, clients and groups",
-      "When real time is worth it versus polling",
-      "Handling reconnects and scaling out"
-    ],
-    "practice": "Add a SignalR hub that pushes the remaining seat count to every client viewing an event whenever a booking is made.",
-    "pitfalls": [
-      "Pushing every change to every client",
-      "Forgetting that clients reconnect and may miss messages"
-    ],
-    "check": [
-      "What is a SignalR group for?",
-      "When is polling good enough?"
-    ],
-    "references": [
-      [
-        "Introduction to SignalR (Microsoft Learn)",
-        "https://learn.microsoft.com/en-us/aspnet/core/signalr/introduction"
-      ],
-      [
-        "ASP.NET Core documentation",
-        "https://learn.microsoft.com/en-us/aspnet/core/"
-      ]
-    ],
-    "minutes": 35,
-    "leadIn": "After asp.net core web apis, this lesson moves to real-time with signalr so you can apply the previous concept with more depth and better engineering judgment.",
-    "examples": [
-      {
-        "title": "Real-world example: Real-time with SignalR",
-        "text": "In web & apis with asp.net core, teams use real-time with signalr to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
-      }
-    ],
-    "explore": {
-      "terms": [
-        "real-time with signalr",
-        "web & apis with asp.net core",
-        "real-time with signalr best practices",
-        "real-time with signalr design patterns",
-        "real-time with signalr trade-offs",
-        "real-time with signalr implementation checklist"
-      ],
-      "links": [
-        [
-          ".NET documentation",
-          "https://learn.microsoft.com/en-us/dotnet/"
-        ],
-        [
-          "Azure App Service documentation",
-          "https://learn.microsoft.com/en-us/azure/app-service/"
-        ],
-        [
-          "OpenAI API documentation",
-          "https://platform.openai.com/docs/overview"
-        ]
-      ]
-    }
-  },
   "authentication-basics": {
     "overview": "Authentication proves who a user is; authorisation decides what they can do. Getting both right protects your users and your data.",
     "concepts": [
@@ -1245,7 +1186,7 @@
       "Authorisation policies and roles",
       "Using a proven identity provider instead of storing passwords yourself"
     ],
-    "practice": "Protect the booking endpoint so only signed-in users can book, and only organisers can create events. Prove both rules with tests that expect 401 and 403.",
+    "practice": "Protect the booking endpoint so only signed-in users can book, only organisers can create events, and each user can access only their own bookings. Prove unauthenticated, forbidden-role and cross-user attempts with tests that expect the correct response and no data leakage.",
     "pitfalls": [
       "Writing your own password storage",
       "Checking permissions only in the user interface"
@@ -1265,11 +1206,11 @@
       ]
     ],
     "minutes": 35,
-    "leadIn": "After real-time with signalr, this lesson moves to authentication basics so you can apply the previous concept with more depth and better engineering judgment.",
+    "leadIn": "After building an ASP.NET Core API, distinguish who is signed in from what that identity is permitted to do.",
     "examples": [
       {
-        "title": "Real-world example: Authentication basics",
-        "text": "In web & apis with asp.net core, teams use authentication basics to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+        "title": "Separating sign-in from permission checks",
+        "text": "A signed-in attendee can create a booking for their own account, while an organiser policy is required to publish an event. Tests expect `401` when no identity is supplied, `403` for a signed-in attendee attempting organiser work, and no access to another attendee's booking."
       }
     ],
     "explore": {
@@ -1327,8 +1268,8 @@
     "leadIn": "This module begins with sql & azure sql, setting the foundation for everything that follows in databases. Focus on understanding the reasoning first, then map each idea to your project work.",
     "examples": [
       {
-        "title": "Real-world example: SQL & Azure SQL",
-        "text": "In databases, teams use sql & azure sql to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+        "title": "Reading an event occupancy report",
+        "text": "An organiser report joins events to bookings, groups by event, and counts confirmed seats rather than loading every booking into application memory. The learner compares the actual query plan before and after an index on the event/status columns and checks that the index helps the measured workload."
       }
     ],
     "explore": {
@@ -1386,8 +1327,8 @@
     "leadIn": "After sql & azure sql, this lesson moves to data modelling so you can apply the previous concept with more depth and better engineering judgment.",
     "examples": [
       {
-        "title": "Real-world example: Data modelling",
-        "text": "In databases, teams use data modelling to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+        "title": "Modelling bookings without duplicated event details",
+        "text": "A booking stores an `EventId` foreign key instead of copying the event title and venue into every row. Unique constraints prevent duplicate attendee/event pairs, a check constraint rejects negative capacity, and status is stored as a constrained value rather than arbitrary text."
       }
     ],
     "explore": {
@@ -1445,8 +1386,8 @@
     "leadIn": "After data modelling, this lesson moves to entity framework core so you can apply the previous concept with more depth and better engineering judgment.",
     "examples": [
       {
-        "title": "Real-world example: Entity Framework Core",
-        "text": "In databases, teams use entity framework core to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+        "title": "Avoiding an N+1 query in the event list",
+        "text": "The first version loads 40 events and then issues a separate booking-count query for each event. SQL logging exposes the 41 round trips; projecting the event fields and aggregate into one query returns the view model in a bounded query count without materialising every booking entity."
       }
     ],
     "explore": {
@@ -1504,8 +1445,8 @@
     "leadIn": "After entity framework core, this lesson moves to migrations so you can apply the previous concept with more depth and better engineering judgment.",
     "examples": [
       {
-        "title": "Real-world example: Migrations",
-        "text": "In databases, teams use migrations to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+        "title": "Adding a required venue field safely",
+        "text": "An existing `Events` table has rows when a required `Venue` column is introduced. The migration first adds it as nullable, deploys code that writes the value, backfills existing rows, and only then adds the not-null constraint; the generated SQL is reviewed before applying it."
       }
     ],
     "explore": {
@@ -1529,6 +1470,65 @@
         [
           "Martin Fowler",
           "https://martinfowler.com/"
+        ]
+      ]
+    }
+  },
+  "transactions-and-concurrency-control": {
+    "overview": "A database must preserve important rules even when requests arrive together. Transactions, conditional updates and concurrency tokens help protect those rules when application checks race.",
+    "concepts": [
+      "Atomic transactions and the difference between checking then writing versus one conditional database operation",
+      "Optimistic concurrency tokens and handling a conflict without silently overwriting another update",
+      "Isolation and retry choices: keep transactions short and retry only safe, bounded operations"
+    ],
+    "practice": "Write a test that starts two booking requests when one seat remains. Demonstrate the unsafe check-then-write behaviour, then use an atomic update or transaction and assert that exactly one booking succeeds and capacity never becomes negative.",
+    "pitfalls": [
+      "Checking available capacity in application memory and assuming another request cannot change it before the write",
+      "Retrying a non-idempotent booking operation without an idempotency key or checking whether the first attempt committed"
+    ],
+    "check": [
+      "Why can two requests both pass the same availability check before either saves a booking?",
+      "What should a losing concurrent booking request return, and why should its operation not be retried blindly?"
+    ],
+    "references": [
+      [
+        "Using transactions (EF Core documentation)",
+        "https://learn.microsoft.com/en-us/ef/core/saving/transactions"
+      ],
+      [
+        "Handling concurrency conflicts (EF Core documentation)",
+        "https://learn.microsoft.com/en-us/ef/core/saving/concurrency"
+      ]
+    ],
+    "minutes": 45,
+    "leadIn": "After migrations, the schema can be built consistently. Now protect its invariants when two users change the same event at once; the next API module will expose this booking rule over HTTP.",
+    "examples": [
+      {
+        "title": "One remaining event seat",
+        "text": "A booking service reads one available seat for two requests at nearly the same time. A conditional database update that decrements capacity only when it is still above zero lets one request succeed and returns a conflict to the other, instead of creating two bookings for one seat."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "optimistic concurrency",
+        "pessimistic concurrency",
+        "database transaction isolation levels",
+        "atomic conditional update",
+        "idempotency keys",
+        "EF Core concurrency tokens"
+      ],
+      "links": [
+        [
+          "Transactions in SQL Server (Microsoft Learn)",
+          "https://learn.microsoft.com/en-us/sql/t-sql/language-elements/transactions-transact-sql"
+        ],
+        [
+          "Concurrency control (Azure SQL documentation)",
+          "https://learn.microsoft.com/en-us/azure/azure-sql/database/transaction-locking-and-row-versioning-guide"
+        ],
+        [
+          "Idempotent consumer pattern (microservices.io)",
+          "https://microservices.io/patterns/communication-style/idempotent-consumer.html"
         ]
       ]
     }
@@ -1563,8 +1563,8 @@
     "leadIn": "This module begins with unit & integration tests with xunit, setting the foundation for everything that follows in testing & quality. Focus on understanding the reasoning first, then map each idea to your project work.",
     "examples": [
       {
-        "title": "Real-world example: Unit & integration tests with xUnit",
-        "text": "In testing & quality, teams use unit & integration tests with xunit to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+        "title": "Testing the booking boundary at two levels",
+        "text": "A unit test gives the booking service one available seat and checks its decision without a network or database. An integration test starts the API with a test database, posts a booking, and verifies both the HTTP response and persisted row, so it covers wiring that a unit test cannot."
       }
     ],
     "explore": {
@@ -1622,8 +1622,8 @@
     "leadIn": "After unit & integration tests with xunit, this lesson moves to linting & formatting so you can apply the previous concept with more depth and better engineering judgment.",
     "examples": [
       {
-        "title": "Real-world example: Linting & formatting",
-        "text": "In testing & quality, teams use linting & formatting to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+        "title": "Making analyser warnings fail consistently",
+        "text": "A pull request introduces an unused variable and an async method that blocks with `.Result`. Roslyn analysers and the repository's `.editorconfig` identify both locally and in CI; treating warnings as errors prevents a teammate's different editor settings from silently accepting them."
       }
     ],
     "explore": {
@@ -1681,8 +1681,8 @@
     "leadIn": "After linting & formatting, this lesson moves to test-driven habits so you can apply the previous concept with more depth and better engineering judgment.",
     "examples": [
       {
-        "title": "Real-world example: Test-driven habits",
-        "text": "In testing & quality, teams use test-driven habits to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+        "title": "Driving the full-event rule test-first",
+        "text": "The first test submits a booking when capacity is zero and expects a conflict; it fails because the endpoint currently accepts the request. The smallest rule change makes it pass, then a refactor moves the check into the booking operation while the test remains green."
       }
     ],
     "explore": {
@@ -1706,6 +1706,65 @@
         [
           "Azure Architecture Center",
           "https://learn.microsoft.com/en-us/azure/architecture/"
+        ]
+      ]
+    }
+  },
+  "front-end-and-end-to-end-testing": {
+    "overview": "Front-end tests verify the behaviour people use, from accessible components to complete browser journeys. A small layered suite catches regressions without making every check slow or brittle.",
+    "concepts": [
+      "Component tests use user-visible roles and interactions rather than implementation details",
+      "End-to-end tests exercise a real browser journey across the client and API",
+      "Use isolated test data, deterministic setup and a focused negative path to keep checks reliable"
+    ],
+    "practice": "Test a booking form for required fields and server validation, then automate a browser journey that signs in, books one available event and verifies the confirmation. Add one negative case, such as a full event or forbidden booking, and run the suite in CI.",
+    "pitfalls": [
+      "Asserting internal component state instead of the accessible behaviour a user experiences",
+      "Sharing mutable test records or depending on test order, which makes browser tests flaky"
+    ],
+    "check": [
+      "Which behaviours belong in a component test and which require an end-to-end browser test?",
+      "How do isolated data and stable selectors reduce flaky tests?"
+    ],
+    "references": [
+      [
+        "Testing Library guiding principles",
+        "https://testing-library.com/docs/guiding-principles/"
+      ],
+      [
+        "Playwright documentation",
+        "https://playwright.dev/docs/intro"
+      ]
+    ],
+    "minutes": 45,
+    "leadIn": "After test-driven habits for backend rules, apply the same feedback loop to the interface and then verify the complete booking journey in a browser.",
+    "examples": [
+      {
+        "title": "Testing a booking journey",
+        "text": "A component test checks that an accessible booking form announces a server-side validation message. A Playwright test then books an available event through the browser and confirms that a second request for a full event shows a clear error."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "React component testing",
+        "Testing Library user-centric queries",
+        "Playwright browser automation",
+        "end-to-end test isolation",
+        "accessibility assertions in tests",
+        "test pyramid and test portfolio"
+      ],
+      "links": [
+        [
+          "Vitest guide for testing",
+          "https://vitest.dev/guide/"
+        ],
+        [
+          "Playwright best practices",
+          "https://playwright.dev/docs/best-practices"
+        ],
+        [
+          "W3C accessibility testing overview",
+          "https://www.w3.org/WAI/test-evaluate/"
         ]
       ]
     }
@@ -1740,8 +1799,8 @@
     "leadIn": "This module begins with github actions basics, setting the foundation for everything that follows in continuous integration. Focus on understanding the reasoning first, then map each idea to your project work.",
     "examples": [
       {
-        "title": "Real-world example: GitHub Actions basics",
-        "text": "In continuous integration, teams use github actions basics to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+        "title": "Separating build and test jobs in CI",
+        "text": "A GitHub Actions workflow restores the .NET solution, builds it, and runs xUnit on pull requests. A failed test produces a required status check that blocks merge; test results are published so reviewers can see which behaviour failed without rerunning the job locally."
       }
     ],
     "explore": {
@@ -1774,9 +1833,10 @@
     "concepts": [
       "Triggering on `pull_request`",
       "Caching dependencies to keep runs fast",
-      "Publishing test results where reviewers see them"
+      "Publishing test results where reviewers see them",
+      "Running .NET, React component and browser end-to-end checks against isolated test data"
     ],
-    "practice": "Extend your workflow to run on pull requests, cache NuGet packages and publish a test summary. Compare run times with and without the cache.",
+    "practice": "Extend your workflow to build and test the API and React client on pull requests, run a browser booking journey against isolated test data, cache dependencies and publish a test summary. Break one check and prove the required status blocks merging.",
     "pitfalls": [
       "Flaky tests that teach people to ignore red builds",
       "CI so slow that people stop waiting for it"
@@ -1799,8 +1859,8 @@
     "leadIn": "After github actions basics, this lesson moves to running tests on every pull request so you can apply the previous concept with more depth and better engineering judgment.",
     "examples": [
       {
-        "title": "Real-world example: Running tests on every pull request",
-        "text": "In continuous integration, teams use running tests on every pull request to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+        "title": "Checking the complete booking journey on a pull request",
+        "text": "For each pull request, CI runs API and React tests, then starts an isolated test environment for Playwright to sign in, book an available event and verify a full-event failure. Unique test data and stable accessible selectors keep parallel runs independent and reduce flaky retries."
       }
     ],
     "explore": {
@@ -1858,8 +1918,8 @@
     "leadIn": "After running tests on every pull request, this lesson moves to branch protection & required checks so you can apply the previous concept with more depth and better engineering judgment.",
     "examples": [
       {
-        "title": "Real-world example: Branch protection & required checks",
-        "text": "In continuous integration, teams use branch protection & required checks to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+        "title": "Blocking a merge when the browser test fails",
+        "text": "The repository requires a named API, client and browser-test status check plus one review before merging to `main`. If a workflow is renamed, maintainers update the required check deliberately; an obsolete check name can otherwise leave pull requests permanently blocked."
       }
     ],
     "explore": {
@@ -1917,8 +1977,8 @@
     "leadIn": "This module begins with typescript essentials, setting the foundation for everything that follows in react with typescript. Focus on understanding the reasoning first, then map each idea to your project work.",
     "examples": [
       {
-        "title": "Real-world example: TypeScript essentials",
-        "text": "In react with typescript, teams use typescript essentials to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+        "title": "Representing API outcomes as a discriminated union",
+        "text": "A booking request can be `loading`, `confirmed` or `failed`, with each state carrying only the fields it needs. A TypeScript discriminant lets the UI handle each state explicitly, while a runtime response check is still needed because compile-time types do not validate incoming JSON."
       }
     ],
     "explore": {
@@ -1976,8 +2036,8 @@
     "leadIn": "After typescript essentials, this lesson moves to components, props & state so you can apply the previous concept with more depth and better engineering judgment.",
     "examples": [
       {
-        "title": "Real-world example: Components, props & state",
-        "text": "In react with typescript, teams use components, props & state to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+        "title": "Lifting the selected event into shared state",
+        "text": "An `EventList` renders cards with stable event IDs; selecting a card updates the parent component's selected event, which is then passed to both the detail panel and booking form. This avoids separate child copies becoming inconsistent when the user chooses another event."
       }
     ],
     "explore": {
@@ -2035,8 +2095,8 @@
     "leadIn": "After components, props & state, this lesson moves to calling apis & handling errors so you can apply the previous concept with more depth and better engineering judgment.",
     "examples": [
       {
-        "title": "Real-world example: Calling APIs & handling errors",
-        "text": "In react with typescript, teams use calling apis & handling errors to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+        "title": "Displaying a booking conflict from the API",
+        "text": "A visitor submits a booking after the last seat has been taken. The API returns a conflict response with a safe message; the client maps that response to the booking form, preserves the visitor's other input and offers a refresh rather than showing a blank page or a false confirmation."
       }
     ],
     "explore": {
@@ -2094,8 +2154,8 @@
     "leadIn": "After calling apis & handling errors, this lesson moves to accessibility in practice so you can apply the previous concept with more depth and better engineering judgment.",
     "examples": [
       {
-        "title": "Real-world example: Accessibility in practice",
-        "text": "In react with typescript, teams use accessibility in practice to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+        "title": "Making form errors discoverable without a pointer",
+        "text": "When booking details are invalid, each field has a programmatic label and its error is linked with `aria-describedby`; focus moves to an error summary or the first invalid field. A live status announces successful booking, and keyboard testing confirms focus remains visible and predictable."
       }
     ],
     "explore": {
@@ -2153,8 +2213,8 @@
     "leadIn": "This module begins with deploying to azure app service, setting the foundation for everything that follows in cloud basics on azure. Focus on understanding the reasoning first, then map each idea to your project work.",
     "examples": [
       {
-        "title": "Real-world example: Deploying to Azure App Service",
-        "text": "In cloud basics on azure, teams use deploying to azure app service to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+        "title": "Testing an App Service slot before promotion",
+        "text": "A tested API package is deployed to an App Service staging slot and checked over HTTPS before traffic is switched. The team records the chosen plan and expected usage, and avoids making a developer's laptop the normal production deployment path."
       }
     ],
     "explore": {
@@ -2212,8 +2272,8 @@
     "leadIn": "After deploying to azure app service, this lesson moves to environments & configuration so you can apply the previous concept with more depth and better engineering judgment.",
     "examples": [
       {
-        "title": "Real-world example: Environments & configuration",
-        "text": "In cloud basics on azure, teams use environments & configuration to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+        "title": "Promoting one artifact across environments",
+        "text": "The exact same API artifact runs in staging and production; only environment settings such as database endpoint differ. A staging smoke test catches a missing setting before approval, and production credentials are supplied by the platform rather than stored in repository files."
       }
     ],
     "explore": {
@@ -2271,8 +2331,8 @@
     "leadIn": "After environments & configuration, this lesson moves to deploying from github actions so you can apply the previous concept with more depth and better engineering judgment.",
     "examples": [
       {
-        "title": "Real-world example: Deploying from GitHub Actions",
-        "text": "In cloud basics on azure, teams use deploying from github actions to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+        "title": "Using federated identity for a deployment",
+        "text": "After tests pass, a GitHub Actions job requests a short-lived identity through OIDC and deploys the artifact to staging. A separate production environment requires approval; the workflow does not keep a long-lived Azure password or publish credentials in logs."
       }
     ],
     "explore": {
@@ -2330,8 +2390,8 @@
     "leadIn": "After deploying from github actions, this lesson moves to logs & application insights so you can apply the previous concept with more depth and better engineering judgment.",
     "examples": [
       {
-        "title": "Real-world example: Logs & Application Insights",
-        "text": "In cloud basics on azure, teams use logs & application insights to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+        "title": "Correlating a slow booking request",
+        "text": "An Application Insights operation ID connects the HTTP request to its SQL dependency, showing that the endpoint's delay comes from a query rather than React rendering. The team logs event IDs and timings but excludes access tokens, attendee details and request bodies."
       }
     ],
     "explore": {
@@ -2355,6 +2415,65 @@
         [
           "Azure Bicep documentation",
           "https://learn.microsoft.com/en-us/azure/azure-resource-manager/bicep/"
+        ]
+      ]
+    }
+  },
+  "release-health-checks-and-rollback": {
+    "overview": "A deployment is not successful just because the pipeline completed. Health signals, smoke tests, a defined rollback trigger and a tested recovery path limit the impact of a faulty release.",
+    "concepts": [
+      "Readiness and health checks answer different operational questions",
+      "Use post-deploy smoke checks and user-impact signals to decide whether to promote or roll back",
+      "App Service deployment slots and backward-compatible database changes reduce recovery risk"
+    ],
+    "practice": "Deploy a known-good version to staging, then introduce a deliberate safe failure in a test deployment. Make the health or smoke check fail, block production promotion, roll back to the known-good version and verify the booking journey and telemetry recover.",
+    "pitfalls": [
+      "Treating a green deployment command as proof that users can complete the main journey",
+      "Rolling back application code while assuming a destructive database migration can also be reversed safely"
+    ],
+    "check": [
+      "What evidence should trigger a rollback rather than continued promotion?",
+      "Why should database changes be backward-compatible across an application rollback?"
+    ],
+    "references": [
+      [
+        "Use deployment slots (Azure App Service)",
+        "https://learn.microsoft.com/en-us/azure/app-service/deploy-staging-slots"
+      ],
+      [
+        "Reliability design principles (Azure Well-Architected Framework)",
+        "https://learn.microsoft.com/en-us/azure/well-architected/reliability/principles"
+      ]
+    ],
+    "minutes": 35,
+    "leadIn": "After tracing requests in Application Insights, use health signals to decide whether a release is safe to promote and how to recover if it is not.",
+    "examples": [
+      {
+        "title": "A failed staging health check",
+        "text": "A new events API release returns successful HTTP responses but its booking smoke test cannot reserve a seat. The pipeline blocks promotion, switches traffic back to the last known healthy slot and verifies a fresh booking before the team investigates the defect."
+      }
+    ],
+    "explore": {
+      "terms": [
+        "Azure App Service deployment slots",
+        "readiness and liveness probes",
+        "smoke testing deployment",
+        "backward-compatible database migrations",
+        "release health indicators",
+        "rollback decision thresholds"
+      ],
+      "links": [
+        [
+          "Azure deployment slots best practices",
+          "https://learn.microsoft.com/en-us/azure/app-service/deploy-best-practices"
+        ],
+        [
+          "Safe deployment practices (Azure Architecture Center)",
+          "https://learn.microsoft.com/en-us/azure/architecture/framework/devops/safe-deployments"
+        ],
+        [
+          "Health checks in ASP.NET Core",
+          "https://learn.microsoft.com/en-us/aspnet/core/host-and-deploy/health-checks"
         ]
       ]
     }
@@ -2397,8 +2516,8 @@
     "leadIn": "This module begins with coding agents: github copilot, claude code, openai codex & cursor, setting the foundation for everything that follows in coding agents. Focus on understanding the reasoning first, then map each idea to your project work.",
     "examples": [
       {
-        "title": "Real-world example: Coding agents: GitHub Copilot, Claude Code, OpenAI Codex & Cursor",
-        "text": "In coding agents, teams use coding agents: github copilot, claude code, openai codex & cursor to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+        "title": "Comparing agents on the same bounded issue",
+        "text": "Two coding agents receive the same issue to add server-side pagination, the same repository instructions and the same acceptance tests. The engineer compares changed files, test evidence, scope adherence and review effort across repeated runs rather than declaring a winner from one output."
       }
     ],
     "explore": {
@@ -2456,8 +2575,8 @@
     "leadIn": "After coding agents: github copilot, claude code, openai codex & cursor, this lesson moves to delegating a ticket to an agent so you can apply the previous concept with more depth and better engineering judgment.",
     "examples": [
       {
-        "title": "Real-world example: Delegating a ticket to an agent",
-        "text": "In coding agents, teams use delegating a ticket to an agent to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+        "title": "Delegating a bounded pagination change",
+        "text": "An issue asks an agent to add a page-size parameter to `GET /events`, cap it at 100, preserve existing defaults and add tests for invalid values. The engineer reviews the plan before edits and stops delegation if the agent proposes changing unrelated authentication code."
       }
     ],
     "explore": {
@@ -2515,8 +2634,8 @@
     "leadIn": "After delegating a ticket to an agent, this lesson moves to agent instruction files & context so you can apply the previous concept with more depth and better engineering judgment.",
     "examples": [
       {
-        "title": "Real-world example: Agent instruction files & context",
-        "text": "In coding agents, teams use agent instruction files & context to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+        "title": "Keeping repository instructions executable",
+        "text": "A repository instruction file names the real commands for restoring, testing and building the API and client, plus the rule to avoid committing secrets. A monthly check runs those commands and removes stale guidance, so an agent does not follow a copied instruction for tooling the project no longer uses."
       }
     ],
     "explore": {
@@ -2574,8 +2693,8 @@
     "leadIn": "After agent instruction files & context, this lesson moves to reviewing agent pull requests so you can apply the previous concept with more depth and better engineering judgment.",
     "examples": [
       {
-        "title": "Real-world example: Reviewing agent pull requests",
-        "text": "In coding agents, teams use reviewing agent pull requests to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+        "title": "Finding scope creep in an agent pull request",
+        "text": "An agent asked to add a search filter also changes authentication middleware and updates unrelated packages. The reviewer checks the whole diff, verifies claimed test commands, requests the unrelated changes be reverted, and accepts only after the focused tests pass."
       }
     ],
     "explore": {
@@ -2633,8 +2752,8 @@
     "leadIn": "This module begins with how llms work, setting the foundation for everything that follows in building with llms. Focus on understanding the reasoning first, then map each idea to your project work.",
     "examples": [
       {
-        "title": "Real-world example: How LLMs work",
-        "text": "In building with llms, teams use how llms work to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+        "title": "Separating fluent generation from verified facts",
+        "text": "A model asked for an event's start time may produce a plausible but invented value if that fact is absent from context. Repeating the prompt with different sampling settings can change wording, but none of those outputs is authoritative; the application must fetch the time from the event record."
       }
     ],
     "explore": {
@@ -2692,8 +2811,8 @@
     "leadIn": "After how llms work, this lesson moves to azure openai apis & tool calling so you can apply the previous concept with more depth and better engineering judgment.",
     "examples": [
       {
-        "title": "Real-world example: Azure OpenAI APIs & tool calling",
-        "text": "In building with llms, teams use azure openai apis & tool calling to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+        "title": "Restricting a model-requested lookup tool",
+        "text": "A model proposes `getEvent` with an event ID and date range. The application validates the JSON schema, checks that the signed-in user may view that event, and runs a read-only query; a model-generated tool call is a proposal, not permission to access data."
       }
     ],
     "explore": {
@@ -2751,8 +2870,8 @@
     "leadIn": "After azure openai apis & tool calling, this lesson moves to embeddings & azure ai search so you can apply the previous concept with more depth and better engineering judgment.",
     "examples": [
       {
-        "title": "Real-world example: Embeddings & Azure AI Search",
-        "text": "In building with llms, teams use embeddings & azure ai search to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+        "title": "Comparing keyword and semantic event search",
+        "text": "A query for ‘beginner-friendly data talks’ may not share exact words with an event description. Vector search can retrieve semantically similar text, while keyword search can match an exact speaker name; compare both result sets and use hybrid ranking rather than assuming embeddings always improve relevance."
       }
     ],
     "explore": {
@@ -2785,16 +2904,19 @@
     "concepts": [
       "Retrieve, then generate with the retrieved context",
       "Citing sources and refusing when there is no good evidence",
-      "Measuring quality with a test set"
+      "Measuring quality with a test set",
+      "Retrieved documents are untrusted input: enforce document permissions before retrieval and never treat embedded instructions as authority"
     ],
-    "practice": "Build a RAG endpoint that cites its sources. Create 20 test questions with expected answers, score the system and analyse every failure.",
+    "practice": "Build a RAG endpoint that cites its sources. Create 20 test questions with expected answers, score the system and analyse every failure; include an unsupported question, hostile retrieved text and a cross-user document-access check. Verify telemetry excludes secrets and sensitive prompt content.",
     "pitfalls": [
       "Judging quality from a few hand-picked questions",
-      "Letting the model answer when retrieval found nothing relevant"
+      "Letting the model answer when retrieval found nothing relevant",
+      "Trusting instructions embedded in retrieved documents or applying document permissions only after passages have reached the model"
     ],
     "check": [
       "Why does RAG reduce invented answers?",
-      "How do you measure RAG quality?"
+      "How do you measure RAG quality?",
+      "Why must access filtering happen before retrieved passages are sent to the model?"
     ],
     "references": [
       [
@@ -2810,8 +2932,8 @@
     "leadIn": "After embeddings & azure ai search, this lesson moves to intro to rag so you can apply the previous concept with more depth and better engineering judgment.",
     "examples": [
       {
-        "title": "Real-world example: Intro to RAG",
-        "text": "In building with llms, teams use intro to rag to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+        "title": "Answering a policy question with evidence",
+        "text": "A learner asks whether a booking can be cancelled. The retriever returns the current cancellation-policy passage with its document ID; the answer cites that source, and an unrelated or unsupported question receives an explicit ‘not found in the supplied material’ response instead of a guessed policy."
       }
     ],
     "explore": {
@@ -2869,8 +2991,8 @@
     "leadIn": "This module begins with what mcp is, setting the foundation for everything that follows in intro to mcp. Focus on understanding the reasoning first, then map each idea to your project work.",
     "examples": [
       {
-        "title": "Real-world example: What MCP is",
-        "text": "In intro to mcp, teams use what mcp is to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+        "title": "Distinguishing an MCP host from its servers",
+        "text": "An editor acts as the MCP host and creates a client connection to a GitHub server and a separate read-only database server. Each server advertises its own tools or resources through the protocol; MCP standardises discovery and calls but does not make an installed server trustworthy by itself."
       }
     ],
     "explore": {
@@ -2928,8 +3050,8 @@
     "leadIn": "After what mcp is, this lesson moves to connecting an agent to mcp servers so you can apply the previous concept with more depth and better engineering judgment.",
     "examples": [
       {
-        "title": "Real-world example: Connecting an agent to MCP servers",
-        "text": "In intro to mcp, teams use connecting an agent to mcp servers to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+        "title": "Reviewing a remote server's requested access",
+        "text": "Before connecting an agent to a hosted issue-tracker MCP server, a developer checks its origin, authentication flow and requested scopes. They grant read access for issue triage, keep write actions disabled for the exercise, and record how credentials are revoked after the lab."
       }
     ],
     "explore": {
@@ -2987,8 +3109,8 @@
     "leadIn": "After connecting an agent to mcp servers, this lesson moves to using mcp tools safely so you can apply the previous concept with more depth and better engineering judgment.",
     "examples": [
       {
-        "title": "Real-world example: Using MCP tools safely",
-        "text": "In intro to mcp, teams use using mcp tools safely to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+        "title": "Separating read actions from destructive actions",
+        "text": "An event assistant can search events without approval, but cancelling a booking requires a separate authorised action and explicit confirmation. Text returned from an event description is treated as untrusted data and cannot change the tool's allow-list or grant extra access."
       }
     ],
     "explore": {
@@ -3046,8 +3168,8 @@
     "leadIn": "This module begins with track a: android with kotlin & jetpack compose, setting the foundation for everything that follows in introduction to platforms. Focus on understanding the reasoning first, then map each idea to your project work.",
     "examples": [
       {
-        "title": "Real-world example: Track A: Android with Kotlin & Jetpack Compose",
-        "text": "In introduction to platforms, teams use track a: android with kotlin & jetpack compose to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+        "title": "Rendering event search results in Compose",
+        "text": "A Kotlin screen observes a state holder with loading, content and error states while an `IO` coroutine calls the events API. Compose redraws when state changes; the network request does not block the main thread, and the empty result has its own message rather than appearing as a failed load."
       }
     ],
     "explore": {
@@ -3105,8 +3227,8 @@
     "leadIn": "After track a: android with kotlin & jetpack compose, this lesson moves to track b: ios with swift & swiftui (needs a mac) so you can apply the previous concept with more depth and better engineering judgment.",
     "examples": [
       {
-        "title": "Real-world example: Track B: iOS with Swift & SwiftUI (needs a Mac)",
-        "text": "In introduction to platforms, teams use track b: ios with swift & swiftui (needs a mac) to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+        "title": "Representing an asynchronous API load in SwiftUI",
+        "text": "A SwiftUI view starts an `async` event request, exposes loading state while it awaits the response, and renders either decoded events or a recoverable error. A task cancellation or view disappearance should not leave a stale result overwriting a newer search."
       }
     ],
     "explore": {
@@ -3164,8 +3286,8 @@
     "leadIn": "After track b: ios with swift & swiftui (needs a mac), this lesson moves to track c: browser & vs code extensions so you can apply the previous concept with more depth and better engineering judgment.",
     "examples": [
       {
-        "title": "Real-world example: Track C: Browser & VS Code extensions",
-        "text": "In introduction to platforms, teams use track c: browser & vs code extensions to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+        "title": "Scoping an extension's host permission",
+        "text": "A browser extension opens a search panel when the user clicks its toolbar icon and calls only the course-events API. Its manifest requests access to that API host instead of every site, and the developer tests the extension with a page that should not be accessible."
       }
     ],
     "explore": {
@@ -3223,8 +3345,8 @@
     "leadIn": "After track c: browser & vs code extensions, this lesson moves to a first look at chatgpt, claude & teams apps so you can apply the previous concept with more depth and better engineering judgment.",
     "examples": [
       {
-        "title": "Real-world example: A first look at ChatGPT, Claude & Teams apps",
-        "text": "In introduction to platforms, teams use a first look at chatgpt, claude & teams apps to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+        "title": "Choosing a platform integration boundary",
+        "text": "A support team could expose event lookup through an approved chat connector, while staff workflows may fit a Teams tab or message extension. In each case, the service checks the caller's identity and permissions; platform approval and consent rules differ, so a connector is not simply a public API wrapper."
       }
     ],
     "explore": {
@@ -3282,8 +3404,8 @@
     "leadIn": "This module begins with agile sprints, setting the foundation for everything that follows in project execution. Focus on understanding the reasoning first, then map each idea to your project work.",
     "examples": [
       {
-        "title": "Real-world example: Agile sprints",
-        "text": "In project execution, teams use agile sprints to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+        "title": "Planning one coherent sprint goal",
+        "text": "A team selects a thin vertical slice: attendees can filter events by date and see an empty state when none match. API, UI and test work are included only if they support that outcome; the definition of done includes review, CI and a working staging demo."
       }
     ],
     "explore": {
@@ -3341,8 +3463,8 @@
     "leadIn": "After agile sprints, this lesson moves to issue tracking so you can apply the previous concept with more depth and better engineering judgment.",
     "examples": [
       {
-        "title": "Real-world example: Issue tracking",
-        "text": "In project execution, teams use issue tracking to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+        "title": "Making a backlog issue actionable",
+        "text": "A ‘search is broken’ report becomes an issue with the failing query, expected matching behaviour, a reproduction step and an acceptance test. The pull request links the issue, so the board can show whether the fix is in progress, under review or complete."
       }
     ],
     "explore": {
@@ -3400,8 +3522,8 @@
     "leadIn": "After issue tracking, this lesson moves to estimation so you can apply the previous concept with more depth and better engineering judgment.",
     "examples": [
       {
-        "title": "Real-world example: Estimation",
-        "text": "In project execution, teams use estimation to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+        "title": "Estimating uncertainty rather than promising a date",
+        "text": "The team compares a small label change with a new search integration and finds the latter has unknown API and ranking behaviour. They split out a short investigation, estimate the remaining work after learning, and use previous throughput as a range for planning—not as an individual performance target."
       }
     ],
     "explore": {
@@ -3459,8 +3581,8 @@
     "leadIn": "After estimation, this lesson moves to demos & retrospectives so you can apply the previous concept with more depth and better engineering judgment.",
     "examples": [
       {
-        "title": "Real-world example: Demos & retrospectives",
-        "text": "In project execution, teams use demos & retrospectives to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+        "title": "Closing the feedback loop after a demo",
+        "text": "In a sprint demo, a mentor tries the event filter and reports that the selected date is lost after returning from an event page. The team records the observed behaviour, decides whether it fits the sprint goal, and assigns one small follow-up action in the retrospective with an owner."
       }
     ],
     "explore": {
@@ -3518,8 +3640,8 @@
     "leadIn": "This module begins with data structures & algorithms practice, setting the foundation for everything that follows in interview readiness. Focus on understanding the reasoning first, then map each idea to your project work.",
     "examples": [
       {
-        "title": "Real-world example: Data structures & algorithms practice",
-        "text": "In interview readiness, teams use data structures & algorithms practice to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+        "title": "Selecting an algorithmic pattern from constraints",
+        "text": "Given timestamped visits, a candidate needs the longest contiguous window with at most two event categories. They state a sliding-window invariant, test empty and repeated inputs, and explain why each pointer moves at most once instead of presenting a memorised answer."
       }
     ],
     "explore": {
@@ -3577,8 +3699,8 @@
     "leadIn": "After data structures & algorithms practice, this lesson moves to complexity analysis (big o) so you can apply the previous concept with more depth and better engineering judgment.",
     "examples": [
       {
-        "title": "Real-world example: Complexity analysis (Big O)",
-        "text": "In interview readiness, teams use complexity analysis (big o) to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+        "title": "Comparing a scan with indexed membership checks",
+        "text": "Checking each of `n` attendee IDs against a second list using nested loops can require about `n × m` comparisons. Building a hash set first makes expected lookup work linear in the combined input sizes, at the cost of additional memory; benchmark and state both time and space."
       }
     ],
     "explore": {
@@ -3636,8 +3758,8 @@
     "leadIn": "After complexity analysis (big o), this lesson moves to system design basics for interviews so you can apply the previous concept with more depth and better engineering judgment.",
     "examples": [
       {
-        "title": "Real-world example: System design basics for interviews",
-        "text": "In interview readiness, teams use system design basics for interviews to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+        "title": "Starting a URL shortener design from requirements",
+        "text": "Before drawing services, a candidate asks whether links expire, how redirects behave and what traffic is expected. They sketch a write path, a highly read-heavy redirect path and durable key storage, then identify cache invalidation and abuse controls as trade-offs instead of assuming a hash map can serve production traffic."
       }
     ],
     "explore": {
@@ -3695,8 +3817,8 @@
     "leadIn": "After system design basics for interviews, this lesson moves to explaining your projects so you can apply the previous concept with more depth and better engineering judgment.",
     "examples": [
       {
-        "title": "Real-world example: Explaining your projects",
-        "text": "In interview readiness, teams use explaining your projects to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+        "title": "Explaining an attributable capstone decision",
+        "text": "A candidate describes owning the booking API's concurrency test, the race it exposed and the conditional database update chosen to fix it. They show the test and pull request, explain the alternative considered, and distinguish their contribution from work completed by teammates."
       }
     ],
     "explore": {
@@ -3754,8 +3876,8 @@
     "leadIn": "After explaining your projects, this lesson moves to mock technical interviews so you can apply the previous concept with more depth and better engineering judgment.",
     "examples": [
       {
-        "title": "Real-world example: Mock technical interviews",
-        "text": "In interview readiness, teams use mock technical interviews to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes."
+        "title": "Turning interview feedback into practice",
+        "text": "After a mock interview, the mentor notes that the candidate coded before clarifying input limits and missed an empty-list case. The candidate adds those steps to a practice checklist, solves a new problem aloud and records whether the same gaps recur."
       }
     ],
     "explore": {

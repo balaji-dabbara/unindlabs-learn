@@ -29,27 +29,24 @@ Unit tests check small pieces of logic quickly; integration tests check that pie
 
 ## Diagram
 
-**Unit And Integration Tests With Xunit.** Visual map for Unit And Integration Tests With Xunit: from core concept to implementation checks and production-ready outcomes.
+**Unit And Integration Tests With Xunit.** Arrange, act, assert, and one behaviour per test; Integration tests with `WebApplicationFactory` and a real test database
 
 ```mermaid
 flowchart LR
-  user[Learner goal]
-  concept[Core concept\nUnit And Integration Tests With Xunit]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+Arrange[Arrange inputs and dependencies] --> Act[Call one behaviour]
+Act --> Assert[Assert observable result]
+subgraph unit[Unit test]
+  subject[Target class]
+  fake[Fake dependency]
+  subject --> fake
+end
+subgraph integration[Integration test]
+  host[WebApplicationFactory host]
+  realDb[Test database]
+  host --> realDb
+end
+unit --> report[Test result]
+integration --> report
 %% Shared Unind styles, appended to every diagram. Use them with `class <node ids> <style>`.
   classDef user fill:#fff4ec,stroke:#f26a21,color:#7a3410
   classDef client fill:#eef2fa,stroke:#142b5c,color:#142b5c
@@ -64,9 +61,9 @@ flowchart LR
 
 _Real products are simplified here to show the idea._
 
-### Real-world example: Unit & integration tests with xUnit
+### Testing the booking boundary at two levels
 
-In testing & quality, teams use unit & integration tests with xunit to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes.
+A unit test gives the booking service one available seat and checks its decision without a network or database. An integration test starts the API with a test database, posts a booking, and verifies both the HTTP response and persisted row, so it covers wiring that a unit test cannot.
 
 ## Try it
 

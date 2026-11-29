@@ -62,9 +62,9 @@ flowchart LR
 
 _Real products are simplified here to show the idea._
 
-### Real-world example: ASP.NET Core Web APIs
+### Separating an endpoint from booking rules
 
-In web & apis with asp.net core, teams use asp.net core web apis to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes.
+An ASP.NET Core endpoint binds and validates a booking request, then calls an injected booking service that owns the domain operation. A validation failure becomes a consistent Problem Details response, while OpenAPI describes the successful response and possible errors for client developers.
 
 ## Try it
 

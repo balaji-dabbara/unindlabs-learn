@@ -3,12 +3,11 @@ contentType: module
 moduleId: module-web-and-apis-with-asp-net-core
 pathId: path-2
 title: Web & APIs with ASP.NET Core
-summary: 'How the web works, HTTP & REST, ASP.NET Core Web APIs, Real-time with SignalR, Authentication basics. Ends with the lab "Event booking API".'
+summary: 'How the web works, HTTP & REST, ASP.NET Core Web APIs, Authentication basics. Ends with the lab "Event booking API".'
 lessonRefs:
   - lesson-how-the-web-works
   - lesson-http-and-rest
   - lesson-asp-net-core-web-apis
-  - lesson-real-time-with-signalr
   - lesson-authentication-basics
 exerciseRefs:
   - exercise-web-and-apis-with-asp-net-core
@@ -28,8 +27,7 @@ This module builds practical confidence in web & apis with asp.net core through 
 1. [How the web works](../lessons/lesson-how-the-web-works.md)
 2. [HTTP & REST](../lessons/lesson-http-and-rest.md)
 3. [ASP.NET Core Web APIs](../lessons/lesson-asp-net-core-web-apis.md)
-4. [Real-time with SignalR](../lessons/lesson-real-time-with-signalr.md)
-5. [Authentication basics](../lessons/lesson-authentication-basics.md)
+4. [Authentication basics](../lessons/lesson-authentication-basics.md)
 
 ## Module lab
 

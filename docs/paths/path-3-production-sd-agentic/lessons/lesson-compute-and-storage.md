@@ -29,27 +29,19 @@ Choosing compute and storage means matching the service to the workload: App Ser
 
 ## Diagram
 
-**Compute And Storage.** Visual map for Compute And Storage: from core concept to implementation checks and production-ready outcomes.
+**Compute And Storage.** Compute options and when each fits; Storage types and redundancy options
 
 ```mermaid
-flowchart LR
-  user[Learner goal]
-  concept[Core concept\nCompute And Storage]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+flowchart TD
+workload[Workload profile] --> compute{Execution pattern}
+compute -->|HTTP request| app[App Service or container app]
+compute -->|long-running orchestration| aks[AKS]
+compute -->|event-triggered task| function[Serverless function]
+workload --> data{Data access pattern}
+data -->|transactions and relations| sql[(Relational storage)]
+data -->|objects and files| blob[(Object storage)]
+data -->|low-latency key lookup| keyvalue[(Key-value store)]
+app --> data
 %% Shared Unind styles, appended to every diagram. Use them with `class <node ids> <style>`.
   classDef user fill:#fff4ec,stroke:#f26a21,color:#7a3410
   classDef client fill:#eef2fa,stroke:#142b5c,color:#142b5c

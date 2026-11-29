@@ -29,44 +29,34 @@ iOS apps are built in Swift, and SwiftUI builds their interfaces declaratively. 
 
 ## Diagram
 
-**Track B Ios With Swift And Swiftui Needs A Mac.** Visual map for Track B Ios With Swift And Swiftui Needs A Mac: from core concept to implementation checks and production-ready outcomes.
+**Track B Ios With Swift And Swiftui Needs A Mac.** Swift basics for C# developers; SwiftUI views and state
 
 ```mermaid
-flowchart LR
-  user[Learner goal]
-  concept[Core concept\nTrack B Ios With Swift And Swiftui Needs A Mac]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
-%% Shared Unind styles, appended to every diagram. Use them with `class <node ids> <style>`.
-  classDef user fill:#fff4ec,stroke:#f26a21,color:#7a3410
-  classDef client fill:#eef2fa,stroke:#142b5c,color:#142b5c
-  classDef service fill:#142b5c,stroke:#142b5c,color:#ffffff
-  classDef data fill:#e8f5ee,stroke:#257f55,color:#174f35
-  classDef queue fill:#f5f7fb,stroke:#68738b,color:#2b3550
-  classDef agent fill:#fde7d9,stroke:#c2500f,color:#7a3410
-  classDef external fill:#ffffff,stroke:#68738b,color:#2b3550,stroke-dasharray:6 4
+sequenceDiagram
+actor User
+participant View as SwiftUI View
+participant Model as @State or observable model
+participant API
+User->>View: Tap refresh
+View->>Model: Update loading state
+Model-->>View: Re-render loading indicator
+Model->>API: async/await request
+alt response succeeds
+  API-->>Model: Decoded model
+  Model-->>View: Render content
+else request fails
+  API-->>Model: Error
+  Model-->>View: Render recoverable error
+end
 ```
 
 ## In the real world
 
 _Real products are simplified here to show the idea._
 
-### Real-world example: Track B: iOS with Swift & SwiftUI (needs a Mac)
+### Representing an asynchronous API load in SwiftUI
 
-In introduction to platforms, teams use track b: ios with swift & swiftui (needs a mac) to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes.
+A SwiftUI view starts an `async` event request, exposes loading state while it awaits the response, and renders either decoded events or a recoverable error. A task cancellation or view disappearance should not leave a stale result overwriting a newer search.
 
 ## Try it
 

@@ -63,9 +63,9 @@ flowchart LR
 
 _Real products are simplified here to show the idea._
 
-### Real-world example: Deploying from GitHub Actions
+### Using federated identity for a deployment
 
-In cloud basics on azure, teams use deploying from github actions to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes.
+After tests pass, a GitHub Actions job requests a short-lived identity through OIDC and deploys the artifact to staging. A separate production environment requires approval; the workflow does not keep a long-lived Azure password or publish credentials in logs.
 
 ## Try it
 

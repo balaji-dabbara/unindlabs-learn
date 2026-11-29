@@ -1,22 +1,15 @@
 ---
 title: Embeddings And Azure AI Search
 ---
-%% caption: Visual map for Embeddings And Azure AI Search: from core concept to implementation checks and production-ready outcomes.
+%% caption: What embeddings are and how similarity works; Chunking documents and indexing them
 flowchart LR
-  user[Learner goal]
-  concept[Core concept\nEmbeddings And Azure AI Search]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+document[Source document] --> chunk[Split into chunks with metadata]
+chunk --> embed[Embedding model]
+embed --> vector[(Vector index)]
+question[User query] --> queryEmbed[Query embedding]
+queryEmbed --> vector
+question --> keywords[Keyword search]
+vector --> hybrid[Hybrid ranking]
+keywords --> hybrid
+hybrid --> permission[Apply filters and permissions]
+permission --> passages[Relevant passages]

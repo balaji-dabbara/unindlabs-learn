@@ -29,27 +29,21 @@ Choosing the right data structure often turns a slow, complex solution into a fa
 
 ## Diagram
 
-**Data Structures And Problem Solving.** Visual map for Data Structures And Problem Solving: from core concept to implementation checks and production-ready outcomes.
+**Data Structures And Problem Solving.** Arrays, lists, stacks, queues, hash maps and trees; Breaking a problem down: examples, edge cases, a plan, then code
 
 ```mermaid
 flowchart LR
-  user[Learner goal]
-  concept[Core concept\nData Structures And Problem Solving]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+input[Input values] --> choose{What operation?}
+choose -->|membership check| set[HashSet: expected constant-time lookup]
+choose -->|key lookup| map[Dictionary: key to value]
+choose -->|last in, first out| stack[Stack]
+choose -->|first in, first out| queue[Queue]
+choose -->|ordered indexed access| list[List or array]
+set --> result[Result]
+map --> result
+stack --> result
+queue --> result
+list --> result
 %% Shared Unind styles, appended to every diagram. Use them with `class <node ids> <style>`.
   classDef user fill:#fff4ec,stroke:#f26a21,color:#7a3410
   classDef client fill:#eef2fa,stroke:#142b5c,color:#142b5c
@@ -64,9 +58,9 @@ flowchart LR
 
 _Real products are simplified here to show the idea._
 
-### Real-world example: Data structures & problem solving
+### Finding duplicate event registrations
 
-In professional c# and .net, teams use data structures & problem solving to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes.
+To detect duplicate attendee IDs in a large import, add each ID to a `HashSet<int>` and flag one when `Add` returns false. This uses expected constant-time membership checks rather than comparing every pair of rows.
 
 ## Try it
 

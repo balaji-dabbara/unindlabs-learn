@@ -29,27 +29,18 @@ Linters and formatters catch mistakes and end style debates automatically, so re
 
 ## Diagram
 
-**Linting And Formatting.** Visual map for Linting And Formatting: from core concept to implementation checks and production-ready outcomes.
+**Linting And Formatting.** `dotnet format` and `.editorconfig`; Roslyn analysers and treating warnings as errors
 
 ```mermaid
 flowchart LR
-  user[Learner goal]
-  concept[Core concept\nLinting And Formatting]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+source[C# source] --> format[dotnet format]
+source --> analyzers[Roslyn analysers]
+format --> local[Local checks]
+analyzers --> local
+local --> ci[Same checks in CI]
+ci -->|pass| merge[Reviewable change]
+ci -->|warning as error| fix[Fix issue before merge]
+fix --> source
 %% Shared Unind styles, appended to every diagram. Use them with `class <node ids> <style>`.
   classDef user fill:#fff4ec,stroke:#f26a21,color:#7a3410
   classDef client fill:#eef2fa,stroke:#142b5c,color:#142b5c
@@ -64,9 +55,9 @@ flowchart LR
 
 _Real products are simplified here to show the idea._
 
-### Real-world example: Linting & formatting
+### Making analyser warnings fail consistently
 
-In testing & quality, teams use linting & formatting to reduce delivery risk and make decisions visible. A common pattern is to document assumptions early, validate with a small implementation, then review the outcome with peers before scaling changes.
+A pull request introduces an unused variable and an async method that blocks with `.Result`. Roslyn analysers and the repository's `.editorconfig` identify both locally and in CI; treating warnings as errors prevents a teammate's different editor settings from silently accepting them.
 
 ## Try it
 

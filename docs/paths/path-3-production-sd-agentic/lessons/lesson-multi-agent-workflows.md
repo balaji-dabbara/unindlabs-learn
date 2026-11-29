@@ -29,27 +29,20 @@ Multi-agent workflows split work across specialised agents. They help with compl
 
 ## Diagram
 
-**Multi Agent Workflows.** Visual map for Multi Agent Workflows: from core concept to implementation checks and production-ready outcomes.
+**Multi Agent Workflows.** Orchestrator and worker patterns; Passing context between agents
 
 ```mermaid
 flowchart LR
-  user[Learner goal]
-  concept[Core concept\nMulti Agent Workflows]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+request[Complex request] --> orchestrator[Orchestrator owns plan and stop rules]
+orchestrator --> workerA[Research worker: read-only]
+orchestrator --> workerB[Implementation worker: scoped files]
+workerA --> evidence[Evidence with sources]
+workerB --> patch[Proposed patch]
+evidence --> orchestrator
+patch --> orchestrator
+orchestrator --> review[Independent validation]
+review --> result[Combined response]
+context[Shared context budget] -. minimise hand-off data .-> workerA
 %% Shared Unind styles, appended to every diagram. Use them with `class <node ids> <style>`.
   classDef user fill:#fff4ec,stroke:#f26a21,color:#7a3410
   classDef client fill:#eef2fa,stroke:#142b5c,color:#142b5c

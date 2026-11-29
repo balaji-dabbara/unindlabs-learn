@@ -1,22 +1,26 @@
 ---
 title: Object Oriented Design
 ---
-%% caption: Visual map for Object Oriented Design: from core concept to implementation checks and production-ready outcomes.
-flowchart LR
-  user[Learner goal]
-  concept[Core concept\nObject Oriented Design]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+%% caption: Classes, records and interfaces, and when to use each; Encapsulation: keeping state private and exposing behaviour
+classDiagram
+class Loan {
+  -DateOnly borrowedOn
+  -DateOnly dueOn
+  -DateOnly returnedOn
+  +Return(date)
+  +CalculateFine(today)
+}
+class Book {
+  +string Isbn
+  +string Title
+}
+class Member {
+  +string MemberId
+  +Borrow(book)
+}
+class IClock {
+  +Today()
+}
+Loan --> Book : records
+Loan --> Member : borrowed by
+Loan ..> IClock : uses injected time

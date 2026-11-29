@@ -8,8 +8,8 @@ completionSignals:
   - Every module lab in this milestone meets all of its acceptance criteria.
   - 'Mentor has reviewed and accepted the project: Tested REST API with CI.'
 moduleRefs:
-  - module-web-and-apis-with-asp-net-core
   - module-databases
+  - module-web-and-apis-with-asp-net-core
   - module-testing-and-quality
   - module-continuous-integration
 ---
@@ -22,8 +22,8 @@ moduleRefs:
 
 ## Modules
 
-1. [Web & APIs with ASP.NET Core](../modules/module-web-and-apis-with-asp-net-core.md) with lab [Event booking API](../exercises/exercise-web-and-apis-with-asp-net-core.md)
-2. [Databases](../modules/module-databases.md) with lab [Schema and migrations](../exercises/exercise-databases.md)
+1. [Databases](../modules/module-databases.md) with lab [Schema and migrations](../exercises/exercise-databases.md)
+2. [Web & APIs with ASP.NET Core](../modules/module-web-and-apis-with-asp-net-core.md) with lab [Event booking API](../exercises/exercise-web-and-apis-with-asp-net-core.md)
 3. [Testing & quality](../modules/module-testing-and-quality.md) with lab [Test the API](../exercises/exercise-testing-and-quality.md)
 4. [Continuous integration](../modules/module-continuous-integration.md) with lab [CI pipeline](../exercises/exercise-continuous-integration.md)
 

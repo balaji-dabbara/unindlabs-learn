@@ -1,22 +1,13 @@
 ---
 title: Environment Setup And Configuration
 ---
-%% caption: Visual map for Environment Setup And Configuration: from core concept to implementation checks and production-ready outcomes.
-flowchart LR
-  user[Learner goal]
-  concept[Core concept\nEnvironment Setup And Configuration]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+%% caption: `appsettings.json`, environment-specific files and environment variables; User secrets for local development
+flowchart TD
+defaults[Safe application defaults] --> config[Configuration provider]
+json[appsettings.json] --> config
+environment[Environment-specific settings] --> config
+variables[Environment variables] --> config
+secrets[Local user secrets or managed secret store] --> config
+config --> options[Validated options]
+options --> app[Application services]
+repo[Git repository] -. never contains .-> secrets

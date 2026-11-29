@@ -1,22 +1,14 @@
 ---
 title: System Design Basics For Interviews
 ---
-%% caption: Visual map for System Design Basics For Interviews: from core concept to implementation checks and production-ready outcomes.
+%% caption: Clarifying requirements and scale first; Sketching clients, APIs, databases and caches
 flowchart LR
-  user[Learner goal]
-  concept[Core concept\nSystem Design Basics For Interviews]
-  design[Design and reasoning]
-  build[Implementation steps]
-  check[Validation and quality checks]
-  outcome[Production-ready outcome]
-
-  user --> concept
-  concept --> design
-  design --> build
-  build --> check
-  check --> outcome
-
-  class user user
-  class concept,design,build service
-  class check data
-  class outcome external
+requirements[Clarify users, traffic and SLOs] --> client[Client]
+client --> api[API gateway or service]
+api --> cache[(Cache for repeat reads)]
+api --> database[(Durable database)]
+api --> queue[Queue for asynchronous work]
+queue --> worker[Background worker]
+worker --> database
+api --> bottleneck[Name bottleneck and failure mode]
+requirements --> tradeoff[Explain consistency, latency and availability trade-offs]

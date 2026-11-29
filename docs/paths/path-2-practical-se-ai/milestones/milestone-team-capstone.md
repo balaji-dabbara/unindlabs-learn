@@ -25,6 +25,6 @@ moduleRefs:
 
 ## Capstone project
 
-[Deployed full-stack product with an AI feature](../capstone/capstone-deployed-full-stack-product-with-an-ai-feature.md): A deployed, tested full-stack application with an AI-powered feature, built by your team from a real brief: planned in sprints, reviewed through pull requests and demonstrated to mentors.
+[Deployed full-stack product with an AI feature](../capstone/capstone-deployed-full-stack-product-with-an-ai-feature.md): A scoped, deployed and tested full-stack application with one evaluated AI feature, built by your team from a mentor-approved brief and demonstrated with evidence.
 
 On the learning platform: <https://learn.unindlabs.com/paths/practical-ai#team-capstone>
