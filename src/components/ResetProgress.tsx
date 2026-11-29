@@ -44,11 +44,18 @@ export function ResetProgress({ pathId, modules, scope, done }: { pathId: string
       </div>
     );
   }
-  if (completed === 0) return null;
   if (!confirming) {
+    // Always shown so learners know the option exists; disabled until something is complete.
     return (
       <div className="reset-progress">
-        <button ref={openRef} type="button" className="reset-progress__open" onClick={() => setConfirming(true)}>
+        <button
+          ref={openRef}
+          type="button"
+          className="reset-progress__open"
+          onClick={() => setConfirming(true)}
+          disabled={completed === 0}
+          title={completed === 0 ? 'Nothing to reset yet: complete a lesson or lab first' : undefined}
+        >
           <span aria-hidden="true">↺</span> Reset progress<span className="visually-hidden"> for {scope}</span>
         </button>
       </div>

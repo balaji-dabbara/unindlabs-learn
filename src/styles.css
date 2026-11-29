@@ -439,7 +439,8 @@ code { font-family: var(--mono); }
 .reset-progress button:focus-visible { outline: 2px solid var(--brand); outline-offset: 2px; }
 .reset-progress .reset-progress__open { display: inline-flex; align-items: center; gap: 6px; border-color: #d0d7e4; color: var(--brand); white-space: nowrap; }
 .reset-progress .reset-progress__open span[aria-hidden] { font-size: 15px; }
-.reset-progress .reset-progress__open:hover { border-color: #b42318; color: #b42318; background: #fef3f2; }
+.reset-progress .reset-progress__open:disabled { color: #9aa6bd; border-color: var(--line); background: #fff; cursor: not-allowed; }
+.reset-progress .reset-progress__open:hover:not(:disabled) { border-color: #b42318; color: #b42318; background: #fef3f2; }
 .reset-progress--confirm { display: grid; gap: 10px; padding: 12px 14px; border: 1px solid #f3c2bd; border-radius: 10px; background: #fef3f2; color: var(--text); }
 .reset-progress__actions { display: flex; flex-wrap: wrap; gap: 8px; }
 .reset-progress .reset-progress__confirm { border-color: #b42318; background: #b42318; color: #fff; }
