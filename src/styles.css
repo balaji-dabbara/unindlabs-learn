@@ -430,12 +430,16 @@ code { font-family: var(--mono); }
 
 /* Reset progress (milestone and path) */
 .reset-progress { margin-top: 4px; font-size: 14px; }
-.stepper__content > .reset-progress { margin-top: 16px; padding-top: 12px; border-top: 1px dashed var(--line); }
+.stepper__summary { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 8px 16px; }
+.stepper__summary .stepper__goal { flex: 1 1 420px; }
+.stepper__summary .reset-progress { margin-top: 6px; }
+.stepper__summary .reset-progress--confirm, .stepper__summary .reset-progress--done { flex-basis: 100%; }
 .reset-progress button { min-height: 34px; padding: 0 12px; border: 1px solid var(--line); border-radius: 8px; background: #fff; color: var(--brand); font: inherit; font-size: 13px; font-weight: 800; cursor: pointer; }
 .reset-progress button:hover { background: var(--surface); }
 .reset-progress button:focus-visible { outline: 2px solid var(--brand); outline-offset: 2px; }
-.reset-progress .reset-progress__open { border-color: transparent; background: transparent; color: var(--muted); padding: 0; min-height: 0; text-decoration: underline; text-underline-offset: 3px; font-weight: 700; }
-.reset-progress .reset-progress__open:hover { color: #b42318; background: transparent; }
+.reset-progress .reset-progress__open { display: inline-flex; align-items: center; gap: 6px; border-color: #d0d7e4; color: var(--brand); white-space: nowrap; }
+.reset-progress .reset-progress__open span[aria-hidden] { font-size: 15px; }
+.reset-progress .reset-progress__open:hover { border-color: #b42318; color: #b42318; background: #fef3f2; }
 .reset-progress--confirm { display: grid; gap: 10px; padding: 12px 14px; border: 1px solid #f3c2bd; border-radius: 10px; background: #fef3f2; color: var(--text); }
 .reset-progress__actions { display: flex; flex-wrap: wrap; gap: 8px; }
 .reset-progress .reset-progress__confirm { border-color: #b42318; background: #b42318; color: #fff; }

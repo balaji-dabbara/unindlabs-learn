@@ -49,7 +49,7 @@ export function ResetProgress({ pathId, modules, scope, done }: { pathId: string
     return (
       <div className="reset-progress">
         <button ref={openRef} type="button" className="reset-progress__open" onClick={() => setConfirming(true)}>
-          Reset progress for {scope}
+          <span aria-hidden="true">↺</span> Reset progress<span className="visually-hidden"> for {scope}</span>
         </button>
       </div>
     );

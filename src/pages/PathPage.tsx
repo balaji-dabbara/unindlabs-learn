@@ -162,7 +162,10 @@ export function PathPage({ path }: { path: Path }) {
                         <span className="chevron" aria-hidden="true" />
                       </button>
                     </h3>
-                    <p className="stepper__goal">{milestone.goal}</p>
+                    <div className="stepper__summary">
+                      <p className="stepper__goal">{milestone.goal}</p>
+                      <ResetProgress pathId={path.id} modules={milestone.modules} scope={`Milestone ${index + 1}`} done={done} />
+                    </div>
 
                     <div id={bodyId} className="stepper__content" hidden={!isOpen}>
                       {milestone.modules.map((module) => {
@@ -236,7 +239,6 @@ export function PathPage({ path }: { path: Path }) {
                           <ul>{path.capstoneBrief.rubric.map((item) => <li key={item}>{item}</li>)}</ul>
                         </details>
                       )}
-                      <ResetProgress pathId={path.id} modules={milestone.modules} scope={`Milestone ${index + 1}`} done={done} />
                     </div>
                   </div>
                 </li>
